@@ -1,43 +1,127 @@
-# Mintlify Starter Kit
+# Documentação Mizui
 
-Use the starter kit to get your docs deployed and ready to customize.
+Central de ajuda da Mizui (iShorts, Cashing, Me Favorita), em **português** e **espanhol**. Site em Next.js que lê os arquivos no formato do Mintlify (`docs.json` + `.mdx`, na pasta `content/`), hospedado no AWS Amplify.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+> **Vai escrever, traduzir ou revisar conteúdo?** Leia o [AGENTS.md](AGENTS.md). Ele tem as regras de escrita, imagens, snippets e tradução, para pessoas e para agentes de IA.
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+## Rodar localmente
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+Requer Node.js 20.9 ou superior.
 
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
-
-```
-npm i -g mint
+```bash
+npm install
+npm run dev          # http://localhost:3000
+npm run docs:check   # valida conteúdo, links, mídia e traduções
 ```
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+Para conferir a versão de produção: `npm run build && npm start`.
+
+## Publicar uma página nova
+
+1. Crie o `.mdx` em português em `content/<produto>/...`, com `title` e `description` no frontmatter.
+2. Crie a tradução no mesmo caminho dentro de `content/es/`.
+3. Adicione a página nos dois idiomas em `content/docs.json` (`navigation.languages`).
+4. Rode `npm run docs:check`. Com a tradução revisada, registre-a: `npm run i18n:mark -- es/<caminho>`.
+5. Faça o push. O Amplify publica sozinho.
+
+A URL é o caminho do arquivo: `content/cashing/integracoes/bling.mdx` vira `/cashing/integracoes/bling`, e `content/es/cashing/integracoes/bling.mdx` vira `/es/cashing/integracoes/bling`. A pasta `snippets/` não vira página. Uma página fora do `docs.json` continua acessível pela URL, mas não aparece no menu, na busca nem no sitemap.
+
+### Frontmatter
+
+| Campo | Uso |
+| --- | --- |
+| `title` | Título da página e do menu (obrigatório) |
+| `description` | Subtítulo, meta description e resumo para IAs (obrigatório) |
+| `sidebarTitle` | Título diferente só no menu |
+| `icon` | Ícone ao lado do item no menu |
+| `mode` | `wide` esconde o sumário; `custom` mostra só o conteúdo |
+| `noindex` | `true` tira a página do Google e do sitemap |
+
+## Idiomas
+
+- O português é o idioma padrão e fica sem prefixo na URL. As outras línguas usam `/<código>` (`/es`).
+- Quem lê troca o idioma pelo globo na barra superior ou pelas abas no menu do celular, e continua na mesma página.
+- Os textos da interface (busca, menu, tema) ficam em `i18n/messages/`. Os termos fixos de tradução, em `i18n/glossario.md`.
+- `i18n/traducoes.lock.json` registra de qual versão do português cada tradução partiu. Quando o português muda, o `docs:check` aponta a tradução como desatualizada.
+- Para adicionar um idioma:
+  1. Crie a entrada em `navigation.languages` do `docs.json`.
+  2. Crie `i18n/messages/<código>.ts` e registre-o em `i18n/messages/index.ts`.
+  3. Traduza o conteúdo em `content/<código>/`.
+
+## Componentes
+
+Os mesmos nomes e props do Mintlify, prontos em qualquer `.mdx`:
+
+- Avisos: `Note`, `Info`, `Tip`, `Warning`, `Check`, `Danger`, `Callout`
+- Estrutura: `Steps`/`Step`, `Card`/`CardGroup` (ou `Columns`), `Frame`, `Accordion`/`AccordionGroup`, `Expandable`, `Tabs`/`Tab`, `CodeGroup`
+- Referência: `ResponseField`, `ParamField`
+- Utilitários: `Icon`, `Tooltip`, `Latex`
+
+Os ícones usam os nomes do Font Awesome, como no Mintlify (`icon="store"`). Se um nome não aparecer, adicione o equivalente do [Lucide](https://lucide.dev/icons) em `FA_TO_LUCIDE`, em [components/mdx/icon.tsx](components/mdx/icon.tsx). Um componente novo é implementado em `components/mdx/` e registrado em [components/mdx/index.tsx](components/mdx/index.tsx).
+
+## O que o `content/docs.json` controla
+
+- `navigation.languages[]`: menu de cada idioma, com grupos recolhíveis (`expanded: true` abre o grupo) e links fixos no topo (`global.anchors`)
+- `colors`, `logo`, `favicon`, `background.decoration`: identidade visual
+- `contextual.options`: itens do botão "Copiar página" (`copy`, `view`, `vscode`)
+- `footer.socials`: ícones do rodapé
+- `navbar.links` e `navbar.primary`: links no topo
+- `redirects`: redirecionamentos (`{ "source": "/antiga", "destination": "/nova" }`)
+
+## Recursos automáticos
+
+- Busca com `Ctrl+K` / `⌘K` no idioma da página, sem diferenciar acentos
+- Tema claro, escuro ou do sistema
+- No celular, barra inferior flutuante com Início, Busca e Menu
+- `/<pagina>.md`: a página em Markdown, com os snippets já expandidos ("Ver em Markdown")
+- `/llms.txt` e `/llms-full.txt`: índice e conteúdo completo, nos dois idiomas, para IAs
+- `/mcp`: servidor MCP com a ferramenta `SearchMizui`, com filtro opcional de idioma ("Conectar ao VS Code")
+- `/sitemap.xml`, `/robots.txt` e `hreflang` entre as versões de cada página. Um `robots.txt`, `sitemap.xml`, `llms.txt` ou `llms-full.txt` em `content/` substitui o gerado.
+
+## Deploy (AWS Amplify)
+
+O `amplify.yml` já está pronto. Na criação do app no Amplify:
+
+1. Conecte este repositório e a branch `main`. O Amplify detecta o Next.js (SSR).
+2. Em **Environment variables**, crie `SITE_URL` com a URL pública, por exemplo `https://docs.mizui.com.br`. Ela é usada nos links absolutos do sitemap, do llms.txt e do MCP.
+
+O build roda o `docs:check` antes. Um link quebrado ou uma imagem inexistente impede a publicação, e a versão anterior continua no ar.
+
+## Estrutura
 
 ```
-mint dev
+AGENTS.md                 regras de conteúdo e tradução (pessoas e IAs)
+content/                  conteúdo no formato do Mintlify (é aqui que se publica)
+  docs.json               navegação de cada idioma e configuração
+  cashing/ ishorts/ ...   páginas em português
+  es/                     tradução em espanhol, mesma estrutura
+  snippets/               fluxos reutilizáveis (es/snippets/ para o espanhol)
+  images/ videos/         mídia, compartilhada pelos idiomas, organizada por página
+i18n/
+  messages/               textos da interface por idioma
+  glossario.md            termos com tradução fixa
+  traducoes.lock.json     versão do português de cada tradução (gerado)
+app/
+  [lang]/                 layout, páginas e 404 de cada idioma
+  api/                    índice de busca por idioma e versão .md das páginas
+  (seo)/                  sitemap.xml e robots.txt
+  (ai)/                   llms.txt, llms-full.txt e servidor MCP
+components/
+  layout/                 barra superior, menu lateral, barra mobile, fundo
+  page/                   ações da página, sumário, rodapé, zoom de imagem
+  search/                 botão e janela de busca
+  i18n/                   idioma da página e seletor de idioma
+  theme/                  seletor de tema
+  mdx/                    componentes usados nos .mdx (um arquivo por componente)
+hooks/                    hooks de interface compartilhados
+lib/
+  docs/                   leitura do content/: docs.json, idiomas, páginas, navegação
+  i18n/                   idioma da requisição e caminhos entre idiomas
+  mdx/                    compilação MDX e plugins (headings, snippets, código)
+  search/                 índice e ranqueamento da busca
+  export/                 Markdown e llms.txt
+styles/                   tema, estilos do conteúdo e animações
+scripts/                  validação (docs:check), traduções (i18n:mark), cópia de mídia, dev
 ```
 
-View your local preview at `http://localhost:3000`.
-
-## Publishing changes
-
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
-
-## Need help?
-
-### Troubleshooting
-
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+`public/` é gerada a cada `dev`/`build` e fica fora do git. Não edite nada lá.

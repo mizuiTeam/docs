@@ -1,0 +1,103 @@
+---
+title: "Otras plataformas"
+description: "Cómo instalar iShorts en cualquier tienda online sin integración nativa, como VTEX o WooCommerce, usando Google Tag Manager (GTM)."
+---
+
+import AbrirIntegracoes from '/es/snippets/ishorts/abrir-integracoes.mdx';
+import PublicarTagGtm from '/es/snippets/ishorts/publicar-tag-gtm.mdx';
+
+Si tu plataforma de e-commerce no está en nuestra lista de integraciones nativas, igual puedes usar iShorts. Basta con instalarlo mediante **Google Tag Manager (GTM)**, que funciona en prácticamente cualquier sitio (Shopify, VTEX, tiendas propias, WordPress/WooCommerce, etc.).
+
+La configuración toma menos de 5 minutos.
+
+<Note>
+  GTM es una herramienta gratuita de Google que sirve precisamente para insertar
+  scripts de aplicaciones externas en tu sitio, sin tener que tocar código.
+</Note>
+
+## 1. Verifica si ya tienes Google Tag Manager
+
+Accede a [tagmanager.google.com](https://tagmanager.google.com/?hl=es) e inicia sesión con tu cuenta de Google.
+
+- Si **ya tienes** una cuenta de GTM vinculada a tu tienda, puedes pasar al siguiente paso.
+- Si **todavía no tienes**, crea una cuenta e instala el contenedor de GTM en tu sitio. En muchas plataformas esto se hace pegando un código en el tema o activando una opción en el panel. Si tienes dudas, pide al soporte de tu plataforma que configure GTM y después vuelve aquí.
+
+<Tip>
+  ¿No sabes si GTM ya está instalado? Usa la extensión gratuita **Tag Assistant
+  Companion** de Google o abre el sitio de la tienda, presiona **Ctrl+U** (ver código fuente)
+  y busca `GTM-`. Si lo encuentras, está instalado.
+</Tip>
+
+## 2. Genera el script de iShorts
+
+<Steps>
+  <AbrirIntegracoes />
+  <Step title="Selecciona GTM">
+    En la búsqueda, busca **GTM** (o Google Tag Manager). Selecciónalo y haz clic
+    en **Continuar**.
+    <Frame>
+      <img
+        src="/images/ishorts/integracoes/gtm/selecionando-gtm-na-lista-de-integracoes-do-ishorts.png"
+        alt="Seleccionando GTM en la lista de integraciones de iShorts"
+      />
+    </Frame>
+  </Step>
+  <Step title="Completa los datos">
+    Ingresa el **enlace de tu tienda** y el **código de tu contenedor GTM** (con el
+    formato `GTM-XXXXXX`, que encuentras en la pantalla inicial de
+    [tagmanager.google.com](https://tagmanager.google.com/?hl=es)).
+    <Frame>
+      <img
+        src="/images/ishorts/integracoes/gtm/preenchendo-o-link-da-loja-e-o-codigo-gtm-no-ishorts.png"
+        alt="Completando el enlace de la tienda y el código GTM en iShorts"
+      />
+    </Frame>
+  </Step>
+  <Step title="Copia el script generado">
+    iShorts va a generar un script personalizado para tu tienda. Haz clic en
+    **copiar script** y luego en **Integrar**.
+    <Frame>
+      <img
+        src="/images/ishorts/integracoes/gtm/copiando-o-script-gerado-pelo-ishorts.png"
+        alt="Copiando el script generado por iShorts"
+      />
+    </Frame>
+  </Step>
+</Steps>
+
+## 3. Crea y publica la etiqueta en Google Tag Manager
+
+<Steps>
+  <Step title="Abre el Administrador de GTM">
+    Ya dentro del contenedor de tu tienda en
+    [tagmanager.google.com](https://tagmanager.google.com/?hl=es), ve a la pestaña
+    **Administrador**. En la parte superior del panel ves el código `GTM-XXXXXX`, útil
+    si quieres verificarlo antes de continuar.
+    <Frame>
+      <img
+        src="/images/ishorts/integracoes/gtm/aba-administrador-do-gtm-com-o-codigo-gtm-xxxxxx-em-destaque.png"
+        alt="Pestaña Administrador de GTM con el código GTM-XXXXXX resaltado"
+      />
+    </Frame>
+  </Step>
+  <PublicarTagGtm />
+</Steps>
+
+<Check>
+  En un máximo de **5 minutos** iShorts ya estará activo en tu tienda. Abre el sitio en una
+  ventana de incógnito para comprobarlo.
+</Check>
+
+## Preguntas frecuentes
+
+### No tengo GTM. ¿Cómo lo instalo?
+
+Cada plataforma tiene un camino diferente. Lo más común es pegar el script de GTM en el `<head>` del tema, pero en muchas tiendas existe un campo específico en el panel para eso. Busca el término "Google Tag Manager" en el centro de ayuda de tu plataforma o pide ayuda a su soporte.
+
+### Tengo más de una cuenta de GTM, ¿cuál uso?
+
+Usa la cuenta cuyo código `GTM-XXXXXX` está realmente instalado en tu sitio. Si no sabes cuál es, pregunta al profesional que creó la tienda o al soporte de tu plataforma.
+
+### ¿Puedo instalar iShorts sin GTM?
+
+Sí, es posible pegar el script de iShorts directamente en el código del tema, pero recomendamos GTM porque es más fácil de mantener, no exige editar el tema cada vez y funciona en cualquier plataforma.

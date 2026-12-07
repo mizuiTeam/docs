@@ -1,0 +1,396 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Mizui",
+  "logo": {
+    "light": "/logo.svg",
+    "dark": "/logo-white.svg"
+  },
+  "colors": {
+    "primary": "#7C3AED",
+    "light": "#A78BFA",
+    "dark": "#6D28D9"
+  },
+  "favicon": "/favicon/favicon.ico",
+  "background": {
+    "decoration": "grid"
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "pt-BR",
+        "default": true,
+        "global": {
+          "anchors": [
+            {
+              "anchor": "Comunidade de Lojistas",
+              "icon": "whatsapp",
+              "href": "https://chat.whatsapp.com/J6pkukTh835AdFlJ8UDEfi"
+            },
+            {
+              "anchor": "Suporte WhatsApp",
+              "icon": "whatsapp",
+              "href": "https://api.whatsapp.com/send/?phone=5573981036437&text&type=phone_number&app_absent=0"
+            }
+          ]
+        },
+        "groups": [
+          {
+            "group": "Mizui",
+            "pages": [
+              "mizui/o-que-e",
+              "mizui/suporte",
+              {
+                "group": "Planos, Conta e Acesso",
+                "pages": [
+                  "mizui/conta/planos-e-cobranca",
+                  "mizui/conta/pagamento-e-faturas",
+                  "mizui/conta/cancelar-e-reativar",
+                  "mizui/conta/acesso-e-usuarios"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "iShorts",
+            "pages": [
+              "ishorts/sobre/o-que-e",
+              "ishorts/sobre/quando-usar",
+              {
+                "group": "Primeiros Passos",
+                "pages": [
+                  "ishorts/primeiros-passos/como-instalar",
+                  "ishorts/primeiros-passos/primeiro-video"
+                ]
+              },
+              {
+                "group": "Recursos",
+                "pages": [
+                  "ishorts/recursos/formatos-de-video",
+                  "ishorts/recursos/gerenciar-videos",
+                  "ishorts/recursos/feed-de-videos",
+                  "ishorts/recursos/moderar-comentarios",
+                  "ishorts/recursos/metricas-e-desempenho",
+                  "ishorts/recursos/personalizacao"
+                ]
+              },
+              {
+                "group": "Integrações",
+                "pages": [
+                  "ishorts/integracoes/compatibilidade",
+                  "ishorts/integracoes/nuvemshop",
+                  "ishorts/integracoes/loja-integrada",
+                  "ishorts/integracoes/bagy",
+                  "ishorts/integracoes/braavo",
+                  "ishorts/integracoes/tray",
+                  "ishorts/integracoes/wbuy",
+                  "ishorts/integracoes/yampi",
+                  "ishorts/integracoes/cartpanda",
+                  "ishorts/integracoes/shopify",
+                  "ishorts/integracoes/shoppub",
+                  "ishorts/integracoes/magazord",
+                  "ishorts/integracoes/vnda",
+                  "ishorts/integracoes/outras-plataformas"
+                ]
+              },
+              {
+                "group": "Planos e Suporte",
+                "pages": [
+                  "ishorts/planos-e-cobranca",
+                  "ishorts/faq/problemas-comuns",
+                  "ishorts/faq/estrategias-de-venda"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Cashing",
+            "pages": [
+              "cashing/sobre/o-que-e",
+              "cashing/sobre/funcionalidades",
+              {
+                "group": "Primeiros Passos",
+                "pages": [
+                  "cashing/primeiros-passos/como-comecar"
+                ]
+              },
+              {
+                "group": "Recursos de Vendas",
+                "pages": [
+                  "cashing/recursos/vendas/cupons",
+                  "cashing/recursos/vendas/frete",
+                  "cashing/recursos/vendas/brindes",
+                  "cashing/recursos/vendas/compre-junto",
+                  "cashing/recursos/vendas/descontos",
+                  "cashing/recursos/vendas/avise-me",
+                  "cashing/recursos/vendas/avaliacoes"
+                ]
+              },
+              {
+                "group": "Pós-venda (CRM)",
+                "pages": [
+                  "cashing/recursos/pos-venda/automacoes",
+                  "cashing/recursos/pos-venda/cashback",
+                  "cashing/recursos/pos-venda/giftback",
+                  "cashing/recursos/pos-venda/whatsapp-api",
+                  "cashing/recursos/pos-venda/campanhas",
+                  "cashing/recursos/pos-venda/modelos-de-mensagem"
+                ]
+              },
+              {
+                "group": "Creators",
+                "pages": [
+                  "cashing/recursos/creators/primeiro-acesso",
+                  "cashing/recursos/creators/gestao-de-creators"
+                ]
+              },
+              {
+                "group": "Integrações",
+                "pages": [
+                  "cashing/integracoes/compatibilidade",
+                  "cashing/integracoes/bling"
+                ]
+              },
+              {
+                "group": "Planos",
+                "pages": [
+                  "cashing/planos-e-cobranca"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Me Favorita",
+            "pages": [
+              "mefavorita/sobre/o-que-e",
+              "mefavorita/sobre/funcionalidades",
+              {
+                "group": "Primeiros Passos",
+                "pages": [
+                  "mefavorita/primeiros-passos/como-comecar"
+                ]
+              },
+              {
+                "group": "Recursos",
+                "pages": [
+                  "mefavorita/recursos/experiencia-do-cliente",
+                  "mefavorita/recursos/automacoes-de-email",
+                  "mefavorita/recursos/gestao-de-leads",
+                  "mefavorita/recursos/personalizacao"
+                ]
+              },
+              {
+                "group": "Integrações",
+                "pages": [
+                  "mefavorita/integracoes/compatibilidade"
+                ]
+              },
+              {
+                "group": "Planos",
+                "pages": [
+                  "mefavorita/planos-e-cobranca"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "language": "es",
+        "global": {
+          "anchors": [
+            {
+              "anchor": "Comunidad de Comerciantes",
+              "icon": "whatsapp",
+              "href": "https://chat.whatsapp.com/J6pkukTh835AdFlJ8UDEfi"
+            },
+            {
+              "anchor": "Soporte por WhatsApp",
+              "icon": "whatsapp",
+              "href": "https://api.whatsapp.com/send/?phone=5573981036437&text&type=phone_number&app_absent=0"
+            }
+          ]
+        },
+        "groups": [
+          {
+            "group": "Mizui",
+            "pages": [
+              "es/mizui/o-que-e",
+              "es/mizui/suporte",
+              {
+                "group": "Planes, Cuenta y Acceso",
+                "pages": [
+                  "es/mizui/conta/planos-e-cobranca",
+                  "es/mizui/conta/pagamento-e-faturas",
+                  "es/mizui/conta/cancelar-e-reativar",
+                  "es/mizui/conta/acesso-e-usuarios"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "iShorts",
+            "pages": [
+              "es/ishorts/sobre/o-que-e",
+              "es/ishorts/sobre/quando-usar",
+              {
+                "group": "Primeros Pasos",
+                "pages": [
+                  "es/ishorts/primeiros-passos/como-instalar",
+                  "es/ishorts/primeiros-passos/primeiro-video"
+                ]
+              },
+              {
+                "group": "Recursos",
+                "pages": [
+                  "es/ishorts/recursos/formatos-de-video",
+                  "es/ishorts/recursos/gerenciar-videos",
+                  "es/ishorts/recursos/feed-de-videos",
+                  "es/ishorts/recursos/moderar-comentarios",
+                  "es/ishorts/recursos/metricas-e-desempenho",
+                  "es/ishorts/recursos/personalizacao"
+                ]
+              },
+              {
+                "group": "Integraciones",
+                "pages": [
+                  "es/ishorts/integracoes/compatibilidade",
+                  "es/ishorts/integracoes/nuvemshop",
+                  "es/ishorts/integracoes/loja-integrada",
+                  "es/ishorts/integracoes/bagy",
+                  "es/ishorts/integracoes/braavo",
+                  "es/ishorts/integracoes/tray",
+                  "es/ishorts/integracoes/wbuy",
+                  "es/ishorts/integracoes/yampi",
+                  "es/ishorts/integracoes/cartpanda",
+                  "es/ishorts/integracoes/shopify",
+                  "es/ishorts/integracoes/shoppub",
+                  "es/ishorts/integracoes/magazord",
+                  "es/ishorts/integracoes/vnda",
+                  "es/ishorts/integracoes/outras-plataformas"
+                ]
+              },
+              {
+                "group": "Planes y Soporte",
+                "pages": [
+                  "es/ishorts/planos-e-cobranca",
+                  "es/ishorts/faq/problemas-comuns",
+                  "es/ishorts/faq/estrategias-de-venda"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Cashing",
+            "pages": [
+              "es/cashing/sobre/o-que-e",
+              "es/cashing/sobre/funcionalidades",
+              {
+                "group": "Primeros Pasos",
+                "pages": [
+                  "es/cashing/primeiros-passos/como-comecar"
+                ]
+              },
+              {
+                "group": "Recursos de Ventas",
+                "pages": [
+                  "es/cashing/recursos/vendas/cupons",
+                  "es/cashing/recursos/vendas/frete",
+                  "es/cashing/recursos/vendas/brindes",
+                  "es/cashing/recursos/vendas/compre-junto",
+                  "es/cashing/recursos/vendas/descontos",
+                  "es/cashing/recursos/vendas/avise-me",
+                  "es/cashing/recursos/vendas/avaliacoes"
+                ]
+              },
+              {
+                "group": "Posventa (CRM)",
+                "pages": [
+                  "es/cashing/recursos/pos-venda/automacoes",
+                  "es/cashing/recursos/pos-venda/cashback",
+                  "es/cashing/recursos/pos-venda/giftback",
+                  "es/cashing/recursos/pos-venda/whatsapp-api",
+                  "es/cashing/recursos/pos-venda/campanhas",
+                  "es/cashing/recursos/pos-venda/modelos-de-mensagem"
+                ]
+              },
+              {
+                "group": "Creators",
+                "pages": [
+                  "es/cashing/recursos/creators/primeiro-acesso",
+                  "es/cashing/recursos/creators/gestao-de-creators"
+                ]
+              },
+              {
+                "group": "Integraciones",
+                "pages": [
+                  "es/cashing/integracoes/compatibilidade",
+                  "es/cashing/integracoes/bling"
+                ]
+              },
+              {
+                "group": "Planes",
+                "pages": [
+                  "es/cashing/planos-e-cobranca"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Me Favorita",
+            "pages": [
+              "es/mefavorita/sobre/o-que-e",
+              "es/mefavorita/sobre/funcionalidades",
+              {
+                "group": "Primeros Pasos",
+                "pages": [
+                  "es/mefavorita/primeiros-passos/como-comecar"
+                ]
+              },
+              {
+                "group": "Recursos",
+                "pages": [
+                  "es/mefavorita/recursos/experiencia-do-cliente",
+                  "es/mefavorita/recursos/automacoes-de-email",
+                  "es/mefavorita/recursos/gestao-de-leads",
+                  "es/mefavorita/recursos/personalizacao"
+                ]
+              },
+              {
+                "group": "Integraciones",
+                "pages": [
+                  "es/mefavorita/integracoes/compatibilidade"
+                ]
+              },
+              {
+                "group": "Planes",
+                "pages": [
+                  "es/mefavorita/planos-e-cobranca"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": []
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "vscode"
+    ]
+  },
+  "feedback": {
+    "thumbsRating": true
+  },
+  "footer": {
+    "socials": {
+      "instagram": "https://instagram.com/mizuioficial",
+      "linkedin": "https://www.linkedin.com/company/mizuioficial/"
+    }
+  }
+}

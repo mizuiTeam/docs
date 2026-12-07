@@ -1,0 +1,120 @@
+---
+title: "Magazord"
+description: "Paso a paso para integrar tu tienda Magazord a iShorts: pedir las credenciales de API al soporte de Magazord e instalar el script de integración."
+---
+
+import AbrirIntegracoes from '/es/snippets/ishorts/abrir-integracoes.mdx';
+
+La integración con Magazord es semimanual. Para agilizar el proceso, puedes solicitar las credenciales y la instalación de los códigos en un **único contacto** con el soporte de la plataforma.
+
+## Paso a paso
+
+<Steps>
+  <AbrirIntegracoes />
+
+<Step title="Seleccionar Magazord">
+  En la barra de búsqueda, busca **Magazord**. Selecciona la opción y haz clic en
+  **Continuar**.
+  <Frame>
+    <img
+      src="/images/ishorts/integracoes/magazord/selecionando-magazord-na-lista.png"
+      alt="Seleccionando Magazord en la lista"
+    />
+  </Frame>
+</Step>
+
+  <Step title="Identificar los datos y el Script">
+    En esta pantalla, verás los campos de **API** que debes completar y, justo debajo, el **Script de Integração** (Script de integración) y el **Webhook**.
+    
+    <Frame>
+      <img src="/images/ishorts/integracoes/magazord/tela-com-campos-de-api-e-script-visiveis.png" alt="Pantalla con los campos de API y el Script visibles" />
+    </Frame>
+
+    iShorts necesita que le solicites a Magazord:
+    1. **Enlace del panel de la tienda**.
+    2. **Usuario y contraseña de API**.
+    3. Permisos de **Listagem de Produtos** (Listado de productos) y **Dados da Loja** (Datos de la tienda).
+
+  </Step>
+
+  <Step title="Enviar la solicitud al soporte de Magazord">
+    Envía un correo electrónico (o abre un ticket) al soporte de Magazord que incluya:
+    * Solicitud de las **credenciales de API**.
+    * Solicitud de permiso de **Listagem de Produtos** y **Dados da Loja**.
+
+    Además, envía:
+    * El **Script** para que lo instalen en el sitio (cópialo de la pantalla anterior).
+    * El **Webhook** para que lo configuren (cópialo de la pantalla anterior).
+
+    <Tip>
+      **¿Quieres el texto listo?**
+      Nuestro soporte tiene un modelo de correo electrónico estándar para esta solicitud. [Pide el modelo de correo por WhatsApp](https://api.whatsapp.com/send/?phone=5573981036437&text=Ol%C3%A1%2C%20gostaria%20do%20modelo%20de%20e-mail%20para%20integra%C3%A7%C3%A3o%20Magazord).
+    </Tip>
+
+  </Step>
+
+  <Step title="Copiar el Script de iShorts">
+    En cuanto Magazord responda con las credenciales, vuelve a la pantalla de integración en iShorts. Verás el **Script de Integração** listo para usar. Haz clic en **Copiar Script** para copiarlo.
+
+    <Frame>
+      <img src="/images/ishorts/integracoes/magazord/copiando-o-script-no-painel-do-ishorts.png" alt="Copiando el script en el panel de iShorts" />
+    </Frame>
+
+  </Step>
+
+  <Step title="Acceder a Contenido adicional en Magazord">
+    En el panel de tu tienda en Magazord, haz clic en **Marketing** en el menú superior y selecciona **Conteúdo Adicional** (Contenido adicional).
+
+    <Frame>
+      <img src="/images/ishorts/integracoes/magazord/menu-marketing-com-conteudo-adicional-na-magazord.png" alt="Menú Marketing con Contenido adicional en Magazord" />
+    </Frame>
+
+  </Step>
+
+  <Step title="Crear un nuevo Contenido adicional">
+    En la página de Contenido adicional, haz clic en el botón **Incluir** y selecciona la opción **Padrão** (Estándar).
+
+    <Frame>
+      <img src="/images/ishorts/integracoes/magazord/clicando-em-incluir-e-padrao-na-magazord.png" alt="Haciendo clic en Incluir y Padrão en Magazord" />
+    </Frame>
+
+  </Step>
+
+  <Step title="Pegar el Script">
+    En el formulario de registro, ubica el campo **Conteúdo adicional** y pega el script copiado de iShorts.
+
+    <Frame>
+      <img src="/images/ishorts/integracoes/magazord/colando-o-script-no-cadastro-de-conteudo-adicional.png" alt="Pegando el script en el registro de contenido adicional" />
+    </Frame>
+
+  </Step>
+
+  <Step title="Nombrar y configurar las páginas">
+    En el campo **Nome** (Nombre), escribe `iShorts`. En **Tipo da Página** (Tipo de página), selecciona las páginas donde aparecerá iShorts: **Produto** (Producto), **Pesquisa** (Búsqueda) y **Landing Page** (puedes marcar otras páginas de forma opcional). Haz clic en **Salvar** (Guardar).
+
+    <Frame>
+      <img src="/images/ishorts/integracoes/magazord/configurando-nome-e-tipo-de-pagina.png" alt="Configurando el nombre y el tipo de página" />
+    </Frame>
+
+  </Step>
+
+  <Step title="Completar la integración">
+    Con el script instalado, vuelve a iShorts y completa los campos con las credenciales recibidas de Magazord:
+
+    1. **Link da Loja** (Enlace de la tienda)
+    2. **Link do Painel** (Enlace del panel)
+    3. **Usuário** (Usuario) y **Senha** (Contraseña)
+
+    Haz clic en **Integrar**.
+
+    <Frame>
+      <img src="/images/ishorts/integracoes/magazord/preenchendo-os-dados-e-clicando-em-integrar.png" alt="Completando los datos y haciendo clic en Integrar" />
+    </Frame>
+
+  </Step>
+</Steps>
+
+<Check>
+  **¡Listo!** Con las credenciales guardadas y el script instalado por el equipo de
+  Magazord, tu tienda estará 100% integrada.
+</Check>

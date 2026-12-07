@@ -1,0 +1,66 @@
+---
+title: "Automatizaciones"
+description: "Cómo crear automatizaciones en Cashing: flujos de WhatsApp y correo electrónico activados por disparadores como carrito abandonado, poscompra y cumpleaños."
+---
+
+Las **Automatizaciones** son el motor del CRM de fidelización de Cashing. En lugar de tener que enviar cada mensaje a mano, creas flujos que se envían **solos** cuando el cliente hace (o deja de hacer) algo en tu tienda.
+
+## Disparadores disponibles
+
+Puedes activar una automatización a partir de cualquiera de estos eventos:
+
+- **Carrito abandonado** · el cliente agregó un artículo al carrito y se fue sin finalizar la compra.
+- **Poscompra** · inmediatamente o X días después de la compra.
+- **Cumpleaños del cliente** · usa la fecha obtenida en la Captura de Leads.
+- **Recompra prevista** · predice cuándo el cliente debería volver a comprar y envía el mensaje antes.
+- **Reactivación de inactivos** · el cliente desapareció hace X días / meses.
+- **Bienvenida** · primer registro en la tienda.
+- **Posreseña** · después de que el cliente deja una reseña.
+
+## Canales de envío
+
+Cada flujo puede enviarse por:
+
+- **WhatsApp** (a través de la [API oficial de Meta](/es/cashing/recursos/pos-venda/whatsapp-api)).
+- **Correo electrónico** con la identidad visual de la tienda.
+- **Los dos canales combinados** en secuencia (ej.: primero WhatsApp y el correo electrónico como respaldo si no responde).
+
+## Cómo funciona un flujo
+
+Un flujo es una secuencia de etapas con **esperas** y **condiciones**. Ejemplo de un clásico de carrito abandonado:
+
+<Steps>
+  <Step title="Disparador">El cliente abandona el carrito.</Step>
+  <Step title="Espera de 1 h">Espera 1 hora.</Step>
+  <Step title="WhatsApp 1">
+    Envía un mensaje amigable: _"Vi que olvidaste algo en el carrito..."_.
+  </Step>
+  <Step title="Espera de 24 h">Espera 24 horas más.</Step>
+  <Step title="Condición: ¿compró?">
+    Si ya compró, el flujo termina. Si no, continúa.
+  </Step>
+  <Step title="WhatsApp 2 con cupón">
+    Envía un nuevo mensaje con un **cupón de 5% de descuento** para cerrar la venta.
+  </Step>
+</Steps>
+
+## Plantillas listas
+
+Para ganar tiempo, Cashing ya incluye varias **plantillas aprobadas** de WhatsApp y correo electrónico (ver [Plantillas de mensaje](/es/cashing/recursos/pos-venda/modelos-de-mensagem)). Solo ajustas el tono de voz y las variables (nombre, producto, valor) y las activas.
+
+## Métricas de cada flujo
+
+Cada automatización activa muestra en el panel:
+
+- Cuántos clientes entraron al flujo.
+- Cuántos abrieron el mensaje.
+- Cuántos se convirtieron en venta.
+- Ingresos generados y ROI.
+
+Usa estos datos para identificar qué flujos pagan Cashing por sí solos y dónde vale la pena optimizar el texto o el tiempo de espera.
+
+<Tip>
+  Empieza por los 3 flujos con mayor ROI: **carrito abandonado**, **poscompra
+  pidiendo recompra** y **reactivación de inactivos de 60 días**. Solo esos 3 ya
+  justifican la suscripción en la mayoría de las tiendas.
+</Tip>

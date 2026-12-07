@@ -1,0 +1,74 @@
+---
+title: "Plantillas de mensaje"
+description: "Cómo usar las plantillas de mensaje de Cashing: plantillas de WhatsApp y correo electrónico con variables dinámicas, listas para automatizaciones y campañas."
+---
+
+Las **Plantillas de mensaje** son plantillas reutilizables de WhatsApp y correo electrónico que usas en las [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes) y [Campañas](/es/cashing/recursos/pos-venda/campanhas). En lugar de escribir el mensaje desde cero cada vez, lo armas una vez, lo guardas y lo vuelves a usar.
+
+## Variables dinámicas
+
+Cada plantilla acepta variables que se reemplazan por los datos del cliente / pedido en el momento del envío:
+
+- `{{nome_cliente}}` · nombre de pila.
+- `{{produto}}` · nombre del último producto comprado / abandonado.
+- `{{valor}}` · valor del pedido o del cupón.
+- `{{cupom}}` · código de cupón personalizado.
+- `{{validade}}` · fecha límite del cupón / saldo.
+- `{{saldo_cashback}}` · saldo actual del cliente.
+- `{{loja}}` · nombre de tu tienda.
+
+Ejemplo de mensaje con variables:
+
+> Hola `{{nome_cliente}}`, vi que te gustó `{{produto}}` pero no terminaste
+> la compra. ¿Qué tal si la cierras ahora con **`{{cupom}}`** y ganas 10% off? Vale
+> solo hasta `{{validade}}`. ❤️ `{{loja}}`
+
+## Plantillas ya listas
+
+Cashing incluye una biblioteca inicial con plantillas validadas por Meta para los principales escenarios:
+
+<CardGroup cols={2}>
+  <Card title="Carrito abandonado" icon="cart-shopping">
+    Versiones amigable (1.er intento) y con cupón (2.º intento).
+  </Card>
+  <Card title="Poscompra" icon="box">
+    Confirmación, agradecimiento, solicitud de reseña.
+  </Card>
+  <Card title="Bienvenida" icon="hand-wave">
+    Para nuevos registros, presentando la marca y ofreciendo un cupón de bienvenida.
+  </Card>
+  <Card title="Cumpleaños" icon="cake-candles">
+    Mensaje de feliz cumpleaños con un obsequio (cupón o cashback extra).
+  </Card>
+  <Card title="Recompra prevista" icon="rotate">
+    "¿Ya es momento de que vuelvas a pedir ese producto X?"
+  </Card>
+  <Card title="Reactivación de inactivos" icon="bell">
+    Para clientes que desaparecieron hace más de 60 días, con una oferta agresiva.
+  </Card>
+  <Card title="Saldo por vencer" icon="hourglass-half">
+    "Tienes R$ X de cashback que vence en Y días."
+  </Card>
+  <Card title="Lanzamiento / novedad" icon="sparkles">
+    Para campañas puntuales de productos nuevos.
+  </Card>
+</CardGroup>
+
+## Aprobación de plantillas (WhatsApp)
+
+Para enviar mensajes de **marketing** por WhatsApp ([API oficial de Meta](/es/cashing/recursos/pos-venda/whatsapp-api)), la plantilla debe estar **aprobada por Meta**. Las plantillas incluidas en Cashing ya vienen preaprobadas. Cuando creas una plantilla nueva, el sistema la envía a aprobación automáticamente (por lo general se libera en pocas horas).
+
+<Note>
+  Los mensajes de **utilidad** (confirmación de pedido, código de seguimiento, aviso
+  de entrega) y los mensajes dentro de la **ventana de atención** (el cliente respondió
+  en las últimas 24 h) se pueden enviar libremente, sin plantilla aprobada.
+</Note>
+
+## Buenas prácticas de redacción
+
+- **Empieza por el nombre** del cliente. Suena personal y aumenta la apertura.
+- **Un mensaje, una acción**. No intentes vender 3 cosas en la misma plantilla.
+- **Urgencia real**, no inventada. La validez verdadera del cupón funciona mejor que la presión falsa.
+- **Texto corto en WhatsApp**. Si pasa de 5 líneas en el celular, acórtalo.
+- **Imagen solo cuando aporta**. Una buena foto del producto ayuda; un banner genérico estorba.
+- **Siempre da la opción de salir** (baja fácil). Reduce las quejas y protege el número.

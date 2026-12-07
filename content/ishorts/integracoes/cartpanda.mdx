@@ -1,0 +1,74 @@
+---
+title: 'Cartpanda'
+description: 'Passo a passo para integrar sua loja Cartpanda ao iShorts: encontrar o Slug e o Token de API no painel da Cartpanda e colar no iShorts.'
+---
+
+import AbrirIntegracoes from '/snippets/ishorts/abrir-integracoes.mdx';
+
+A integração com a Cartpanda é feita copiando as credenciais de acesso direto do seu painel administrativo.
+
+## Passo a Passo
+
+<Steps>
+  <AbrirIntegracoes />
+
+  <Step title="Selecionar Cartpanda">
+    Na barra de busca, pesquise por **Cartpanda**. Selecione a opção e clique em **Continuar**.
+    <Frame>
+      <img src="/images/ishorts/integracoes/cartpanda/selecionando-cartpanda-na-lista.png" alt="Selecionando Cartpanda na lista" />
+    </Frame>
+  </Step>
+
+  <Step title="Entenda os Dados Necessários">
+    O iShorts solicitará duas informações: o **Slug** da loja e o **Token de API**.
+    
+    <Info>
+      **O que é Slug?** O "Slug" é o nome identificador da sua loja que aparece na URL. Exemplo: se sua loja é `mizui.mycartpanda.com`, o seu slug é apenas **mizui**.
+    </Info>
+    
+    Mantenha essa aba aberta; agora vamos buscar esses dados.
+    <Frame>
+      <img src="/images/ishorts/integracoes/cartpanda/campos-de-integracao-no-ishorts.png" alt="Campos de integração no iShorts" />
+    </Frame>
+  </Step>
+
+  <Step title="Acessar Painel Cartpanda">
+    Em outra aba, faça login no painel administrativo da Cartpanda através do link [accounts.cartpanda.com](https://accounts.cartpanda.com/).
+
+    <Note>
+      Se você não estiver logado, a tela de login aparecerá primeiro. Insira suas credenciais para prosseguir.
+    </Note>
+    No canto **superior direito**, clique no **ícone do seu perfil** (geralmente suas iniciais ou logo).
+    <Frame>
+      <img src="/images/ishorts/integracoes/cartpanda/menu-de-perfil-no-canto-superior-direito-da-cartpanda.png" alt="Menu de perfil no canto superior direito da Cartpanda" />
+    </Frame>
+  </Step>
+
+  <Step title="Copiar Token e Identificar Slug">
+    Ao abrir o menu suspenso do perfil, você verá as informações da loja:
+    
+    1. **Identificar o Slug:** Observe o endereço que aparece logo abaixo do nome da loja (ex: `mizui.mycartpanda.com`). O texto antes do ponto é o seu Slug (no exemplo: `mizui`).
+    2. **Copiar o Token:** Logo abaixo, haverá um código com um ícone de "copiar" ao lado (botão azul). Clique nele para copiar seu Token.
+    
+    <Frame>
+      <img src="/images/ishorts/integracoes/cartpanda/copiando-o-token-no-menu-da-cartpanda.png" alt="Copiando o Token no menu da Cartpanda" />
+    </Frame>
+  </Step>
+
+  <Step title="Finalizar Integração">
+    Volte para a aba do **iShorts** e cole as informações:
+    
+    1. **Slug:** Digite o nome da loja que você identificou.
+    2. **Token:** Cole o código copiado.
+    
+    Clique em **Integrar** para finalizar.
+    <Frame>
+      <img src="/images/ishorts/integracoes/cartpanda/colando-os-dados-e-finalizando.png" alt="Colando os dados e finalizando" />
+    </Frame>
+  </Step>
+
+</Steps>
+
+<Check>
+  **Pronto!** A integração foi concluída e seus produtos Cartpanda serão sincronizados automaticamente.
+</Check>

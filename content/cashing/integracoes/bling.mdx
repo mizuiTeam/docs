@@ -1,0 +1,71 @@
+---
+title: "Bling"
+description: "Passo a passo para instalar o aplicativo Cashing na Central de Extensões do Bling e levar clientes, pedidos e métricas para o Cashing."
+---
+
+## Visão geral
+
+Com o Bling conectado, as vendas da sua empresa no Bling entram no Cashing: clientes, pedidos e métricas passam a alimentar as automações, as campanhas e o cashback. O Cashing usa a API v3 do Bling e só lê os dados que você autorizar.
+
+## Requisitos
+
+- **Conta no Cashing.** A instalação é concluída dentro do painel do Cashing, então você precisa de uma conta. Se ainda não tem, acesse [app.cashing.com.br/register](https://app.cashing.com.br/register), preencha seus dados e clique em **Criar conta**. Leva menos de um minuto.
+- **Acesso de administrador no Bling**, para instalar aplicativos na Central de Extensões.
+- Não é preciso preparar nada na sua conta do Cashing antes de autorizar.
+
+## Passos no Bling
+
+Para integrar com o aplicativo Cashing, na API v3, acesse sua conta Bling e clique no menu **Central de Extensões**.
+
+<Steps>
+  <Step title="Pesquise o Cashing">
+    Na Central de Extensões, pesquise o aplicativo **Cashing** na barra de pesquisa.
+  </Step>
+  <Step title="Instale o aplicativo">
+    Ao localizar o aplicativo, clique em **Instalar aplicativo**.
+  </Step>
+  <Step title="Autorize o acesso">
+    Ao clicar para instalar, o Bling solicita a autorização. Confira as permissões e clique em **Autorizar**.
+  </Step>
+</Steps>
+
+A autorização permite ao Cashing obter os tokens e se comunicar com a sua conta Bling. A partir daí, todas as configurações no Bling estão finalizadas.
+
+## Passos no Cashing
+
+Depois de autorizar, o Bling leva você para o painel do Cashing, na tela **Integrações**.
+
+<Steps>
+  <Step title="Entre na sua conta">
+    Se o Cashing pedir login, entre com o e-mail e a senha da sua conta. Você volta direto para a tela de Integrações.
+  </Step>
+  <Step title="Confirme a conexão">
+    O Cashing abre o Bling e inicia a conexão sozinho. Se o Bling mostrar a tela de autorização de novo, clique em **Autorizar**: ela confirma que a empresa do Bling é desta conta do Cashing.
+  </Step>
+  <Step title="Pronto">
+    Aparece o aviso **Bling conectado**. Os dados começam a chegar em alguns minutos.
+  </Step>
+</Steps>
+
+<Tip>
+  Você também pode começar pelo Cashing: em **Integrações**, pesquise **Bling**, clique em **Conectar** e autorize no Bling. O resultado é o mesmo.
+</Tip>
+
+### Depois de conectar
+
+Em **Integrações › Bling**, você escolhe quais canais de venda do Bling entram no Cashing (loja virtual, marketplaces, balcão e pedidos digitados). Se sua loja virtual também está conectada ao Cashing, deixe o canal dela desligado no Bling, para a mesma venda não entrar duas vezes.
+
+As vendas novas chegam sozinhas, avisadas pelo próprio Bling. Não é preciso configurar webhooks.
+
+<Note>
+  Cada conta do Cashing conecta uma empresa do Bling. Se a empresa já estiver conectada em outra conta do Cashing, o painel avisa e não conecta.
+</Note>
+
+## Desinstalar
+
+- **Pelo Cashing:** em **Integrações › Bling**, clique em **Desconectar**.
+- **Pelo Bling:** na **Central de Extensões**, aba **Minhas instalações**, desinstale o Cashing.
+
+## Contato
+
+Dúvidas ou problemas na instalação? Fale com o suporte do Cashing pelo [WhatsApp (73) 98103-6437](https://api.whatsapp.com/send/?phone=5573981036437&text&type=phone_number&app_absent=0), de segunda a sexta, das 9h às 17h30, e aos sábados, das 9h às 11h30 (horário de Brasília).

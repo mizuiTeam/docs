@@ -1,0 +1,76 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import type { NextConfig } from 'next';
+
+interface DocsRedirect {
+  source: string;
+  destination: string;
+  permanent?: boolean;
+}
+
+// Redirects e idiomas declarados no content/docs.json (mesmo formato do Mintlify).
+const docsConfig = JSON.parse(readFileSync(path.join(process.cwd(), 'content', 'docs.json'), 'utf8')) as {
+  redirects?: DocsRedirect[];
+  navigation: { languages?: { language: string; default?: boolean }[] };
+};
+
+const languages = docsConfig.navigation.languages ?? [];
+const locales = languages.map((language) => language.language);
+const defaultLocale = (languages.find((language) => language.default) ?? languages[0])?.language ?? 'pt-BR';
+
+for (const locale of [...locales, defaultLocale]) {
+  if (!/^[a-z]{2}(-[A-Z]{2})?$/.test(locale)) throw new Error(`docs.json: código de idioma inválido "${locale}"`);
+}
+
+// Tudo que não é outro idioma, o próprio prefixo padrão ou rota interna é página do idioma padrão.
+const reserved = [...new Set([...locales, defaultLocale])].map((code) => `${code}(?:/|$)`);
+const defaultLocalePages = `/:path((?!${[...reserved, 'api/', '_next/'].join('|')}).+)`;
+
+const nextConfig: NextConfig = {
+  poweredByHeader: false,
+  reactStrictMode: true,
+  // Imagens do conteúdo (components/mdx/image.tsx) servidas em AVIF/WebP no tamanho da tela.
+  images: {
+    formats: ['image/avif', 'image/webp'],
+    minimumCacheTTL: 60 * 60 * 24,
+  },
+  // O servidor MCP lê o content/ em tempo de execução.
+  outputFileTracingIncludes: {
+    '/mcp': ['./content/docs.json', './content/**/*.mdx', './content/**/*.md'],
+  },
+  async redirects() {
+    return [
+      // O idioma padrão não tem prefixo na URL: /pt-BR/cashing/x -> /cashing/x.
+      { source: `/${defaultLocale}`, destination: '/', permanent: true },
+      { source: `/${defaultLocale}/:path*`, destination: '/:path*', permanent: true },
+      ...(docsConfig.redirects ?? []).map((redirect) => ({
+        source: redirect.source,
+        destination: redirect.destination,
+        permanent: redirect.permanent ?? true,
+      })),
+    ];
+  },
+  async rewrites() {
+    return [
+      // /cashing/integracoes/bling.md e /es/cashing/integracoes/bling.md -> versão Markdown da página.
+      { source: '/:path((?!api/|_next/).+)\\.md', destination: '/api/markdown/:path' },
+      // Páginas do idioma padrão são servidas pela rota [lang] sem mostrar o prefixo.
+      { source: '/', destination: `/${defaultLocale}` },
+      { source: defaultLocalePages, destination: `/${defaultLocale}/:path` },
+    ];
+  },
+  async headers() {
+    return [
+      {
+        source: '/:path*',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+        ],
+      },
+    ];
+  },
+};
+
+export default nextConfig;

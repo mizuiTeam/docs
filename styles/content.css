@@ -1,0 +1,134 @@
+/* ---------------------------------------------------------------------------
+ * Conteúdo (equivalente ao "prose" do Mintlify)
+ * ------------------------------------------------------------------------- */
+@layer components {
+  .prose {
+    @apply text-base leading-7 text-gray-700 dark:text-gray-400;
+  }
+
+  .prose :where(p):not(:where(.not-prose, .not-prose *)) {
+    @apply my-5;
+  }
+
+  .prose :where(h1, h2, h3, h4):not(:where(.not-prose, .not-prose *)) {
+    @apply font-semibold text-gray-900 dark:text-gray-200;
+  }
+  .prose :where(h1):not(:where(.not-prose, .not-prose *)) {
+    @apply mt-10 mb-5 text-3xl tracking-tight;
+  }
+  .prose :where(h2):not(:where(.not-prose, .not-prose *)) {
+    @apply mt-10 mb-[18px] text-2xl leading-8 tracking-tight dark:text-white;
+  }
+  .prose :where(h3):not(:where(.not-prose, .not-prose *)) {
+    @apply mt-8 mb-3.5 text-xl leading-7 dark:text-gray-50;
+  }
+  .prose :where(h4):not(:where(.not-prose, .not-prose *)) {
+    @apply mt-6 mb-2 text-lg leading-7;
+  }
+  .prose > :first-child {
+    @apply mt-0;
+  }
+
+  .prose :where(strong):not(:where(.not-prose, .not-prose *)) {
+    @apply font-semibold text-gray-900 dark:text-gray-50;
+  }
+
+  .prose :where(a):not(:where(.not-prose, .not-prose *)) {
+    @apply border-b border-primary font-semibold text-gray-900 no-underline hover:border-b-2 dark:border-primary-light dark:text-gray-50;
+  }
+
+  .prose :where(ul, ol):not(:where(.not-prose, .not-prose *)) {
+    @apply my-5 pl-[1.625em];
+  }
+  .prose :where(ul):not(:where(.not-prose, .not-prose *)) {
+    @apply list-disc;
+  }
+  .prose :where(ol):not(:where(.not-prose, .not-prose *)) {
+    @apply list-decimal;
+  }
+  .prose :where(li):not(:where(.not-prose, .not-prose *)) {
+    @apply my-2 pl-1.5;
+  }
+  .prose :where(ul > li)::marker {
+    @apply text-gray-400 dark:text-gray-500;
+  }
+  .prose :where(ol > li)::marker {
+    @apply text-gray-500 dark:text-gray-400;
+  }
+  .prose :where(li > p):not(:where(.not-prose, .not-prose *)) {
+    @apply my-2;
+  }
+
+  .prose :where(code):not(:where(pre code, .not-prose, .not-prose *)) {
+    @apply rounded-md border border-gray-950/5 bg-gray-100/50 px-1.5 py-0.5 text-[0.875em] font-medium text-gray-900 dark:border-white/10 dark:bg-white/5 dark:text-gray-200;
+  }
+
+  .prose :where(blockquote):not(:where(.not-prose, .not-prose *)) {
+    @apply my-6 border-l-2 border-gray-200 pl-4 text-gray-600 dark:border-gray-700 dark:text-gray-400;
+  }
+
+  .prose :where(hr):not(:where(.not-prose, .not-prose *)) {
+    @apply my-12 border-gray-100 dark:border-white/10;
+  }
+
+  .prose :where(img):not(:where(.not-prose, .not-prose *)) {
+    @apply my-5 max-w-full;
+  }
+
+  .prose :where(table):not(:where(.not-prose, .not-prose *)) {
+    @apply w-full text-left text-sm;
+  }
+  .prose :where(thead th):not(:where(.not-prose, .not-prose *)) {
+    @apply border-b border-gray-200 py-2 pr-4 font-semibold text-gray-900 dark:border-gray-700 dark:text-gray-200;
+  }
+  .prose :where(tbody td):not(:where(.not-prose, .not-prose *)) {
+    @apply border-b border-gray-100 py-2 pr-4 align-top dark:border-gray-800;
+  }
+
+  .prose .prose-callout :where(p, ul, ol) {
+    @apply my-2;
+  }
+  .prose .prose-callout :where(a, strong) {
+    @apply border-current text-inherit;
+  }
+  .prose-card :where(p) {
+    @apply my-5;
+  }
+
+  /* Conteúdo dentro de componentes: sem margens nas pontas. Fica depois das margens acima para prevalecer. */
+  :is(.prose-callout, .prose-step, .prose-card, .prose-accordion, .prose-field, .prose-tab) > :first-child {
+    @apply mt-0;
+  }
+  :is(.prose-callout, .prose-step, .prose-card, .prose-accordion, .prose-field, .prose-tab) > :last-child {
+    @apply mb-0;
+  }
+
+  /* Passos numerados por contador (funciona com passos vindos de snippets). */
+  .steps {
+    counter-reset: step;
+  }
+  .step {
+    counter-increment: step;
+  }
+  .step-number:empty::before {
+    content: counter(step);
+  }
+
+  /* Código (Shiki com tema claro/escuro). */
+  .shiki,
+  .shiki span {
+    color: var(--shiki-light);
+  }
+  .dark .shiki,
+  .dark .shiki span {
+    color: var(--shiki-dark);
+  }
+  .shiki {
+    background-color: transparent !important;
+  }
+
+  /* Imagens do conteúdo ampliam ao clicar. */
+  #content img:not(.not-zoomable) {
+    cursor: zoom-in;
+  }
+}

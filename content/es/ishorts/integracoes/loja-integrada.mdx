@@ -1,0 +1,71 @@
+---
+title: 'Loja Integrada'
+description: 'Paso a paso para integrar tu Loja Integrada a iShorts: registrar una clave de API en el panel de la tienda y pegarla junto con la URL de la tienda en iShorts.'
+---
+
+import AbrirIntegracoes from '/es/snippets/ishorts/abrir-integracoes.mdx';
+
+## Visión general
+
+iShorts tiene integración con Loja Integrada vía API. El proceso comienza en el panel de Mizui y requiere generar una clave de acceso en tu tienda.
+
+<Steps>
+  <AbrirIntegracoes />
+
+  <Step title="Seleccionar Loja Integrada">
+    En la barra de búsqueda, busca **Loja Integrada**. Selecciona la plataforma y haz clic en **Continuar**.
+    <Frame>
+      <img src="/images/ishorts/integracoes/loja-integrada/selecionando-a-loja-integrada.png" alt="Seleccionando Loja Integrada" />
+    </Frame>
+  </Step>
+
+  <Step title="Identificar los datos necesarios">
+    Verás que iShorts solicita la **URL da Loja** (URL de la tienda) y la **Chave de API** (Clave de API). Mantén esta pestaña abierta; ahora vamos a acceder al panel de tu tienda para obtener esa información.
+    <Frame>
+      <img src="/images/ishorts/integracoes/loja-integrada/campos-de-url-e-chave-api-no-ishorts.png" alt="Campos de URL y clave de API en iShorts" />
+    </Frame>
+  </Step>
+
+  <Step title="Acceder al panel de la tienda">
+    En una nueva pestaña del navegador, inicia sesión en la administración de tu tienda: [app.lojaintegrada.com.br/painel](https://app.lojaintegrada.com.br/painel/)
+  </Step>
+
+  <Step title="Menú de configuración">
+    En el menú lateral (o el ícono de engranaje), ve a **Configurações** (Configuración) > **Chave de API**.
+      <Frame>
+        <img src="/images/ishorts/integracoes/loja-integrada/menu-de-configuracoes-da-loja-integrada.png" alt="Menú de configuración de Loja Integrada" />
+      </Frame>
+  </Step>
+
+  <Step title="Registrar una nueva clave">
+    Haz clic en el botón **Cadastrar nova chave** (Registrar nueva clave).
+      <Frame>
+        <img src="/images/ishorts/integracoes/loja-integrada/botao-para-cadastrar-nova-chave.png" alt="Botón para registrar una nueva clave" />
+      </Frame>
+  </Step>
+
+  <Step title="Identificación">
+    En el campo de nombre, escribe `IShorts` y haz clic en **Cadastrar** (Registrar).
+      <Frame>
+        <img src="/images/ishorts/integracoes/loja-integrada/campo-de-identificacao-da-chave.png" alt="Campo de identificación de la clave" />
+      </Frame>
+  </Step>
+
+  <Step title="Copiar la clave de API">
+    Copia el código que aparece en la pantalla.
+      <Frame>
+        <img src="/images/ishorts/integracoes/loja-integrada/copiando-a-chave-de-api.png" alt="Copiando la clave de API" />
+      </Frame>
+  </Step>
+
+  <Step title="Completar la integración">
+    Vuelve a la pestaña de **iShorts** (donde nos quedamos en el paso 4), pega la **URL da Loja** de tu tienda y la **Chave de API** que acabas de copiar y haz clic en **Integrar**.
+        <Frame>
+      <img src="/images/ishorts/integracoes/loja-integrada/campos-de-url-e-chave-api-no-ishorts.png" alt="Campos de URL y clave de API en iShorts" />
+    </Frame>
+  </Step>
+</Steps>
+
+<Check>
+  **¡Listo!** La integración se realizó y tus productos comenzarán a sincronizarse automáticamente.
+</Check>

@@ -1,0 +1,47 @@
+---
+title: '¿Cómo verificar si la integración funcionó?'
+description: 'Cómo verificar si la integración de iShorts funcionó: prueba visual con un video en la página de inicio o revisión del script en el código de la tienda.'
+---
+
+Después de completar los pasos de integración, se recomienda hacer una prueba real para confirmar que el script se cargó correctamente en tu sitio.
+
+## Método 1: la prueba visual (recomendado)
+
+La forma más simple de validar es intentar mostrar un video en tu página de inicio.
+
+<Steps>
+  <Step title="Crea un iShort de prueba">
+    En el panel de iShorts, sube cualquier video (puede ser corto).
+  </Step>
+  <Step title="Configúralo para la Home">
+    En la configuración de **Exibição** (Visualización), selecciona **Página Inicial (Home)** (Página de inicio).
+    Elige el formato **Miniatura (Floating)**, porque es el más difícil de pasar por alto.
+  </Step>
+  <Step title="Accede a tu tienda">
+    Abre una **ventana de incógnito** en tu navegador y accede al sitio de tu tienda.
+  </Step>
+  <Step title="Verifica y espera">
+    Si el círculo del video aparece en la esquina de la pantalla, **tu integración está funcionando al 100%**.
+    
+    <Warning>
+      **Atención:** Los cambios pueden tardar hasta **2 minutos** en reflejarse en la tienda debido a la caché. Si el video no aparece de inmediato, espera unos minutos y recarga la página.
+    </Warning>
+  </Step>
+</Steps>
+<Note>
+  Después de la prueba, puedes borrar o desactivar ese video en el panel.
+</Note>
+
+## Método 2: verificación técnica
+
+Si prefieres no subir un video ahora, puedes verificar si el código está presente en la tienda.
+
+1. Accede a la página de inicio de tu tienda.
+2. Haz clic derecho en cualquier lugar y selecciona **Inspeccionar** (o presiona `F12`).
+3. Presiona `Ctrl + F` (Windows) o `Command + F` (Mac) para abrir la búsqueda de código.
+4. Escribe `ishorts`.
+5. Si la búsqueda encuentra líneas de código (scripts) con ese nombre, la instalación técnica fue exitosa.
+
+<Check>
+  **¡Todo está bien!** Si pasaste una de estas pruebas, tu tienda ya está lista para recibir los videos.
+</Check>

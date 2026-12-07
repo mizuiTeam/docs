@@ -1,0 +1,106 @@
+---
+title: 'Braavo'
+description: 'Passo a passo para integrar sua loja Braavo ao iShorts: gerar o API Token e a API Key no painel da Braavo e instalar o script de exibição dos vídeos.'
+---
+
+import AbrirIntegracoes from '/snippets/ishorts/abrir-integracoes.mdx';
+
+A integração do iShorts com a Braavo exige a geração de credenciais de API e a instalação de um script (snippet) dentro do painel da sua loja.
+
+Siga o passo a passo abaixo para realizar a configuração.
+
+## Passo a Passo
+
+<Steps>
+  <AbrirIntegracoes />
+
+  <Step title="Selecionar Braavo">
+    Na barra de busca, pesquise por **Braavo**. Selecione a plataforma e clique em **Continuar**.
+    <Frame>
+      <img src="/images/ishorts/integracoes/braavo/selecionando-a-plataforma-braavo.png" alt="Selecionando a plataforma Braavo" />
+    </Frame>
+  </Step>
+
+  <Step title="Preencher a URL da Loja">
+    O iShorts pedirá algumas informações. A primeira é a **URL da sua loja Braavo** (ex: `https://www.sualoja.com.br`).
+    
+    Preencha esse campo e mantenha essa aba aberta. Agora, vamos acessar o painel da sua loja para gerar as chaves de API.
+    <Frame>
+      <img src="/images/ishorts/integracoes/braavo/campo-de-url-da-loja-no-ishorts.png" alt="Campo de URL da Loja no iShorts" />
+    </Frame>
+  </Step>
+
+  <Step title="Gerar as Chaves de API na Braavo">
+    Em uma nova aba, acesse o painel administrativo da sua loja na Braavo.
+    
+    1. No menu lateral esquerdo, vá em **Serviços** e depois clique em **API Braavo!**.
+    2. Clique no botão azul **Adicionar**, localizado no canto superior direito.
+    <Frame>
+      <img src="/images/ishorts/integracoes/braavo/acessando-a-secao-api-braavo.png" alt="Acessando a seção API Braavo" />
+    </Frame>
+  </Step>
+
+  <Step title="Configurar a Nova API">
+    Na tela de criação da API, preencha os campos da seguinte forma:
+    
+    * **Nome do Serviço:** Escreva `iShorts`.
+    * **E-mail do Técnico Responsável:** Pode colocar o seu próprio e-mail ou o e-mail de suporte da sua agência (se tiver).
+    
+    Após preencher esses dois campos, clique no botão azul **Gravar** no canto inferior direito.
+    <Frame>
+      <img src="/images/ishorts/integracoes/braavo/preenchendo-os-dados-da-nova-api.png" alt="Preenchendo os dados da nova API" />
+    </Frame>
+  </Step>
+
+  <Step title="Copiar e Colar as Chaves no iShorts">
+    A Braavo gerará duas credenciais: **API Token** e **API Key**.
+    
+    1. Copie o código do **API Token** e cole no campo correspondente na aba do **iShorts**.
+    2. Copie o código da **API Key** e cole no respectivo campo na aba do **iShorts**.
+  </Step>
+
+  <Step title="Copiar o Script Gerado">
+    Agora que todos os campos no iShorts estão preenchidos, o sistema gerará o script de integração (um código longo começando com `<script>`).
+    
+    Clique no botão **Copiar Script** para salvar esse código. Você precisará dele no próximo passo.
+    <Frame>
+      <img src="/images/ishorts/integracoes/braavo/campo-de-url-da-loja-no-ishorts.png" alt="Copiando o script gerado no iShorts" />
+    </Frame>
+  </Step>
+
+  <Step title="Instalar o Script (Snippet) na Braavo">
+    Volte para o painel da sua loja **Braavo**.
+    
+    1. No menu lateral esquerdo, vá em **Marketing & SEO** e depois clique em **Snippets**.
+    2. Clique no botão azul **Adicionar**, no canto superior direito.
+    <Frame>
+      <img src="/images/ishorts/integracoes/braavo/acessando-a-secao-de-snippets-na-braavo.png" alt="Acessando a seção de Snippets na Braavo" />
+    </Frame>
+  </Step>
+
+  <Step title="Configurar o Snippet">
+    Na tela de configuração do Snippet, preencha da seguinte maneira:
+    
+    * **Nome do Snippet:** `iShorts`.
+    * **Página de Destino:** Selecione a opção `* Todas Páginas - Exceto Checkout`.
+    * **Posição no Código HTML:** Selecione a opção `<head>`.
+    * **Código do Snippet:** Neste campo grande de texto, **cole o script** que você copiou do iShorts no passo 8.
+    
+    Após preencher tudo, clique em **Gravar**.
+    <Frame>
+      <img src="/images/ishorts/integracoes/braavo/configurando-e-colando-o-snippet-do-ishorts.png" alt="Configurando e colando o snippet do iShorts" />
+    </Frame>
+        <Frame>
+      <img src="/images/ishorts/integracoes/braavo/configurando-e-colando-o-snippet-do-ishorts-2.png" alt="Configurando e colando o snippet do iShorts" />
+    </Frame>
+  </Step>
+
+  <Step title="Finalizar Integração no iShorts">
+    Volte uma última vez para a aba do **iShorts** e clique no botão escuro **Integrar** (no canto inferior direito) para concluir a configuração.
+  </Step>
+
+</Steps>
+
+<Check>
+  **Pronto!** A integração foi concluída e o iShorts já está configurado na sua loja Braavo.
+</Check>

@@ -1,0 +1,99 @@
+---
+title: 'WBuy'
+description: 'Paso a paso para integrar tu tienda WBuy a iShorts: crear una clave de API REST en el panel de WBuy y pegar el usuario y la contraseña de la API en iShorts.'
+---
+
+import AbrirIntegracoes from '/es/snippets/ishorts/abrir-integracoes.mdx';
+
+## Visión general
+
+iShorts tiene integración nativa con WBuy vía API. El proceso comienza en el panel de Mizui y requiere generar credenciales en el panel de tu tienda.
+
+<Steps>
+  <AbrirIntegracoes />
+
+  <Step title="Seleccionar WBuy">
+    En la barra de búsqueda, busca **Wbuy**. Selecciona la plataforma y haz clic en **Continuar**.
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/selecionando-wbuy-na-lista.png" alt="Seleccionando WBuy en la lista" />
+    </Frame>
+  </Step>
+
+  <Step title="Identificar los datos necesarios">
+    iShorts te pedirá tres datos: **Link da Loja** (Enlace de la tienda), **Usuário da API** (Usuario de la API) y **Senha da API** (Contraseña de la API). Mantén esta pestaña abierta; ahora vamos a acceder al panel de tu tienda para generar esos datos.
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/campos-de-integracao-no-ishorts.png" alt="Campos de integración en iShorts" />
+    </Frame>
+  </Step>
+
+  <Step title="Acceder al panel de WBuy">
+    En una nueva pestaña, inicia sesión en la administración de tu tienda: [sistema.sistemawbuy.com.br/painel](https://sistema.sistemawbuy.com.br/painel/)
+  </Step>
+
+  <Step title="Menú de configuración">
+    En el menú lateral izquierdo, ve a **Plataforma** y haz clic en **API e webhooks** (API y webhooks).
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/menu-de-configuracoes-da-wbuy.png" alt="Menú de configuración de WBuy" />
+    </Frame>
+  </Step>
+
+  <Step title="Opciones de API">
+    En la pantalla principal, haz clic en el botón **Opções** (Opciones) y selecciona **Integração REST API** (Integración REST API).
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/acessando-opcoes-de-rest-api.png" alt="Accediendo a las opciones de REST API" />
+    </Frame>
+  </Step>
+
+  <Step title="Crear una nueva clave">
+    Haz clic en el botón rojo **Criar chave de API** (Crear clave de API).
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/botao-para-criar-chave-de-api.png" alt="Botón para crear la clave de API" />
+    </Frame>
+  </Step>
+
+  <Step title="Identificación">
+    En el campo **Identificação** (Identificación), escribe `IShorts`. Asegúrate de que los permisos de lectura (GET) estén marcados.
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/nomeando-a-chave-como-ishorts.png" alt="Nombrando la clave como IShorts" />
+    </Frame>
+    
+    Desplázate hasta el final de la página y haz clic en el botón verde **Gravar** (Guardar).
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/salvando-as-configuracoes-da-api.png" alt="Guardando la configuración de la API" />
+    </Frame>
+  </Step>
+
+  <Step title="Copiar las credenciales">
+    Se creará tu clave. Copia el **Usuário API** (Usuario API) y haz clic en "Visualizar" (Ver) para copiar la **Senha API** (Contraseña API).
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/copiando-usuario-e-senha-da-api.png" alt="Copiando el usuario y la contraseña de la API" />
+    </Frame>
+  </Step>
+
+  <Step title="Obtener la URL de la tienda">
+    Para obtener el enlace correcto, haz clic en el botón **Ver loja** (Ver tienda) en la esquina superior izquierda del panel. Copia la URL del navegador (ej.: `https://www.sualoja.com.br`).
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/localizando-o-botao-ver-loja.png" alt="Ubicando el botón Ver loja" />
+    </Frame>
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/copiando-a-url-no-navegador.png" alt="Copiando la URL en el navegador" />
+    </Frame>
+  </Step>
+
+  <Step title="Completar la integración">
+    Vuelve a la pestaña de **iShorts** (donde nos quedamos en el paso 4) y completa los campos:
+    
+    * **Link da sua Loja** (Enlace de tu tienda)
+    * **Usuário da Api**
+    * **Senha da Api**
+    
+    Por último, haz clic en **Integrar**.
+    <Frame>
+      <img src="/images/ishorts/integracoes/wbuy/campos-de-integracao-no-ishorts.png" alt="Completando los datos finales en iShorts" />
+    </Frame>
+  </Step>
+</Steps>
+
+<Check>
+  **¡Listo!** Tu tienda WBuy se conectó correctamente y tus productos se sincronizarán.
+</Check>

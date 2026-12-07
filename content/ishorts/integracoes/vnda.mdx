@@ -1,0 +1,68 @@
+---
+title: 'VNDA/Olist'
+description: 'Passo a passo para integrar sua loja VNDA/Olist ao iShorts: gerar o token de API, recebido por e-mail, e instalar o script pelo Google Tag Manager.'
+---
+
+import AbrirIntegracoes from '/snippets/ishorts/abrir-integracoes.mdx';
+import PublicarTagGtm from '/snippets/ishorts/publicar-tag-gtm.mdx';
+
+A integração do iShorts com a VNDA/Olist exige a geração de um Token de API (que será enviado para o seu e-mail) e a instalação do Script de exibição através do Google Tag Manager (GTM).
+
+Siga o passo a passo abaixo para realizar a configuração.
+
+## Passo a Passo
+
+<Steps>
+  <AbrirIntegracoes />
+
+  <Step title="Selecionar VNDA/Olist">
+    Na barra de busca, pesquise por **VNDA/Olist**. Selecione a plataforma e clique em **Continuar**.
+  </Step>
+
+  <Step title="Acessar Configurações na VNDA/Olist">
+    Em uma nova aba, acesse o painel administrativo da sua loja na VNDA/Olist.
+    
+    No menu lateral esquerdo, role até o final e clique em **Configurações**.
+  </Step>
+
+  <Step title="Gerar Token de API">
+    Dentro da tela de Configurações:
+    
+    1. Role a página até encontrar a seção de **Integrações**.
+    2. Clique na opção **API**.
+    3. Na tela seguinte, clique no botão **Gerar novo token**.
+  </Step>
+
+  <Step title="Preencher Dados do Token">
+    Um pop-up ("Gerar novo token") será aberto na sua tela.
+    
+    Preencha com o seu **Nome** e o seu **E-mail**. 
+    
+    <Warning>
+      O token de segurança **não** aparecerá na tela. A VNDA/Olist enviará esse código diretamente para a caixa de entrada do e-mail que você digitou nesse passo.
+    </Warning>
+  </Step>
+
+  <Step title="Copiar Token no E-mail e Preencher no iShorts">
+    Acesse o seu e-mail, abra a mensagem enviada pela VNDA/Olist e **copie o Token de API** recebido.
+    
+    Volte para a aba do **iShorts**:
+    1. Preencha o campo **Site da sua loja** com a URL completa do seu site (ex: `https://www.sualoja.com.br`).
+    2. Cole o código que estava no e-mail no campo **Token de Api (API TOKEN)**.
+  </Step>
+
+  <Step title="Copiar o Script">
+    Após preencher a URL e o Token, clique no botão **Copiar Script**.
+  </Step>
+
+  <PublicarTagGtm />
+
+  <Step title="Finalizar Integração">
+    Retorne ao painel do **iShorts** e clique no botão escuro **Integrar** (no canto inferior direito) para concluir a configuração.
+  </Step>
+
+</Steps>
+
+<Check>
+  **Pronto!** A integração foi concluída e seus vídeos começarão a ser exibidos na sua loja VNDA/Olist.
+</Check>

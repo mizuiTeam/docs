@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@import '../styles/theme.css';
+@import '../styles/content.css';
+@import '../styles/animations.css';
+
+/* Classes usadas nos .mdx de content/ também entram no CSS (detecção automática do Tailwind). */
+@source not '../.agents';
+
+@custom-variant dark (&:where(.dark, .dark *));
