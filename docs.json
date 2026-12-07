@@ -140,7 +140,7 @@
           },
           {
             "group": "Integrações",
-            "pages": ["cashing/integracoes/compatibilidade"]
+            "pages": ["cashing/integracoes/compatibilidade", "cashing/integracoes/bling"]
           },
           {
             "group": "Planos",
