@@ -3,21 +3,21 @@ title: "Mensajes listos"
 description: "Cómo usar los mensajes listos de Cashing: plantillas de WhatsApp y correo electrónico con variables dinámicas, listas para automatizaciones y campañas."
 ---
 
-Los **Mensajes listos** (plantillas de mensaje) son textos de WhatsApp y correos electrónicos reutilizables que usas en las [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes) y [Campañas](/es/cashing/recursos/pos-venda/campanhas). En lugar de escribir el mensaje desde cero cada vez, lo armas una vez en **Postventa › Mensajes listos**, lo guardas y lo vuelves a usar.
+Los **Mensajes listos** (plantillas de mensaje) son textos de WhatsApp y correos electrónicos reutilizables que usas en las [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes) y en las [Campañas](/es/cashing/recursos/pos-venda/campanhas). En lugar de escribir el mismo mensaje desde cero cada vez, lo armas una vez en **Postventa › Mensajes listos**, lo guardas y lo reutilizas cuando lo necesites.
 
 ## Variables dinámicas
 
-En el texto, los **Datos del cliente** se reemplazan por los datos de cada cliente y pedido en el momento del envío. Para insertar un dato, tócalo arriba del texto o escribe `@` en el texto para buscarlo. Algunos de los datos disponibles:
+Los **Datos del cliente** que pones en el texto se reemplazan por los datos de cada cliente y pedido en el momento del envío. Para insertar un dato, tócalo arriba del texto o escribe `@` en el texto para buscarlo. Algunos de los datos disponibles:
 
 - **Nombre del cliente** y **Nombre completo del cliente**.
-- **Número del pedido**, **Total del pedido**, **Estado del pedido**, **Forma de pago**.
+- **Número del pedido**, **Total del pedido**, **Estado del pedido** y **Forma de pago**.
 - **Enlace del carrito** y **Subtotal del carrito**.
 - **Código del cupón** y **Valor/porcentaje del cupón**.
 - **Transportadora**, **Código de rastreo** y **Enlace de rastreo**.
 - **Enlace de reseña del pedido**.
 - **Saldo de cashback disponible en dinero**, **Cashback del pedido en dinero** y **Vencimiento del cashback del pedido**.
 
-Ejemplo de la plantilla lista **Carrito abandonado**:
+Así queda la plantilla lista **Carrito abandonado**:
 
 > ¡Hola, María! Vimos que dejaste algunos artículos en el carrito 🛒
 >
@@ -28,23 +28,23 @@ También puedes crear un **Dato manual**, que completa quien envía el mensaje (
 
 ## Plantillas ya listas
 
-Al crear un mensaje, puedes empezar con un texto listo y ajustar lo que quieras:
+Al crear un mensaje, puedes partir de un texto listo y ajustar lo que quieras:
 
 <CardGroup cols={2}>
   <Card title="Carrito abandonado" icon="cart-shopping">
     Le recuerda al cliente los productos que quedaron en el carrito.
   </Card>
   <Card title="Pedido confirmado, enviado y entregado" icon="truck-fast">
-    Avisos del pedido, con el código de rastreo en el envío.
+    Avisa sobre cada etapa del pedido, con el código de rastreo en el envío.
   </Card>
   <Card title="Bienvenida" icon="hand-wave">
-    Recibe a quien acaba de registrarse, con un cupón.
+    Recibe con un cupón a quien acaba de registrarse.
   </Card>
   <Card title="Cumpleaños" icon="cake-candles">
     Felicita al cliente con un cupón de regalo.
   </Card>
   <Card title="Recompra" icon="rotate">
-    Invita a volver a quien no compra hace un tiempo.
+    Invita a volver a quien no compra hace algún tiempo.
   </Card>
   <Card title="Pedir reseña" icon="star">
     Pide la opinión del cliente después de la entrega.
@@ -53,31 +53,31 @@ Al crear un mensaje, puedes empezar con un texto listo y ajustar lo que quieras:
     Le recuerda al cliente el saldo de cashback que tiene para usar.
   </Card>
   <Card title="Cupón y Volvió al stock" icon="ticket">
-    Envía un cupón o avisa a quien pidió un avísame. Para correo electrónico, también hay
+    Envía un cupón o avisa a quien pidió un avísame. Para correo electrónico, también está
     Novedades de la semana.
   </Card>
 </CardGroup>
 
 ## Aprobación de plantillas (WhatsApp)
 
-Todo mensaje de WhatsApp tiene que ser **aprobado por Meta** antes de usarse en campañas y automatizaciones, incluso los que empiezan con un texto listo. Al tocar **Enviar para aprobación**, el mensaje va a Meta en cada número de WhatsApp elegido ([API oficial de Meta](/es/cashing/recursos/pos-venda/whatsapp-api)). La revisión tarda de algunos minutos a 24 horas, y el estado cambia solo en la lista: **En revisión**, **Aprobado** o **Rechazado**.
+Todo mensaje de WhatsApp tiene que ser **aprobado por Meta** antes de usarse en campañas y automatizaciones, incluso los que parten de un texto listo. Al tocar **Enviar para aprobación**, el mensaje va a Meta en cada número de WhatsApp elegido ([API oficial de Meta](/es/cashing/recursos/pos-venda/whatsapp-api)). La revisión tarda de algunos minutos a 24 horas, y el estado en la lista cambia solo a **En revisión**, **Aprobado** o **Rechazado**.
 
 - **Rechazado**: ajusta el texto y usa **Corregir y reenviar**.
-- **Aprobado**: Meta no permite cambiar el texto. Para cambiarlo, duplica el mensaje y envía la nueva versión.
+- **Aprobado**: Meta no permite cambiar el texto. Para modificarlo, duplica el mensaje y envía la nueva versión.
 - **Tipo**: eliges **Promociones y novedades** (Marketing) o **Avisos de pedido** (Utilidad). Meta lo revisa y puede aprobarlo con otro tipo, y es el tipo aprobado el que define el precio de cada envío.
 
 <Note>
-  Los correos electrónicos no pasan por aprobación: al guardarlo, el correo ya se puede usar en
-  campañas y automatizaciones. En **Conversaciones**, el texto libre en WhatsApp solo se puede
-  enviar hasta 24 horas después del último mensaje del cliente; fuera de esa ventana,
+  Los correos electrónicos no pasan por aprobación: una vez guardado, el correo ya se puede usar en
+  campañas y automatizaciones. En **Conversaciones**, solo puedes enviar texto libre en WhatsApp
+  hasta 24 horas después del último mensaje del cliente; fuera de esa ventana,
   hay que usar un mensaje aprobado.
 </Note>
 
 ## Buenas prácticas de redacción
 
-- **Empieza por el nombre** del cliente. Suena personal y aumenta la apertura.
+- **Empieza por el nombre** del cliente. El mensaje suena personal y la apertura aumenta.
 - **Un mensaje, una acción**. No intentes vender 3 cosas en la misma plantilla.
-- **Urgencia real**, no inventada. La validez verdadera del cupón funciona mejor que la presión falsa.
+- **Urgencia real**, no inventada. La validez verdadera del cupón funciona mejor que una presión falsa.
 - **Texto corto en WhatsApp**. Si pasa de 5 líneas en el celular, acórtalo.
 - **Imagen solo cuando suma**. Una buena foto del producto ayuda; un banner genérico estorba.
-- **Siempre da la opción de salir** (baja fácil). En **¿Cómo sale el cliente del marketing?**, usa el botón **Dejar de recibir** o el pie "Responde STOP para no recibir más.". Reduce los reclamos y protege el número.
+- **Siempre da la opción de salir** (baja fácil). En **¿Cómo sale el cliente del marketing?**, usa el botón **Dejar de recibir** o el pie "Responde STOP para no recibir más.". Esto reduce los reclamos y protege el número.

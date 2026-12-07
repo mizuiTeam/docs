@@ -3,7 +3,7 @@ title: "Envío +"
 description: "Cómo usar Envío + de Cashing para mostrar alertas de envío gratis o envío fijo por estado o rango de CEP en el encabezado, el producto y el carrito."
 ---
 
-**Envío +**, en **Conversión › Envío +**, transforma tus políticas de envío en **disparadores visuales de conversión**. En lugar de que el cliente descubra el costo de envío solo al finalizar la compra, ve una franja y una barra de progreso desde la primera página, con cuánto le falta para ganar envío gratis o envío fijo, y se siente incentivado a aumentar el carrito.
+**Envío +**, en **Conversión › Envío +**, transforma tus políticas de envío en **disparadores visuales de conversión**. En lugar de descubrir el costo de envío recién al final de la compra, el cliente ve desde la primera página una franja y una barra de progreso con cuánto le falta para ganar envío gratis o envío fijo. Con la meta a la vista, tiende a agregar más productos al carrito.
 
 <Warning>
   En tiendas Nuvemshop, el envío del checkout depende de una regla de envío
@@ -15,45 +15,45 @@ description: "Cómo usar Envío + de Cashing para mostrar alertas de envío grat
 
 ## Tipos de regla
 
-En **¿Qué envío recibe el cliente?**, elige **Envío gratis** o **Valor fijo** (el valor que el cliente paga de envío). El **Valor mínimo del pedido** es el disparador; déjalo vacío para que valga en cualquier compra. Ejemplos:
+En **¿Qué envío recibe el cliente?**, elige **Envío gratis** o **Valor fijo** (el valor que el cliente paga de envío). El **Valor mínimo del pedido** es lo que activa la regla; déjalo vacío para que valga en cualquier compra. Algunos ejemplos:
 
 - Envío gratis a partir de R$ 199.
 - Envío fijo de R$ 9,90 para la región Sudeste.
 - Envío fijo de R$ 10 para tu ciudad.
 
-El tipo **Porcentaje** aparece solo en reglas antiguas que ya lo usan.
+El tipo **Porcentaje** solo aparece en reglas antiguas que ya lo usan.
 
 ## A quién se aplica
 
-En la sección **Quién recibe**, la pregunta **¿Para dónde vale?** define dónde vale la regla. La región no cambia después de creada.
+En la sección **Quién recibe**, la pregunta **¿Para dónde vale?** define la región de la regla. Esta elección no se puede cambiar después de crear la regla.
 
 - **Todo Brasil:** cualquier dirección de entrega.
 - **Estados:** selecciona uno o más estados; aparecen agrupados por región.
 - **Rango de CEP:** ingresa el **CEP inicial** y el **CEP final**. Ideal para campañas localizadas (ej.: solo tu ciudad).
 
-En la tienda, las reglas por estado o rango de CEP aparecen después de que el cliente ingresa el CEP. Sin CEP, la barra invita al cliente a ingresar el CEP en la ventana "Frete com desconto no seu CEP" (Envío con descuento en tu CEP).
+En la tienda, las reglas por estado o rango de CEP solo aparecen después de que el cliente ingresa el CEP. Mientras tanto, la barra invita al cliente a ingresar el CEP en la ventana "Frete com desconto no seu CEP" (Envío con descuento en tu CEP).
 
 <Tip>
-  ¿No sabes qué rango de CEP necesitas? Busca en Google algo como `faixa
+  ¿No sabes qué rango de CEP usar? Busca en Google algo como `faixa
   de cep Jequié BA` y lo encontrarás rápidamente.
 </Tip>
 
 ## Dónde aparecen las alertas
 
-Envío + muestra las alertas en tres puntos de la tienda, y tú decides cuáles usar en el menú **…** › **Personalizar**, sección **En la tienda**:
+Envío + muestra las alertas en tres puntos de la tienda, y tú eliges cuáles usar en el menú **…** › **Personalizar**, sección **En la tienda**:
 
-- **Mostrar la franja arriba de la tienda:** franja en todas las páginas, con cuánto falta para el envío gratis. En **Dónde queda la franja**, elige **Arriba del menú** o **Debajo del menú**.
+- **Mostrar la franja arriba de la tienda:** una franja en todas las páginas, con cuánto falta para el envío gratis. En **Dónde queda la franja**, elige **Arriba del menú** o **Debajo del menú**.
 - **Mostrar en la página del producto:** debajo del precio, con la barra hasta el valor de la regla.
 - **Mostrar en el carrito:** antes del subtotal, con la barra y el camión avanzando hasta el envío gratis.
 
-La barra cuenta el total de los productos con cupones y promociones ya descontados, sin el envío. Con varias reglas de valores diferentes, muestra la próxima meta y avanza de rango en rango.
+La barra considera el total de los productos, con cupones y promociones ya descontados y sin el envío. Si tienes varias reglas con valores diferentes, la barra siempre muestra la próxima meta y avanza de rango en rango.
 
 ## Personalización visual
 
 En **…** › **Personalizar**, puedes:
 
 - En la sección **Apariencia**, hacer clic en **Cambiar colores** y aplicar uno de los **Temas listos** o definir tus propios colores para combinar con la identidad visual de la tienda.
-- En la sección **Personalizar mensajes**, reescribir las frases de la barra para envío gratis y envío fijo. En **+ Valor** insertas el valor que falta, el valor del envío, el mínimo de la regla o la región. Cada frase tiene hasta 120 caracteres; en blanco, vale el mensaje predeterminado.
+- En la sección **Personalizar mensajes**, reescribir las frases de la barra para envío gratis y envío fijo. En **+ Valor**, insertas el valor que falta, el valor del envío, el mínimo de la regla o la región. Cada frase tiene hasta 120 caracteres; si queda en blanco, vale el mensaje predeterminado.
 
 ## Ejemplo rápido: envío fijo solo para mi ciudad
 
@@ -71,7 +71,7 @@ En **…** › **Personalizar**, puedes:
     CEP final de tu ciudad.
   </Step>
   <Step title="Guarda y activa">
-    Revisa la vista previa y haz clic en **Crear regla**. La alerta aparece
-    para los visitantes que ingresen un CEP del rango.
+    Revisa la vista previa y haz clic en **Crear regla**. A partir de ahí, la
+    alerta aparece para los visitantes que ingresen un CEP del rango.
   </Step>
 </Steps>

@@ -3,7 +3,7 @@ title: "API oficial de WhatsApp de Meta"
 description: "Cómo conectar el número de la tienda a la API oficial de WhatsApp en Cashing, qué exige Meta para enviar y cómo cobra los mensajes."
 ---
 
-Cashing envía y recibe mensajes a través de **WhatsApp Business Platform**, la API **oficial de Meta**. No es WhatsApp Web automatizado ni un chip de operadora: el número de la tienda se conecta directamente a Meta y pasa a enviar campañas, automatizaciones y las respuestas de la bandeja de entrada **Conversaciones**.
+Cashing envía y recibe mensajes a través de **WhatsApp Business Platform**, la API **oficial de Meta**. No se trata de WhatsApp Web automatizado ni de un chip de operadora: el número de la tienda se conecta directamente a Meta y, a partir de ahí, envía campañas, automatizaciones y las respuestas de la bandeja de entrada **Conversaciones**.
 
 ## Por qué usar la API oficial
 
@@ -11,22 +11,22 @@ Cashing envía y recibe mensajes a través de **WhatsApp Business Platform**, la
   <Card title="Dentro de las reglas de Meta" icon="shield-check">
     Los envíos pasan por los servidores de Meta, sin automatización de WhatsApp Web.
     Meta sigue la calidad de los mensajes y puede limitar o bloquear
-    números que no respetan sus políticas, como el envío de spam.
+    números que no respetan sus políticas, por ejemplo con envío de spam.
   </Card>
   <Card title="Perfil comercial de la tienda" icon="badge-check">
     El cliente ve el **nombre para mostrar aprobado por Meta**, la foto, la
     categoría, la descripción, la dirección y el sitio web de la tienda. La insignia azul de cuenta
-    comercial oficial aparece solo cuando Meta aprueba la solicitud.
+    comercial oficial solo aparece cuando Meta aprueba la solicitud.
   </Card>
   <Card title="Calidad y límites a la vista" icon="signal">
-    Cashing muestra la calidad de cada número (Alta, Media o Baja), el
-    límite de conversaciones por día y avisa cuando un número deja de enviar, con el
-    motivo y qué hacer.
+    Cashing muestra la calidad de cada número (Alta, Media o Baja) y el
+    límite de conversaciones por día. Si un número deja de enviar, Cashing avisa,
+    con el motivo y qué hacer.
   </Card>
   <Card title="Mensajes listos aprobados" icon="file-check">
     Para contactar a quien todavía no habló con la tienda, o después de la ventana de 24
-    horas, envías un mensaje listo (plantilla) aprobado por Meta.
-    Cashing ofrece plantillas para empezar, como carrito abandonado y pedido
+    horas, envías un mensaje listo (plantilla) aprobado por Meta. Para empezar,
+    Cashing ofrece plantillas como carrito abandonado y pedido
     enviado.
   </Card>
 </CardGroup>
@@ -36,27 +36,27 @@ Cashing envía y recibe mensajes a través de **WhatsApp Business Platform**, la
 <Steps>
   <Step title="Abrir los números de WhatsApp">
     En Cashing, ve a **Aplicaciones › Canales de comunicación** y haz clic en
-    **Conectar** (o **Gestionar**, si ya hay un número) en la tarjeta de WhatsApp.
+    **Conectar** (o en **Gestionar**, si ya hay un número) en la tarjeta de WhatsApp.
     Luego, haz clic en **Conectar número**.
   </Step>
   <Step title="Iniciar sesión con el Facebook de la empresa">
-    Se abre una ventana de Meta. Inicia sesión con una cuenta de Facebook que administre la
+    Se va a abrir una ventana de Meta. Inicia sesión con una cuenta de Facebook que administre la
     empresa en Meta.
   </Step>
   <Step title="Elegir el número">
-    Elige el número que ya usas en la app WhatsApp Business (confirmado con la
-    lectura de un código QR en el celular) o un número nuevo (confirmado con un
+    Elige el número que ya usas en la app WhatsApp Business (se confirma
+    leyendo un código QR en el celular) o un número nuevo (se confirma con un
     código enviado por SMS). Si el número tiene verificación en dos pasos,
     ingresa el PIN de 6 dígitos. La conexión toma unos 2 minutos.
   </Step>
   <Step title="Completar los pasos pendientes">
     Cashing revisa el número en Meta (pago y moneda, perfil y nombre para
-    mostrar, otras plataformas) y lista lo que falta, marcado como
-    **Obligatorio** o **Puede ser después**. Lo más común es registrar la tarjeta en la
+    mostrar, otras plataformas) y lista lo que falta, marcando cada ítem como
+    **Obligatorio** o **Puede ser después**. Lo más común es tener que registrar la tarjeta en la
     cuenta de WhatsApp, con el cobro en reales (BRL).
   </Step>
   <Step title="Verificar la empresa">
-    Recomendado: sin la empresa verificada, Meta limita cuántos clientes puede contactar la
+    Este paso es recomendado: sin la empresa verificada, Meta limita cuántos clientes puede contactar la
     tienda por día y puede bloquear campañas. En la pantalla del número, **Verificar
     con Mizui** envía a Meta hasta 3 documentos de la empresa (PDF, JPG o PNG, de hasta
     5 MB cada uno), como la tarjeta CNPJ o el contrato social. La respuesta suele llegar
@@ -64,24 +64,24 @@ Cashing envía y recibe mensajes a través de **WhatsApp Business Platform**, la
   </Step>
   <Step title="Aprobar los mensajes listos">
     Crea los mensajes en **Postventa › Mensajes listos**. Meta aprueba cada
-    mensaje en cada número, en general en un plazo de algunos minutos a 24 horas, y el mensaje pasa
-    a aparecer en las campañas y automatizaciones.
+    mensaje en cada número, en general en un plazo de algunos minutos a 24 horas. Una vez
+    aprobado, el mensaje empieza a aparecer en las campañas y automatizaciones.
   </Step>
 </Steps>
 
 <Note>
   Si usas el número de la app WhatsApp Business, puedes traer las conversaciones de los
-  últimos 6 meses si aceptas compartir el historial en la app durante la conexión.
+  últimos 6 meses: solo tienes que aceptar compartir el historial en la app durante la conexión.
   Si lo necesitas, el equipo de Cashing te ayuda a conectar tus canales.
 </Note>
 
 ## Costos
 
-Meta cobra **cada mensaje** según la categoría (Marketing, Utilidad, Autenticación o Servicio), con valores que varían según el país del cliente. Las respuestas en la conversación (Servicio) tienen 1.000 envíos gratis por mes en cada número; después, cada respuesta se cobra. Las conversaciones que empiezan desde un anuncio de Meta que lleva a WhatsApp pueden tener los mensajes sin costo durante 7 días, si la tienda responde dentro del plazo que muestra la conversación.
+Meta cobra **cada mensaje** según la categoría (Marketing, Utilidad, Autenticación o Servicio), y los valores varían según el país del cliente. Las respuestas en la conversación (Servicio) tienen 1.000 envíos gratis por mes en cada número; superado ese límite, cada respuesta se cobra. Por otro lado, las conversaciones que empiezan desde un anuncio de Meta que lleva a WhatsApp pueden tener mensajes sin costo durante 7 días, siempre que la tienda responda dentro del plazo que muestra la conversación.
 
-Quién le paga a Meta aparece en la pantalla del número, en **Conexión con Meta**: con la **Línea de crédito de Mizui**, Mizui le paga a Meta y cobra los mensajes en tu factura; con el **Medio de pago de la propia cuenta**, Meta cobra directamente a la tarjeta registrada en WhatsApp Manager.
+Puedes ver quién le paga a Meta en la pantalla del número, en **Conexión con Meta**. Con la **Línea de crédito de Mizui**, Mizui le paga a Meta y cobra los mensajes en tu factura. Con el **Medio de pago de la propia cuenta**, Meta cobra directamente a la tarjeta registrada en WhatsApp Manager.
 
-El costo estimado de cada número está en **Ver métricas del número**, separado por categoría. El valor final es el de la factura de Meta.
+El costo estimado de cada número está en **Ver métricas del número**, separado por categoría. El valor final siempre es el de la factura de Meta.
 
 ## Qué ganas frente a WhatsApp común
 

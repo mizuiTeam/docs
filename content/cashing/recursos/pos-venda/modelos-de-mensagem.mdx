@@ -3,81 +3,81 @@ title: "Mensagens prontas"
 description: "Como usar os modelos de mensagem do Cashing: templates de WhatsApp e e-mail com variáveis dinâmicas, prontos para automações e campanhas."
 ---
 
-As **Mensagens prontas** (modelos de mensagem) são textos de WhatsApp e e-mails reutilizáveis que você usa nas [Automações](/cashing/recursos/pos-venda/automacoes) e [Campanhas](/cashing/recursos/pos-venda/campanhas). Em vez de escrever a mensagem do zero toda vez, você monta uma vez em **Pós-venda › Mensagens prontas**, salva e reaplica.
+As **Mensagens prontas** (modelos de mensagem) são textos de WhatsApp e e-mails reutilizáveis que você usa nas [Automações](/cashing/recursos/pos-venda/automacoes) e nas [Campanhas](/cashing/recursos/pos-venda/campanhas). Em vez de escrever a mesma mensagem do zero toda vez, você monta uma vez em **Pós-venda › Mensagens prontas**, salva e reaproveita sempre que precisar.
 
 ## Variáveis dinâmicas
 
-No texto, os **Dados do cliente** são substituídos pelos dados de cada cliente e pedido na hora do envio. Para inserir um dado, toque nele acima do texto ou digite `@` no texto para buscar. Alguns dos dados disponíveis:
+Os **Dados do cliente** que você coloca no texto são trocados pelos dados de cada cliente e pedido na hora do envio. Para inserir um dado, toque nele acima do texto ou digite `@` no texto para buscá-lo. Alguns dos dados disponíveis:
 
 - **Primeiro nome do cliente** e **Nome completo do cliente**.
-- **Número do pedido**, **Total do pedido**, **Status do pedido**, **Forma de pagamento**.
+- **Número do pedido**, **Total do pedido**, **Status do pedido** e **Forma de pagamento**.
 - **Link do carrinho** e **Subtotal do carrinho**.
 - **Código do cupom** e **Valor/percentual do cupom**.
 - **Transportadora**, **Código de rastreio** e **Link de rastreio**.
 - **Link de avaliação do pedido**.
 - **Saldo de cashback liberado em dinheiro**, **Cashback do pedido em dinheiro** e **Validade do cashback do pedido**.
 
-Exemplo do modelo pronto **Carrinho abandonado**:
+Veja como fica o modelo pronto **Carrinho abandonado**:
 
 > Oi, Maria! Vimos que você deixou alguns itens no carrinho 🛒
 >
 > O total ficou em R$ 149,90 e seus produtos ainda estão separados. Que tal
 > finalizar agora, antes que acabem?
 
-Também dá para criar um **Dado manual**, preenchido por quem envia a mensagem (na conversa, na campanha ou na automação), como um horário de retirada.
+Você também pode criar um **Dado manual**, que é preenchido por quem envia a mensagem (na conversa, na campanha ou na automação), como um horário de retirada.
 
 ## Templates já prontos
 
-Ao criar uma mensagem, você pode começar por um texto pronto e ajustar o que quiser:
+Ao criar uma mensagem, você pode partir de um texto pronto e ajustar o que quiser:
 
 <CardGroup cols={2}>
   <Card title="Carrinho abandonado" icon="cart-shopping">
     Lembra o cliente dos produtos que ficaram no carrinho.
   </Card>
   <Card title="Pedido confirmado, enviado e entregue" icon="truck-fast">
-    Avisos do pedido, com o código de rastreio no envio.
+    Avisa sobre cada etapa do pedido, com o código de rastreio no envio.
   </Card>
   <Card title="Boas-vindas" icon="hand-wave">
-    Recebe quem acabou de se cadastrar, com um cupom.
+    Recebe quem acabou de se cadastrar com um cupom.
   </Card>
   <Card title="Aniversário" icon="cake-candles">
     Parabeniza o cliente com um cupom de presente.
   </Card>
   <Card title="Recompra" icon="rotate">
-    Chama de volta quem não compra há um tempo.
+    Chama de volta quem não compra há algum tempo.
   </Card>
   <Card title="Pedir avaliação" icon="star">
     Pede a opinião do cliente depois da entrega.
   </Card>
   <Card title="Cashback disponível" icon="coins">
-    Lembra o cliente do saldo de cashback para usar.
+    Lembra o cliente do saldo de cashback que ele tem para usar.
   </Card>
   <Card title="Cupom e Voltou ao estoque" icon="ticket">
-    Envia um cupom ou avisa quem pediu avise-me. Para e-mail, há também
+    Envia um cupom ou avisa quem pediu o avise-me. Para e-mail, há também o
     Novidades da semana.
   </Card>
 </CardGroup>
 
 ## Aprovação de templates (WhatsApp)
 
-Toda mensagem de WhatsApp precisa ser **aprovada pela Meta** antes de ser usada em campanhas e automações, inclusive as que começam de um texto pronto. Ao tocar em **Enviar para aprovação**, a mensagem vai para a Meta em cada número de WhatsApp escolhido ([API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api)). A análise leva de alguns minutos a 24 horas, e a situação muda sozinha na lista: **Em análise**, **Aprovada** ou **Recusada**.
+Toda mensagem de WhatsApp precisa ser **aprovada pela Meta** antes de ser usada em campanhas e automações, inclusive as que partem de um texto pronto. Ao tocar em **Enviar para aprovação**, a mensagem vai para a Meta em cada número de WhatsApp escolhido ([API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api)). A análise leva de alguns minutos a 24 horas, e a situação na lista muda sozinha para **Em análise**, **Aprovada** ou **Recusada**.
 
 - **Recusada**: ajuste o texto e use **Corrigir e reenviar**.
-- **Aprovada**: a Meta não deixa mudar o texto. Para mudar, duplique a mensagem e envie a nova versão.
+- **Aprovada**: a Meta não permite mudar o texto. Para alterar, duplique a mensagem e envie a nova versão.
 - **Tipo**: você escolhe **Promoções e novidades** (Marketing) ou **Avisos de pedido** (Utilidade). A Meta confere e pode aprovar com outro tipo, e é o tipo aprovado que define o preço de cada envio.
 
 <Note>
-  E-mails não passam por aprovação: ao salvar, o e-mail já pode ser usado em
-  campanhas e automações. Nas **Conversas**, texto livre no WhatsApp só pode ser
-  enviado até 24 horas depois da última mensagem do cliente; fora dessa janela,
-  é preciso usar uma mensagem aprovada.
+  E-mails não passam por aprovação: depois de salvo, o e-mail já pode ser usado
+  em campanhas e automações. Nas **Conversas**, você só pode enviar texto livre
+  no WhatsApp até 24 horas depois da última mensagem do cliente; fora dessa
+  janela, é preciso usar uma mensagem aprovada.
 </Note>
 
 ## Boas práticas de copy
 
-- **Comece pelo nome** do cliente. Soa pessoal, aumenta abertura.
+- **Comece pelo nome** do cliente. A mensagem soa pessoal e a abertura aumenta.
 - **Uma mensagem, uma ação**. Não tente vender 3 coisas no mesmo template.
-- **Urgência real**, não inventada. Validade verdadeira do cupom funciona melhor que pressão falsa.
+- **Urgência real**, não inventada. A validade verdadeira do cupom funciona melhor que uma pressão falsa.
 - **Texto curto no WhatsApp**. Se passou de 5 linhas no celular, encurte.
-- **Imagem só quando agrega**. Foto bonita do produto ajuda; banner genérico atrapalha.
-- **Sempre dê opção de sair** (descadastro fácil). Em **Como o cliente sai do marketing?**, use o botão **Parar de receber** ou o rodapé "Responda SAIR para não receber mais.". Reduz reclamações e protege o número.
+- **Imagem só quando agrega**. Uma boa foto do produto ajuda; um banner genérico atrapalha.
+- **Sempre dê a opção de sair** (descadastro fácil). Em **Como o cliente sai do marketing?**, use o botão **Parar de receber** ou o rodapé "Responda SAIR para não receber mais.". Isso reduz reclamações e protege o número.

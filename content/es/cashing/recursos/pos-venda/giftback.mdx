@@ -1,57 +1,57 @@
 ---
 title: "Giftback"
-description: "Cupón por un porcentaje de lo que gastó el cliente, válido por tiempo limitado, para acelerar la recompra."
+description: "Giftback de Cashing: cupón con un porcentaje de lo que gastó el cliente, válido por tiempo limitado, para acelerar la recompra."
 ---
 
-El **Giftback** es un cupón de **valor fijo calculado como porcentaje del pedido** que el cliente acaba de pagar, con **plazo de validez**, que se entrega después de la venta. En Cashing, el Giftback no es una pantalla propia: es un tipo de cupón de las [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes) y tiene un modelo listo con el nombre **Giftback** en **Postventa › Automatizaciones**.
+El **Giftback** es un cupón que se envía después de la venta, con **valor fijo calculado como porcentaje del pedido** que el cliente acaba de pagar y con **plazo de validez**. En Cashing, el Giftback no tiene una pantalla propia: es un tipo de cupón de las [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes) y tiene un modelo listo llamado **Giftback** en **Postventa › Automatizaciones**.
 
 ## Cómo funciona
 
 <Steps>
   <Step title="El cliente compra X reales">
-    Ejemplo: se paga un pedido de R$ 200. El modelo **Giftback** empieza con el
-    disparador de pedido pagado.
+    Por ejemplo: se paga un pedido de R$ 200. El modelo **Giftback** empieza
+    justamente con el disparador de pedido pagado.
   </Step>
   <Step title="Recibe un cupón por un % del valor gastado">
     El paso **Dar un cupón**, con el tipo **Giftback**, genera un cupón de valor
-    fijo. Con 10% (el valor predeterminado del modelo), el cliente recibe un cupón de R$ 20. El
-    código es único y de un solo uso.
+    fijo. Con 10% (el valor predeterminado del modelo), el cliente recibe un cupón de R$ 20, con
+    código único y de un solo uso.
   </Step>
   <Step title="Con plazo de validez">
     El cupón vale por la cantidad de días definida en **Vale por**, contados a partir
-    de su generación. En el modelo listo, son 30 días.
+    de cuando se genera. En el modelo listo, son 30 días.
   </Step>
   <Step title="Lo recibe por WhatsApp">
-    En el modelo listo, un día después de la compra el cliente recibe un mensaje de
-    WhatsApp con el valor y un botón para copiar el código. Si no vuelve a
+    En el modelo listo, el cliente recibe un mensaje de WhatsApp un día después de la
+    compra, con el valor y un botón para copiar el código. Si no vuelve a
     comprar, recibe un recordatorio con cuenta regresiva cerca del vencimiento.
   </Step>
 </Steps>
 
 ## Reglas configurables
 
-En el paso **Dar un cupón** de la automatización, con el tipo de descuento **Giftback**:
+Configuras el Giftback en el paso **Dar un cupón** de la automatización, con el tipo de descuento **Giftback**:
 
 - **Cuánto del pedido vuelve**: el porcentaje del valor del pedido (hasta 100%).
 - **Vale por**: la validez del cupón en días (hasta 365 días).
-- **Inicio del código**: el prefijo del código, solo con letras y números. El resto es aleatorio.
+- **Inicio del código**: el prefijo del código, solo con letras y números. El resto del código es aleatorio.
 
 <Note>
-  Si la automatización no tiene un pedido en el disparador (cumpleaños, por ejemplo), el
+  Si el disparador de la automatización no tiene un pedido (cumpleaños, por ejemplo), el
   Giftback se convierte en un cupón porcentual. En pedidos muy pequeños, cuando el valor
   redondeado queda en R$ 0,00, el cupón no se crea.
 </Note>
 
-Las esperas, los mensajes y las condiciones (por ejemplo, enviar el recordatorio solo a quien no volvió a comprar) son pasos comunes de la automatización, que puedes cambiar como quieras.
+Las esperas, los mensajes y las condiciones (por ejemplo, enviar el recordatorio solo a quien no volvió a comprar) son pasos comunes de la automatización, y puedes cambiarlos como quieras.
 
 ## Giftback vs. Cashback: ¿cuál usar?
 
-Los dos aceleran la recompra, pero son herramientas diferentes:
+Los dos aceleran la recompra, pero funcionan de formas diferentes:
 
 | Giftback                                          | Cashback                                          |
 | ------------------------------------------------- | ------------------------------------------------- |
 | Cupón único, creado por una automatización        | Puntos que se acumulan con cada compra pagada     |
-| El valor sale directo del pedido que lo activó    | El cliente cambia los puntos por cupón cuando quiere |
+| El valor sale del pedido que activó la automatización | El cliente cambia los puntos por cupón cuando quiere |
 | Se configura en **Postventa › Automatizaciones**  | Se configura en **Postventa › Cashback**          |
 | No tiene misiones                                 | Tiene misiones, check-in y acciones que dan puntos |
 
