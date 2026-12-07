@@ -3,28 +3,35 @@ title: "Frete+"
 description: "Como usar o Frete+ do Cashing para mostrar alertas de frete grátis ou frete fixo por estado ou faixa de CEP no cabeçalho, no produto e no carrinho."
 ---
 
-O **Frete+** transforma as suas políticas de envio em **gatilhos visuais de conversão**. Em vez de o cliente só descobrir o frete na finalização, ele é impactado por alertas e barras de progresso desde a primeira página, incentivando a aumentar o carrinho para alcançar frete grátis ou frete fixo.
+O **Frete +**, em **Conversão › Frete +**, transforma as suas políticas de envio em **gatilhos visuais de conversão**. Em vez de o cliente só descobrir o frete na finalização, ele vê uma faixa e uma barra de progresso desde a primeira página, com quanto falta para ganhar frete grátis ou frete fixo, e é incentivado a aumentar o carrinho.
 
 <Warning>
-  O Frete+ cria os **alertas visuais** de frete. As regras reais de cálculo de
-  frete continuam sendo configuradas na sua plataforma de e-commerce. Os dois
-  precisam estar alinhados para o cliente ter a melhor experiência.
+  Em lojas Nuvemshop, o frete do checkout depende de uma regra de frete grátis
+  igual criada na própria Nuvemshop. Ao criar ou editar a regra no Frete +, o
+  painel mostra o aviso "Crie a regra também na Nuvemshop", com o botão
+  **Abrir a Nuvemshop**. Mantenha as duas regras alinhadas para o cliente ver
+  na loja o mesmo frete que paga no checkout.
 </Warning>
 
 ## Tipos de regra
 
-Você pode criar regras tanto para **frete grátis** quanto para **frete fixo**, com gatilho por valor mínimo do carrinho. Exemplos:
+Em **Qual frete o cliente ganha?**, escolha **Frete grátis** ou **Valor fixo** (o valor que o cliente paga de frete). O **Valor mínimo do pedido** é o gatilho; deixe vazio para valer em qualquer compra. Exemplos:
 
 - Frete grátis acima de R$ 199.
 - Frete fixo de R$ 9,90 para o Sudeste.
 - Frete fixo de R$ 10 para a sua cidade.
 
+O tipo **Percentual** aparece só em regras antigas que já o usam.
+
 ## Aplicar a quem
 
-Na seção **"Aplicar a"** você define onde a regra vale:
+Na seção **Quem recebe**, a pergunta **Para onde vale?** define onde a regra vale. A região não muda depois de criada.
 
-- **Estados (UF):** selecione um ou mais estados de uma região.
-- **Faixa de CEP:** ideal para campanhas localizadas (ex: só a sua cidade).
+- **Todo o Brasil:** qualquer endereço de entrega.
+- **Estados:** selecione um ou mais estados; eles aparecem agrupados por região.
+- **Faixa de CEP:** informe o **CEP inicial** e o **CEP final**. Ideal para campanhas localizadas (ex: só a sua cidade).
+
+Na loja, as regras por estado ou faixa de CEP aparecem depois que o cliente informa o CEP. Sem CEP, a barra convida o cliente a informar o CEP na janela "Frete com desconto no seu CEP".
 
 <Tip>
   Não sabe a faixa de CEP que precisa? Pesquise no Google por algo como `faixa
@@ -33,32 +40,37 @@ Na seção **"Aplicar a"** você define onde a regra vale:
 
 ## Onde os alertas aparecem
 
-O Frete+ exibe os alertas em três pontos da loja, e você decide quais usar em **Customizar**:
+O Frete + exibe os alertas em três pontos da loja, e você decide quais usar no menu **…** › **Personalizar**, seção **Na loja**:
 
-- **Cabeçalho da loja:** barra fixa no topo, máximo de visibilidade.
-- **Página do produto:** reforça o incentivo no momento da decisão.
-- **Carrinho:** última oportunidade antes do checkout.
+- **Mostrar a faixa no topo da loja:** faixa em todas as páginas, com quanto falta para o frete grátis. Em **Onde a faixa fica**, escolha **Acima do menu** ou **Abaixo do menu**.
+- **Mostrar na página do produto:** abaixo do preço, com a barra até o valor da regra.
+- **Mostrar no carrinho:** antes do subtotal, com a barra e o caminhão andando até o frete grátis.
 
-Todos os alertas são **totalmente responsíveis** e adaptam o layout para celular e tablet automaticamente.
+A barra conta o total dos produtos com cupons e promoções já descontados, sem o frete. Com várias regras de valores diferentes, ela mostra a próxima meta e avança de faixa em faixa.
 
 ## Personalização visual
 
-No botão **Personalizar** > aba **Cores**, você pode:
+Em **…** › **Personalizar**, você pode:
 
-- Aplicar um dos temas predefinidos.
-- Definir cores manualmente (código Hexadecimal) para combinar 100% com a identidade visual da sua loja.
+- Na seção **Aparência**, clicar em **Trocar cores** e aplicar um dos **Temas prontos** ou definir as suas cores para combinar com a identidade visual da loja.
+- Na seção **Personalizar mensagens**, reescrever as frases da barra para frete grátis e frete fixo. Em **+ Valor** você insere o valor que falta, o valor do frete, o mínimo da regra ou a região. Cada frase tem até 120 caracteres; em branco, vale a mensagem padrão.
 
 ## Exemplo rápido: frete fixo só para minha cidade
 
 <Steps>
-  <Step title="Crie a regra">Em Frete+, clique em **Nova regra**.</Step>
-  <Step title="Escolha Frete Fixo">
-    Selecione "Frete Fixo" e informe o valor (ex: R$ 10).
+  <Step title="Crie a regra">
+    Em **Conversão › Frete +**, clique em **Cadastrar** e dê um nome à regra.
+  </Step>
+  <Step title="Escolha Valor fixo">
+    Em **Qual frete o cliente ganha?**, selecione **Valor fixo** e informe o
+    valor (ex: R$ 10).
   </Step>
   <Step title="Defina o público">
-    Em "Aplicar a", escolha **Faixa de CEP** e cole a faixa da sua cidade.
+    Em **Quem recebe**, escolha **Faixa de CEP** e informe o CEP inicial e o
+    CEP final da sua cidade.
   </Step>
   <Step title="Salve e ative">
-    Confira o preview e ative. O alerta já aparece para os visitantes elegíveis.
+    Confira a prévia e clique em **Criar regra**. O alerta aparece para os
+    visitantes que informarem um CEP da faixa.
   </Step>
 </Steps>

@@ -3,46 +3,56 @@ title: "Avise-me"
 description: "Como usar o Avise-me do Cashing para capturar o e-mail de clientes em produtos esgotados e avisá-los automaticamente quando o estoque voltar."
 ---
 
-O **Avise-me** transforma cada produto esgotado em uma **lista de espera qualificada**. Em vez de perder a venda, você captura o e-mail do cliente interessado e dispara uma notificação automática assim que o estoque for reposto, com a sua identidade visual e na hora certa.
+O **Avise-me** transforma cada produto esgotado em uma **lista de espera qualificada**. Em vez de perder a venda, você captura o contato do cliente interessado e o Cashing envia um e-mail automático assim que o estoque for reposto, com a sua identidade visual e na hora certa. Você encontra o Avise-me em **Conversão › Avise-me**.
 
 ## Painel de produtos esgotados
 
-No painel do Avise-me você vê, em tempo real, **todos os produtos sem estoque** e **quantos clientes estão esperando** por cada um. Use esse dado para:
+Em **Conversão › Avise-me** você vê os produtos sem estoque e **quantos clientes estão esperando** por cada um, separados em três abas:
+
+- **Esperando aviso:** produtos com clientes que pediram aviso e ainda não foram avisados.
+- **Já avisados:** produtos que voltaram ao estoque e cujos clientes já receberam o aviso.
+- **Sem estoque:** todos os produtos esgotados da loja, com ou sem pedidos de aviso.
+
+Clique em um produto para ver **Quem pediu aviso**. A ordem **Mais solicitados** e a coluna **Solicitações** ajudam a:
 
 - Priorizar a reposição dos itens com maior demanda reprimida.
 - Identificar tendências antes de gastar em anúncios.
 - Decidir quais produtos vale repor mesmo com margem apertada.
 
-## Estoque mínimo para notificar
+No menu de cada produto, **Criar segmentação de quem pediu** gera uma lista que se atualiza sozinha com quem espera aquele produto, para usar em campanhas e automações.
 
-Receber estoque baixo e disparar para 100 pessoas é receita pra frustração (o cliente clica e o produto já esgotou de novo). Ative a opção **"Enviar apenas com estoque mínimo"** para a plataforma só disparar quando houver estoque suficiente para atender ao menos **50% dos clientes interessados**. Mantém a credibilidade da loja.
+## Quando o aviso é enviado
+
+O aviso sai quando o estoque de uma variação passa de zero para uma quantidade maior que zero na sua loja. Não existe estoque mínimo: basta a variação voltar a ter estoque para os clientes que pediram aquela variação receberem o e-mail, com a foto, o preço e o link do produto. Depois do envio, o pedido passa para a aba **Já avisados**.
+
+Para avisar também pelo WhatsApp, ligue o modelo **Voltou ao estoque** em [Automações](/cashing/recursos/pos-venda/automacoes). Ele dispara junto com o e-mail do Avise-me.
 
 ## Personalização do botão
 
-Na seção **Customizar botão** você ajusta:
+O botão aparece logo abaixo do botão de comprar quando o produto esgota, e também nos cartões da vitrine quando todas as variações estão sem estoque. Em **Conversão › Avise-me › Personalizar**, na seção **Aparência**, você ajusta:
 
-- Cor de fundo e cor do texto.
-- Texto do botão (ex: _"Quero ser avisado quando voltar!"_).
-- Formato do botão (arredondamento médio, total ou sem arredondamento).
-- Ícone (adicionar ou remover).
+- **Cores do botão** (as cores da sua marca ou um tema pronto).
+- **Texto do botão** (ex: _"Avise-me quando chegar"_).
+- **Arredondamento do botão:** **Arredondado**, **Médio** ou **Nenhuma**.
+- **Sininho no botão** (mostrar ou não o ícone antes do texto).
 
 ## Personalização do formulário
 
-Você controla as duas mensagens-chave da interação:
+Na seção **Janela do pedido**, você controla as duas mensagens-chave da interação:
 
 - **Mensagem do formulário:** texto que incentiva o cliente a deixar o contato.
 - **Mensagem de confirmação:** o que aparece após o envio.
 
-Também dá para configurar se você quer pedir **apenas e-mail** ou e-mail + outros campos.
+A janela sempre pede **nome e e-mail**. Ligue **Solicitar WhatsApp** para pedir também o WhatsApp do cliente.
 
 ## Personalização do e-mail
 
-No painel **Customizar e-mail** você define:
+Na seção **E-mail de aviso** você define:
 
-- Quem está enviando (nome do remetente).
-- Título do e-mail.
-- Cor de destaque.
-- Texto principal.
-- Logo da sua marca.
+- **Quem está enviando o e-mail?** (o nome do remetente, obrigatório com o Avise-me ligado, de 3 a 40 caracteres).
+- **Logo do e-mail** (imagem de até 2 MB).
+- **Título do e-mail** e **Cor do título**.
+- **Texto central**.
+- **Texto do botão**.
 
 O resultado é um e-mail que o cliente reconhece como vindo da sua loja, não de uma ferramenta genérica.

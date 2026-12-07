@@ -3,28 +3,45 @@ title: "Regalos"
 description: "Cómo ofrecer regalos en el carrito con Cashing: el cliente alcanza un valor mínimo y gana un producto, de forma automática o eligiendo entre opciones."
 ---
 
-El módulo de **Regalos** convierte el carrito en un **juego de metas**: el cliente ve una barra de progreso y, al alcanzar el valor establecido, recibe un producto de regalo. Es una estrategia comprobada para aumentar el ticket promedio sin dar descuentos directos.
+El módulo de **Regalos**, en **Conversión › Regalos**, transforma el carrito en un **juego de metas**: el cliente ve cuánto le falta y, al cumplir la regla, recibe un producto de regalo. Una estrategia comprobada para aumentar el ticket promedio sin dar descuento directo.
+
+Para crearlo, haz clic en **Registrar**, dale un nombre a la regla (solo tú lo ves) y elige el formato y los regalos. En **Cuándo gana el cliente**, elige **En cualquier compra**, **Desde un valor**, **Desde una cantidad** o **Valor y cantidad**. En **El carrito necesita tener**, puedes exigir toda la tienda, productos elegidos o categorías elegidas.
+
+## Formatos de regalo
+
+En **¿Cómo gana el cliente el obsequio?**, elige un formato:
+
+- **Obsequio simple:** el cliente elige 1 regalo de la lista.
+- **Arma tu kit:** el cliente elige más de 1 regalo de la lista (la lista necesita tener al menos 2).
+- **Caja sorpresa:** sorteo entre los regalos, según las probabilidades definidas en **Chance en la caja**. Un regalo sin probabilidad está garantizado, fuera del sorteo.
+- **Búsqueda del tesoro:** un regalo escondido en la página de hasta 100 productos; el cliente que lo encuentra gana el regalo.
+
+Cada regla acepta hasta 20 regalos.
 
 ## Qué puedes ofrecer como regalo
 
-Tienes total libertad para elegir el regalo:
+Tienes total libertad para elegir el regalo: cualquier producto de la tienda, incluso sin precio.
 
-- **Producto a la venta:** uno de tus productos más vendidos, posicionando el regalo como algo de alto valor percibido.
-- **Artículo promocional:** un obsequio económico (muestra, regalo institucional) pensado solo para regalar.
+- **Producto comercializable:** uno de tus productos más vendidos, posicionando el regalo como algo de alto valor percibido. Quien compra el producto por separado paga el precio normal.
+- **Artículo promocional:** un detalle (muestra, regalo institucional) hecho solo para regalar. Créalo directamente en el formulario con **Registrar obsequio** y elige **Solo como obsequio** en **Venta en la tienda** y **No listado** en **Visibilidad en la tienda**: el producto queda fuera del escaparate y solo entra al carrito por la regla.
 
-En ambos casos, el regalo aparece en el carrito con el **valor original "tachado"** y el precio final en **R$ 0,00**, lo que refuerza la percepción de regalo.
+En cada regalo, **Ajustar** define las unidades que van al carrito (hasta 99), la probabilidad en la caja sorpresa y si **Es una donación** (el regalo aparece con la frase del impacto).
 
 ## Regalo automático vs selección manual
 
-Al crear la regla, tú decides el comportamiento:
+En la sección **Cómo entra el obsequio en el carrito**, decides el comportamiento:
 
-- **Regalo automático (recomendado):** en cuanto el cliente alcanza la meta, el regalo se agrega solo al carrito. Sorpresa positiva y cero fricción.
-- **Selección manual:** el cliente elige entre las opciones de regalo disponibles al alcanzar la meta.
+- **Agregar solo al carrito (activado):** en cuanto la compra cumple la regla, el regalo entra solo al carrito. Sorpresa positiva y cero fricción.
+- **Agregar solo al carrito (desactivado):** el cliente agrega el regalo con un toque.
+
+En la misma sección, **Acumula** decide si el cliente puede ganar este regalo junto con los de otras reglas. Desactivado, vale solo una regla de regalo por compra.
+
+En **…** › **Personalizar**, elige cómo avisar cuando el regalo entra solo (**Sin aviso**, **Aviso discreto** o **Pop-up**), el estilo (**Candy**, **Clean**, **Boutique** o **Clásico**), si los regalos aparecen en el carrito y en el botón flotante, y los colores.
 
 ## Cómo se comporta el regalo en el checkout
 
-El regalo se incluye en el carrito como un **artículo real del pedido** con valor cero. Esto garantiza que:
+El regalo se incluye en el carrito como un **artículo del pedido**, y el checkout descuenta su valor con el mensaje "Brinde aplicado" (Regalo aplicado). Algunas reglas ayudan a evitar sorpresas:
 
-- Aparezca normalmente en la factura (nota fiscal).
-- Se tenga en cuenta en los informes de la plataforma.
-- Se envíe junto con los demás productos.
+- Un producto sin stock, oculto o eliminado de la tienda no va al carrito, ni siquiera como regalo. La lista de reglas muestra un aviso cuando esto sucede.
+- En **…** › **Personalizar**, **Valor del carrito en las reglas** define si el valor mínimo considera el **Subtotal de los productos** (un cupón no quita el regalo) o el **Total con descuentos** (un cupón que deja el pedido por debajo de la regla quita el regalo, y el checkout avisa el motivo).
+- En **Límites de la campaña**, puedes definir el **Máximo de obsequios**, un **Límite por período** y el **Gasto máximo en obsequios**. Cuando se agota un límite, la regla deja de dar regalos.

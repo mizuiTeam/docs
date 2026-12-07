@@ -1,66 +1,78 @@
 ---
 title: "Automatizaciones"
-description: "Cómo crear automatizaciones en Cashing: flujos de WhatsApp y correo electrónico activados por disparadores como carrito abandonado, poscompra y cumpleaños."
+description: "Cómo crear automatizaciones en Cashing: flujos de WhatsApp y correo activados por disparadores como carrito abandonado, poscompra y cumpleaños."
 ---
 
-Las **Automatizaciones** son el motor del CRM de fidelización de Cashing. En lugar de tener que enviar cada mensaje a mano, creas flujos que se envían **solos** cuando el cliente hace (o deja de hacer) algo en tu tienda.
+Las **Automatizaciones** de Cashing son flujos que envían mensajes solos a partir de algo que pasa en la tienda: un pedido pagado, un carrito abandonado, un Pix que no se pagó, el cumpleaños del cliente. Tú eliges lo que inicia el flujo (el disparador) y lo que pasa después: esperar, enviar un mensaje, dar un cupón o verificar algo. Están en **Postventa › Automatizaciones**.
 
 ## Disparadores disponibles
 
-Puedes activar una automatización a partir de cualquiera de estos eventos:
+El disparador es el **Cuando** del flujo. Solo entra quien cumpla el disparador con la automatización activada: los pedidos anteriores a la automatización no entran. Los disparadores más usados en Cashing:
 
-- **Carrito abandonado** · el cliente agregó un artículo al carrito y se fue sin finalizar la compra.
-- **Poscompra** · inmediatamente o X días después de la compra.
-- **Cumpleaños del cliente** · usa la fecha obtenida en la Captura de Leads.
-- **Recompra prevista** · predice cuándo el cliente debería volver a comprar y envía el mensaje antes.
-- **Reactivación de inactivos** · el cliente desapareció hace X días / meses.
-- **Bienvenida** · primer registro en la tienda.
-- **Posreseña** · después de que el cliente deja una reseña.
+- **Estado del pedido**: se activa cuando el pedido cambia al estado elegido: **Pagado**, **Esperando pago** (Pix o boleto generado), **En preparación**, **Embalado**, **Enviado**, **Entregado**, **Retirado** (pedido de retiro que el cliente fue a buscar a la tienda), **Cancelado** o **Carrito abandonado**.
+- **Valor, artículos y forma de pago del pedido**: se activa cuando un pedido se crea o se paga con el valor, la cantidad de artículos o la forma de pago elegida.
+- **Mes de cumpleaños**: se activa en el cumpleaños del cliente.
+- **Cliente creado**: se activa cuando se registra un cliente nuevo (panel, API, captura de prospectos, conversación).
+- **Origen del lead** y **Se suscribió por el formulario**: se activan cuando alguien se convierte en lead, por ejemplo por la captura de prospectos o por el formulario de una segmentación.
+- **Producto de vuelta en stock (avísame)**: se activa cuando el producto que el cliente pidió en [Avísame](/es/cashing/recursos/vendas/avise-me) vuelve al stock.
+- **Instagram** (con el Instagram de la tienda conectado): **Comentó en una publicación**, **Comentó en el en vivo**, **Envió una palabra clave por DM**, **Respondió a una historia** y **Mencionó a la tienda en una historia**.
+- **Creators**, para el programa de creators de la tienda: entró al programa, subió de nivel, hizo una venta, quedó sin vender, entre otros.
+
+<Note>
+  El estado **Rechazado** (pago rechazado) no inicia una automatización en Cashing, porque la tienda no avisa ese estado. Se puede usar en una verificación (**Si**) en medio del flujo.
+</Note>
 
 ## Canales de envío
 
-Cada flujo puede enviarse por:
+Cada paso **Enviar un mensaje** de Cashing sale por un canal:
 
-- **WhatsApp** (a través de la [API oficial de Meta](/es/cashing/recursos/pos-venda/whatsapp-api)).
-- **Correo electrónico** con la identidad visual de la tienda.
-- **Los dos canales combinados** en secuencia (ej.: primero WhatsApp y el correo electrónico como respaldo si no responde).
+- **WhatsApp**, por la [API oficial de Meta](/es/cashing/recursos/pos-venda/whatsapp-api), con una plantilla de mensaje aprobada por Meta en el número que envía.
+- **E-mail**, armado en el editor de correo con un modelo listo o en blanco.
+
+Un mismo flujo puede tener pasos de WhatsApp y de correo electrónico. Con Instagram conectado, también están **Enviar DM en Instagram** y **Responder el comentario**. Quien no tiene teléfono o correo electrónico en su registro omite el paso de ese canal y sigue en el flujo.
 
 ## Cómo funciona un flujo
 
-Un flujo es una secuencia de etapas con **esperas** y **condiciones**. Ejemplo de un clásico de carrito abandonado:
+Un flujo de Cashing es una lista que se lee de arriba abajo: primero el disparador, después los pasos. Los pasos disponibles son **Esperar un tiempo** (minutos, horas, días o semanas), **Enviar un mensaje**, **Dar un cupón** y **Verificar algo (Si)**, que divide el camino en **Sí** y **No**. Ejemplo del modelo listo **Carrito abandonado**:
 
 <Steps>
-  <Step title="Disparador">El cliente abandona el carrito.</Step>
-  <Step title="Espera de 1 h">Espera 1 hora.</Step>
-  <Step title="WhatsApp 1">
-    Envía un mensaje amigable: _"Vi que olvidaste algo en el carrito..."_.
+  <Step title="Disparador: carrito abandonado">
+    El flujo empieza cuando el pedido queda con el estado **Carrito abandonado**.
   </Step>
-  <Step title="Espera de 24 h">Espera 24 horas más.</Step>
-  <Step title="Condición: ¿compró?">
-    Si ya compró, el flujo termina. Si no, continúa.
+  <Step title="Enviar el recordatorio por WhatsApp">
+    Al instante, el cliente recibe un recordatorio con el botón **Terminar compra**, que lleva al carrito.
   </Step>
-  <Step title="WhatsApp 2 con cupón">
-    Envía un nuevo mensaje con un **cupón de 5% de descuento** para cerrar la venta.
+  <Step title="Esperar 1 día">El flujo espera 1 día.</Step>
+  <Step title="Verificar si el carrito sigue abandonado">
+    Si el cliente ya compró, el flujo termina. Si no, sigue.
+  </Step>
+  <Step title="Dar un cupón y enviar la oferta">
+    Cashing genera un cupón del 10% solo para ese cliente, válido por 2 días, y lo envía por WhatsApp con
+    cuenta regresiva.
   </Step>
 </Steps>
 
+En **Configuración**, en el editor, defines si los mensajes salen solo en ciertos días y horarios (horario de Brasilia), quién puede entrar de nuevo, si el cliente sale del flujo cuando compra, el plazo de aprobación de los mensajes con **Revisar antes de enviar** y la marca de los enlaces con UTM.
+
 ## Plantillas listas
 
-Para ganar tiempo, Cashing ya incluye varias **plantillas aprobadas** de WhatsApp y correo electrónico (ver [Plantillas de mensaje](/es/cashing/recursos/pos-venda/modelos-de-mensagem)). Solo ajustas el tono de voz y las variables (nombre, producto, valor) y las activas.
+Al tocar **Registrar** en **Postventa › Automatizaciones**, Cashing ofrece **Empezar de cero** u **O empieza con un modelo listo**. Los modelos vienen agrupados en **Recuperar ventas**, **Pedido y entrega**, **Fidelizar clientes**, **Fechas y momentos**, **Nuevos contactos**, **Instagram** y **Creators**, y ya traen los pasos y el texto de los mensajes de WhatsApp. Revisas los mensajes, eliges el número de WhatsApp y guardas.
+
+Los mensajes nuevos de WhatsApp van a Meta para su aprobación cuando guardas la automatización. Mientras tanto, la automatización queda en **Esperando a Meta** y se activa sola cuando Meta los aprueba. Consulta también [Mensajes listos](/es/cashing/recursos/pos-venda/modelos-de-mensagem).
 
 ## Métricas de cada flujo
 
-Cada automatización activa muestra en el panel:
+Al abrir una automatización de Cashing, ves:
 
-- Cuántos clientes entraron al flujo.
-- Cuántos abrieron el mensaje.
-- Cuántos se convirtieron en venta.
-- Ingresos generados y ROI.
+- **Resumen**: ventas (ingresos, pedidos y ticket promedio de los pedidos pagados que vinieron de la automatización por enlace con UTM o por su cupón), números de WhatsApp (enviados, entrega, lectura, respuestas), del correo electrónico (enviados, entrega, apertura, clics, bajas, fallas) y de los cupones (generados, usados, ventas con cupón).
+- **Día a día**: quién entró y cuánto vendió la automatización, por día.
+- **Lo que hizo cada paso**: cuántas personas pasaron, esperan ahora, recibieron o fallaron en cada paso.
+- **Historial**: cada persona que entró y dónde está ahora (**En el flujo**, **Terminó**, **Cancelada** o **Con falla**).
 
-Usa estos datos para identificar qué flujos pagan Cashing por sí solos y dónde vale la pena optimizar el texto o el tiempo de espera.
+Usa estos números para ver qué flujos venden más y dónde conviene ajustar el mensaje o el tiempo de espera.
 
 <Tip>
-  Empieza por los 3 flujos con mayor ROI: **carrito abandonado**, **poscompra
-  pidiendo recompra** y **reactivación de inactivos de 60 días**. Solo esos 3 ya
-  justifican la suscripción en la mayoría de las tiendas.
+  Empieza por los modelos listos de recuperación y recompra: **Carrito abandonado**, **Pago
+  pendiente**, **Hora de volver a comprar** y **Reactivación de clientes** (cupón para quien no compra hace
+  60 días).
 </Tip>

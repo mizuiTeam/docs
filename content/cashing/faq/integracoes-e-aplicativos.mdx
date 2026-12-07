@@ -1,0 +1,218 @@
+---
+title: "Perguntas frequentes: integrações e aplicativos"
+sidebarTitle: "Integrações e aplicativos"
+description: "Como conectar a loja, o Bling e o e-mail ao Cashing, o que é sincronizado, por que um pedido não aparece e como usar tokens de API e webhooks."
+---
+
+Respostas rápidas sobre os **Aplicativos** do Cashing: plataformas de e-commerce, ERP, e-mail da loja, outras ferramentas e a área de **Desenvolvedores**. Cada resposta indica o caminho no painel.
+
+## Aplicativos do Cashing
+
+### Onde ficam as integrações no Cashing?
+
+As integrações ficam no item **Aplicativos** do menu do Cashing. Ele tem quatro entradas, que abrem o mesmo catálogo já filtrado:
+
+- **Aplicativos › Todos os apps**: tudo o que pode ser conectado.
+- **Aplicativos › Plataformas**: as plataformas de e-commerce.
+- **Aplicativos › Canais de comunicação**: WhatsApp, E-mail, Instagram e outros canais.
+- **Aplicativos › Assistentes de IA**: Claude, ChatGPT e outras IAs (veja a pergunta sobre IA mais abaixo).
+
+No topo do catálogo há a busca **Buscar por um aplicativo**. Os aplicativos já ligados aparecem primeiro, na seção **Conectados**. Tokens de API e webhooks ficam em outro lugar: **Conta pessoal › Desenvolvedores**.
+
+### O que significa a situação mostrada no card de um aplicativo?
+
+Cada card do catálogo de **Aplicativos** do Cashing mostra uma situação e o botão da ação possível:
+
+- **Conectado**: o aplicativo já está ligado à sua conta. Botão **Gerenciar**.
+- **Disponível**: pode ser conectado agora. Botão **Conectar**.
+- **Faz parte do Pós-venda**: o seu plano não inclui o Pós-venda, que libera os canais de comunicação (WhatsApp, E-mail, Instagram) e as ferramentas de tickets, como o Linear. O botão **Liberar** mostra a oferta; veja também [Planos e cobrança](/cashing/planos-e-cobranca). As plataformas de e-commerce não dependem desse plano.
+- **Em breve**: ainda não pode ser conectado.
+- Botão **Trocar de plataforma**: já existe outra plataforma da mesma categoria conectada (veja a pergunta sobre conectar uma plataforma por vez).
+
+## Plataformas de e-commerce
+
+### Com quais plataformas de e-commerce o Cashing funciona?
+
+A Nuvemshop tem integração nativa com o Cashing. A lista completa e atualizada fica no painel, em **Aplicativos › Plataformas**: as plataformas que mostram **Conectar** já podem ser conectadas, e as que mostram **Em breve** ainda não. Ao clicar em **Conectar**, o painel lateral mostra o **Como conectar** daquela plataforma: os dados a pegar no painel dela ou a tela onde autorizar o Cashing. Veja também [Plataformas compatíveis](/cashing/integracoes/compatibilidade).
+
+### Como conecto minha loja Nuvemshop ao Cashing?
+
+Abra **Aplicativos › Plataformas**, clique em **Conectar** no card da Nuvemshop, entre na sua conta da Nuvemshop e autorize o Cashing. Ao voltar para o painel, a loja já está conectada e a sincronização começa. Você também pode instalar o Cashing pela [loja de aplicativos da Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/cashing) e entrar no painel pelo botão **Entrar com a Nuvemshop**.
+
+### Por que só posso conectar uma plataforma de e-commerce por vez e como troco de plataforma?
+
+O Cashing mantém uma única plataforma de cada categoria conectada por conta: a loja virtual de onde vêm produtos, pedidos e clientes precisa ser uma só. Se outra plataforma de e-commerce já está conectada, as demais mostram o botão **Trocar de plataforma** e o aviso "Para usar esta plataforma, troque a" plataforma atual. Reconectar a mesma plataforma, para renovar o acesso, é sempre permitido.
+
+A regra vale dentro de cada categoria: uma loja virtual e um ERP (como o Bling) podem ficar conectados ao mesmo tempo.
+
+Para trocar, em **Aplicativos › Plataformas**, clique em **Gerenciar** no card da plataforma conectada, depois em **Desconectar** e confirme. Em seguida, clique em **Conectar** no card da nova plataforma. Ao conectar, o Cashing sincroniza os dados da nova loja.
+
+### Como atualizo as credenciais ou reconecto a plataforma?
+
+Em **Aplicativos › Plataformas**, clique em **Gerenciar** no card da plataforma conectada e abra **Atualizar credenciais** ("Para trocar de conta ou renovar o acesso"). Preencha os dados e clique em **Salvar credenciais**. No mesmo painel aparecem **Conectado desde** e **Loja na plataforma**, para você conferir qual loja está ligada.
+
+### O que acontece quando desconecto a plataforma de e-commerce?
+
+A integração é removida e a ação não pode ser desfeita: o Cashing pede confirmação porque todas as configurações associadas a ela são perdidas. Ao desconectar, o Cashing também retira da loja o script e os avisos automáticos (webhooks) que tinha registrado na plataforma, e os pedidos novos param de chegar ao Cashing.
+
+### O que o Cashing sincroniza da minha loja?
+
+O Cashing traz da plataforma de e-commerce os **produtos**, os **pedidos** e os **clientes** da loja. Na primeira carga, ele importa o histórico nessa ordem: produtos, depois pedidos, depois clientes. Depois disso, as novidades da loja continuam chegando sozinhas.
+
+### Quanto tempo leva a primeira sincronização da loja?
+
+A primeira sincronização começa em alguns minutos e o tempo total depende do tamanho da loja: em lojas com muitos pedidos, pode levar horas. Enquanto ela acontece, o painel mostra **Sincronização em andamento** ("Alguns números podem estar incompletos até o fim do processo"). A carga do histórico começa quando a conta tem uma assinatura do Cashing ativa, inclusive no período de teste.
+
+### Os pedidos novos chegam na hora no Cashing?
+
+Sim. Depois da primeira sincronização, os pedidos novos chegam ao Cashing automaticamente, sem que você precise fazer nada. Na Nuvemshop, a própria plataforma avisa o Cashing a cada pedido, produto ou cliente novo ou alterado.
+
+### Por que um pedido ou produto não aparece no Cashing?
+
+Os motivos mais comuns são:
+
+- **A primeira sincronização ainda não terminou.** Enquanto o painel mostrar **Sincronização em andamento**, alguns dados podem faltar.
+- **A assinatura do Cashing venceu.** Sem assinatura ativa, o Cashing desliga os avisos da loja e os pedidos novos deixam de chegar. Quando a assinatura volta a valer, a sincronização da loja é feita de novo.
+- **O pedido veio pelo ERP e o canal está desligado.** No Bling, só entram os canais marcados em **Vendas que entram no Cashing** e só contam como venda as situações marcadas em **O que conta como venda paga**.
+- **A plataforma foi desconectada ou perdeu o acesso.** Confira em **Aplicativos** se ela aparece como **Conectado**; se preciso, use **Atualizar credenciais**.
+
+Se nada disso explicar, fale com o suporte pelo botão **Precisa de ajuda? Fale com a gente**, no painel da plataforma.
+
+### Preciso instalar algum script ou código na minha loja?
+
+Não. Ao conectar a plataforma de e-commerce, o Cashing coloca sozinho o script da loja, que exibe as ferramentas de conversão (cupons, brindes, frete e as outras). Na Nuvemshop, o script vem pela própria integração do aplicativo. Ao desconectar a plataforma, o Cashing retira o script.
+
+## Bling
+
+### Como conecto o Bling ao Cashing?
+
+Instale o aplicativo **Cashing** na **Central de Extensões** do Bling e autorize o acesso; o Bling leva você ao painel do Cashing, que conclui a conexão. Também dá para começar pelo Cashing: em **Aplicativos › Todos os apps**, busque **Bling**, clique em **Conectar** e autorize no Bling. Não é preciso configurar webhooks: as vendas novas chegam sozinhas, pelos avisos do próprio aplicativo no Bling. O passo a passo completo está em [Bling](/cashing/integracoes/bling).
+
+### Quais vendas do Bling entram no Cashing?
+
+Entram as vendas dos canais que você deixar ligados em **Vendas que entram no Cashing**, no painel do Bling dentro do Cashing (**Aplicativos › Todos os apps**, card do Bling, **Gerenciar**). A lista mostra os canais de venda cadastrados no Bling e o canal **Balcão e pedidos digitados no ERP**. Cada mudança vale para as próximas vendas; para aplicar ao que já entrou, use **Reprocessar dados do Bling**.
+
+### Como evito que a mesma venda apareça duas vezes com o Bling e a loja virtual?
+
+Deixe desligado, em **Vendas que entram no Cashing**, o canal do Bling que corresponde à sua loja virtual conectada ao Cashing. Esse canal aparece com a etiqueta "Sua loja na" plataforma, e os pedidos dele já chegam pela própria loja. Se ele ficar ligado, o painel mostra o aviso **Esta venda pode aparecer duas vezes**: o Cashing descarta os repetidos que encontra pelo número do pedido, mas o mais seguro é deixar o canal desligado.
+
+### O que conta como venda paga no Bling?
+
+O Bling não informa quando um pedido foi pago, então o Cashing usa a situação do pedido. Em **Ajustes avançados › O que conta como venda paga**, você marca quais situações do Bling contam como venda para métricas, cashback e automações de pedido pago. **Usar o padrão** volta à escolha original.
+
+### Por que o Cashing não conecta a minha empresa do Bling?
+
+Cada empresa do Bling só pode estar conectada a uma conta do Cashing. Se ela já estiver ligada a outra conta, o painel avisa "Esta loja já está integrada em outra conta." e não conecta. O mesmo acontece quando a sua conta já tem outro ERP conectado: o aviso diz qual plataforma desconectar antes. Desconecte a outra conexão e tente de novo.
+
+## E-mail da loja
+
+### Como cadastro o e-mail da minha loja para enviar campanhas?
+
+Em **Aplicativos › Canais de comunicação**, clique em **Conectar** no card **E-mail** e siga os três passos do cadastro:
+
+<Steps>
+  <Step title="Informar o domínio">
+    Em **Domínio**, digite só o domínio da loja, sem www e sem https (por
+    exemplo, minhaloja.com.br). Um domínio só pode estar conectado a uma conta
+    do Cashing.
+  </Step>
+  <Step title="Criar o remetente">
+    Em **E-mail de envio**, informe o que vem antes do @ (como contato,
+    naoresponda ou promocoes). Em **Nome do remetente**, o nome que aparece na
+    caixa de entrada do cliente. Clique em **Criar remetente**.
+  </Step>
+  <Step title="Publicar os registros DNS">
+    Em **Registros DNS**, copie cada registro para o painel onde você gerencia o
+    domínio (Registro.br, Cloudflare, GoDaddy, Hostinger) e clique em
+    **Verificar agora**.
+  </Step>
+</Steps>
+
+O remetente precisa usar o domínio da loja: e-mails gratuitos, como Gmail, Hotmail e Outlook, não podem ser usados.
+
+Depois de conectado, o card **E-mail** abre a tela **Canais de E-mail**, onde ficam os domínios e os remetentes. Para criar outro e-mail no mesmo domínio, use **Adicionar remetente**.
+
+### Quais registros DNS preciso publicar para o e-mail da loja?
+
+Em **Registros DNS**, o Cashing separa os registros em dois grupos:
+
+- **Registros para liberar o envio**: 3 registros obrigatórios, que confirmam que o domínio é seu. Sem eles, os e-mails não podem ser enviados.
+- **Registros para melhorar a entrega**: opcionais, mas reduzem a chance de os e-mails caírem no spam. Incluem o MX e o TXT de bounce e um DMARC. Crie o DMARC só se o domínio ainda não tiver um.
+
+Copie o **Tipo**, o **Nome (ou Host)** e o **Valor** exatamente como aparecem. Se o painel do domínio pedir o nome completo, o Cashing mostra o nome completo para usar.
+
+### Por que meu remetente de e-mail continua "Aguardando DNS"?
+
+O remetente fica **Aguardando DNS** até o domínio ser confirmado. Depois de publicar os registros, a confirmação costuma levar de minutos a algumas horas e, em alguns casos, até 72 horas. O Cashing verifica sozinho a cada 10 minutos, e você pode forçar com **Verificar agora**. Se demorar, confira se os 3 registros obrigatórios foram criados exatamente como aparecem em **Registros DNS**. Quando o status muda para **Verificado**, o remetente já pode ser usado em modelos, campanhas e automações.
+
+### O que acontece se eu remover um remetente de e-mail?
+
+O e-mail deixa de poder enviar campanhas e automações, e os modelos que o usam passam a precisar de outro remetente. Se for o último remetente do domínio, a verificação do domínio é apagada: um novo cadastro gera registros DNS novos, que precisam ser publicados de novo.
+
+## Outras ferramentas do catálogo
+
+### Onde conecto o WhatsApp e o Instagram da loja?
+
+Em **Aplicativos › Canais de comunicação**, nos cards **WhatsApp** e **Instagram**. O WhatsApp usa a API oficial da Meta; o passo a passo está em [WhatsApp API](/cashing/recursos/pos-venda/whatsapp-api). O WhatsApp faz parte do Pós-venda; o Instagram da loja é liberado pelo Pós-venda ou pelo Creaty.
+
+### Posso conectar o Claude, o ChatGPT ou outra IA ao Cashing?
+
+Sim. Em **Aplicativos › Assistentes de IA**, escolha a IA (Claude, ChatGPT, Cursor, VS Code e outras) e siga o passo a passo; leva uns 2 minutos. Depois de conectada, a IA consulta vendas, clientes e segmentos da loja e prepara rascunhos de campanha, com as permissões que você escolher ao autorizar. A entrada faz parte do Pós-venda. O administrador vê e desliga as IAs conectadas em **Conta pessoal › Desenvolvedores › Tokens de API**.
+
+### Posso abrir tickets no Linear a partir das conversas?
+
+Sim. No catálogo de **Aplicativos**, clique no card do **Linear** e em **Conectar com o Linear**, autorize o Cashing e escolha o espaço de trabalho. Depois, a equipe abre tickets do cliente sem sair da conversa. No painel do Linear dentro do Cashing, você escolhe o **Time padrão** (onde o ticket nasce quando o atendente não escolhe outro) e pode **Desconectar**.
+
+## Importar dados
+
+### Como importo clientes de outra ferramenta para o Cashing?
+
+Em **Clientes › Todos clientes**, abra o menu "…" e use **Importar**, com uma planilha da sua base. Se um cliente da planilha já estiver cadastrado, ele não é duplicado: os pontos de cashback da planilha são somados ao saldo que ele já tem.
+
+### Como importo avaliações de outro aplicativo?
+
+Em **Conversão › Avaliações**, abra o menu "…" e use **Importar avaliações**: envie a planilha exportada da ferramenta que você usava antes ou use o modelo do Cashing. Cada avaliação entra no produto pelo nome, e quem avaliou entra como cliente pelo e-mail. Importar a mesma planilha de novo não duplica, e avaliações importadas não geram cashback. Veja também [Avaliações](/cashing/recursos/vendas/avaliacoes).
+
+## Desenvolvedores: tokens de API e webhooks
+
+### Por que não vejo a categoria Desenvolvedores no menu?
+
+**Conta pessoal › Desenvolvedores** (com **Tokens de API** e **Webhooks**) só aparece para o dono e os administradores da conta, e depende de o plano do Cashing incluir o Pós-venda. Se você faz parte da equipe sem ser administrador, peça ao dono da conta.
+
+### Como crio um token de API no Cashing?
+
+Em **Conta pessoal › Desenvolvedores › Tokens de API**, clique em **Criar token** e preencha:
+
+1. **Nome**: para reconhecer onde o token é usado (de 2 a 80 caracteres).
+2. **O que a integração pode fazer?**: **Só ler** (consulta, não muda nada), **Ler e gravar** (cria e atualiza dados, nunca envia mensagens) ou **Escolher** (permissão por permissão).
+3. **Validade**: 30, 90 ou 365 dias, **Escolher data** (até 2 anos) ou **Sem validade**.
+
+Clique em **Criar token** e copie o token na hora: ele aparece uma única vez. O token vai no cabeçalho `Authorization: Bearer` das chamadas à API.
+
+### Perdi meu token de API. Como recupero?
+
+Não dá para recuperar: o Cashing guarda só uma impressão do token e não consegue mostrá-lo de novo. Em **Conta pessoal › Desenvolvedores › Tokens de API**, revogue o token perdido e crie outro. Se o token vazou, clique em **Revogar** na lista: ele para de funcionar na hora e as integrações que o usavam perdem o acesso.
+
+### Um token de API pode enviar mensagens aos meus clientes?
+
+Só se você marcar essas permissões. As opções **Só ler** e **Ler e gravar** nunca enviam mensagens. Permissões que chegam aos clientes, marcadas como **Envia mensagens** (como disparar campanhas e ativar automações), só entram pela opção **Escolher**, e cada uso fica registrado na auditoria da conta. Em **Ver atividade**, você vê tudo o que o token criou, alterou, enviou ou excluiu.
+
+### Como crio um webhook no Cashing?
+
+Em **Conta pessoal › Desenvolvedores › Webhooks**, clique em **Criar webhook**. Em **Quando avisar?**, escolha o evento (pedido criado, pago, enviado, entregue, cancelado ou atualizado, cliente criado ou atualizado, e eventos de cupons e creators). Em **Endereço de destino**, informe o endereço do sistema que vai receber o aviso: ele precisa começar com https://, ter no máximo 500 caracteres e responder em até 10 segundos. Clique em **Criar webhook** e copie o **Segredo de assinatura**, que aparece uma única vez.
+
+### Perdi o segredo de assinatura do webhook. O que faço?
+
+Exclua o webhook e crie outro. Por segurança, o Cashing não mostra o segredo de novo depois da criação. O segredo serve para o sistema de destino conferir o cabeçalho `X-Cashing-Hmac-Sha256` e recusar avisos que não vieram do Cashing.
+
+### Por que meu webhook foi pausado sozinho?
+
+O Cashing pausa o webhook depois de 10 avisos seguidos sem sucesso (**Pausado por falhas**) ou quando o endereço de destino informa que não existe mais (**Pausado: endpoint removido**). Cada aviso sem resposta 2xx em até 10 segundos é tentado de novo por cerca de 7 horas. Corrija o sistema de destino, confira com **Enviar teste** e clique em **Ativar**.
+
+### Como reenvio um aviso de webhook que falhou?
+
+Em **Conta pessoal › Desenvolvedores › Webhooks**, clique em **Ver histórico** no webhook, filtre por **Com falha** e use **Reenviar** no aviso. Ele sai de novo com o conteúdo original. O histórico guarda os avisos dos últimos 30 dias.
+
+### Onde fica a documentação da API do Cashing?
+
+As telas **Tokens de API** e **Webhooks** têm o botão **Documentação**, que abre a documentação para desenvolvedores em [dev.mizui.com.br](https://dev.mizui.com.br). Lá estão os guias, os exemplos e a referência da API e dos webhooks.

@@ -1,48 +1,58 @@
 ---
 title: "Avísame"
-description: "Cómo usar Avísame de Cashing para capturar el correo electrónico de clientes en productos agotados y avisarles automáticamente cuando vuelva el stock."
+description: "Cómo usar Avísame de Cashing para capturar el correo de clientes en productos agotados y avisarles automáticamente cuando vuelva el stock."
 ---
 
-**Avísame** convierte cada producto agotado en una **lista de espera calificada**. En lugar de perder la venta, capturas el correo electrónico del cliente interesado y envías una notificación automática en cuanto se repone el stock, con tu identidad visual y en el momento justo.
+**Avísame** convierte cada producto agotado en una **lista de espera calificada**. En lugar de perder la venta, capturas el contacto del cliente interesado y Cashing envía un correo electrónico automático en cuanto se repone el stock, con tu identidad visual y en el momento justo. Encuentras Avísame en **Conversión › Avísame**.
 
 ## Panel de productos agotados
 
-En el panel de Avísame ves, en tiempo real, **todos los productos sin stock** y **cuántos clientes están esperando** cada uno. Usa ese dato para:
+En **Conversión › Avísame** ves los productos sin stock y **cuántos clientes están esperando** cada uno, separados en tres pestañas:
+
+- **Esperando aviso:** productos con clientes que pidieron aviso y todavía no fueron avisados.
+- **Ya avisados:** productos que volvieron a tener stock y cuyos clientes ya recibieron el aviso.
+- **Sin stock:** todos los productos agotados de la tienda, con o sin pedidos de aviso.
+
+Haz clic en un producto para ver **Quién pidió aviso**. El orden **Más solicitados** y la columna **Solicitudes** te ayudan a:
 
 - Priorizar la reposición de los artículos con mayor demanda contenida.
 - Identificar tendencias antes de invertir en anuncios.
 - Decidir qué productos vale la pena reponer incluso con margen ajustado.
 
-## Stock mínimo para notificar
+En el menú de cada producto, **Crear segmentación de quienes pidieron** genera una lista que se actualiza sola con quienes esperan ese producto, para usar en campañas y automatizaciones.
 
-Recibir poco stock y enviar el aviso a 100 personas es receta para la frustración (el cliente hace clic y el producto ya se agotó de nuevo). Activa la opción **"Enviar apenas com estoque mínimo"** (Enviar solo con stock mínimo) para que la plataforma solo envíe el aviso cuando haya stock suficiente para atender al menos al **50% de los clientes interesados**. Así mantienes la credibilidad de la tienda.
+## Cuándo se envía el aviso
+
+El aviso sale cuando el stock de una variante pasa de cero a una cantidad mayor que cero en tu tienda. No hay stock mínimo: basta con que la variante vuelva a tener stock para que los clientes que pidieron esa variante reciban el correo, con la foto, el precio y el enlace del producto. Después del envío, el pedido pasa a la pestaña **Ya avisados**.
+
+Para avisar también por WhatsApp, activa el modelo **Volvió al stock** en [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes). Se envía junto con el correo de Avísame.
 
 ## Personalización del botón
 
-En la sección **Customizar botão** (Personalizar botón) ajustas:
+El botón aparece justo debajo del botón de comprar cuando el producto se agota, y también en las tarjetas del escaparate cuando todas las variantes están sin stock. En **Conversión › Avísame › Personalizar**, en la sección **Apariencia**, ajustas:
 
-- Color de fondo y color del texto.
-- Texto del botón (ej.: _"¡Quiero que me avisen cuando vuelva!"_).
-- Forma del botón (redondeo medio, total o sin redondeo).
-- Ícono (agregar o quitar).
+- **Colores del botón** (los colores de tu marca o un tema listo).
+- **Texto del botón** (ej.: _"Avísame cuando llegue"_).
+- **Redondeo del botón:** **Redondeado**, **Medio** o **Ninguno**.
+- **Campanita en el botón** (mostrar o no el ícono antes del texto).
 
 ## Personalización del formulario
 
-Controlas los dos mensajes clave de la interacción:
+En la sección **Ventana del pedido**, controlas los dos mensajes clave de la interacción:
 
-- **Mensagem do formulário** (Mensaje del formulario): texto que incentiva al cliente a dejar su contacto.
-- **Mensagem de confirmação** (Mensaje de confirmación): lo que aparece después del envío.
+- **Mensaje del formulario:** texto que anima al cliente a dejar su contacto.
+- **Mensaje de confirmación:** lo que aparece después del envío.
 
-También puedes configurar si quieres pedir **solo el correo electrónico** o el correo electrónico y otros campos.
+La ventana siempre pide **nombre y correo electrónico**. Activa **Solicitar WhatsApp** para pedir también el WhatsApp del cliente.
 
-## Personalización del correo electrónico
+## Personalización del correo
 
-En el panel **Customizar e-mail** (Personalizar correo electrónico) defines:
+En la sección **Correo de aviso** defines:
 
-- Quién envía (nombre del remitente).
-- Asunto del correo electrónico.
-- Color de destaque.
-- Texto principal.
-- Logo de tu marca.
+- **¿Quién está enviando el correo electrónico?** (el nombre del remitente, obligatorio con Avísame activado, de 3 a 40 caracteres).
+- **Logo del correo** (imagen de hasta 2 MB).
+- **Título del correo electrónico** y **Color del título**.
+- **Texto central**.
+- **Texto del botón**.
 
-El resultado es un correo electrónico que el cliente reconoce como enviado por tu tienda, no por una herramienta genérica.
+El resultado es un correo que el cliente reconoce como enviado por tu tienda, no por una herramienta genérica.

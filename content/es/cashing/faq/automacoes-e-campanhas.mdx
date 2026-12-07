@@ -1,0 +1,251 @@
+---
+title: "Preguntas frecuentes: automatizaciones y campañas"
+sidebarTitle: "Automatizaciones y campañas"
+description: "Respuestas sobre automatizaciones y campañas de Cashing: carrito abandonado, Pix pendiente, disparadores, estado de pedido, programación, correo y resultados."
+---
+
+Respuestas rápidas sobre las automatizaciones y las campañas de WhatsApp y correo electrónico de Cashing. Las dos herramientas están en el menú **Postventa** del panel.
+
+## Automatizaciones
+
+### ¿Qué es una automatización en Cashing?
+
+Una automatización de Cashing es un flujo que envía mensajes solo a partir de algo que pasa en la tienda, como un pedido pagado, un carrito abandonado o el cumpleaños del cliente. Tú eliges el disparador (lo que la inicia) y los pasos siguientes: esperar, enviar un mensaje de WhatsApp o correo electrónico, dar un cupón o verificar algo. Las automatizaciones están en **Postventa › Automatizaciones**. Consulta la guía completa en [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes).
+
+### ¿Qué modelos listos de automatización ofrece Cashing?
+
+Cashing ofrece modelos listos agrupados por objetivo, que aparecen en **Postventa › Automatizaciones › Registrar**:
+
+- **Recuperar ventas**: Carrito abandonado, Pago pendiente (Pix o boleto), Pago rechazado y Rescate de pedido cancelado.
+- **Pedido y entrega**: Pedido confirmado, Pedido enviado (con botón de seguimiento) y Reseña después de la entrega (2 días después de la entrega).
+- **Fidelizar clientes**: Bienvenida en la primera compra, Giftback (10% de la compra en un cupón de 30 días), Hora de volver a comprar (30 días después del pedido), Reactivación de clientes (cupón del 15% para quien no compra hace 60 días), Cliente VIP (pedidos de más de R$ 500) y Cashback ganado.
+- **Fechas y momentos**: Cumpleaños (regalo del 15%) y Volvió al stock (para quien pidió el avísame).
+- **Nuevos contactos**: Cupón de bienvenida (10% para quien acaba de registrarse) y Bienvenida a nuevos suscriptores (correo para quien entró en una lista por el formulario del sitio).
+- **Instagram**: Venta en el en vivo, Comentó, recibió el enlace, Palabra clave en el DM y Agradecer mención en historia. Requieren el Instagram de la tienda conectado.
+- **Creators**: Bienvenida al programa, Primera venta del creator, Felicitaciones por el nuevo nivel y Reactivar creator sin ventas.
+
+Los valores, plazos y textos de los modelos son sugerencias: ajustas todo en el editor antes de guardar.
+
+### ¿Cómo crear una automatización a partir de un modelo listo?
+
+En **Postventa › Automatizaciones**, toca **Registrar** y elige un modelo en **O empieza con un modelo listo**. Cashing abre el editor con el disparador, los pasos y los mensajes de WhatsApp ya armados. Revisa los mensajes, elige el número de WhatsApp que envía y toca **Guardar automatización**. Los mensajes nuevos de WhatsApp van a Meta para su aprobación y la automatización se activa sola cuando Meta los aprueba.
+
+### ¿Se puede armar una automatización desde cero?
+
+Sí. En **Postventa › Automatizaciones › Registrar**, elige **Empezar de cero**: eliges el disparador y armas los pasos, uno debajo del otro. Toca un paso para cambiarlo y el **+** para agregar otro en ese punto. La opción **Armar con IA** aparece con la etiqueta "Próximamente" y todavía no se puede usar.
+
+### ¿Qué disparadores puedo usar en una automatización?
+
+El disparador más usado es **Estado del pedido**, que se activa cuando el pedido cambia al estado elegido. También hay disparadores por valor, cantidad de artículos o forma de pago del pedido, **Mes de cumpleaños**, **Cliente creado**, **Origen del lead**, **Se suscribió por el formulario**, **Producto de vuelta en stock (avísame)**, disparadores de Instagram (comentario en publicación o en vivo, palabra clave en el DM, respuesta o mención en historia) y disparadores del programa de creators. Cada automatización tiene exactamente un disparador.
+
+### ¿Qué estados de pedido existen en las automatizaciones?
+
+Las automatizaciones de Cashing usan estos estados de pedido: **Pagado**, **Esperando pago** (Pix o boleto generado y todavía no pagado), **En preparación**, **Embalado**, **Enviado**, **Entregado**, **Retirado**, **Cancelado**, **Rechazado** y **Carrito abandonado**. Todos se pueden usar en una verificación (**Si**). Como disparador, **Rechazado** no funciona: la tienda no avisa ese estado, y Cashing no permite activar una automatización que empezaría por él.
+
+<Note>
+  Los estados **En preparación** y **Embalado** solo se activan cuando la plataforma de la tienda informa esas etapas del envío del pedido.
+</Note>
+
+### ¿Cuál es la diferencia entre los estados Entregado y Retirado?
+
+**Retirado** es el pedido de retiro que el cliente fue a buscar a la tienda; **Entregado** es el pedido que llegó a la dirección del cliente. Cashing separa los dos para que envíes mensajes diferentes, por ejemplo un pedido de reseña para la entrega a domicilio y un agradecimiento por la visita para el retiro. Un pedido de retiro nunca activa el disparador **Entregado**.
+
+### ¿Cómo funciona el paso de espera?
+
+El paso **Esperar un tiempo** detiene el flujo por minutos, horas, días o semanas (hasta 999) antes del siguiente paso, contados a partir del paso anterior. El editor no acepta dos esperas seguidas (únelas en una sola) ni una espera al final del flujo. Si cambias el tiempo de una espera, quien ya está esperando sigue con el tiempo anterior; el nuevo vale para quien llegue después de guardar.
+
+### ¿Cómo funciona la verificación (Si) en medio del flujo?
+
+El paso **Verificar algo (Si)** revisa una condición en el momento en que el cliente llega a él y divide el camino en **Sí** y **No**. Ejemplos: si el carrito sigue abandonado, si es la primera compra, si el cliente no compra hace 30 días, si el pedido es de R$ 500 o más. Los pasos que colocas después de la verificación van al camino **Sí**.
+
+### ¿Cómo dar un cupón dentro de una automatización?
+
+Usa el paso **Dar un cupón** antes del mensaje que va a llevar el código. En **Cupón nuevo**, elige el tipo (**Porcentaje**, **Valor fijo**, **Envío gratis** o **Giftback**, que devuelve parte del valor de la compra que activó la automatización), el descuento, por cuántos días vale (hasta 365) y el **Inicio del código**. Cada cliente recibe un código único, de un solo uso. En **Cupón que ya existe**, todos reciben el mismo código. El mensaje siguiente usa el cupón mediante la variable de cupón de la plantilla de mensaje.
+
+### ¿Puedo enviar mensajes solo en horario comercial?
+
+Sí. En el editor de la automatización, en **Configuración**, activa **Enviar solo en ciertos días y horarios** y elige los días y el horario (horario de Brasilia). Los mensajes que caerían fuera de la ventana esperan el próximo horario permitido; las esperas y las verificaciones no cambian.
+
+### ¿El mismo cliente puede entrar varias veces en la misma automatización?
+
+Depende del disparador y de la opción **Quién puede entrar de nuevo**, en **Configuración** en el editor. Por defecto (**Como lo define el disparador**), un disparador de estado del pedido acepta al mismo cliente de nuevo en cada pedido; el cumpleaños vale una vez al año; el valor y los artículos del pedido valen una vez por pedido; las características del cliente y del lead valen una sola vez. Puedes cambiar a **Una sola vez** o **De nuevo después de un tiempo** (de 1 a 365 días después de la última entrada).
+
+### ¿Cómo evitar que el cliente reciba mensajes después de comprar?
+
+Activa **Salir del flujo al comprar**, en **Configuración** en el editor de la automatización: quien haga un pedido pagado sale del flujo en el momento y no recibe los siguientes mensajes. En los modelos de recuperación, la verificación (**Si**) también revisa si el carrito o el pago sigue pendiente antes de enviar el mensaje siguiente.
+
+### ¿Se pueden revisar los mensajes antes de que salgan?
+
+Sí. En el paso de mensaje, activa **Revisar antes de enviar**: el mensaje va a la cola de **Aprobaciones** (menú "…" de **Postventa › Automatizaciones**) en lugar de salir directo. Ahí eliges **Enviar**, **Omitir** (el cliente sigue en el flujo sin ese mensaje) o **Sacar del flujo**. En **Configuración**, defines el plazo para aprobar (de 1 a 168 horas; el valor predeterminado es 48) y lo que pasa si nadie aprueba: **Omitir el mensaje** o **Sacar del flujo**.
+
+### ¿Por qué mi automatización quedó desactivada después de guardar?
+
+La automatización queda desactivada cuando el flujo está incompleto. Debajo del flujo, el editor muestra "Antes de activar, falta:" con lo que hay que completar (disparador, mensaje, número de WhatsApp, cupón, valor de la verificación). Puedes guardarla así (**Guardar desactivada**) y completarla después. Con el flujo completo, la opción **Activar al guardar** define si la automatización ya empieza a recibir personas.
+
+### ¿Qué significa "Esperando a Meta", "Pendiente" o "Interrumpida"?
+
+Son los estados de una automatización que depende de un mensaje de WhatsApp:
+
+- **Esperando a Meta** o **Pendiente**: el mensaje de WhatsApp está en revisión en Meta (suele tardar minutos). La automatización se activa sola cuando Meta lo aprueba, y quien llegue al paso lo recibe apenas sea aprobado.
+- **Interrumpida**: el mensaje fue eliminado, rechazado por Meta o no está aprobado en el número de WhatsApp conectado. Quien llega a ese paso espera hasta 3 días. Edita la automatización y elige otro mensaje, o envía el mensaje para aprobación en el número conectado.
+
+Los otros estados son **Activa** e **Inactiva**.
+
+### ¿Por qué un cliente no entró en la automatización?
+
+Abre la automatización en **Postventa › Automatizaciones** y toca **¿Por qué alguien no entró?**. Elige el cliente y Cashing muestra el motivo, con las mismas reglas del envío. Los motivos más comunes:
+
+- **Automatización apagada** en el momento en que ocurrió el evento.
+- **Pedido anterior a la automatización**: los pedidos antiguos no entran, aunque cambien de estado después.
+- **No cumplió el disparador**: el estado, valor, origen o producto no coincidían con el disparador.
+- **Ya había entrado**: la regla de entrada no permite que el mismo cliente entre de nuevo.
+- **Sin teléfono**, **Sin e-mail** o **Dado de baja**.
+
+### ¿Por qué el cliente entró en la automatización pero no recibió el mensaje?
+
+Cashing omite el mensaje, y el flujo sigue, cuando el cliente no tiene teléfono (WhatsApp) o correo electrónico válido en su registro, pidió no recibir mensajes de marketing, cuando faltó un dato que el mensaje usa o cuando el mensaje usa el cupón pero ningún paso de cupón vino antes. También puede ser una falla en el envío: número inválido, WhatsApp no disponible o límite diario de Meta para el número. Abre la automatización, ve a **Historial** y toca el cliente para ver en **Qué pasó** el motivo de cada paso.
+
+### ¿Qué pasa con quienes están en el flujo cuando pauso una automatización?
+
+Quien está en medio del flujo sale de él. Al pausar, nadie nuevo entra, y los siguientes pasos de quienes ya estaban en el flujo (esperas, mensajes, cupones) ya no ocurren, ni siquiera cuando la reanudes. Antes de pausar, Cashing muestra cuántas personas están en el flujo y pide confirmación. **Reanudar automatización** vuelve a recibir a quien cumpla el disparador a partir de ese momento.
+
+### ¿Puedo editar una automatización que ya está funcionando?
+
+Sí. Al guardar una automatización con personas en medio del flujo: quien está en un paso que eliminaste sale del flujo; cambiar una espera no reprograma a quien ya está esperando; un paso nuevo solo vale para quien todavía va a pasar por ese punto. Para probar una versión diferente sin tocar la original, usa **Duplicar**, que crea una automatización nueva con el mismo flujo, desactivada.
+
+### ¿Eliminar una automatización borra el historial?
+
+Sí. Eliminar una automatización en **Postventa › Automatizaciones** también borra su historial y saca del flujo a quien esté en él. No se puede deshacer. Si solo quieres detener los envíos y conservar los números, pausa la automatización.
+
+## Recuperación de ventas
+
+### ¿Cómo recuperar carritos abandonados con Cashing?
+
+Usa el modelo listo **Carrito abandonado**, en el grupo **Recuperar ventas** de **Postventa › Automatizaciones › Registrar**. Envía un recordatorio por WhatsApp al instante, con el botón para terminar la compra, y, si el carrito sigue abandonado al día siguiente, genera un cupón del 10% válido por 2 días y lo envía con cuenta regresiva. La plataforma de la tienda ya espera un tiempo antes de marcar el carrito como abandonado, por eso el primer mensaje puede salir al instante.
+
+### ¿Cashing recupera Pix y boletos que no se pagaron?
+
+Sí, con el modelo listo **Pago pendiente**, en el grupo **Recuperar ventas**. El flujo empieza cuando el pedido queda en **Esperando pago**, espera 30 minutos y, si el pedido todavía no se pagó, envía un recordatorio con el botón **Pagar ahora**. Un día después, si sigue sin pago, envía un último aviso con los botones **Pagar ahora** y **Necesito ayuda**.
+
+### ¿Se pueden recuperar pedidos cancelados?
+
+Sí, con el modelo listo **Rescate de pedido cancelado**, en el grupo **Recuperar ventas**. Una hora después de que el pedido queda **Cancelado**, el cliente recibe un mensaje por WhatsApp preguntando qué pasó, con los botones **Quiero rehacerlo** y **Tuve un problema**, que abren la conversación con la tienda.
+
+### ¿Cómo sé cuánto vendieron las automatizaciones de recuperación?
+
+Abre la automatización y mira **Ventas** en **Resumen**: ingresos, pedidos y ticket promedio de los pedidos pagados que vinieron de la automatización en el período. Cashing cuenta el pedido pagado de quien llegó a la tienda por un enlace de la automatización (UTM) o usó un cupón generado por ella, y cada pedido cuenta una vez. Para eso, deja activado **Marcar los enlaces con UTM** en **Configuración**.
+
+## Campañas
+
+### ¿Cuál es la diferencia entre campaña y automatización?
+
+La campaña es un envío puntual para una segmentación, ahora o programado; la automatización es un flujo que funciona solo cada vez que algo pasa (pedido pagado, carrito abandonado, cumpleaños). Usa campañas para fechas comerciales, lanzamientos y liquidaciones, y automatizaciones para la comunicación del día a día. Las campañas están en **Postventa › Campañas**. Consulta la guía completa en [Campañas](/es/cashing/recursos/pos-venda/campanhas).
+
+### ¿Cómo crear una campaña de WhatsApp o correo electrónico?
+
+En **Postventa › Campañas**, toca **Registrar** y sigue los pasos del formulario:
+
+<Steps>
+  <Step title="Nombre y canal">
+    Ponle un nombre interno y elige **WhatsApp** o **E-mail**, con el número de WhatsApp o el remitente.
+  </Step>
+  <Step title="Público">
+    Elige **Clientes** o **Creators**, la segmentación y el **Descanso**.
+  </Step>
+  <Step title="Mensaje">
+    En WhatsApp, elige una plantilla aprobada en el número y completa las variables. En el correo, completa el
+    asunto, el nombre del remitente y la vista previa y arma el contenido en el editor.
+  </Step>
+  <Step title="Cuándo enviar">
+    Elige **Enviar ahora** o **Programar** y confirma.
+  </Step>
+</Steps>
+
+Antes de confirmar, usa **Probar campaña** para recibir el mensaje en tu WhatsApp o correo electrónico.
+
+### ¿Una campaña puede salir por WhatsApp y correo electrónico al mismo tiempo?
+
+No. Cada campaña de Cashing sale por un solo canal: WhatsApp o correo electrónico. Para hablar con el mismo público por los dos canales, crea dos campañas. El canal SMS aparece como "Próximamente".
+
+### ¿Cómo elegir quién recibe la campaña?
+
+En el paso **Público**, elige si la campaña va a **Clientes** o **Creators** y una segmentación. Las segmentaciones de clientes se crean en **Clientes › Segmentaciones**, con criterios como perfil RFM, estado del pedido, tiempo desde la última compra, valor en compras, ciudad, estado, cumpleaños y saldo de cashback. La pantalla muestra cuántas personas reciben. El público se cierra en el momento del envío, sin quienes no tienen el contacto del canal.
+
+### ¿Cómo evitar enviar demasiadas campañas a la misma persona?
+
+Usa el **Descanso**, en el paso **Público** de la campaña: elige un intervalo mínimo de **24 horas**, **2 días**, **3 días**, **7 días**, **15 días** o **30 días** (o **Sin descanso**). Quien recibió otra campaña del mismo canal en ese período, o está en una campaña del mismo canal que sale antes, queda fuera. Las campañas de otro canal no cuentan. Marca también **No enviar a quien está en atención** para no enviar ofertas a quien está en una conversación abierta con la tienda.
+
+### ¿Cómo programar una campaña?
+
+En el paso **Cuándo enviar**, elige **Programar** e indica el día y el horario (en el horario de la tienda). El horario tiene que ser a partir de ahora. Hasta el horario del envío, la campaña queda **Programada** y se puede pausar.
+
+### ¿Puedo editar una campaña después de crearla?
+
+No. Después de creada, la campaña de Cashing solo se puede pausar, reanudar o eliminar. Para enviarla de nuevo con cambios, usa **Duplicar** en el menú de la campaña: abre una campaña nueva con los mismos datos para que la ajustes. La excepción es la campaña en **Borrador** (creada por integración y todavía no enviada), que se puede editar antes de enviarla.
+
+### ¿Qué pasa cuando pauso una campaña?
+
+Al tocar **Pausar envío**, lo que falta enviar queda guardado. **Reanudar envío** continúa desde donde se detuvo. Si el propio WhatsApp pausa el envío por algún problema, aparece "Envío pausado por WhatsApp": quien todavía no recibió sigue en la cola; resuelve el problema y reanuda.
+
+### ¿Por qué algunas personas no recibieron la campaña?
+
+Al abrir la campaña, Cashing muestra cuántas personas no recibieron y por qué. Los motivos más comunes son reglas de envío, no errores:
+
+- **En descanso**: recibió otra campaña del mismo canal dentro del Descanso elegido.
+- **Dados de baja**: salió de las campañas de ese canal.
+- **Sin contacto válido** o **Contacto repetido** (otro cliente con el mismo número ya recibía).
+- **En atención**, cuando la opción de no enviar a quien está en atención está marcada.
+- **No abren los correos**: el cliente recibió varios correos de la tienda en los últimos meses sin abrir ninguno. Vuelve a recibir cuando abre o hace clic en un correo.
+- **Límite diario de Meta**: el número de WhatsApp ya había alcanzado el límite diario de clientes. El mensaje no sale y no se cobra.
+
+La pestaña **Envíos** muestra cada destinatario, con el estado del envío y de la entrega.
+
+### ¿Por qué mi plantilla de WhatsApp no aparece en la campaña?
+
+En la campaña solo aparecen plantillas aprobadas por Meta en el número de WhatsApp elegido en el paso 1. Elige el número primero y revisa el estado de la plantilla en **Postventa › Mensajes listos**: una plantilla en revisión, rechazada, pausada o aprobada solo en otro número no aparece.
+
+## Costos y límites
+
+### ¿Cuánto cuesta enviar una campaña de WhatsApp?
+
+Meta cobra cada mensaje de WhatsApp según su tabla y el tipo de plantilla (marketing, utilidad o autenticación). En el resumen de la campaña, Cashing muestra el **Costo estimado en Meta**, con cuántas personas reciben, cuántas están dadas de baja y cuántas no tienen WhatsApp válido. Es una estimación: el valor final es el de la factura de Meta. Consulta también [API oficial de WhatsApp de Meta](/es/cashing/recursos/pos-venda/whatsapp-api).
+
+### ¿Las automatizaciones y las campañas gastan créditos del plan?
+
+Sí, en los planes con créditos de mensajes. Cada envío de WhatsApp (campaña, automatización o plantilla) gasta 1 crédito y cada correo electrónico gasta 0,25 crédito. No gastan: el envío con falla, el envío de prueba y lo que envías por la app del celular. Cuando los créditos se acaban, las campañas se pausan y las automatizaciones omiten el mensaje (el cliente sigue en el flujo); las conversaciones continúan. El consumo aparece en **Pagos y Planes › Límites de uso**. Consulta también [Planes y cobro](/es/cashing/planos-e-cobranca).
+
+### ¿Por qué no veo Automatizaciones o Campañas en el panel?
+
+**Postventa › Automatizaciones** y **Postventa › Campañas** dependen del plan: sin él, la pantalla muestra la presentación de la herramienta en lugar de la lista. También necesitas permiso en el equipo para ver o editar esas áreas; el dueño o un administrador de la cuenta lo ajusta en el equipo.
+
+## Correo electrónico
+
+### ¿Cómo enviar correos con la dirección de mi tienda?
+
+Registra un remitente del dominio de la tienda. Al crear la campaña de correo, toca **Agregar remitente**, o ve a **Postventa › Mensajes listos**, menú "…", **Remitentes de correo**. Indica el dominio (como minhaloja.com.br), crea el correo de envío y publica los **Registros DNS** que se muestran en el panel de tu dominio (Registro.br, Cloudflare, GoDaddy...). Hasta que el remitente sea verificado, el correo sale por el remitente predeterminado de Cashing.
+
+<Note>
+  Gmail, Hotmail, Outlook y otros correos gratuitos no se pueden usar como remitente. La verificación del dominio suele tardar de minutos a algunas horas y, en algunos casos, hasta 72 horas; Cashing la revisa solo cada 10 minutos.
+</Note>
+
+### ¿Cómo armar el correo de una campaña o automatización?
+
+El correo se arma en el editor de correo de Cashing, por bloques: **Título**, **Texto**, **Botón**, **Imagen**, **Imagen y texto**, **Productos** (escaparate de tu catálogo), **Cupón**, **Encabezado**, **Pie**, **Redes sociales**, **Divisor**, **Espacio** y **HTML**. Editas el texto haciendo clic directamente en él, ves cómo queda en la computadora y en el celular y tocas **Listo**. En **Estilo del correo**, define el logo, el nombre de la marca, el color, la fuente y las esquinas. El correo puede tener hasta 100 KB.
+
+### ¿Puedo quitar el enlace para darse de baja del correo?
+
+No. Todo correo de Cashing sale con el enlace para salir de la lista, y es obligatorio. En el bloque **Pie**, puedes cambiar el texto del enlace (el predeterminado es "No quiero recibir más"), pero no quitarlo. Sin bloque de pie, el enlace se agrega solo al final del correo.
+
+## Resultados
+
+### ¿Cómo ver los resultados de una campaña?
+
+Abre la campaña en **Postventa › Campañas**. Arriba aparecen **Enviadas**, **Abrieron**, **Hicieron clic** y **Ventas**. En **Resumen** están el gráfico de aperturas y clics, la **Entrega**, las **Ventas de la campaña** (pedidos, ventas pagadas, facturación, conversión, costo del envío y retorno por cada R$ 1 gastado) y, en WhatsApp, los números **Medido por Meta**. Las pestañas **Mensaje**, **Aperturas**, **Clics**, **Envíos** y **Bajas** muestran el detalle por destinatario.
+
+### ¿Cómo atribuye Cashing una venta a una campaña?
+
+Cashing cuenta para la campaña los pedidos que llegaron por los enlaces del mensaje, que salen marcados. Si la marca se pierde en el camino (otra pestaña, otro dispositivo), el pedido pagado de quien hizo clic en el enlace de la campaña hasta 3 días antes de pagar también cuenta, por el último clic. Quien solo recibió el mensaje y compró sin hacer clic no cuenta para la campaña.
+
+### ¿Por qué los números de Meta son diferentes de los números de la campaña?
+
+Meta mide por plantilla de mensaje, no por campaña. Si otra campaña usó la misma plantilla en los mismos días, los números **Medido por Meta** incluyen las dos. La medición de Meta se actualiza cada 3 horas, y las conversiones en el sitio solo aparecen con el Pixel o la API de Conversiones de Meta en el mismo portafolio de WhatsApp.

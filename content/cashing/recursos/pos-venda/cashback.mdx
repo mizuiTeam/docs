@@ -3,59 +3,77 @@ title: "Cashback"
 description: "Como funciona o Cashback do Cashing: parte do valor da compra vira saldo na sua loja, com regras de porcentagem, validade e missões configuráveis."
 ---
 
-O **Cashback** do Cashing é um programa de fidelidade onde uma porcentagem do que o cliente gasta vira **saldo dele dentro da sua loja**, utilizável em compras futuras. Ao contrário de um cupom genérico, o cashback amarra o cliente à sua marca: o saldo só vale ali.
+O **Cashback** do Cashing é um programa de fidelidade em pontos: a cada compra paga, o cliente junta pontos na moeda da sua loja e troca esses pontos por um cupom de desconto na compra seguinte. O saldo só vale na sua loja. Você configura tudo em **Pós-venda › Cashback**.
 
 ## Como funciona
 
 <Steps>
-  <Step title="Cliente compra">O cliente faz uma compra no valor X.</Step>
-  <Step title="Recebe % de volta como saldo">
-    Uma porcentagem definida por você (ex: **5%**) é creditada na conta de
-    cashback dele automaticamente após confirmação do pagamento.
+  <Step title="Cliente compra">
+    O cliente faz uma compra e o pedido é pago. A cada R$ 1,00 pago em produtos
+    (já com os descontos e sem o frete), ele ganha 1 ponto.
+  </Step>
+  <Step title="Recebe os pontos como crédito futuro">
+    Os pontos entram no extrato do cliente como **Futuro** e ficam liberados
+    depois dos **Dias para liberar o crédito** que você definiu (de 10 a 45
+    dias). O prazo evita dar crédito por pedidos cancelados ou trocados.
   </Step>
   <Step title="Recebe aviso por WhatsApp/e-mail">
-    O cliente é notificado de que tem saldo disponível, com prazo de validade
-    visível.
+    O Cashback não manda mensagens sozinho. Para avisar o cliente, ligue em
+    [Automações](/cashing/recursos/pos-venda/automacoes) o modelo pronto
+    **Cashback ganho**, que informa quanto a compra rendeu e até quando vale.
   </Step>
   <Step title="Usa o saldo na próxima compra">
-    No checkout, ele aplica o saldo como desconto na compra seguinte.
+    Pelo botão flutuante do cashback na loja, o cliente entra com o e-mail,
+    escolhe quantos pontos quer usar e gera um cupom de desconto em reais. Ele
+    aplica o código no checkout da plataforma.
   </Step>
 </Steps>
 
+<Note>
+  O cupom de resgate é criado na sua plataforma de e-commerce. Hoje o Cashing
+  gera esse cupom em lojas Bagy, Loja Integrada, Nuvemshop, Shopify, Tray e
+  Yampi.
+</Note>
+
 ## Regras configuráveis
 
-Você define todas as condições do programa:
+Em **Pós-venda › Cashback › Moeda e resgate** você define:
 
-- **% de retorno** (ex: 3%, 5%, 10%, escalonado por categoria).
-- **Validade do saldo** (ex: 30, 60 ou 90 dias).
-- **Valor mínimo de compra** para gerar cashback.
-- **Valor mínimo de saldo** para poder resgatar.
-- **% máxima do pedido** que pode ser paga com saldo (ex: até 30% do total).
-- **Categorias / produtos** que entram ou ficam de fora.
+- **Nome da moeda** (ex.: Coins, Pontos), que aparece para o cliente na loja.
+- **Quanto da compra volta em cashback**, em porcentagem (até 100%). Com 5%, cada ponto vale R$ 0,05: uma compra de R$ 199 rende 199 pontos, que valem R$ 9,95 de desconto.
+- **Dias para liberar o crédito**, de 10 a 45 dias.
+- **Validade padrão dos pontos**: não expiram, 7, 15, 30 ou 90 dias, ou 1 ano. A validade dos pontos de compra começa a contar quando o crédito é liberado.
+- **Pontos mínimos para resgate**: quantidade mínima de pontos para gerar o cupom.
+- **Limites do cupom**, em reais ou em porcentagem: **Valor mínimo de compra** para usar o cupom e **Valor máximo do cupom gerado**.
+
+Nos outros cards da tela você configura as **Regras de uso do cashback** (o texto que o cliente lê) e, em **Personalizar**, as cores, onde o cashback aparece na loja (botão flutuante, carrinho, lista de produtos, página do produto e checkout) e a imagem e o lado do botão flutuante.
+
+<Warning>
+  Pedidos feitos antes de o programa ser ligado não geram pontos, mesmo que o
+  pagamento seja confirmado depois.
+</Warning>
 
 ## Missões para ganhar mais saldo
 
-Além da % padrão por compra, você pode criar **missões** que dão saldo extra quando o cliente cumpre uma ação. Exemplos:
+Além dos pontos por compra, você pode dar pontos extras de três formas:
 
-- _"Avalie 3 produtos"_ → ganha R$ 10 de cashback.
-- _"Indique um amigo que compre"_ → ganha 5% extra.
-- _"Siga a loja no Instagram"_ → ganha R$ 5.
-- _"Complete o cadastro"_ → ganha bônus de boas-vindas.
+- **Missões**: metas de compras acumuladas com prazo. Exemplo: _"Compre R$ 300 até o fim do mês e ganhe 600 pontos"_. Você escolhe se valem para a loja toda, para categorias ou para produtos, e se o cliente precisa ativar a missão antes de as compras contarem. Cada cliente ganha o prêmio de uma missão uma vez.
+- **Check-in diário**: pontos para o cliente que volta à loja e toca no check-in, com bônus opcional por dias seguidos.
+- **Ações que dão pontos**: seguir o Instagram da loja, participar da comunidade do Instagram, entrar no grupo VIP do WhatsApp, avaliar a primeira compra, completar o perfil e compartilhar a loja. Cada ação dá pontos uma vez por cliente.
 
 Isso transforma o cashback em **engajamento**, não só em recompra.
 
 ## Por que o cashback funciona melhor que cupom
 
-| Cupom genérico             | Cashback                                |
-| -------------------------- | --------------------------------------- |
-| Vale em qualquer loja      | Só vale na sua loja                     |
-| Cliente esquece            | Aparece com saldo + prazo nos lembretes |
-| Margem comprometida sempre | Margem comprometida só quando ele volta |
-| Atrai caçador de desconto  | Atrai cliente recorrente                |
+| Cupom genérico             | Cashback                                       |
+| -------------------------- | ---------------------------------------------- |
+| Vale em qualquer loja      | Só vale na sua loja                            |
+| Cliente esquece            | Saldo visível no botão flutuante da loja       |
+| Margem comprometida sempre | Margem comprometida só quando ele volta        |
+| Atrai caçador de desconto  | Atrai cliente recorrente                       |
 
 <Tip>
-  Combine cashback com a [automação de
-  recompra](/cashing/recursos/pos-venda/automacoes): _"Você tem R$ 23 de saldo
-  expirando em 5 dias, que tal usar?"_ é uma das mensagens com maior conversão
-  do Cashing.
+  Combine o cashback com as [automações](/cashing/recursos/pos-venda/automacoes):
+  o modelo **Cashback ganho** avisa o cliente logo depois da compra paga, com o
+  valor ganho, o saldo e a validade.
 </Tip>

@@ -115,7 +115,7 @@
                 ]
               },
               {
-                "group": "Recursos de Vendas",
+                "group": "Conversão",
                 "pages": [
                   "cashing/recursos/vendas/cupons",
                   "cashing/recursos/vendas/frete",
@@ -127,7 +127,7 @@
                 ]
               },
               {
-                "group": "Pós-venda (CRM)",
+                "group": "Pós-venda",
                 "pages": [
                   "cashing/recursos/pos-venda/automacoes",
                   "cashing/recursos/pos-venda/cashback",
@@ -155,6 +155,20 @@
                 "group": "Planos",
                 "pages": [
                   "cashing/planos-e-cobranca"
+                ]
+              },
+              {
+                "group": "Perguntas frequentes",
+                "pages": [
+                  "cashing/faq/conta-equipe-e-planos",
+                  "cashing/faq/cupons-frete-e-ofertas",
+                  "cashing/faq/avaliacoes-avise-me-e-loja",
+                  "cashing/faq/cashback-e-pos-venda",
+                  "cashing/faq/automacoes-e-campanhas",
+                  "cashing/faq/clientes-segmentacoes-e-metricas",
+                  "cashing/faq/conversas-whatsapp-e-ia",
+                  "cashing/faq/creaty-e-creators",
+                  "cashing/faq/integracoes-e-aplicativos"
                 ]
               }
             ]
@@ -292,7 +306,7 @@
                 ]
               },
               {
-                "group": "Recursos de Ventas",
+                "group": "Conversión",
                 "pages": [
                   "es/cashing/recursos/vendas/cupons",
                   "es/cashing/recursos/vendas/frete",
@@ -304,7 +318,7 @@
                 ]
               },
               {
-                "group": "Posventa (CRM)",
+                "group": "Postventa",
                 "pages": [
                   "es/cashing/recursos/pos-venda/automacoes",
                   "es/cashing/recursos/pos-venda/cashback",
@@ -332,6 +346,20 @@
                 "group": "Planes",
                 "pages": [
                   "es/cashing/planos-e-cobranca"
+                ]
+              },
+              {
+                "group": "Preguntas frecuentes",
+                "pages": [
+                  "es/cashing/faq/conta-equipe-e-planos",
+                  "es/cashing/faq/cupons-frete-e-ofertas",
+                  "es/cashing/faq/avaliacoes-avise-me-e-loja",
+                  "es/cashing/faq/cashback-e-pos-venda",
+                  "es/cashing/faq/automacoes-e-campanhas",
+                  "es/cashing/faq/clientes-segmentacoes-e-metricas",
+                  "es/cashing/faq/conversas-whatsapp-e-ia",
+                  "es/cashing/faq/creaty-e-creators",
+                  "es/cashing/faq/integracoes-e-aplicativos"
                 ]
               }
             ]

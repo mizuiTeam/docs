@@ -1,0 +1,384 @@
+---
+title: "Preguntas frecuentes: clientes y métricas"
+sidebarTitle: "Clientes y métricas"
+description: "Respuestas sobre clientes, importación, campos personalizados, segmentaciones, Matriz RFM y métricas de Cashing, incluido cómo se atribuyen las ventas."
+---
+
+Respuestas cortas a las dudas más comunes sobre la base de clientes de Cashing, las segmentaciones, la Matriz RFM y las métricas. Las rutas de menú están escritas exactamente como aparecen en el panel de Cashing.
+
+## Clientes
+
+### ¿De dónde vienen los clientes que aparecen en Cashing?
+
+Los clientes llegan a Cashing solos, desde la tienda integrada y desde las herramientas que recopilan contactos, y también por importación o registro manual. La columna **Origen** en **Clientes › Todos los clientes** muestra por dónde llegó cada registro:
+
+- **Tienda**: vino de la plataforma de e-commerce integrada.
+- **Cashback**, **Evaluaciones**, **Captura de leads**, **Avísame**, **Probador virtual** y **Formulario de suscripción**: vino de una herramienta de Cashing.
+- **Creaty**, **WhatsApp** e **Instagram**: vino de esos canales.
+- **Importación**: entró por planilla.
+- **Registro manual**: alguien del equipo lo registró en el panel.
+
+El filtro **¿De dónde vino el cliente?** separa la lista por esos orígenes.
+
+### ¿Cómo encuentro un cliente o filtro la lista de clientes?
+
+Usa la búsqueda **Buscar por cliente** en **Clientes › Todos los clientes** y los filtros de la lista. Los filtros disponibles son:
+
+- **¿De dónde vino el cliente?** (el origen del registro).
+- **Fecha de registro**, con períodos listos o fechas elegidas.
+- **Más filtros**: total gastado, perfil RFM, formulario de suscripción, campos personalizados y los demás criterios de las segmentaciones. El cliente tiene que cumplir todos los filtros elegidos.
+
+La lista se puede ordenar por **Más recientes**, **Más antiguos**, **Mayor total gastado**, **Menor total gastado**, **Más pedidos**, **Compra más reciente**, **Nombre (A–Z)** y **Nombre (Z–A)**. La búsqueda, los filtros y el orden quedan en la dirección de la página, así que un enlace copiado abre la lista de la misma forma.
+
+<Note>
+  **Más filtros** está disponible en los planes con Postventa.
+</Note>
+
+### ¿Cómo registro un cliente manualmente en Cashing?
+
+En **Clientes › Todos los clientes**, haz clic en **Registrar** y completa el formulario **Nuevo cliente**:
+
+- **Quién es**: **Nombre** (al menos 3 letras) y **E-mail**.
+- **Contacto**: **Teléfono / WhatsApp**. Para un número de otro país, empieza con + y el código (ej.: +351).
+- **Más información** (opcional): **CPF o CNPJ**, **Fecha de nacimiento** (DD/MM/AAAA) y **Género**. Sin género elegido, Cashing lo deduce por el primer nombre.
+- **Campos personalizados** de la tienda, todos opcionales.
+
+Es obligatorio informar el teléfono o el correo electrónico. Registrar, editar y abrir la ficha del cliente están disponibles en todos los planes pagos de Cashing.
+
+### ¿Por qué no puedo cambiar el correo electrónico de un cliente?
+
+El correo electrónico identifica al cliente en Cashing y no se puede cambiar después del registro. En la edición (**Clientes › Todos los clientes**, menú de la fila › **Editar**), los demás datos siguen siendo editables: nombre, teléfono, CPF o CNPJ, fecha de nacimiento, género y campos personalizados.
+
+### ¿Qué aparece en la ficha del cliente?
+
+La ficha del cliente reúne todo lo que Cashing sabe sobre la persona, en cuatro pestañas:
+
+- **Resumen**: **Última compra**, **Pedidos** y **Total gastado** (solo pedidos pagados), **Ticket promedio**, **Puntos disponibles**, el gráfico **Comportamiento de compra**, el **Perfil RFM**, las **Previsiones** (LTV previsto, riesgo de dejar de comprar, cada cuánto tiempo compra y la próxima compra esperada), las **Preferencias** (categorías y productos más comprados) y los **Campos personalizados**.
+- **Pedidos**: los pedidos del cliente, con estado, valor y el historial de cada pedido.
+- **Cashback**: **Puntos disponibles**, **Puntos futuros** y el **Extracto de cashback**.
+- **Datos**: los datos de registro y contacto.
+
+Para abrir la ficha, haz clic en el cliente en **Clientes › Todos los clientes**.
+
+### ¿Por qué el Perfil RFM, las Previsiones o las Preferencias no aparecen en la ficha del cliente?
+
+Esos bloques dependen del plan y del historial de compras. El Perfil RFM y las Preferencias forman parte del plan Escala y de los planes con Postventa; sin ellos, la ficha muestra el aviso **Disponible en los planes con inteligencia de clientes**. Con el plan correcto:
+
+- El **Perfil RFM** muestra **Todavía sin perfil** mientras el cliente no tiene compras pagadas.
+- Las **Previsiones** aparecen cuando la tienda tiene el historial de pedidos sincronizado y calculado.
+- Las **Preferencias** solo consideran compras pagadas.
+
+### ¿Cómo agrego puntos de cashback a un cliente manualmente?
+
+Abre el cliente en **Clientes › Todos los clientes** y haz clic en **Agregar Puntos**. Indica la **Cantidad de puntos** y la **Validez de los puntos** (o una **Fecha de expiración**, que tiene que ser futura) y haz clic en **Agregar**. El movimiento aparece en el **Extracto de cashback** como **Registro manual**.
+
+Un movimiento manual se puede borrar del extracto hasta 48 horas después, con la opción **Eliminar registro**. Los puntos forman parte del [Cashback](/es/cashing/recursos/pos-venda/cashback), que depende de un plan con Postventa.
+
+### ¿Cómo veo dónde está el pedido de un cliente?
+
+Abre el cliente en **Clientes › Todos los clientes**, ve a la pestaña **Pedidos** y haz clic en el pedido. El **Historial del pedido** muestra:
+
+- **Dónde está ahora**: esperando pago, pagado esperando envío, despachado, entregado o cancelado, con el código y el enlace de seguimiento.
+- **Período del pedido**: cuánto tiempo tomó cada etapa (hasta el pago, preparación, transporte y total).
+- El plazo prometido en el checkout y si la entrega se atrasó.
+- **Línea de tiempo**: cada cambio del pedido y de dónde vino.
+
+El botón **Actualizar** busca al instante lo que tiene la plataforma; el historial se actualiza en unos segundos. Si la transportadora no informó ningún evento de seguimiento, el pedido solo aparece como entregado cuando la tienda marca la entrega en la plataforma.
+
+### ¿Cómo importo mi base de clientes a Cashing?
+
+Importa una planilla **.xlsx**, **.xls** o **.csv** desde el menú **…** de la lista de clientes.
+
+<Steps>
+  <Step title="Abrir la importación">
+    En **Clientes › Todos los clientes**, abre el menú **…** en la parte superior de la pantalla y haz clic en **Importar**. Si lo necesitas, usa **Descargar planilla modelo**.
+  </Step>
+  <Step title="Enviar la planilla">
+    Haz clic en **Elige la planilla** o arrastra el archivo a la ventana.
+  </Step>
+  <Step title="Revisar las columnas">
+    Cashing reconoce solo las columnas con nombres comunes (como "nome", "e-mail", "celular", "cpf"). Usa **Ajustar columnas** para indicar qué columna es cada campo o marcar **No importar**, y **Ver las primeras filas** para revisar los datos.
+  </Step>
+  <Step title="Importar">
+    Haz clic en **Importar** (el botón muestra cuántas filas van a entrar). La importación sigue en segundo plano: puedes cerrar la ventana con **Cerrar y seguir después**.
+  </Step>
+</Steps>
+
+### ¿Qué columnas acepta la planilla de importación de clientes?
+
+La importación de clientes de Cashing entiende estos campos: **Nombre del cliente**, **E-mail**, **Teléfono**, **CPF / CNPJ**, **Género**, **Cumpleaños**, **Saldo de puntos** y **Expiración de los puntos**.
+
+Cada fila tiene que tener al menos un correo electrónico válido o un teléfono válido, porque es por ellos que se reconoce al cliente. El nombre y los demás campos son opcionales. Para traer el saldo de cashback de otra plataforma, incluye la columna **Saldo de puntos** y, si quieres, **Expiración de los puntos**.
+
+### ¿Qué pasa si importo un cliente que ya está registrado?
+
+El cliente no se duplica: Cashing reconoce a la persona por el correo electrónico o, sin correo, por el teléfono, aunque el número esté escrito en otro formato. Los puntos de cashback de la planilla se suman al saldo que el cliente ya tiene. Un campo vacío en la planilla no borra el dato que ya estaba guardado en el registro.
+
+### ¿Por qué algunas filas de la importación de clientes no entraron?
+
+Cuando la importación termina como **Finalizada con errores**, algunas filas no entraron; haz clic en **Ver errores** para ver el número de la fila y el motivo. El motivo más común es que la fila no tenga un correo electrónico válido ni un teléfono válido. Los contadores muestran cuántas filas fueron **Importadas**, **Ignoradas** y **Con error**. Si la situación es **La importación falló**, no entró ninguna fila: revisa que la planilla abra en Excel e inténtalo de nuevo.
+
+### ¿Cómo exporto mi lista de clientes?
+
+En **Clientes › Todos los clientes**, aplica los filtros que quieras, abre el menú **…** y haz clic en **Exportar**. La planilla sale con los filtros de la pantalla (búsqueda, origen, fecha de registro y **Más filtros**); sin filtro, van todos los clientes. En **Elegir columnas**, marca entre **Cliente**, **Email**, **Teléfono**, **Origen**, **Total gastado** y **Fecha de nacimiento**.
+
+El archivo .xlsx llega al correo electrónico de quien lo pidió en unos minutos. Para exportar solo los clientes de una segmentación, usa la acción **Exportar** de la segmentación en **Clientes › Segmentaciones**.
+
+<Note>
+  Exportar clientes está disponible a partir del plan Elite y exige el permiso de exportar clientes en el equipo.
+</Note>
+
+### ¿Cómo elimino un cliente de Cashing?
+
+En **Clientes › Todos los clientes**, abre el menú de la fila del cliente y haz clic en **Eliminar cliente**, luego confirma en **Sí, eliminar**. La eliminación es irreversible. Solo aparece para quien tiene permiso para eliminar clientes.
+
+### ¿Cómo pido la fecha de cumpleaños del cliente en el checkout?
+
+En **Clientes › Todos los clientes**, abre el menú **…** y haz clic en **Personalización**. Activa **Recopilar fecha de cumpleaños en el Checkout** y, en **Nombre del campo personalizado**, escribe cómo ve el campo el cliente (ej.: "Fecha de cumpleaños", hasta 50 caracteres). La fecha de nacimiento alimenta, por ejemplo, el modelo de segmentación **Cumpleaños del mes**.
+
+## Campos personalizados
+
+### ¿Qué son los campos personalizados de clientes?
+
+Los campos personalizados guardan en cada cliente datos que el registro estándar no tiene, como talla, estilo preferido o fecha de suscripción. Aparecen en la ficha del cliente, filtran la lista de clientes, se convierten en criterio de segmentación, pueden ser preguntas del formulario de suscripción y se pueden leer por la API. Están en **Clientes › Campos personalizados** y están disponibles en los planes con Postventa.
+
+### ¿Cómo creo un campo personalizado?
+
+En **Clientes › Campos personalizados**, haz clic en **Nuevo campo** y completa:
+
+- **Nombre**: cómo aparece el campo en el cliente y en la segmentación (ej.: "Talla de calzado").
+- **¿Qué guarda el campo?**: **Texto**, **Número**, **Fecha**, **Sí o no**, **Lista** (una opción entre las definidas) o **Varias opciones** (más de una opción).
+- **Opciones**: para **Lista** y **Varias opciones**, hasta 100 opciones.
+- **Descripción**: aparece como sugerencia en el registro del cliente.
+- **Identificador**: lo usan la API y las integraciones, y se genera a partir del nombre.
+
+Cada tienda puede crear hasta 200 campos personalizados; la lista muestra cuántos ya se usaron.
+
+### ¿Puedo cambiar el tipo de un campo personalizado después de crearlo?
+
+No. El tipo y el identificador de un campo personalizado no cambian después de creados, porque los valores ya guardados y las segmentaciones dependen de ellos. El nombre, la descripción y las opciones siguen siendo editables. Para cambiar el tipo, crea un campo nuevo.
+
+### ¿Qué pasa cuando elimino un campo personalizado?
+
+El valor del campo sale de todos los clientes, y las integraciones que usan el campo dejan de recibirlo. La eliminación no se puede deshacer. Antes de confirmar, Cashing muestra **Dónde se usa este campo**: cuántos clientes tienen el campo completado y qué segmentaciones filtran por él.
+
+## Segmentaciones
+
+### ¿Qué es una segmentación en Cashing?
+
+Una segmentación es un grupo de clientes que se usa como público de las [campañas](/es/cashing/recursos/pos-venda/campanhas) y de las [automatizaciones](/es/cashing/recursos/pos-venda/automacoes) en WhatsApp y en el correo electrónico. Está en **Clientes › Segmentaciones** y está disponible en los planes con Postventa.
+
+### ¿Qué tipos de segmentación existen?
+
+Cashing tiene cuatro tipos de segmentación, que se eligen en **Crear segmentación**:
+
+| Tipo en la lista | Cómo crear | Cómo cambia la lista |
+| --- | --- | --- |
+| **Automática** | **Por criterios** | Sola: quien pasa a cumplir las condiciones entra, quien deja de cumplirlas sale. |
+| **Planilla** | **Importar desde una planilla** (.csv o .xlsx) | Cada nueva planilla suma clientes a la lista. |
+| **Manual** | **Elegir clientes uno a uno** | Solo cambia cuando agregas o quitas clientes. |
+| **Captación** | **Por el formulario del sitio** | Quien se suscribe en el formulario entra solo. |
+
+El tipo no se puede cambiar después de crear la segmentación. Para cambiarlo, usa **Duplicar** (disponible en las segmentaciones automáticas y manuales) o crea otra.
+
+### ¿Cómo creo una segmentación por criterios?
+
+Crea la segmentación en **Clientes › Segmentaciones** y arma las condiciones; después, la lista se actualiza sola.
+
+<Steps>
+  <Step title="Elegir Por criterios">
+    En **Clientes › Segmentaciones**, haz clic en **Crear segmentación** y elige **Por criterios** o uno de los modelos listos.
+  </Step>
+  <Step title="Ponerle un nombre">
+    Completa **Nombre de la segmentación** (nombre interno, hasta 255 caracteres) y, si quieres, la **Descripción**.
+  </Step>
+  <Step title="Agregar las condiciones">
+    Haz clic en **Agregar condición**, elige el criterio e indica el valor. Se necesita al menos una condición. Mientras la armas, la pantalla muestra cuántos clientes entran hoy.
+  </Step>
+  <Step title="Guardar">
+    Guarda la segmentación. La lista se calcula al instante y pasa a actualizarse sola.
+  </Step>
+</Steps>
+
+### ¿Qué criterios puedo usar en una segmentación?
+
+Los criterios están separados por tema al momento de **Agregar condición**. Los principales:
+
+- **Compra**: tiempo desde la última compra, valor total en compras, valor de la última compra, fecha de la compra, estado del pedido, cantidad de artículos, forma de pago, dispositivo, origen (UTM) y canal de origen de la compra.
+- **Clientes**: perfil RFM, mes y día del cumpleaños, edad, sexo/género, ciudad, estado, canal de adquisición, cliente nuevo, cliente activo, datos del cliente completados, campos personalizados (**Propiedad personalizada**) y eventos enviados por la API.
+- **Productos**: categoría, producto, marca, valor del producto, stock y Avísame.
+- **Cupones**: usó cupón, tipo y valor del cupón.
+- **Cashback**: saldo de puntos, puntos por vencer, puntos por liberar, canje y total de puntos ganados.
+- **Leads**: origen y fecha de captura.
+
+También hay criterios de **Instagram** y **Creators**. Los operadores cambian según el criterio (es / no es, mayor que, entre, en los últimos N días y otros).
+
+### ¿Cuál es la diferencia entre "Todas", "Cualquiera" y "O también…" en las condiciones?
+
+En **Cómo combinar las condiciones**, **Todas** exige que el cliente cumpla todas las condiciones, y **Cualquiera** acepta a quien cumple al menos una. **O también…** crea alternativas: también entra en la segmentación quien cumpla cualquiera de ellas, aunque no cumpla las condiciones de arriba.
+
+### ¿Con qué frecuencia se actualiza una segmentación automática?
+
+Cashing recalcula las segmentaciones automáticas solo, cada cierto tiempo, y en el momento en que guardas un cambio. Las condiciones con fecha relativa a hoy (por ejemplo, puntos que vencen en los próximos días) cambian de clientes al cambiar el día. Una segmentación desactivada (**Desactivar** en **Clientes › Segmentaciones**) no se recalcula. La columna **Actualizada el** muestra el último cálculo.
+
+### ¿Qué modelos listos de segmentación existen?
+
+En **Crear segmentación**, el bloque **O empieza con un modelo listo** trae segmentaciones con condiciones ya completadas, que puedes ajustar antes de guardar:
+
+| Modelo | Condición inicial |
+| --- | --- |
+| **Todos los clientes** | Toda la base de la tienda |
+| **Nuevos clientes** | Cliente nuevo |
+| **Clientes fieles** | Total en compras superior a R$ 500 y cliente activo |
+| **Carrito abandonado** | Estado del pedido: carrito abandonado |
+| **Clientes inactivos** | Más de 60 días desde la última compra |
+| **Cumpleaños del mes** | Cumpleaños en el mes actual |
+| **Mayor ticket promedio** | Última compra superior a R$ 300 |
+| **Recuperación de clientes** | Más de 30 días desde la última compra y cliente activo |
+| **Alta frecuencia de compra** | Hasta 15 días desde la última compra |
+| **Esperando avísame** | Pidió aviso y todavía espera que el producto vuelva |
+| **Avisados por avísame** | Ya recibió el aviso de [Avísame](/es/cashing/recursos/vendas/avise-me) |
+
+### ¿Por qué un cliente sigue en la segmentación después de quitarlo?
+
+**Quitar de la lista** no saca al cliente que todavía cumple las condiciones de la segmentación: permanece porque la lista se actualiza por los criterios, y el panel avisa que el cliente sigue en la lista. Para quitarlo, ajusta las condiciones de la segmentación. En la segmentación **Manual**, que no tiene criterios, **Quitar de la lista** saca al cliente al instante.
+
+### ¿Cómo pongo un formulario de suscripción en mi sitio?
+
+Crea una segmentación **Por el formulario del sitio** en **Clientes › Segmentaciones**, elige los campos y guarda. Después, en **Cómo ponerlo en el sitio**, elige un camino:
+
+- **Crear la página con IA**: **Copiar pedido** copia un texto listo para pegar en Claude o en ChatGPT, que arma la página.
+- **Pegar el código en el sitio**: el HTML del formulario, para un bloque de HTML personalizado.
+- **Para desarrolladores**: la dirección del formulario y el envío por JavaScript, sin token. Cada visitante puede enviar hasta 10 veces por minuto.
+
+El formulario acepta hasta 15 campos además del correo electrónico, incluidos campos personalizados, y la persona tiene que completar al menos el correo electrónico o el WhatsApp. Prueba con tu propio correo electrónico: apareces en los clientes de la lista.
+
+### ¿Cómo confirmo que la persona pidió recibir mis mensajes?
+
+En el formulario de suscripción, activa **Pedir confirmación por correo (recomendado)**. La persona recibe un correo electrónico y solo entra en la lista después de hacer clic en el enlace, que vale por 7 días. Esto evita correos mal escritos y de robots, protege la reputación de tus envíos y registra que la persona pidió recibirlos. Para usarlo, el correo electrónico tiene que estar en el formulario y ser obligatorio. Quien pide no recibir más mensajes aparece en **Postventa › Bajas**.
+
+### ¿Cómo uso una segmentación en una campaña o automatización?
+
+Elige la segmentación como público al crear la [campaña](/es/cashing/recursos/pos-venda/campanhas) o la [automatización](/es/cashing/recursos/pos-venda/automacoes) en Postventa. Recuerda que solo las segmentaciones con **Estado** activo en **Clientes › Segmentaciones** se siguen recalculando. En la segmentación **Por el formulario del sitio**, el botón **Crear bienvenida** abre directamente una automatización de bienvenida para quien entra en la lista.
+
+## Matriz RFM
+
+### ¿Qué es la Matriz RFM de Cashing?
+
+La Matriz RFM clasifica a los clientes que ya compraron en diez perfiles, por **Recencia** (qué tan reciente fue la última compra), **Frecuencia** (cuántas veces compraron) y **Valor** (cuánto ya gastaron). Está en **Métricas › Matriz RFM** y muestra los indicadores **Clientes analizados**, **Ingresos totales**, **Base comprometida** e **Ingresos en riesgo**, con tres formas de ver: **Mapa**, **Lista** y **Calor**. Está disponible en el plan Escala y en los planes con Postventa.
+
+### ¿Cómo calcula Cashing las notas de recencia, frecuencia y valor?
+
+Cada cliente recibe una nota de 1 a 5 en cada eje, comparado con los demás clientes de la propia tienda: el 20% mejor en un eje recibe nota 5, el 20% siguiente 4, y así sucesivamente. Solo entran en el cálculo los pedidos pagados, y solo se clasifican los clientes con al menos una compra pagada. La Matriz RFM se recalcula cada hora.
+
+Como las notas son relativas a tu base, un mismo cliente puede cambiar de perfil sin volver a comprar: basta con que pase el tiempo o que otros clientes compren más.
+
+### ¿Qué significa cada perfil de la Matriz RFM?
+
+El perfil viene de la nota de recencia (R) y del promedio de las notas de frecuencia y valor (FV), en el orden de la tabla: vale el primer perfil cuyas reglas cumple el cliente.
+
+| Perfil | Regla | Acción recomendada en el panel |
+| --- | --- | --- |
+| **Campeón** | R 5 y FV 4 o 5 | Recompensa con beneficios exclusivos y pide reseñas y recomendaciones. |
+| **Fiel** | R 4 o más y FV 4 o 5 | Ofrece programa de fidelidad, cashback y productos complementarios. |
+| **Fiel en potencia** | R 3 o más y FV 3 o más | Incentiva la próxima compra con recomendaciones personalizadas y cupones. |
+| **Nuevo** | R 5 y FV 1 | Esmérate en la posventa y en un recorrido de bienvenida. |
+| **Prometedor** | R 4 o más y FV hasta 2 | Crea ofertas para la segunda compra. |
+| **Necesita atención** | R 3 y FV hasta 2 | Envía ofertas por tiempo limitado basadas en el historial de compras. |
+| **En riesgo** | R 2 y FV 3 o más | Lanza campañas de reactivación con un incentivo fuerte, como giftback. |
+| **No se puede perder** | R 1 y FV 4 o 5 | Prioriza el contacto directo y una oferta exclusiva. |
+| **Hibernando** | R 2 y FV hasta 2 | Prueba campañas de bajo costo con los productos más vendidos. |
+| **Perdido** | Los demás | Intenta una última reactivación; sin respuesta, reduce la inversión. |
+
+La **Base comprometida** suma Campeones, Fieles y Fieles en potencia. Los **Ingresos en riesgo** vienen de los clientes En riesgo y No se puede perder.
+
+### ¿Por qué la Matriz RFM está vacía?
+
+La Matriz RFM aparece en cuanto los pedidos de la tienda se sincronizan y los clientes se analizan. Los clientes sin compras pagadas no se clasifican, así que una tienda recién integrada o sin pedidos pagados muestra **Aún no hay clientes clasificados**. Si aparece **Sincronización en curso**, espera a que termine la sincronización con la plataforma.
+
+### ¿Cómo envío una campaña a un perfil de la Matriz RFM?
+
+En **Métricas › Matriz RFM**, haz clic en el perfil y usa **Crear campaña** o **Crear automatización**. La ventana del perfil también muestra **Quién está aquí**, con búsqueda por nombre, correo electrónico o teléfono. Otra opción es crear una segmentación en **Clientes › Segmentaciones** con el criterio **Perfil RFM**, que se puede combinar con otras condiciones.
+
+## Métricas
+
+### ¿Qué muestra la Visión general de las métricas?
+
+**Métricas › Visión general** muestra cómo le fue a la tienda en el período y cuánto trajo Cashing:
+
+- **Facturación de la tienda**, con el valor del período anterior y el gráfico **Ventas en el período** (total de la tienda y la parte **Con Cashing**).
+- **Resumen del período**: frases automáticas sobre lo que cambió.
+- Indicadores **Pedidos**, **Ticket promedio**, **LTV promedio**, **Clientes** (nuevos y recurrentes), **Recompra** y **Pedidos con Cashing**.
+- **Lo que trajo Cashing**: **Ventas con Cashing**, la parte que representan en la facturación, la división entre Conversión, Postventa y Creaty y la tarjeta **Por cada $1 del plan, Cashing trajo**, que divide las ventas con Cashing por el costo del plan en el período.
+
+### ¿Cómo calcula Cashing la facturación en las métricas?
+
+La facturación de las métricas suma solo pedidos pagados y no cancelados, por la fecha del pago, y descuenta el envío: el valor de cada pedido es el total pagado menos el envío. Los pedidos pendientes, cancelados y los carritos abandonados quedan fuera. La misma regla vale para el ticket promedio, las ventas con Cashing y los paneles.
+
+### ¿Cómo decide Cashing qué ventas vinieron de él?
+
+Cada pedido pagado cuenta para como máximo un frente de Cashing, en este orden de prioridad:
+
+1. **Creaty**: el pedido se acreditó a una creator (por su enlace o por su cupón) y la venta no se canceló.
+2. **Postventa**: el cliente llegó por el enlace de una campaña o de una automatización, o usó un cupón generado por el cashback o por una automatización.
+3. **Conversión**: el pedido pasó por otra herramienta de Cashing registrada en el pedido, como cupón, regalo, compra conjunta, descuento o envío.
+
+Los pedidos sin ninguna de esas marcas no entran en **Ventas con Cashing**. Como cada pedido cuenta una sola vez, la suma de los frentes es igual al total vendido con Cashing.
+
+### ¿Por qué los números de las métricas de Cashing son diferentes de los de mi plataforma?
+
+Las diferencias más comunes vienen de reglas de cálculo diferentes:
+
+- Cashing descuenta el envío de la facturación; muchas plataformas muestran el total con envío.
+- Cashing cuenta solo pedidos pagados y no cancelados, por la fecha del pago; la plataforma puede contar por la fecha del pedido o incluir pedidos pendientes.
+- Mientras la tienda se sincroniza con la plataforma, aparece **Sincronización en curso** y algunos números pueden estar incompletos.
+- Con el aviso **Los números de las métricas se están actualizando**, Cashing está reprocesando el historial de la tienda; algunos valores se ajustan solos en los próximos días.
+
+### ¿Cómo cambio el período de las métricas?
+
+Usa el filtro de período en el encabezado de cualquier pantalla de **Métricas**. Los atajos son **Hoy**, **Ayer**, **Últimos 7 días**, **Últimos 30 días**, **Este mes**, **Mes pasado**, **Últimos 6 meses**, **Este año** y **Año pasado**. Para fechas libres, usa **Selecciona las fechas** y haz clic en **Aplicar**; el período puede ser de hasta 2 años. Sin elección, las métricas muestran los **Últimos 30 días**.
+
+### ¿Con qué comparan los números las métricas?
+
+Cada número se compara con el período anterior equivalente: **Últimos 30 días** contra los 30 días anteriores, **Este mes** contra el mes pasado, **Este año** contra el año pasado. La variación aparece en las tarjetas ("+12,3% vs período anterior") y, en los gráficos, el período anterior es una línea punteada. Sin movimiento en el período anterior, aparece **Sin base en el período anterior**.
+
+### ¿Cómo oculto los valores de las métricas en la pantalla?
+
+Haz clic en el ícono de ojo del encabezado (**Ocultar valores**) en las áreas **Métricas** y **Creaty**. Los números, las columnas de valores y los gráficos quedan difuminados, algo útil para mostrar la pantalla sin exponer la facturación. Haz clic de nuevo (**Mostrar valores**) para volver. La elección queda guardada solo en el navegador que estás usando.
+
+### ¿Dónde veo las métricas de cada herramienta de Cashing?
+
+Abre **Métricas › Conversión** o **Métricas › Postventa** y elige la herramienta. En Conversión están **Cupones**, **Regalos**, **Compra conjunta**, **Descuentos**, **Avísame**, **Evaluaciones**, **Captura de prospectos**, **Guía de medidas** y **Probador virtual**; en Postventa, **Cashback**, **Automatizaciones** y **Campañas**. Cada página tiene números con comparación, el gráfico **Día a día**, rankings y, cuando tiene sentido, el embudo **Del interés a la compra**. Necesitas tener permiso para ver la herramienta.
+
+### ¿Por qué las métricas de una herramienta aparecen vacías?
+
+La página muestra **Ningún registro de** seguido del nombre de la herramienta cuando nada pasó por ella en el período. Por ejemplo, las métricas de [Cupones](/es/cashing/recursos/vendas/cupons) solo aparecen cuando un pedido pagado usa un cupón creado en Cashing. Haz clic en **Ver los últimos 6 meses** y revisa si la herramienta está activada. Si el frente completo no está en tu plan, la pantalla aparece con candado y el botón **Conocer**.
+
+### ¿Cómo creo un panel de métricas personalizado?
+
+Arma un panel con los números que sigues, a partir de un modelo o desde cero.
+
+<Steps>
+  <Step title="Crear el panel">
+    En el menú de **Métricas**, haz clic en **Nuevo panel** y completa el **Nombre del panel**.
+  </Step>
+  <Step title="Elegir un modelo">
+    Empieza con **Visión general**, **Análisis de ventas**, **Rendimiento de la tienda**, **Clientes y recompra**, **Lo que trajo Cashing**, **Creaty** o **En blanco**.
+  </Step>
+  <Step title="Agregar widgets">
+    Dentro del panel, haz clic en **Editar** y en **Agregar widget**. Responde **¿Qué métrica?**, opcionalmente **¿Cruzar con qué métrica?**, y **¿Cómo quieres verla?** (Tarjeta, Línea, Área, Barras, Barras + línea, Barras apiladas, Dona o Tabla).
+  </Step>
+  <Step title="Finalizar">
+    Ajusta el título, el ancho y **Comparar con el período anterior** en **Más opciones** y haz clic en **Finalizar**.
+  </Step>
+</Steps>
+
+Crear paneles está disponible en los planes con Postventa. En el menú **…** de cada panel están **Renombrar**, **Duplicar** y **Eliminar**; eliminar borra el panel y los widgets, pero las métricas siguen disponibles.
+
+### ¿Puedo ver las métricas solo de los clientes de una segmentación?
+
+Sí, en los paneles personalizados. Dentro del panel, abre los filtros y elige la segmentación en **¿Qué clientes?**: todos los widgets pasan a mostrar los números solo de los clientes de esa segmentación, por ejemplo la facturación de los clientes VIP o la recompra de quien entró por el formulario de suscripción. El filtro aparece para quien tiene acceso a las segmentaciones.
+
+### ¿Mi equipo ve los paneles de métricas que creé?
+
+No. Cada panel personalizado es de quien lo creó y aparece solo en el menú **Mis paneles** de esa persona. Cualquier persona del equipo puede armar sus propios paneles, y cada widget solo muestra números de las áreas que esa persona tiene permiso para ver; sin permiso, el widget muestra **No tienes acceso a esta métrica**.

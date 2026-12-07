@@ -3,75 +3,84 @@ title: "Campañas"
 description: "Cómo crear campañas en Cashing: envíos puntuales de WhatsApp y correo electrónico a segmentos de clientes en fechas comerciales, lanzamientos y liquidaciones."
 ---
 
-Mientras las **[Automatizaciones](/es/cashing/recursos/pos-venda/automacoes)** funcionan solas en el día a día, las **Campañas** son envíos puntuales que programas para fechas y segmentos específicos: lanzamientos, liquidación de stock, Black Friday, aniversario de la tienda, Día de la Madre, etc.
+Mientras las **[Automatizaciones](/es/cashing/recursos/pos-venda/automacoes)** funcionan solas en el día a día, las **Campañas** de Cashing son envíos puntuales de un mensaje de WhatsApp o de un correo electrónico a una segmentación, ahora o en un día y horario programados. Están en **Postventa › Campañas** y muestran quién abrió, hizo clic y compró.
 
 ## Cuándo usar una campaña
 
-- **Lanzamiento de un producto** nuevo para la base que probablemente lo va a disfrutar.
+- **Lanzamiento de un producto** nuevo para la base a la que probablemente le va a gustar.
 - **Fechas comerciales** (Black Friday, Cyber Monday, Navidad, Día de la Madre).
 - **Liquidación de stock** o rebajas centradas en una categoría.
-- **Reactivación masiva** de clientes inactivos con una oferta agresiva.
-- **Comunicación institucional** (cambio de horario, nueva tienda, novedades).
+- **Reactivación** de clientes que no compran hace algún tiempo, con una oferta.
+- **Comunicación institucional** (cambio de horario, nueva tienda, novedad).
 
 ## Segmentación
 
-El gran poder de las campañas de Cashing es enviar **el mensaje correcto al cliente correcto**. Puedes segmentar por:
+La campaña de Cashing va a una **segmentación**, creada en **Clientes › Segmentaciones**. Al crear la campaña eliges si va a **Clientes** (las segmentaciones de los clientes de la tienda) o a **Creators** (las segmentaciones de las creators de Creaty). Algunos criterios que usan las segmentaciones de clientes:
 
 <CardGroup cols={2}>
-  <Card title="RFM (Recencia, Frecuencia, Valor)" icon="chart-pie">
-    Filtra, por ejemplo, a los **clientes VIP** (compraron muchas veces, gastaron
-    mucho, recientemente) y envíales una oferta exclusiva.
+  <Card title="Perfil RFM" icon="chart-pie">
+    Recencia, frecuencia y valor: envía una oferta exclusiva a los mejores clientes.
   </Card>
   <Card title="Comportamiento de compra" icon="cart-shopping">
-    Quién compró de la categoría X, quién nunca compró, quién compró más de R$
-    500, etc.
+    Estado del pedido, tiempo desde la última compra, valor total en compras, categoría del producto.
   </Card>
-  <Card title="Engagement" icon="heart">
-    Quién abrió la última campaña, quién hizo clic, quién la ignoró.
-  </Card>
-  <Card title="Saldo de cashback" icon="wallet">
-    Quién tiene saldo por vencer, quién nunca lo usó, quién tiene más de R$ X disponible.
+  <Card title="Cashback" icon="wallet">
+    Saldo de puntos de cashback y puntos de cashback por vencer.
   </Card>
   <Card title="Fechas" icon="calendar">
-    Cumpleañeros del mes, clientes que compraron hace exactamente 30/60/90 días.
+    Mes de cumpleaños, fecha de la compra y fecha de captura del lead.
   </Card>
   <Card title="Ubicación" icon="map-pin">
-    Por estado o ciudad, útil para promociones de envío gratis regional.
+    Ciudad o estado, útil para promociones de envío gratis regional.
+  </Card>
+  <Card title="Leads" icon="user-plus">
+    Origen del lead e inscripción por el formulario de la segmentación.
   </Card>
 </CardGroup>
 
 ## Cómo crear una campaña
 
 <Steps>
-  <Step title="Elige el público">
-    Aplica los filtros de segmentación. Cashing muestra cuántos clientes lo van a
-    recibir antes del envío.
+  <Step title="Darle un nombre y elegir el canal">
+    En **Postventa › Campañas**, toca **Registrar**. Dale un nombre interno y elige **WhatsApp**
+    (una plantilla aprobada en tu número) o **Correo** (un correo electrónico armado en el editor). Elige el número
+    de WhatsApp o el remitente del correo. Cada campaña sale por un solo canal.
   </Step>
-  <Step title="Selecciona el canal">WhatsApp, correo electrónico o ambos en secuencia.</Step>
-  <Step title="Elige o crea la plantilla">
-    Usa una [plantilla de mensaje](/es/cashing/recursos/pos-venda/modelos-de-mensagem)
-    guardada o arma una desde cero.
+  <Step title="Elegir el público">
+    Elige **Clientes** o **Creators** y la segmentación. Cashing muestra cuántas personas la reciben.
+    Aquí también defines el **Descanso** (intervalo mínimo entre campañas para la misma persona) y
+    puedes marcar **No enviar a quien está en atención**.
   </Step>
-  <Step title="Programa el envío">
-    Envía en el momento o prográmalo para una fecha y hora específicas.
+  <Step title="Armar el mensaje">
+    En WhatsApp, elige un [Mensaje listo](/es/cashing/recursos/pos-venda/modelos-de-mensagem)
+    aprobado en el número y completa las variables. En el correo, completa el asunto, el nombre del remitente y el texto
+    de vista previa, y arma el contenido en el editor. Usa **Probar campaña** para recibir el mensaje
+    antes.
   </Step>
-  <Step title="Sigue los resultados">
-    Ve en tiempo real las entregas, aperturas, clics, ventas generadas y el ROI de la
-    campaña.
+  <Step title="Programar el envío">
+    Elige **Enviar ahora** o **Programar** para un día y horario (en el horario de la tienda).
+  </Step>
+  <Step title="Seguir los resultados">
+    Abre la campaña en la lista para ver envíos, aperturas, clics y ventas.
   </Step>
 </Steps>
 
+<Warning>
+  Una vez creada, la campaña de Cashing no se puede editar: solo pausar, reanudar o eliminar.
+  Para enviarla de nuevo con cambios, usa **Duplicar**.
+</Warning>
+
 ## Métricas por campaña
 
-Cada campaña enviada genera un informe con:
+Cada campaña de Cashing tiene una página de resultados con:
 
-- **Enviados / entregados / leídos** (en el caso de WhatsApp).
-- **Aperturas y clics** (en el correo electrónico).
-- **Ventas atribuidas** al tráfico de la campaña.
-- **Ingresos totales y ROI** (ingresos / costo de la campaña).
-- **Tasa de baja** (quién decidió darse de baja).
+- **Enviadas**, **Abrieron**, **Hicieron clic** y **Ventas** arriba.
+- **Entrega**: enviadas, en cola, rechazadas, con error, sin contacto válido y los motivos de quienes no la recibieron, con las tasas de rebote, baja y spam.
+- **Ventas de la campaña**: pedidos que llegaron por los enlaces del mensaje, ventas pagadas, facturación, conversión, costo del envío y **Retorno** (facturación por cada R$ 1 gastado).
+- **Medido por Meta** (WhatsApp): lectura, clics en el botón, tasa de clics y conversiones en el sitio.
+- Las pestañas **Mensaje**, **Aperturas**, **Clics**, **Envíos** y **Bajas**, con cada destinatario.
 
 <Tip>
-  No envíes a toda la base en todas las campañas. Segmenta bien y envía
-  con menos frecuencia. La base se "quema" rápido si se trata como spam.
+  No envíes a toda la base en todas las campañas. Segmenta bien y usa el **Descanso** para no
+  enviar campañas seguidas a la misma persona. La base se "quema" rápido si se trata como spam.
 </Tip>

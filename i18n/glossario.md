@@ -19,6 +19,40 @@ Os aplicativos da Mizui e as plataformas parceiras mostram a interface em portug
 
 Nas ocorrências seguintes do mesmo rótulo, na mesma página, basta o rótulo original. Se o rótulo é igual em espanhol (**Integrar**, **Continuar**, **Publicar**), não precisa de parênteses. Títulos de página, títulos de seção e textos explicativos são traduzidos normalmente.
 
+### Exceção: painel do Cashing
+
+O painel do Cashing tem interface em espanhol. Nas páginas do Cashing em espanhol, use o rótulo que o painel mostra em espanhol, sem o português e sem parênteses. Isso vale também para nomes de ferramentas que, nas outras páginas, seguem a tabela de termos (por exemplo, **Envío +** em vez de Frete+ e **Evaluaciones** em vez de reseñas). Plataformas parceiras (Nuvemshop, Bling etc.) continuam com a regra acima.
+
+| Painel em português | Painel em espanhol |
+| --- | --- |
+| Início | Inicio |
+| Métricas | Métricas |
+| Clientes | Clientes |
+| Conversas | Conversaciones |
+| Conversão | Conversión |
+| Pós-venda | Postventa |
+| Aplicativos | Aplicaciones |
+| Conta pessoal | Cuenta personal |
+| Cupons | Cupones |
+| Frete + | Envío + |
+| Brindes | Regalos |
+| Compre junto | Compra conjunta |
+| Descontos | Descuentos |
+| Avise-me | Avísame |
+| Avaliações | Evaluaciones |
+| Captura de leads | Captura de prospectos |
+| Guia de medidas | Guía de medidas |
+| Provador virtual | Probador virtual |
+| Automações | Automatizaciones |
+| Campanhas | Campañas |
+| Mensagens prontas | Mensajes listos |
+| Pesquisas | Encuestas |
+| Descadastramentos | Bajas |
+| Segmentações | Segmentaciones |
+| Desenvolvedores | Desarrolladores |
+
+Para um rótulo fora desta tabela, procure a mesma chave em `layers/*/app/locales/es.ts` do repositório do painel (cashingfront) e use o texto de lá.
+
 ## Termos
 
 | Português | Español |

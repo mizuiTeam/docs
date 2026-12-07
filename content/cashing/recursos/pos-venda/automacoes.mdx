@@ -3,64 +3,76 @@ title: "Automações"
 description: "Como criar automações no Cashing: fluxos de WhatsApp e e-mail disparados por gatilhos como carrinho abandonado, pós-compra e aniversário."
 ---
 
-As **Automações** são o motor do CRM de fidelização do Cashing. Em vez de você ter que mandar cada mensagem na mão, você cria fluxos que disparam **sozinhos** quando o cliente faz (ou deixa de fazer) algo na sua loja.
+As **Automações** do Cashing são fluxos que mandam mensagens sozinhos a partir de um acontecimento na loja: um pedido pago, um carrinho abandonado, um Pix que não foi pago, o aniversário do cliente. Você escolhe o que dispara (o gatilho) e o que acontece depois: esperar, mandar mensagem, dar cupom ou verificar algo. Elas ficam em **Pós-venda › Automações**.
 
 ## Gatilhos disponíveis
 
-Você pode disparar uma automação a partir de qualquer um destes eventos:
+O gatilho é o **Quando** do fluxo. Só entra quem fizer o gatilho com a automação ligada: pedidos de antes da automação não entram. Os gatilhos mais usados no Cashing:
 
-- **Carrinho abandonado** · cliente colocou item no carrinho e saiu sem fechar.
-- **Pós-compra** · imediatamente ou X dias depois da compra.
-- **Aniversário do cliente** · usa a data capturada na Captura de Leads.
-- **Recompra prevista** · prevê quando o cliente deveria comprar de novo e dispara antes.
-- **Reativação de inativos** · cliente sumiu há X dias / meses.
-- **Boas-vindas** · primeiro cadastro na loja.
-- **Pós-avaliação** · após o cliente deixar uma review.
+- **Status do pedido**: dispara quando o pedido muda para o status escolhido: **Pago**, **Aguardando Pagamento** (Pix ou boleto gerado), **Em preparação**, **Embalado**, **Enviado**, **Entregue**, **Retirado** (pedido de retirada que o cliente buscou na loja), **Cancelado** ou **Carrinho abandonado**.
+- **Valor, itens e forma de pagamento do pedido**: dispara quando um pedido é criado ou pago com o valor, a quantidade de itens ou a forma de pagamento escolhida.
+- **Mês de aniversário**: dispara no aniversário do cliente.
+- **Cliente criado**: dispara quando um cliente novo é cadastrado (painel, API, captura de leads, conversa).
+- **Origem do lead** e **Inscreveu-se pelo formulário**: disparam quando alguém vira lead, por exemplo pela captura de leads ou pelo formulário de uma segmentação.
+- **Produto voltou ao estoque (avise-me)**: dispara quando o produto que o cliente pediu no [Avise-me](/cashing/recursos/vendas/avise-me) volta ao estoque.
+- **Instagram** (com o Instagram da loja conectado): **Comentou num post**, **Comentou na live**, **Mandou uma palavra-chave na DM**, **Respondeu a um story** e **Marcou a loja num story**.
+- **Creators**, para o programa de creators da loja: entrou no programa, subiu de nível, fez uma venda, ficou sem vender, entre outros.
+
+<Note>
+  O status **Rejeitado** (pagamento recusado) não inicia uma automação no Cashing, porque a loja não avisa esse status. Ele pode ser usado numa verificação (**Se**) no meio do fluxo.
+</Note>
 
 ## Canais de envio
 
-Cada fluxo pode disparar por:
+Cada etapa **Enviar uma mensagem** do Cashing sai por um canal:
 
-- **WhatsApp** (via [API Oficial da Meta](/cashing/recursos/pos-venda/whatsapp-api)).
-- **E-mail** com identidade visual da loja.
-- **Os dois canais combinados** em sequência (ex: WhatsApp primeiro, e-mail como fallback se não responder).
+- **WhatsApp**, pela [API Oficial da Meta](/cashing/recursos/pos-venda/whatsapp-api), com um modelo de mensagem aprovado pela Meta no número que envia.
+- **E-mail**, montado no editor de e-mail com um modelo pronto ou em branco.
+
+Um mesmo fluxo pode ter etapas de WhatsApp e de e-mail. Com o Instagram conectado, há também **Mandar DM no Instagram** e **Responder o comentário**. Quem não tem telefone ou e-mail no cadastro pula a etapa daquele canal e segue no fluxo.
 
 ## Como funciona um fluxo
 
-Um fluxo é uma sequência de etapas com **espera** e **condições**. Exemplo de um clássico de carrinho abandonado:
+Um fluxo do Cashing é uma lista lida de cima para baixo: primeiro o gatilho, depois as etapas. As etapas disponíveis são **Esperar um tempo** (minutos, horas, dias ou semanas), **Enviar uma mensagem**, **Dar um cupom** e **Verificar algo (Se)**, que divide o caminho em **Sim** e **Não**. Exemplo do modelo pronto **Carrinho abandonado**:
 
 <Steps>
-  <Step title="Gatilho">Cliente abandona o carrinho.</Step>
-  <Step title="Espera 1h">Aguarda 1 hora.</Step>
-  <Step title="WhatsApp 1">
-    Manda mensagem amigável: _"Vi que você esqueceu algo no carrinho..."_.
+  <Step title="Gatilho: carrinho abandonado">
+    O fluxo começa quando o pedido fica com o status **Carrinho abandonado**.
   </Step>
-  <Step title="Espera 24h">Aguarda mais 24 horas.</Step>
-  <Step title="Condição: comprou?">
-    Se já comprou, encerra o fluxo. Se não, segue.
+  <Step title="Mandar o lembrete no WhatsApp">
+    Na hora, o cliente recebe um lembrete com o botão **Finalizar compra**, que leva ao carrinho.
   </Step>
-  <Step title="WhatsApp 2 com cupom">
-    Manda nova mensagem com **cupom de 5% de desconto** para fechar.
+  <Step title="Esperar 1 dia">O fluxo espera 1 dia.</Step>
+  <Step title="Verificar se o carrinho ainda está abandonado">
+    Se o cliente já comprou, o fluxo termina. Se não, segue.
+  </Step>
+  <Step title="Dar um cupom e mandar a oferta">
+    O Cashing gera um cupom de 10% só daquele cliente, válido por 2 dias, e manda no WhatsApp com
+    contagem regressiva.
   </Step>
 </Steps>
 
+Em **Configurações**, no editor, você define se as mensagens saem só em certos dias e horários (horário de Brasília), quem pode entrar de novo, se o cliente sai do fluxo quando comprar, o prazo de aprovação das mensagens com **Revisar antes de enviar** e a marcação dos links com UTM.
+
 ## Templates prontos
 
-Para acelerar, o Cashing já vem com vários **templates aprovados** de WhatsApp e e-mail (ver [Modelos de Mensagem](/cashing/recursos/pos-venda/modelos-de-mensagem)). Você só ajusta tom de voz e variáveis (nome, produto, valor) e ativa.
+Ao tocar em **Cadastrar** em **Pós-venda › Automações**, o Cashing oferece **Começar do zero** ou **Ou comece por um modelo pronto**. Os modelos vêm agrupados em **Recuperar vendas**, **Pedido e entrega**, **Fidelizar clientes**, **Datas e momentos**, **Novos contatos**, **Instagram** e **Creators**, e já trazem as etapas e o texto das mensagens de WhatsApp. Você revisa as mensagens, escolhe o número de WhatsApp e salva.
+
+As mensagens novas de WhatsApp vão para a Meta aprovar quando você salva a automação. Enquanto isso, a automação fica **Aguardando a Meta** e liga sozinha quando a Meta aprovar. Veja também [Modelos de Mensagem](/cashing/recursos/pos-venda/modelos-de-mensagem).
 
 ## Métricas de cada fluxo
 
-Cada automação ativa mostra no painel:
+Ao abrir uma automação do Cashing, você vê:
 
-- Quantos clientes entraram no fluxo.
-- Quantos abriram a mensagem.
-- Quantos converteram em venda.
-- Receita gerada e ROI.
+- **Visão geral**: vendas (receita, pedidos e ticket médio dos pedidos pagos que vieram da automação por link com UTM ou por cupom dela), números do WhatsApp (enviadas, entrega, leitura, respostas), do e-mail (enviados, entrega, abertura, cliques, descadastros, falhas) e dos cupons (gerados, usados, vendas com cupom).
+- **Dia a dia**: quem entrou e quanto a automação vendeu, por dia.
+- **O que cada etapa fez**: quantas pessoas passaram, esperam agora, receberam ou falharam em cada etapa.
+- **Histórico**: cada pessoa que entrou e onde está agora (**No fluxo**, **Concluiu**, **Cancelada** ou **Com falha**).
 
-Use isso para identificar quais fluxos pagam o Cashing sozinhos e onde vale otimizar copy ou tempo de espera.
+Use esses números para ver quais fluxos vendem mais e onde vale ajustar a mensagem ou o tempo de espera.
 
 <Tip>
-  Comece pelos 3 fluxos de maior ROI: **carrinho abandonado**, **pós-compra
-  pedindo recompra** e **reativação de inativos de 60 dias**. Só esses 3 já
-  justificam a assinatura na maioria das lojas.
+  Comece pelos modelos prontos de recuperação e recompra: **Carrinho abandonado**, **Pix ou boleto
+  pendente**, **Hora de comprar de novo** e **Reativação de clientes** (cupom para quem não compra há
+  60 dias).
 </Tip>

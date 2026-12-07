@@ -3,36 +3,45 @@ title: "Gestão de Creators"
 description: "Como cadastrar, comissionar, suspender, criar campanhas e pagar seus influenciadores, afiliados e vendedores."
 ---
 
-O Cashing permite gerenciar **três tipos de creator** em um só painel: **influenciadores**, **afiliados** e **vendedores da loja**. Para cada um você define modelo de comissionamento, gera cupom único, acompanha vendas e paga pela central financeira.
+O **Creators** do Cashing permite gerenciar **três tipos de creator** em um só painel: **influenciadores**, **afiliados** e **vendedores da loja**. Para cada um você define um modelo de comissionamento, vincula cupons, acompanha as vendas e exporta o que pagar.
+
+<Note>
+  O Creators é o programa de creators anterior ao **Creaty**. O Creaty é a evolução dele, com app para as creators, link e cupom automáticos e pagamentos no painel. O Creators aparece no menu **Creators**, logo abaixo do **Creaty**, e só o dono e os administradores da conta acessam.
+</Note>
 
 ## Como cadastrar um creator
 
 Você tem dois caminhos para trazer um creator para o programa:
 
-- **Cadastro manual:** o lojista cadastra direto pelo painel **Creators > Todos os creators > Adicionar**.
-- **Link público de inscrição:** o Cashing gera um link da sua loja que você divulga no Instagram, no rodapé do site ou em campanhas. Os interessados se candidatam sozinhos e você aprova ou recusa cada inscrição.
+- **Cadastro manual:** em **Creators › Todos os creators**, clique em **Cadastrar** e preencha nome completo, e-mail, telefone, data de nascimento, acesso ao painel de creators e o comissionamento. Depois do cadastro, quem muda os dados pessoais é o próprio creator.
+- **Link do painel dos afiliados:** em **Creators › Todos os creators**, clique em **Copiar link dos afiliados** e divulgue no Instagram, no rodapé do site ou em campanhas. Quem já é cadastrado entra por ele e quem é novo faz o cadastro. Cada inscrição aparece na lista como **Pedido**: use **Analisar pedido** para aprovar ou recusar. Dá para aprovar ou recusar vários pedidos de uma vez.
 
 <Tip>
-  Use o link público quando quiser escalar o programa. O cadastro manual é ideal
-  para parceiros estratégicos que você já tem contato direto.
+  Use o link do painel dos afiliados quando quiser escalar o programa. O cadastro manual é ideal
+  para parceiros estratégicos com quem você já tem contato direto.
 </Tip>
 
-## Cupom dinâmico ao aprovar
+## Cupom do creator ao aprovar
 
-Assim que você aprova um creator, o Cashing **gera automaticamente um cupom personalizado** com o nome dele + a porcentagem de desconto que você definir como padrão (ex: `JULIA10`, `MARCOS15`).
+Ao aprovar um pedido, você escolhe o **modelo de comissionamento** que o creator passa a ter. O cupom dele segue o que o modelo define:
 
-Esse cupom já vai vinculado ao perfil do creator, então toda venda usando esse código gera comissão automática para ele, sem você precisar amarrar nada manualmente.
+- **Cupom com o nome + desconto:** um cupom único com o nome do creator (ex: `ANA15`).
+- **Cupom aleatório:** um código aleatório com o desconto escolhido.
+- **Escolher depois:** o cupom não é criado agora; você vincula um na página do creator.
+- **Cupom da loja:** um cupom que já existe na loja (modelos antigos).
+
+As vendas com os cupons vinculados ao creator contam para ele, sem você precisar amarrar nada manualmente.
 
 ### Editar o cupom de um creator
 
-Se quiser trocar o cupom associado depois:
+Se quiser trocar os cupons associados depois:
 
 <Steps>
-  <Step title="Abra o creator">Em **Todos os creators**, clique no nome dele.</Step>
-  <Step title="Edite o cupom">No campo **Cupom**, abaixo do nome, clique em **Editar**.</Step>
-  <Step title="Selecione ou crie">
-    Escolha um dos cupons existentes na lista. Se ainda não criou, vá em
-    **Vendas > Cupons > Cadastrar** e depois volte aqui.
+  <Step title="Abrir o creator">Em **Creators › Todos os creators**, clique no creator.</Step>
+  <Step title="Editar os cupons">No quadro **Cupons e links**, clique em **Editar**.</Step>
+  <Step title="Selecionar os cupons">
+    Escolha os cupons na lista e clique em **Salvar**. Se o cupom ainda não existe, crie em
+    **Conversão › Cupons** (botão **Cadastrar**) e depois volte aqui.
   </Step>
 </Steps>
 
@@ -48,23 +57,24 @@ Se quiser trocar o cupom associado depois:
 
 Cada creator pode receber:
 
-- **% por venda:** comissão variável proporcional ao que ele vendeu no período.
-- **Valor fixo mensal:** um cachê fixo, independente do volume.
+- **Por venda:** uma comissão sobre cada venda com o cupom ou o link do creator, em porcentagem da venda ou valor fixo por venda.
+- **Por mês:** um valor fixo por mês, vendendo ou não.
+- **Mensal + por venda:** um valor fixo por mês e uma comissão sobre cada venda.
 
-Você pode salvar **modelos padrão** (ex: _Iniciante 5%_, _Pro 10%_, _VIP 15%_) e reutilizar em novos cadastros sem reconfigurar tudo do zero.
+Os modelos ficam em **Creators › Modelos de comissionamento**. Cada modelo define o cupom, o desconto (porcentagem, valor fixo ou frete grátis), como o creator recebe e o **dia de fechamento** do mês (de 1 a 30). Você pode salvar vários modelos (ex: _Influenciadores 10%_, _Afiliados 5%_) e reutilizar em novos cadastros sem reconfigurar tudo do zero. A loja precisa de pelo menos um modelo; excluir um modelo deixa os creators dele sem comissionamento até você escolher outro.
 
 ### Alterar o comissionamento de um creator
 
 <Steps>
-  <Step title="Abra o creator">
-    Em **Todos os creators**, localize e clique em **Editar**.
+  <Step title="Abrir o creator">
+    Em **Creators › Todos os creators**, clique no creator e depois em **Editar**.
   </Step>
-  <Step title="Vá em Modelo de comissionamento">
-    Role até a seção **Modelo de comissionamento**.
+  <Step title="Ir em Comissionamento">
+    Role até a seção **Comissionamento**.
   </Step>
-  <Step title="Escolha ou personalize">
-    Selecione um modelo salvo ou descreva uma regra personalizada para esse
-    creator específico.
+  <Step title="Escolher o modelo ou as regras">
+    Em **Como definir?**, escolha **Um modelo pronto** (o cupom e a comissão seguem o modelo) ou
+    **Regras só dele** (o cupom e a comissão valem só para este creator) e salve.
   </Step>
 </Steps>
 
@@ -78,56 +88,57 @@ Você pode salvar **modelos padrão** (ex: _Iniciante 5%_, _Pro 10%_, _VIP 15%_)
 
 ## Campanhas e calendário
 
-A seção **Campanhas** é onde você organiza as ações de divulgação com prazos e materiais. Cada campanha pode ter:
+Em **Creators › Campanhas** você organiza as ações de divulgação com os creators. Cada campanha pode ter:
 
-- **Briefing** com o que o creator deve falar / mostrar.
-- **Regras de divulgação** (formatos, hashtags, marcações).
-- **Período de vigência** (datas de início e fim).
-- **Materiais de apoio** (imagens, vídeos, copy sugerida).
+- **Nome** e **cor no calendário**.
+- **Quem participa:** todos os creators, creators escolhidos ou os creators de alguns modelos de comissionamento.
+- **Período** (início e fim). Sem período, a campanha aparece no calendário de todo mês.
+- **Briefing:** uma descrição do que os creators precisam saber para divulgar e um arquivo em PDF ou imagem.
 
-A campanha aparece automaticamente no painel do creator, que vê tudo o que precisa para executar.
+A campanha aparece na página dos creators que participam.
 
 ### Calendário de campanhas
 
-No **calendário**, você visualiza:
+Em **Creators › Calendário**, você visualiza:
 
-- Todas as campanhas ativas e futuras em um só lugar.
-- Os creators que já postaram em cada campanha.
-- Lacunas no mês que precisam de mais ação de divulgação.
+- As campanhas mês a mês, em um só lugar.
+- A visão por campanhas ou por creators.
+- Quantas postagens cada creator já fez em cada campanha.
 
-É a ferramenta ideal para o time de marketing planejar lançamentos, sazonais e Black Friday sem perder nenhuma janela.
+É a ferramenta ideal para o time de marketing planejar lançamentos, datas sazonais e Black Friday sem perder nenhuma janela.
 
 ## Suspender um creator
 
 Quer pausar o acesso de alguém sem apagar o histórico?
 
 <Steps>
-  <Step title="Abra o creator">
-    Em **Todos os creators**, clique em **Editar** no creator desejado.
+  <Step title="Abrir o creator">
+    Em **Creators › Todos os creators**, clique no creator e depois em **Editar**.
   </Step>
   <Step title="Suspender">
-    Role até o final da página e clique em **Suspender acesso**.
+    No menu **…** do topo da página, clique em **Suspender acesso**.
   </Step>
-  <Step title="Confirme">
-    Confirme a ação. O cupom dele para de funcionar e ele perde acesso ao
-    painel, mas os dados e métricas históricas ficam preservados.
+  <Step title="Confirmar">
+    Confirme a ação. O creator deixa de ver a loja no painel de creators até ser reativado, e os
+    dados e o histórico de vendas ficam preservados. Para devolver o acesso, use **Reativar acesso**
+    na mesma página.
   </Step>
 </Steps>
 
-## Central de pagamentos
+## Quanto pagar a cada creator
 
-A central de pagamentos calcula automaticamente quanto cada creator deve receber no período (com base nas vendas atribuídas pelo cupom dele) e organiza tudo para o seu financeiro.
+O Creators não faz o pagamento: ele calcula as comissões e exporta uma planilha para o seu financeiro pagar por fora.
 
 <Steps>
-  <Step title="Vá em Métricas">
-    Acesse o menu **Métricas** dentro de Creators.
+  <Step title="Ir em Métricas">
+    Acesse **Creators › Métricas**.
   </Step>
-  <Step title="Filtre o período">
-    Escolha o intervalo que você quer fechar (ex: mês anterior).
+  <Step title="Filtrar o período">
+    Escolha o intervalo que você quer fechar (ex: mês anterior) e, se quiser, o tipo de creator.
   </Step>
-  <Step title="Exporte a planilha">
-    Clique em exportar. A planilha já vem com o **valor exato a pagar para cada
-    creator** no período selecionado, pronta para o financeiro processar.
+  <Step title="Exportar a planilha">
+    Clique em **Exportar**. A planilha pode trazer, para cada creator, o valor vendido, a
+    porcentagem de comissão, a comissão, o tipo e o método de pagamento e a chave PIX.
   </Step>
 </Steps>
 
@@ -141,15 +152,14 @@ A central de pagamentos calcula automaticamente quanto cada creator deve receber
 
 ## Painel exclusivo do creator
 
-Cada creator aprovado recebe acesso ao próprio painel (no link configurado no [primeiro acesso](/cashing/recursos/creators/primeiro-acesso)), onde vê em tempo real:
+Cada creator com **Acesso ao painel de creators** entra no painel da loja (pelo link configurado no [primeiro acesso](/cashing/recursos/creators/primeiro-acesso)), onde vê:
 
-- **Campanhas ativas** com briefing e materiais.
-- **Cupom dele** com a % de desconto vigente.
-- **Vendas realizadas** atribuídas ao cupom.
-- **Comissão acumulada** no período.
+- **Cupons** dele.
+- **Vendas** atribuídas a ele.
+- **Campanhas** de que participa.
 
-Isso reduz drasticamente o atendimento manual para tirar dúvidas de "quanto eu vendi?" e mantém o creator engajado vendo seus próprios resultados.
+Isso reduz o atendimento manual para tirar dúvidas de "quanto eu vendi?" e mantém o creator engajado vendo os próprios resultados.
 
-## Limitações atuais
+## Link exclusivo de divulgação
 
-- **Rastreamento por cupom:** as vendas são atribuídas ao creator pelo cupom usado no checkout. Links rastreáveis (UTM exclusivos) estão no roadmap, mas ainda não estão disponíveis.
+Além do cupom, cada creator pode ter um **link exclusivo de divulgação**: as vendas feitas por esse link contam para ele. Ligue a opção em **Creators › Todos os creators**, em **Configurações**. O link de cada creator aparece no quadro **Cupons e links** da página dele.

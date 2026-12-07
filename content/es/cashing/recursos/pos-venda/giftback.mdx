@@ -3,48 +3,60 @@ title: "Giftback"
 description: "Cupón por un porcentaje de lo que gastó el cliente, válido por tiempo limitado, para acelerar la recompra."
 ---
 
-El **Giftback** es un cupón por un **porcentaje del valor gastado** en la compra anterior, con un **plazo de validez corto**, que se entrega justo después de la venta. Es la herramienta clásica del "segundo ladrillo" del CRM: aprovechas la euforia de la primera compra para asegurar la siguiente.
+El **Giftback** es un cupón de **valor fijo calculado como porcentaje del pedido** que el cliente acaba de pagar, con **plazo de validez**, que se entrega después de la venta. En Cashing, el Giftback no es una pantalla propia: es un tipo de cupón de las [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes) y tiene un modelo listo con el nombre **Giftback** en **Postventa › Automatizaciones**.
 
 ## Cómo funciona
 
 <Steps>
   <Step title="El cliente compra X reales">
-    Ejemplo: el cliente cierra un pedido de R$ 200.
+    Ejemplo: se paga un pedido de R$ 200. El modelo **Giftback** empieza con el
+    disparador de pedido pagado.
   </Step>
   <Step title="Recibe un cupón por un % del valor gastado">
-    Definiste, por ejemplo, **15% de giftback**. El sistema genera
-    automáticamente un cupón de R$ 30 (15% de R$ 200) a su nombre.
+    El paso **Dar un cupón**, con el tipo **Giftback**, genera un cupón de valor
+    fijo. Con 10% (el valor predeterminado del modelo), el cliente recibe un cupón de R$ 20. El
+    código es único y de un solo uso.
   </Step>
-  <Step title="Con un plazo de validez corto">
-    Este cupón es válido por X días (ej.: **15 días**). La urgencia es el motor
-    de la conversión.
+  <Step title="Con plazo de validez">
+    El cupón vale por la cantidad de días definida en **Vale por**, contados a partir
+    de su generación. En el modelo listo, son 30 días.
   </Step>
-  <Step title="Lo recibe por WhatsApp / correo electrónico">
-    El cupón le llega al cliente por mensaje, con el valor exacto y la fecha
-    límite destacados.
+  <Step title="Lo recibe por WhatsApp">
+    En el modelo listo, un día después de la compra el cliente recibe un mensaje de
+    WhatsApp con el valor y un botón para copiar el código. Si no vuelve a
+    comprar, recibe un recordatorio con cuenta regresiva cerca del vencimiento.
   </Step>
 </Steps>
 
 ## Reglas configurables
 
-- **% de giftback** sobre el valor gastado (ej.: 10%, 15%, 20%).
-- **Validez en días** (ej.: 7, 15, 30 días).
-- **Valor mínimo de compra** para generar el giftback.
-- **Valor mínimo del pedido** para usar el cupón (ej.: genera R$ 30, pero solo vale en compras superiores a R$ 100).
-- **Categorías** elegibles o bloqueadas.
+En el paso **Dar un cupón** de la automatización, con el tipo de descuento **Giftback**:
 
-## Giftback vs Cashback: ¿cuál usar?
+- **Cuánto del pedido vuelve**: el porcentaje del valor del pedido (hasta 100%).
+- **Vale por**: la validez del cupón en días (hasta 365 días).
+- **Inicio del código**: el prefijo del código, solo con letras y números. El resto es aleatorio.
+
+<Note>
+  Si la automatización no tiene un pedido en el disparador (cumpleaños, por ejemplo), el
+  Giftback se convierte en un cupón porcentual. En pedidos muy pequeños, cuando el valor
+  redondeado queda en R$ 0,00, el cupón no se crea.
+</Note>
+
+Las esperas, los mensajes y las condiciones (por ejemplo, enviar el recordatorio solo a quien no volvió a comprar) son pasos comunes de la automatización, que puedes cambiar como quieras.
+
+## Giftback vs. Cashback: ¿cuál usar?
 
 Los dos aceleran la recompra, pero son herramientas diferentes:
 
-| Giftback                                 | Cashback                                       |
-| ---------------------------------------- | ---------------------------------------------- |
-| Cupón único, plazo corto                 | Saldo acumulable, plazo medio                  |
-| Urgencia fuerte (úsalo en 15 días)       | Engagement continuo                            |
-| Ideal para acelerar la 2.ª compra        | Ideal para fidelizar a partir de la 3.ª        |
-| No tiene misiones                        | Tiene misiones para ganar saldo extra          |
+| Giftback                                          | Cashback                                          |
+| ------------------------------------------------- | ------------------------------------------------- |
+| Cupón único, creado por una automatización        | Puntos que se acumulan con cada compra pagada     |
+| El valor sale directo del pedido que lo activó    | El cliente cambia los puntos por cupón cuando quiere |
+| Se configura en **Postventa › Automatizaciones**  | Se configura en **Postventa › Cashback**          |
+| No tiene misiones                                 | Tiene misiones, check-in y acciones que dan puntos |
 
 <Tip>
-  La estrategia ganadora: **giftback agresivo (20%, 7 días) en la primera compra**
-  para asegurar la segunda, y **cashback continuo (5%)** después para fidelizar.
+  Usa el Giftback para asegurar la segunda compra con un plazo corto y el
+  [Cashback](/es/cashing/recursos/pos-venda/cashback) para fidelizar a quien ya
+  compra con frecuencia.
 </Tip>

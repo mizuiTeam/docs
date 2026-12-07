@@ -3,38 +3,56 @@ title: "Descuentos"
 description: "Cómo crear descuentos progresivos en Cashing: rangos por valor del carrito, Lleva X Paga Y, combinación con otras promociones y fechas de activación."
 ---
 
-El módulo de **Descuentos** es donde creas las **reglas de incentivo por volumen**. En lugar de simplemente bajar el precio de todo, condicionas el descuento a un comportamiento (alcanzar un valor, llevar más unidades, comprar en una fecha específica), lo que aumenta el ticket promedio sin destruir el margen.
+El módulo de **Descuentos**, en **Conversión › Descuentos**, es donde creas las **reglas de incentivo por volumen**. En lugar de simplemente bajar el precio de todo, condicionas el descuento a un comportamiento (llevar más unidades, alcanzar un valor de carrito), aumentando el ticket promedio sin destruir el margen. El descuento es automático: el cliente no necesita código.
+
+Para crearlo, haz clic en **Registrar**, dale un nombre (solo tú lo ves) y responde **¿Cómo funciona el descuento?**. El tipo no cambia después de creado. Descuentos está disponible a partir del plan **Elite**.
 
 ## Descuento progresivo en el subtotal
 
-La regla clásica: **cuanto mayor es el valor del carrito, mayor es el descuento**. Defines rangos de incentivo, por ejemplo:
+La regla clásica: **cuanto mayor es el valor del carrito, mayor es el descuento**. Con el tipo **Por valor del carrito**, defines rangos de incentivo, por ejemplo:
 
-- A partir de R$ 200: R$ 20 de descuento.
-- A partir de R$ 350: R$ 50 de descuento.
-- A partir de R$ 500: R$ 100 de descuento.
+- Carrito desde R$ 200: R$ 20 de descuento.
+- Carrito desde R$ 350: R$ 50 de descuento.
+- Carrito desde R$ 500: R$ 100 de descuento.
 
-El cliente siempre ve el siguiente nivel y se siente incentivado a aumentar el pedido.
+Cada rango tiene un descuento en % o R$ y debe ser mayor que el anterior. Vale el rango más alto alcanzado, y un descuento puede tener hasta 10 rangos. El cliente ve el siguiente nivel y se siente incentivado a aumentar el pedido.
 
 ## Formatos admitidos
 
-- **Descuento en el subtotal** (ej.: R$ X OFF a partir de R$ Y).
-- **Leve X Pague Y** (Lleva X, paga Y) (ej.: lleva 3, paga 2).
-- **Próximamente:** descuento por unidad y descuento en el envío.
+- **Progresivo:** más artículos, más descuento (ej.: a partir de 3 productos, 10% OFF).
+- **Por valor del carrito:** carrito más grande, descuento mayor.
+- **Lleva X, paga Y** (ej.: lleva 3 paga 2). El cliente debe pagar menos artículos de los que lleva. Con **Repetir cada X artículos**, cada grupo completo recibe el beneficio: con "Lleva 5, paga 4", quien lleva 10 gana 2 gratis. Los artículos gratis son los más baratos entre los productos donde vale el descuento.
+
+En la sección **Cuándo vale**, el **Pedido mínimo** puede ser **Sin mínimo**, **Valor mínimo** o **Cantidad mínima**, según el tipo. En la sección **Dónde vale**, elige **Toda la tienda**, **Categorías** o **Productos**; esta elección no cambia después de creada.
 
 ## Combinación con cupones, regalos y otras promociones
 
-En **Descontos > Limite de uso** (Descuentos > Límite de uso), decides si la campaña se **acumula** con:
+En la sección **Junto con otras promociones**, en **Puede sumarse con**, desmarcas lo que no puede usarse junto con el descuento:
 
-- **Cupones** que el cliente ya tiene.
-- **Regalos** activos en el carrito.
-- Otras campañas en paralelo.
+- **Regalos** en el carrito.
+- **Cupones** que aplique el cliente.
+- **Productos en promoción**.
 
-Esto te da control total para sumar incentivos cuando tiene sentido (ej.: Black Friday) o proteger el margen en fechas normales.
+Un descuento que no se suma con **Regalos** tiene prioridad: cuando el carrito alcanza ese descuento, ningún regalo vale en esa compra. En la misma sección, **Contar regalos como productos** hace que los regalos cuenten para alcanzar los rangos, y en tiendas Nuvemshop **Vale para kits de Nuvemshop** extiende el descuento a los kits armados en Nuvemshop.
+
+Esto te da control para acumular incentivos cuando tiene sentido (ej.: Black Friday) o proteger el margen en fechas regulares.
+
+## Dónde aparece el descuento en la tienda
+
+En la sección **En la tienda**, en **Dónde aparece el descuento**, elige:
+
+- **Etiqueta en la vitrina:** sobre la foto de los productos, con el **Texto de la etiqueta** (hasta 40 caracteres).
+- **Carrito.**
+- **Página del producto:** un bloque con los rangos y cuánto falta para el siguiente.
+
+El tipo **Por valor del carrito** aparece solo en el carrito. Los colores de la etiqueta pueden ser los predeterminados o exclusivos de este descuento. En **…** › **Personalizar**, están los **Colores predeterminados de las etiquetas** y **Dónde queda el bloque** en la página del producto: **Debajo del precio**, **Antes del botón de compra** o **Después del botón de compra**.
 
 ## Ventana de activación
 
-Puedes programar la **fecha y hora exactas** de inicio y fin de cada campaña. Úsalo para crear:
+En **Validez**, elige **Con fechas** para programar el inicio y el fin de cada descuento (la fecha final cuenta el día entero). Úsalo para crear:
 
 - Promociones de fin de semana.
-- Flash sales de algunas horas.
+- Campañas cortas, como un fin de semana de ofertas.
 - Campañas de temporada (Navidad, Día de la Madre, aniversario de la tienda) que se activan y desactivan solas, sin que tengas que acordarte.
+
+Mientras no llega la fecha de inicio, el descuento aparece como **Programado** en la lista; después de la fecha final, como **Vencido**.

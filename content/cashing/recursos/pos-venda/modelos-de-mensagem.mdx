@@ -1,67 +1,76 @@
 ---
-title: "Modelos de Mensagem"
+title: "Mensagens prontas"
 description: "Como usar os modelos de mensagem do Cashing: templates de WhatsApp e e-mail com variáveis dinâmicas, prontos para automações e campanhas."
 ---
 
-Os **Modelos de Mensagem** são templates reutilizáveis de WhatsApp e e-mail que você usa nas [Automações](/cashing/recursos/pos-venda/automacoes) e [Campanhas](/cashing/recursos/pos-venda/campanhas). Em vez de escrever mensagem do zero toda vez, você monta uma vez, salva, e reaplica.
+As **Mensagens prontas** (modelos de mensagem) são textos de WhatsApp e e-mails reutilizáveis que você usa nas [Automações](/cashing/recursos/pos-venda/automacoes) e [Campanhas](/cashing/recursos/pos-venda/campanhas). Em vez de escrever a mensagem do zero toda vez, você monta uma vez em **Pós-venda › Mensagens prontas**, salva e reaplica.
 
 ## Variáveis dinâmicas
 
-Cada modelo aceita variáveis que são substituídas pelos dados do cliente / pedido na hora do envio:
+No texto, os **Dados do cliente** são substituídos pelos dados de cada cliente e pedido na hora do envio. Para inserir um dado, toque nele acima do texto ou digite `@` no texto para buscar. Alguns dos dados disponíveis:
 
-- `{{nome_cliente}}` · primeiro nome.
-- `{{produto}}` · nome do último produto comprado / abandonado.
-- `{{valor}}` · valor do pedido ou do cupom.
-- `{{cupom}}` · código de cupom personalizado.
-- `{{validade}}` · data limite do cupom / saldo.
-- `{{saldo_cashback}}` · saldo atual do cliente.
-- `{{loja}}` · nome da sua loja.
+- **Primeiro nome do cliente** e **Nome completo do cliente**.
+- **Número do pedido**, **Total do pedido**, **Status do pedido**, **Forma de pagamento**.
+- **Link do carrinho** e **Subtotal do carrinho**.
+- **Código do cupom** e **Valor/percentual do cupom**.
+- **Transportadora**, **Código de rastreio** e **Link de rastreio**.
+- **Link de avaliação do pedido**.
+- **Saldo de cashback liberado em dinheiro**, **Cashback do pedido em dinheiro** e **Validade do cashback do pedido**.
 
-Exemplo de mensagem com variáveis:
+Exemplo do modelo pronto **Carrinho abandonado**:
 
-> Oi `{{nome_cliente}}`, vi que você curtiu `{{produto}}` mas não terminou
-> a compra. Que tal fechar agora com **`{{cupom}}`** e ganhar 10% off? Vale
-> só até `{{validade}}`. ❤️ `{{loja}}`
+> Oi, Maria! Vimos que você deixou alguns itens no carrinho 🛒
+>
+> O total ficou em R$ 149,90 e seus produtos ainda estão separados. Que tal
+> finalizar agora, antes que acabem?
+
+Também dá para criar um **Dado manual**, preenchido por quem envia a mensagem (na conversa, na campanha ou na automação), como um horário de retirada.
 
 ## Templates já prontos
 
-O Cashing entrega uma biblioteca inicial com modelos validados pela Meta para os principais cenários:
+Ao criar uma mensagem, você pode começar por um texto pronto e ajustar o que quiser:
 
 <CardGroup cols={2}>
   <Card title="Carrinho abandonado" icon="cart-shopping">
-    Versões amigável (1ª tentativa) e com cupom (2ª tentativa).
+    Lembra o cliente dos produtos que ficaram no carrinho.
   </Card>
-  <Card title="Pós-compra" icon="box">
-    Confirmação, agradecimento, pedido de avaliação.
+  <Card title="Pedido confirmado, enviado e entregue" icon="truck-fast">
+    Avisos do pedido, com o código de rastreio no envio.
   </Card>
   <Card title="Boas-vindas" icon="hand-wave">
-    Para novos cadastros, apresentando a marca e oferecendo cupom de welcome.
+    Recebe quem acabou de se cadastrar, com um cupom.
   </Card>
   <Card title="Aniversário" icon="cake-candles">
-    Mensagem de feliz aniversário com mimo (cupom ou cashback extra).
+    Parabeniza o cliente com um cupom de presente.
   </Card>
-  <Card title="Recompra prevista" icon="rotate">
-    "Já vai dar tempo de você pedir aquele produto X de novo?"
+  <Card title="Recompra" icon="rotate">
+    Chama de volta quem não compra há um tempo.
   </Card>
-  <Card title="Reativação de inativos" icon="bell">
-    Para clientes que sumiram há 60+ dias, com oferta agressiva.
+  <Card title="Pedir avaliação" icon="star">
+    Pede a opinião do cliente depois da entrega.
   </Card>
-  <Card title="Saldo a expirar" icon="hourglass-half">
-    "Você tem R$ X de cashback expirando em Y dias."
+  <Card title="Cashback disponível" icon="coins">
+    Lembra o cliente do saldo de cashback para usar.
   </Card>
-  <Card title="Lançamento / novidade" icon="sparkles">
-    Para campanhas pontuais de produtos novos.
+  <Card title="Cupom e Voltou ao estoque" icon="ticket">
+    Envia um cupom ou avisa quem pediu avise-me. Para e-mail, há também
+    Novidades da semana.
   </Card>
 </CardGroup>
 
 ## Aprovação de templates (WhatsApp)
 
-Para mandar mensagens de **marketing** pelo WhatsApp ([API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api)), o template precisa estar **aprovado pela Meta**. Os templates inclusos no Cashing já vêm pré-aprovados. Quando você cria um template novo, o sistema submete para aprovação automaticamente (geralmente liberado em poucas horas).
+Toda mensagem de WhatsApp precisa ser **aprovada pela Meta** antes de ser usada em campanhas e automações, inclusive as que começam de um texto pronto. Ao tocar em **Enviar para aprovação**, a mensagem vai para a Meta em cada número de WhatsApp escolhido ([API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api)). A análise leva de alguns minutos a 24 horas, e a situação muda sozinha na lista: **Em análise**, **Aprovada** ou **Recusada**.
+
+- **Recusada**: ajuste o texto e use **Corrigir e reenviar**.
+- **Aprovada**: a Meta não deixa mudar o texto. Para mudar, duplique a mensagem e envie a nova versão.
+- **Tipo**: você escolhe **Promoções e novidades** (Marketing) ou **Avisos de pedido** (Utilidade). A Meta confere e pode aprovar com outro tipo, e é o tipo aprovado que define o preço de cada envio.
 
 <Note>
-  Mensagens de **utilidade** (confirmação de pedido, código de rastreio, aviso
-  de entrega) e mensagens dentro de **janela de atendimento** (cliente respondeu
-  nas últimas 24h) podem ser enviadas livremente, sem template aprovado.
+  E-mails não passam por aprovação: ao salvar, o e-mail já pode ser usado em
+  campanhas e automações. Nas **Conversas**, texto livre no WhatsApp só pode ser
+  enviado até 24 horas depois da última mensagem do cliente; fora dessa janela,
+  é preciso usar uma mensagem aprovada.
 </Note>
 
 ## Boas práticas de copy
@@ -71,4 +80,4 @@ Para mandar mensagens de **marketing** pelo WhatsApp ([API Oficial Meta](/cashin
 - **Urgência real**, não inventada. Validade verdadeira do cupom funciona melhor que pressão falsa.
 - **Texto curto no WhatsApp**. Se passou de 5 linhas no celular, encurte.
 - **Imagem só quando agrega**. Foto bonita do produto ajuda; banner genérico atrapalha.
-- **Sempre dê opção de sair** (descadastro fácil). Reduz reclamações e protege o número.
+- **Sempre dê opção de sair** (descadastro fácil). Em **Como o cliente sai do marketing?**, use o botão **Parar de receber** ou o rodapé "Responda SAIR para não receber mais.". Reduz reclamações e protege o número.
