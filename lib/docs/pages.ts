@@ -103,21 +103,6 @@ export function slugFromParams(slug: string[]): string {
   return slug.map((part) => decodeURIComponent(part)).join('/');
 }
 
-/** Parâmetros da rota .md: o slug completo, com o prefixo do idioma. */
-export function getMarkdownParams(): { slug: string[] }[] {
-  return getAllPages()
-    .filter((page) => page.slug)
-    .map((page) => ({ slug: page.slug.split('/') }));
-}
-
-/** Parâmetros da rota [lang]/[...slug]: o slug sem o prefixo do idioma. */
-export function getLocalePageParams(locale: string): { slug: string[] }[] {
-  const prefix = slugPrefix(locale);
-  return getAllPages()
-    .filter((page) => page.locale === locale && page.slug.length > prefix.length)
-    .map((page) => ({ slug: page.slug.slice(prefix.length).split('/') }));
-}
-
 /** Página a partir dos parâmetros da rota [lang]/[...slug]. */
 export function getLocalePage(locale: string, slug: string[]): Page | undefined {
   const page = getPage(`${slugPrefix(locale)}${slugFromParams(slug)}`);

@@ -2,6 +2,7 @@ import 'server-only';
 import Image from 'next/image';
 import type { ComponentProps } from 'react';
 import sharp from 'sharp';
+import { getBuildData } from '@/lib/build-data';
 import { cached } from '@/lib/cache';
 import { resolveContentPath } from '@/lib/docs/paths';
 
@@ -16,6 +17,9 @@ const PRINT_DENSITY = 1.5;
 const MAX_HEIGHT = 'min(70vh, 40rem)';
 
 async function readSize(src: string): Promise<{ width: number; height: number } | undefined> {
+  // Em produção as imagens não estão no servidor: os tamanhos vêm do build (scripts/build-data.mjs).
+  const buildSizes = getBuildData()?.imageSizes;
+  if (buildSizes) return buildSizes[decodeURI(src)];
   try {
     const { width, height } = await sharp(resolveContentPath(decodeURI(src).slice(1))).metadata();
     return width && height ? { width, height } : undefined;

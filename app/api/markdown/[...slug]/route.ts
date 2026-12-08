@@ -1,11 +1,11 @@
-import { getPage, getMarkdownParams, slugFromParams } from '@/lib/docs/pages';
+import { getPage, slugFromParams } from '@/lib/docs/pages';
 import { pageToMarkdown } from '@/lib/export/markdown';
 import { absoluteUrl } from '@/lib/seo/page';
 
-// Atende /pagina.md (rewrite em next.config.ts), como no Mintlify.
+// Atende /pagina.md (rewrite em next.config.ts), como no Mintlify. Gerada no primeiro acesso e guardada em
+// cache, como as páginas (gerar todas no build estoura o limite de tamanho do deploy no Amplify).
 export const dynamic = 'force-static';
-export const dynamicParams = false;
-export const generateStaticParams = getMarkdownParams;
+export const generateStaticParams = () => [];
 
 export async function GET(_request: Request, { params }: { params: Promise<{ slug: string[] }> }) {
   const page = getPage(slugFromParams((await params).slug));

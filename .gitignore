@@ -11,6 +11,9 @@ next-env.d.ts
 # assets copiados de content/ (images/, videos/, favicon/...) por scripts/sync-assets.mjs
 public/
 
+# dados do build (scripts/build-data.mjs)
+generated/
+
 # env
 .env*
 !.env.example

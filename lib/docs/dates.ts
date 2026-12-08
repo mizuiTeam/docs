@@ -1,6 +1,7 @@
 import 'server-only';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
+import { getBuildData } from '@/lib/build-data';
 
 let gitDates: Map<string, string> | undefined;
 
@@ -33,6 +34,8 @@ function readGitDates(): Map<string, string> {
 
 /** Data ISO 8601 da última alteração de um arquivo do content/ (ou undefined). */
 export function getLastModified(filePath: string): string | undefined {
+  const buildDates = getBuildData()?.gitDates;
+  if (buildDates) return buildDates[path.relative(process.cwd(), filePath).split(path.sep).join('/')];
   gitDates ??= readGitDates();
   return gitDates.get(path.relative(process.cwd(), filePath).split(path.sep).join('/'));
 }

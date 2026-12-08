@@ -11,7 +11,7 @@
     "i18n:mark": "node scripts/i18n-mark.mjs",
     "predev": "npm run sync-assets",
     "dev": "node scripts/dev.mjs",
-    "prebuild": "npm run sync-assets && npm run docs:check",
+    "prebuild": "npm run sync-assets && npm run docs:check && node scripts/build-data.mjs",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",

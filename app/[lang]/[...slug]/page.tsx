@@ -8,7 +8,7 @@ import { TableOfContents } from '@/components/page/table-of-contents';
 import { getConfig } from '@/lib/docs/config';
 import { getDefaultLocale, getLocales } from '@/lib/docs/locales';
 import { getPageContext } from '@/lib/docs/navigation';
-import { getLocalePage, getLocalePageParams, getPageTranslations, isLegacyPage } from '@/lib/docs/pages';
+import { getLocalePage, getPageTranslations, isLegacyPage } from '@/lib/docs/pages';
 import { compilePage } from '@/lib/mdx/compile';
 import { getRequestMessages, setRequestLocale } from '@/lib/i18n/request';
 import { OG_SIZE, ogImageHref, pageLastModified, seoTitle } from '@/lib/seo/page';
@@ -18,13 +18,12 @@ interface Props {
   params: Promise<{ lang: string; slug: string[] }>;
 }
 
-// Todas as páginas são geradas no build. Um caminho desconhecido cai no notFound() abaixo,
-// que mostra o 404 do idioma com o layout do site (dynamicParams = false usaria o 404 genérico).
+// Cada página é gerada no primeiro acesso e guardada em cache: gerar todas no build estoura o limite de
+// tamanho do deploy no Amplify. Um caminho desconhecido cai no notFound() abaixo, que mostra o 404 do
+// idioma com o layout do site.
+export const dynamic = 'force-static';
 export const dynamicParams = true;
-
-export function generateStaticParams({ params }: { params: { lang: string } }) {
-  return getLocalePageParams(params.lang);
-}
+export const generateStaticParams = () => [];
 
 const ogLocale = (locale: string) => locale.replace('-', '_');
 

@@ -89,7 +89,7 @@ O build roda o `docs:check` antes. Um link quebrado ou uma imagem inexistente im
 
 O Amplify recusa um deploy com mais de 230 MB (páginas geradas, `public/` e dependências do servidor). Para ficar longe desse limite:
 
-- as imagens de compartilhamento (`/api/og/...`) são geradas no primeiro acesso e ficam em cache, em vez de saírem todas no build;
+- as páginas, as versões `.md` e as imagens de compartilhamento (`/api/og/...`) são geradas no primeiro acesso e ficam em cache, em vez de saírem todas no build (só as páginas somavam 130 MB). O que elas precisam e só existe no build (datas do git e tamanhos das imagens) fica em `generated/build-data.json`, gravado por `scripts/build-data.mjs`;
 - vídeos entram comprimidos (veja "Imagens e vídeos" no `AGENTS.md`). Um vídeo de tela de 30 s fica em cerca de 1 MB.
 
 Se o deploy falhar com "The size of the build output exceeds the max allowed size", procure primeiro a mídia mais pesada: `du -sh content/videos content/images`.

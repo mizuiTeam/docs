@@ -39,9 +39,12 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     minimumCacheTTL: 60 * 60 * 24,
   },
-  // Lidos em tempo de execução: o content/ pelo servidor MCP e pelas imagens de compartilhamento, que também
+  // Lidos em tempo de execução: o content/ pelas páginas e versões .md (geradas no primeiro acesso), com os
+  // dados do build (lib/build-data.ts); pelo servidor MCP; e pelas imagens de compartilhamento, que também
   // usam o logo e a fonte Inter (lib/seo/og-image.tsx).
   outputFileTracingIncludes: {
+    '/[lang]/[...slug]': ['./content/docs.json', './content/**/*.mdx', './content/**/*.md', './generated/build-data.json'],
+    '/api/markdown/**': ['./content/docs.json', './content/**/*.mdx', './content/**/*.md', './generated/build-data.json'],
     '/mcp': ['./content/docs.json', './content/**/*.mdx', './content/**/*.md'],
     '/api/og/**': [
       './content/docs.json',
