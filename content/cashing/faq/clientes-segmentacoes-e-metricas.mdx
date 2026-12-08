@@ -4,395 +4,548 @@ sidebarTitle: "Clientes e métricas"
 description: "Respostas sobre clientes, importação, campos personalizados, segmentações, Matriz RFM e métricas da Mizui, incluindo como as vendas são atribuídas."
 ---
 
-Respostas curtas para as dúvidas mais comuns sobre a base de clientes da Mizui, as segmentações, a Matriz RFM e as métricas. Os caminhos de menu estão escritos exatamente como aparecem no painel da Mizui.
+Respostas curtas para as dúvidas mais comuns sobre a base de clientes da Mizui, as segmentações, a Matriz RFM e as métricas. Clique numa pergunta para ver a resposta. Os caminhos de menu estão escritos do jeito que aparecem no painel da Mizui.
 
 ## Clientes
 
 Para o passo a passo completo, veja [Clientes](/cashing/recursos/clientes/clientes).
 
-### De onde vêm os clientes que aparecem na Mizui?
+<AccordionGroup>
+  <Accordion title="De onde vêm os clientes que aparecem na Mizui?">
+    Os clientes chegam sozinhos, pela loja conectada e pelas ferramentas da Mizui. Também podem entrar por planilha ou por cadastro manual.
 
-Os clientes chegam à Mizui automaticamente, pela loja integrada e pelas ferramentas que coletam contatos, ou entram por importação e cadastro manual. Para saber por onde cada cadastro chegou, veja a coluna **Origem** em **Clientes › Todos clientes**:
+    Para saber por onde cada cliente chegou, veja a coluna **Origem** em **Clientes › Todos clientes**:
 
-- **Loja**: veio da plataforma da loja virtual conectada.
-- **Cashback**, **Avaliações**, **Captura de leads**, **Avise-me**, **Provador virtual** e **Formulário de inscrição**: veio de uma ferramenta da Mizui.
-- **Creaty**, **WhatsApp** e **Instagram**: veio desses canais.
-- **Importação**: entrou por planilha.
-- **Cadastro manual**: alguém da equipe cadastrou no painel.
+    - **Loja**: veio da plataforma da loja virtual conectada.
+    - **Cashback**, **Avaliações**, **Captura de leads**, **Avise-me**, **Provador virtual** e **Formulário de inscrição**: veio de uma ferramenta da Mizui.
+    - **Creaty**, **WhatsApp** e **Instagram**: veio desses canais.
+    - **Importação**: entrou por planilha.
+    - **Cadastro manual**: alguém da equipe cadastrou no painel.
 
-O filtro **De onde veio o cliente?** separa a lista por essas origens.
+    O filtro **De onde veio o cliente?** separa a lista por essas origens.
+  </Accordion>
+  <Accordion title="Como encontro um cliente ou filtro a lista de clientes?">
+    Em **Clientes › Todos clientes**, use a busca **Buscar por cliente** ou os filtros da lista:
 
-### Como encontro um cliente ou filtro a lista de clientes?
+    - **De onde veio o cliente?**: a origem do cadastro.
+    - **Data de cadastro**: períodos prontos ou datas que você escolhe.
+    - **Mais filtros**: total gasto, perfil RFM, formulário de inscrição, campos personalizados e os outros critérios das segmentações. O cliente precisa atender a todos os filtros escolhidos. Os critérios estão em [Segmentações](/cashing/recursos/clientes/segmentacoes).
 
-Use a busca **Buscar por cliente** em **Clientes › Todos clientes** e os filtros da lista. Os filtros disponíveis são:
+    A lista pode ser ordenada por **Mais recentes**, **Mais antigos**, **Maior total gasto**, **Menor total gasto**, **Mais pedidos**, **Compra mais recente**, **Nome (A–Z)** e **Nome (Z–A)**.
 
-- **De onde veio o cliente?** (a origem do cadastro).
-- **Data de cadastro**, com períodos prontos ou datas escolhidas.
-- **Mais filtros**: total gasto, perfil RFM, formulário de inscrição, campos personalizados e os demais critérios das segmentações. O cliente precisa atender a todos os filtros escolhidos. Os critérios estão descritos em [Segmentações](/cashing/recursos/clientes/segmentacoes).
+    A busca, os filtros e a ordem ficam no endereço da página. Assim, um link copiado abre a lista do mesmo jeito.
 
-A lista pode ser ordenada por **Mais recentes**, **Mais antigos**, **Maior total gasto**, **Menor total gasto**, **Mais pedidos**, **Compra mais recente**, **Nome (A–Z)** e **Nome (Z–A)**. Como a busca, os filtros e a ordem ficam no endereço da página, um link copiado abre a lista do mesmo jeito.
+    <Note>
+      **Mais filtros** está disponível nos planos com Pós-venda.
+    </Note>
+  </Accordion>
+  <Accordion title="Como cadastro um cliente manualmente na Mizui?">
+    Em **Clientes › Todos clientes**, clique em **Cadastrar** e preencha o formulário **Novo cliente**:
 
-<Note>
-  **Mais filtros** está disponível nos planos com Pós-venda.
-</Note>
+    - **Quem é**: **Nome** (pelo menos 3 letras) e **E-mail**.
+    - **Contato**: **Telefone / WhatsApp**. Para número de outro país, comece com + e o código (ex.: +351).
+    - **Mais informações** (opcionais): **CPF ou CNPJ**, **Data de nascimento** (DD/MM/AAAA) e **Gênero**. Sem gênero escolhido, a Mizui deduz pelo primeiro nome.
+    - **Campos personalizados** da loja, todos opcionais.
 
-### Como cadastro um cliente manualmente na Mizui?
+    É obrigatório informar o telefone ou o e-mail.
 
-Em **Clientes › Todos clientes**, clique em **Cadastrar** e preencha o formulário **Novo cliente**:
+    Cadastrar, editar e abrir a ficha de clientes funciona em todos os planos pagos da Mizui.
+  </Accordion>
+  <Accordion title="Por que não consigo alterar o e-mail de um cliente?">
+    O e-mail não muda depois do cadastro, porque é ele que identifica o cliente na Mizui.
 
-- **Quem é**: **Nome** (pelo menos 3 letras) e **E-mail**.
-- **Contato**: **Telefone / WhatsApp**. Para número de outro país, comece com + e o código (ex.: +351).
-- **Mais informações** (opcionais): **CPF ou CNPJ**, **Data de nascimento** (DD/MM/AAAA) e **Gênero**. Se o gênero não for escolhido, a Mizui o deduz pelo primeiro nome.
-- **Campos personalizados** da loja, todos opcionais.
+    Os outros dados continuam editáveis: nome, telefone, CPF ou CNPJ, data de nascimento, gênero e campos personalizados. Para editar, vá em **Clientes › Todos clientes**, abra o menu da linha e clique em **Editar**.
+  </Accordion>
+  <Accordion title="O que aparece na ficha do cliente?">
+    A ficha reúne tudo o que a Mizui sabe sobre a pessoa, em quatro abas:
 
-É obrigatório informar o telefone ou o e-mail. Cadastrar e editar clientes e abrir a ficha deles são recursos disponíveis em todos os planos pagos da Mizui.
+    - **Visão geral**:
+      - **Última compra**, **Pedidos** e **Total gasto** (só pedidos pagos), **Ticket médio** e **Pontos disponíveis**;
+      - o gráfico **Comportamento de compra**;
+      - o **Perfil RFM**: o grupo do cliente na Matriz RFM;
+      - as **Previsões**: LTV previsto (quanto se espera que o cliente gaste na loja ao longo do tempo), risco de parar de comprar, de quanto em quanto tempo compra e a próxima compra esperada;
+      - as **Preferências**: categorias e produtos mais comprados;
+      - os **Campos personalizados**.
+    - **Pedidos**: os pedidos do cliente, com status, valor e o histórico de cada um.
+    - **Cashback**: **Pontos disponíveis**, **Pontos futuros** e o **Extrato de cashback**.
+    - **Dados**: os dados de cadastro e contato.
 
-### Por que não consigo alterar o e-mail de um cliente?
+    Para abrir a ficha, clique no cliente em **Clientes › Todos clientes**.
+  </Accordion>
+  <Accordion title="Por que o Perfil RFM, as Previsões ou as Preferências não aparecem na ficha do cliente?">
+    Esses blocos dependem do plano e do histórico de compras do cliente.
 
-O e-mail identifica o cliente na Mizui e não pode ser alterado depois do cadastro. Na edição (**Clientes › Todos clientes**, menu da linha › **Editar**), os outros dados continuam editáveis: nome, telefone, CPF ou CNPJ, data de nascimento, gênero e campos personalizados.
+    O Perfil RFM e as Preferências fazem parte do plano Escala e dos planos com Pós-venda. Fora deles, a ficha mostra o aviso **Disponível nos planos com inteligência de clientes**.
 
-### O que aparece na ficha do cliente?
+    Com o plano certo:
 
-A ficha do cliente reúne tudo o que a Mizui sabe sobre a pessoa, em quatro abas:
+    - O **Perfil RFM** mostra **Ainda sem perfil** enquanto o cliente não tem compras pagas.
+    - As **Previsões** aparecem quando o histórico de pedidos da loja já foi sincronizado e calculado.
+    - As **Preferências** só consideram compras pagas.
+  </Accordion>
+  <Accordion title="Como adiciono pontos de cashback para um cliente manualmente?">
+    Abra o cliente em **Clientes › Todos clientes** e clique em **Adicionar Pontos**.
 
-- **Visão geral**: **Última compra**, **Pedidos** e **Total gasto** (só pedidos pagos), **Ticket médio**, **Pontos disponíveis**, o gráfico **Comportamento de compra**, o **Perfil RFM** (o grupo do cliente na Matriz RFM), as **Previsões** (LTV previsto, ou seja, quanto se espera que o cliente gaste na loja ao longo do tempo; risco de parar de comprar, de quanto em quanto tempo compra e a próxima compra esperada), as **Preferências** (categorias e produtos mais comprados) e os **Campos personalizados**.
-- **Pedidos**: os pedidos do cliente, com status, valor e o histórico de cada pedido.
-- **Cashback**: **Pontos disponíveis**, **Pontos futuros** e o **Extrato de cashback**.
-- **Dados**: os dados de cadastro e contato.
+    1. Informe a **Quantidade de pontos**.
+    2. Escolha a **Validade dos pontos** ou uma **Data de expiração** (precisa ser no futuro).
+    3. Clique em **Adicionar**.
 
-Para abrir a ficha, clique no cliente em **Clientes › Todos clientes**.
+    O lançamento aparece no **Extrato de cashback** como **Registro manual**.
 
-### Por que o Perfil RFM, as Previsões ou as Preferências não aparecem na ficha do cliente?
+    Errou? Você pode apagar o lançamento manual do extrato em até 48 horas, pela opção **Excluir registro**.
 
-Esses blocos da ficha dependem do plano e do histórico de compras do cliente. O Perfil RFM e as Preferências fazem parte do plano Escala e dos planos com Pós-venda; fora deles, a ficha mostra o aviso **Disponível nos planos com inteligência de clientes**. Já com o plano certo:
+    Os pontos fazem parte do [Cashback](/cashing/recursos/pos-venda/cashback/como-funciona), que depende de um plano com Pós-venda.
+  </Accordion>
+  <Accordion title="Como vejo onde está o pedido de um cliente?">
+    Abra o cliente em **Clientes › Todos clientes**, vá na aba **Pedidos** e clique no pedido. O **Histórico do pedido** mostra:
 
-- O **Perfil RFM** mostra **Ainda sem perfil** enquanto o cliente não tem compras pagas.
-- As **Previsões** aparecem quando a loja tem o histórico de pedidos sincronizado e calculado.
-- As **Preferências** só consideram compras pagas.
+    - **Onde está agora**: aguardando pagamento, pago aguardando envio, despachado, entregue ou cancelado, com o código e o link de rastreio.
+    - **Período do pedido**: quanto tempo levou cada etapa (até o pagamento, preparação, transporte e total).
+    - O prazo prometido na finalização da compra e se a entrega atrasou.
+    - **Linha do tempo**: cada mudança do pedido e de onde ela veio.
 
-### Como adiciono pontos de cashback para um cliente manualmente?
+    Para buscar na hora os dados mais novos da plataforma, clique em **Atualizar**. O histórico se atualiza em alguns segundos.
 
-Abra o cliente em **Clientes › Todos clientes** e clique em **Adicionar Pontos**. Informe a **Quantidade de pontos** e a **Validade dos pontos** (ou uma **Data de expiração**, que precisa ser no futuro) e clique em **Adicionar**. O lançamento aparece no **Extrato de cashback** como **Registro manual**.
+    Se a transportadora não informou nenhum evento de rastreio, o pedido só aparece como entregue quando a loja marcar a entrega na plataforma.
+  </Accordion>
+  <Accordion title="Como importo minha base de clientes para a Mizui?">
+    Envie uma planilha **.xlsx**, **.xls** ou **.csv** pelo menu **…** da lista de clientes.
 
-Se precisar desfazer, você pode apagar o lançamento manual do extrato em até 48 horas, pela opção **Excluir registro**. Os pontos fazem parte do [Cashback](/cashing/recursos/pos-venda/cashback/como-funciona), que depende de um plano com Pós-venda.
+    <Steps>
+      <Step title="Abrir a importação">
+        Em **Clientes › Todos clientes**, abra o menu **…** no topo da tela e clique em **Importar**. Se precisar, use **Baixar planilha modelo**.
+      </Step>
+      <Step title="Enviar a planilha">
+        Clique em **Escolha a planilha** ou arraste o arquivo para a janela.
+      </Step>
+      <Step title="Conferir as colunas">
+        A Mizui reconhece sozinha as colunas com nomes comuns, como "nome", "e-mail", "celular" e "cpf". Em **Ajustar colunas**, indique qual coluna corresponde a cada campo ou marque **Não importar**. Para conferir os dados, use **Ver as primeiras linhas**.
+      </Step>
+      <Step title="Importar">
+        Clique em **Importar**. O botão mostra quantas linhas vão entrar. A importação continua sozinha: você pode fechar a janela com **Fechar e continuar depois**.
+      </Step>
+    </Steps>
+  </Accordion>
+  <Accordion title="Quais colunas a planilha de importação de clientes aceita?">
+    A importação aceita estes campos: **Nome do cliente**, **E-mail**, **Telefone**, **CPF / CNPJ**, **Gênero**, **Aniversário**, **Saldo de pontos** e **Expiração dos pontos**.
 
-### Como vejo onde está o pedido de um cliente?
+    Cada linha precisa ter pelo menos um e-mail válido ou um telefone válido. É por eles que a Mizui reconhece o cliente. O nome e os outros campos são opcionais.
 
-Abra o cliente em **Clientes › Todos clientes**, vá na aba **Pedidos** e clique no pedido. O **Histórico do pedido** mostra:
+    Para trazer o saldo de cashback de outra plataforma, inclua a coluna **Saldo de pontos** e, se quiser, **Expiração dos pontos**.
+  </Accordion>
+  <Accordion title="O que acontece se eu importar um cliente que já está cadastrado?">
+    O cliente não é duplicado. A Mizui reconhece a pessoa pelo e-mail ou, sem e-mail, pelo telefone, mesmo que o número esteja escrito em outro formato.
 
-- **Onde está agora**: aguardando pagamento, pago aguardando envio, despachado, entregue ou cancelado, com o código e o link de rastreio.
-- **Período do pedido**: quanto tempo levou cada etapa (até o pagamento, preparação, transporte e total).
-- O prazo prometido na finalização da compra e se a entrega atrasou.
-- **Linha do tempo**: cada mudança do pedido e de onde ela veio.
+    - Os pontos de cashback da planilha são somados ao saldo que o cliente já tem.
+    - Um campo vazio na planilha não apaga o dado que já estava no cadastro.
+  </Accordion>
+  <Accordion title="Por que algumas linhas da importação de clientes não entraram?">
+    Na maioria das vezes, a linha não tinha um e-mail válido nem um telefone válido.
 
-Para buscar na hora os dados mais recentes da plataforma, clique em **Atualizar**: o histórico se atualiza em alguns segundos. Se a transportadora não informou nenhum evento de rastreio, o pedido só aparece como entregue quando a loja marcar a entrega na plataforma.
+    Quando a importação termina como **Concluída com erros**, algumas linhas ficaram de fora. Clique em **Ver erros** para ver o número de cada linha e o motivo. Os contadores mostram quantas linhas foram **Importadas**, **Ignoradas** e **Com erro**.
 
-### Como importo minha base de clientes para a Mizui?
+    Se aparecer **A importação falhou**, nenhuma linha entrou. Confira se a planilha abre no Excel e tente de novo.
+  </Accordion>
+  <Accordion title="Como exporto minha lista de clientes?">
+    Em **Clientes › Todos clientes**, aplique os filtros que quiser, abra o menu **…** e clique em **Exportar**.
 
-Você importa a base de clientes enviando uma planilha **.xlsx**, **.xls** ou **.csv** pelo menu **…** da lista de clientes.
+    - A planilha sai com os filtros da tela: busca, origem, data de cadastro e **Mais filtros**. Sem filtros, ela traz todos os clientes.
+    - Em **Escolher colunas**, marque as que quiser entre **Cliente**, **Email**, **Telefone**, **Origem**, **Total gasto** e **Data de nascimento**.
 
-<Steps>
-  <Step title="Abrir a importação">
-    Em **Clientes › Todos clientes**, abra o menu **…** no topo da tela e clique em **Importar**. Se precisar, use **Baixar planilha modelo**.
-  </Step>
-  <Step title="Enviar a planilha">
-    Clique em **Escolha a planilha** ou arraste o arquivo para a janela.
-  </Step>
-  <Step title="Conferir as colunas">
-    A Mizui reconhece sozinha as colunas com nomes comuns (como "nome", "e-mail", "celular", "cpf"). Em **Ajustar colunas**, indique qual coluna corresponde a cada campo ou marque **Não importar**. Para conferir os dados, use **Ver as primeiras linhas**.
-  </Step>
-  <Step title="Importar">
-    Clique em **Importar** (o botão mostra quantas linhas vão entrar). A importação continua em segundo plano: você pode fechar a janela com **Fechar e continuar depois**.
-  </Step>
-</Steps>
+    Em alguns minutos, o arquivo .xlsx chega no e-mail de quem pediu.
 
-### Quais colunas a planilha de importação de clientes aceita?
+    Para exportar só os clientes de uma segmentação, use a ação **Exportar** da segmentação em **Clientes › Segmentações**.
 
-A importação de clientes da Mizui entende estes campos: **Nome do cliente**, **E-mail**, **Telefone**, **CPF / CNPJ**, **Gênero**, **Aniversário**, **Saldo de pontos** e **Expiração dos pontos**.
+    <Note>
+      Exportar clientes está disponível a partir do plano Elite e exige a permissão de exportar clientes na equipe.
+    </Note>
+  </Accordion>
+  <Accordion title="Como excluo um cliente da Mizui?">
+    Em **Clientes › Todos clientes**, abra o menu da linha do cliente, clique em **Excluir cliente** e confirme em **Sim, excluir**.
 
-Cada linha precisa ter pelo menos um e-mail válido ou um telefone válido, porque é por eles que o cliente é reconhecido. O nome e os outros campos são opcionais. Para trazer o saldo de cashback de outra plataforma, inclua a coluna **Saldo de pontos** e, se quiser, **Expiração dos pontos**.
+    A exclusão não pode ser desfeita. A opção só aparece para quem tem permissão de excluir clientes.
+  </Accordion>
+  <Accordion title="Como peço a data de aniversário do cliente na finalização da compra?">
+    Em **Clientes › Todos clientes**, abra o menu **…** e clique em **Customização**.
 
-### O que acontece se eu importar um cliente que já está cadastrado?
+    1. Ligue **Coletar data de aniversário no Checkout**.
+    2. Em **Nome do campo personalizado**, escreva como o campo aparece para o cliente (ex.: "Data de aniversário", até 50 caracteres).
 
-O cliente não é duplicado: a Mizui reconhece a pessoa pelo e-mail ou, sem e-mail, pelo telefone, mesmo que o número esteja escrito em outro formato. Os pontos de cashback da planilha são somados ao saldo que o cliente já tem. Um campo vazio na planilha não apaga o dado que já estava salvo no cadastro.
-
-### Por que algumas linhas da importação de clientes não entraram?
-
-Quando a importação termina como **Concluída com erros**, é porque algumas linhas não entraram. Clique em **Ver erros** para ver o número de cada linha e o motivo. O motivo mais comum é a linha não ter um e-mail válido nem um telefone válido. Os contadores mostram quantas linhas foram **Importadas**, **Ignoradas** e **Com erro**. Se a situação for **A importação falhou**, nenhuma linha entrou: confira se a planilha abre no Excel e tente de novo.
-
-### Como exporto minha lista de clientes?
-
-Em **Clientes › Todos clientes**, aplique os filtros que quiser, abra o menu **…** e clique em **Exportar**. A planilha sai com os filtros da tela (busca, origem, data de cadastro e **Mais filtros**); sem filtros, a planilha traz todos os clientes. Em **Escolher colunas**, marque as que quiser entre **Cliente**, **Email**, **Telefone**, **Origem**, **Total gasto** e **Data de nascimento**.
-
-Em alguns minutos, o arquivo .xlsx chega no e-mail de quem pediu a exportação. Para exportar só os clientes de uma segmentação, use a ação **Exportar** da segmentação em **Clientes › Segmentações**.
-
-<Note>
-  Exportar clientes está disponível a partir do plano Elite e exige a permissão de exportar clientes na equipe.
-</Note>
-
-### Como excluo um cliente da Mizui?
-
-Em **Clientes › Todos clientes**, abra o menu da linha do cliente, clique em **Excluir cliente** e confirme em **Sim, excluir**. A exclusão é irreversível, e a opção só aparece para quem tem permissão de excluir clientes.
-
-### Como peço a data de aniversário do cliente na finalização da compra?
-
-Em **Clientes › Todos clientes**, abra o menu **…** e clique em **Customização**. Ligue **Coletar data de aniversário no Checkout** e, em **Nome do campo personalizado**, escreva como o campo aparece para o cliente (ex.: "Data de aniversário", até 50 caracteres). A data de nascimento alimenta, por exemplo, o modelo de segmentação **Aniversariantes do mês**.
+    A data de nascimento alimenta, por exemplo, o modelo de segmentação **Aniversariantes do mês**.
+  </Accordion>
+</AccordionGroup>
 
 ## Campos personalizados
 
 Para o passo a passo completo, veja [Clientes](/cashing/recursos/clientes/clientes).
 
-### O que são os campos personalizados de clientes?
+<AccordionGroup>
+  <Accordion title="O que são os campos personalizados de clientes?">
+    São dados extras que você guarda em cada cliente, como tamanho, estilo preferido ou data da assinatura. O cadastro padrão não tem esses dados.
 
-Campos personalizados guardam em cada cliente dados que o cadastro padrão não tem, como tamanho, estilo preferido ou data da assinatura. Esses campos aparecem na ficha do cliente e podem ser usados como filtro da lista de clientes, critério de segmentação e pergunta do formulário de inscrição, além de poderem ser lidos pela API. Eles ficam em **Clientes › Campos personalizados** e estão disponíveis nos planos com Pós-venda.
+    Um campo personalizado pode ser usado:
 
-### Como crio um campo personalizado?
+    - na ficha do cliente;
+    - como filtro da lista de clientes;
+    - como critério de segmentação;
+    - como pergunta do formulário de inscrição;
+    - pela API.
 
-Em **Clientes › Campos personalizados**, clique em **Novo campo** e preencha:
+    Os campos ficam em **Clientes › Campos personalizados** e estão disponíveis nos planos com Pós-venda.
+  </Accordion>
+  <Accordion title="Como crio um campo personalizado?">
+    Em **Clientes › Campos personalizados**, clique em **Novo campo** e preencha:
 
-- **Nome**: como o campo aparece no cliente e na segmentação (ex.: "Tamanho do pé").
-- **O que o campo guarda?**: **Texto**, **Número**, **Data**, **Sim ou não**, **Lista** (uma opção entre as definidas) ou **Várias opções** (mais de uma opção).
-- **Opções**: para **Lista** e **Várias opções**, até 100 opções.
-- **Descrição**: aparece como dica no cadastro do cliente.
-- **Identificador**: usado pela API e pelas integrações, gerado a partir do nome.
+    - **Nome**: como o campo aparece no cliente e na segmentação (ex.: "Tamanho do pé").
+    - **O que o campo guarda?**: **Texto**, **Número**, **Data**, **Sim ou não**, **Lista** (uma opção entre as definidas) ou **Várias opções** (mais de uma opção).
+    - **Opções**: para **Lista** e **Várias opções**, até 100 opções.
+    - **Descrição**: aparece como dica no cadastro do cliente.
+    - **Identificador**: usado pela API e pelas integrações. É gerado a partir do nome.
 
-Cada loja pode criar até 200 campos personalizados; a lista mostra quantos já foram usados.
+    Cada loja pode criar até 200 campos personalizados. A lista mostra quantos já foram usados.
+  </Accordion>
+  <Accordion title="Posso mudar o tipo de um campo personalizado depois de criado?">
+    Não. O tipo e o identificador não mudam depois de criados, porque os valores já salvos e as segmentações dependem deles.
 
-### Posso mudar o tipo de um campo personalizado depois de criado?
+    O nome, a descrição e as opções continuam editáveis. Para trocar o tipo, crie um campo novo.
+  </Accordion>
+  <Accordion title="O que acontece quando excluo um campo personalizado?">
+    O valor do campo é apagado de todos os clientes, e as integrações que usam o campo deixam de recebê-lo. Não dá para desfazer.
 
-Não. O tipo e o identificador de um campo personalizado não mudam depois de criados, porque os valores já salvos e as segmentações dependem deles. O nome, a descrição e as opções continuam editáveis. Para trocar o tipo, crie um campo novo.
-
-### O que acontece quando excluo um campo personalizado?
-
-Ao excluir um campo personalizado, o valor dele é apagado de todos os clientes, e as integrações que usam o campo deixam de recebê-lo. A exclusão não pode ser desfeita. Antes de confirmar, a Mizui mostra **Onde este campo está em uso**: quantos clientes têm o campo preenchido e quais segmentações filtram por ele.
+    Antes de confirmar, a Mizui mostra **Onde este campo está em uso**: quantos clientes têm o campo preenchido e quais segmentações filtram por ele.
+  </Accordion>
+</AccordionGroup>
 
 ## Segmentações
 
 Para o passo a passo completo, veja [Segmentações](/cashing/recursos/clientes/segmentacoes).
 
-### O que é uma segmentação na Mizui?
+<AccordionGroup>
+  <Accordion title="O que é uma segmentação na Mizui?">
+    Uma segmentação é um grupo de clientes. Ela é o público das [campanhas](/cashing/recursos/pos-venda/campanhas/como-funciona) de WhatsApp e e-mail.
 
-Uma segmentação é um grupo de clientes usado como público das [campanhas](/cashing/recursos/pos-venda/campanhas/como-funciona) de WhatsApp e e-mail. Ela também serve para exportar clientes e para filtrar os painéis de métricas. As automações não usam segmentações como público: quem entra numa automação é quem realiza o gatilho dela, e a única ligação com as segmentações é o gatilho **Inscreveu-se pelo formulário**, para as segmentações **Pelo formulário do site**. As segmentações ficam em **Clientes › Segmentações** e estão disponíveis nos planos com Pós-venda.
+    Ela também serve para exportar clientes e para filtrar os painéis de métricas.
 
-### Quais tipos de segmentação existem?
+    As automações não usam segmentações como público: entra numa automação quem realiza o gatilho dela. A única ligação é o gatilho **Inscreveu-se pelo formulário**, para as segmentações **Pelo formulário do site**.
 
-A Mizui tem quatro tipos de segmentação, escolhidos na janela **Nova segmentação**:
+    As segmentações ficam em **Clientes › Segmentações** e estão disponíveis nos planos com Pós-venda.
+  </Accordion>
+  <Accordion title="Quais tipos de segmentação existem?">
+    A Mizui tem quatro tipos. Você escolhe o tipo na janela **Nova segmentação**:
 
-| Tipo na lista | Como criar | Como a lista muda |
-| --- | --- | --- |
-| **Automática** | **Por critérios** | Sozinha: quem passa a atender às condições entra, quem deixa de atender sai. |
-| **Planilha** | **Importar de uma planilha** (.csv ou .xlsx) | Cada nova planilha soma clientes à lista. |
-| **Manual** | **Escolher clientes um a um** | Só muda quando você adiciona ou remove clientes. |
-| **Captura** | **Pelo formulário do site** | Quem se inscreve no formulário entra sozinho. |
+    | Tipo na lista | Como criar | Como a lista muda |
+    | --- | --- | --- |
+    | **Automática** | **Por critérios** | Sozinha: quem passa a atender às condições entra, quem deixa de atender sai. |
+    | **Planilha** | **Importar de uma planilha** (.csv ou .xlsx) | Cada nova planilha soma clientes à lista. |
+    | **Manual** | **Escolher clientes um a um** | Só muda quando você adiciona ou remove clientes. |
+    | **Captura** | **Pelo formulário do site** | Quem se inscreve no formulário entra sozinho. |
 
-O tipo não pode ser alterado depois que a segmentação é criada. Para mudar, use **Duplicar** (disponível nas segmentações automáticas e manuais) ou crie outra.
+    O tipo não muda depois que a segmentação é criada. Para mudar, use **Duplicar** (nas segmentações automáticas e manuais) ou crie outra.
+  </Accordion>
+  <Accordion title="Como crio uma segmentação por critérios?">
+    Você cria a segmentação em **Clientes › Segmentações** e monta as condições. Depois disso, a lista se atualiza sozinha.
 
-### Como crio uma segmentação por critérios?
+    <Steps>
+      <Step title="Escolher Por critérios">
+        Em **Clientes › Segmentações**, clique em **Cadastrar** (ou em **Criar segmentação**, se a lista estiver vazia). Na janela **Nova segmentação**, escolha **Por critérios** ou um dos modelos prontos.
+      </Step>
+      <Step title="Dar um nome">
+        Preencha **Nome da segmentação** (nome interno, até 255 caracteres) e, se quiser, a **Descrição**.
+      </Step>
+      <Step title="Adicionar as condições">
+        Clique em **Adicionar condição**, escolha o critério e informe o valor. É preciso pelo menos uma condição. Enquanto você monta, a tela mostra quantos clientes entram hoje.
+      </Step>
+      <Step title="Criar a segmentação">
+        Clique em **Criar segmentação**. A lista é calculada na hora e passa a se atualizar sozinha.
+      </Step>
+    </Steps>
+  </Accordion>
+  <Accordion title="Quais critérios posso usar numa segmentação?">
+    Ao clicar em **Adicionar condição**, os critérios aparecem separados por assunto. Os principais:
 
-Em **Clientes › Segmentações**, você cria a segmentação e monta as condições. Depois disso, a lista se atualiza sozinha.
+    - **Compra**: tempo desde a última compra, valor total em compras, valor da última compra, data da compra, status do pedido, quantidade de itens, forma de pagamento, dispositivo, origem do link (UTM) e canal de origem da compra.
+    - **Clientes**: perfil RFM, mês e dia do aniversário, idade, sexo/gênero, cidade, estado, canal de aquisição, cliente novo, cliente ativo, dados do cliente preenchidos, campos personalizados (**Propriedade personalizada**) e eventos enviados por outros sistemas (pela API).
+    - **Produtos**: categoria, produto, marca, valor do produto, estoque e Avise-me.
+    - **Cupons**: usou cupom, tipo e valor do cupom.
+    - **Cashback**: saldo de pontos, pontos a vencer, pontos a liberar, resgate e total de pontos ganhos.
+    - **Leads** (contatos capturados pela loja): origem, data de captura e inscrição pelo formulário.
 
-<Steps>
-  <Step title="Escolher Por critérios">
-    Em **Clientes › Segmentações**, clique em **Cadastrar** (ou em **Criar segmentação**, se a lista estiver vazia). Na janela **Nova segmentação**, escolha **Por critérios** ou um dos modelos prontos.
-  </Step>
-  <Step title="Dar um nome">
-    Preencha **Nome da segmentação** (nome interno, até 255 caracteres) e, se quiser, a **Descrição**.
-  </Step>
-  <Step title="Adicionar as condições">
-    Clique em **Adicionar condição**, escolha o critério e informe o valor. É preciso pelo menos uma condição. Enquanto você monta as condições, a tela mostra quantos clientes entram hoje.
-  </Step>
-  <Step title="Criar a segmentação">
-    Clique em **Criar segmentação**. A lista é calculada na hora e passa a se atualizar sozinha.
-  </Step>
-</Steps>
+    Também há critérios de **Instagram** e **Creators**.
 
-### Quais critérios posso usar numa segmentação?
+    A comparação muda com o critério: é / não é, maior que, entre, nos últimos N dias e outras. Veja exemplos em [Segmentações](/cashing/recursos/clientes/segmentacoes).
+  </Accordion>
+  <Accordion title="Qual a diferença entre “Todas”, “Qualquer uma” e “Ou então…” nas condições?">
+    Elas dizem quantas condições o cliente precisa cumprir. Ficam em **Como combinar as condições**:
 
-Ao clicar em **Adicionar condição**, você vê os critérios separados por assunto. Os principais são:
+    - **Todas**: o cliente precisa atender a todas as condições.
+    - **Qualquer uma**: basta atender a uma condição.
+    - **Ou então…**: cria uma alternativa. Quem atender a ela também entra, mesmo sem cumprir as condições de cima.
+  </Accordion>
+  <Accordion title="Com que frequência uma segmentação automática se atualiza?">
+    A Mizui recalcula sozinha, de tempos em tempos, e também na hora em que você salva uma alteração.
 
-- **Compra**: tempo desde a última compra, valor total em compras, valor da última compra, data da compra, status do pedido, quantidade de itens, forma de pagamento, dispositivo, origem do link (UTM) e canal de origem da compra.
-- **Clientes**: perfil RFM, mês e dia do aniversário, idade, sexo/gênero, cidade, estado, canal de aquisição, cliente novo, cliente ativo, dados do cliente preenchidos, campos personalizados (**Propriedade personalizada**) e eventos enviados por outros sistemas (pela API).
-- **Produtos**: categoria, produto, marca, valor do produto, estoque e Avise-me.
-- **Cupons**: usou cupom, tipo e valor do cupom.
-- **Cashback**: saldo de pontos, pontos a vencer, pontos a liberar, resgate e total de pontos ganhos.
-- **Leads** (contatos capturados pela loja): origem, data de captura e inscrição pelo formulário.
+    - Condições com data relativa a hoje (por exemplo, pontos que vencem nos próximos dias) mudam de clientes na virada do dia.
+    - Uma segmentação desativada (**Desativar** em **Clientes › Segmentações**) não é recalculada.
 
-Também há critérios de **Instagram** e **Creators**. As comparações mudam com o critério (é / não é, maior que, entre, nos últimos N dias e outros). Veja exemplos de combinação em [Segmentações](/cashing/recursos/clientes/segmentacoes).
+    A coluna **Atualizada em** mostra o último cálculo.
+  </Accordion>
+  <Accordion title="Quais modelos prontos de segmentação existem?">
+    Na janela **Nova segmentação**, o bloco **Ou comece por um modelo pronto** traz segmentações com condições já preenchidas. Você pode ajustar antes de salvar:
 
-### Qual a diferença entre "Todas", "Qualquer uma" e "Ou então…" nas condições?
+    | Modelo | Condição inicial |
+    | --- | --- |
+    | **Todos os clientes** | Toda a base da loja |
+    | **Novos clientes** | Cliente novo |
+    | **Clientes fiéis** | Total em compras acima de R$ 500 e cliente ativo |
+    | **Carrinho abandonado** | Status do pedido: carrinho abandonado |
+    | **Clientes inativos** | Mais de 60 dias desde a última compra |
+    | **Aniversariantes do mês** | Aniversário no mês atual |
+    | **Maior ticket médio** | Última compra acima de R$ 300 |
+    | **Recuperação de clientes** | Mais de 30 dias desde a última compra e cliente ativo |
+    | **Alta frequência de compra** | Até 15 dias desde a última compra |
+    | **Esperando avise-me** | Pediu aviso e ainda espera o produto voltar |
+    | **Avisados pelo avise-me** | Já recebeu o aviso do [Avise-me](/cashing/recursos/vendas/avise-me/como-funciona) |
+  </Accordion>
+  <Accordion title="Por que um cliente continua na segmentação depois que eu o removi?">
+    Ele ainda atende às condições da segmentação. Numa segmentação automática, **Remover da lista** não tira quem continua cumprindo os critérios. O painel avisa que o cliente segue na lista.
 
-Em **Como combinar as condições**, **Todas** exige que o cliente atenda a todas as condições, e **Qualquer uma** aceita quem atende a pelo menos uma. Já **Ou então…** cria alternativas: quem atender a qualquer uma delas também entra na segmentação, mesmo sem cumprir as condições de cima.
+    Para tirar o cliente de verdade, ajuste as condições.
 
-### Com que frequência uma segmentação automática se atualiza?
+    Na segmentação **Manual**, que não tem critérios, **Remover da lista** tira o cliente na hora.
+  </Accordion>
+  <Accordion title="Como coloco um formulário de inscrição no meu site?">
+    Crie uma segmentação **Pelo formulário do site** em **Clientes › Segmentações**, escolha os campos e salve. Depois, em **Como colocar no site**, escolha um caminho:
 
-A Mizui recalcula as segmentações automáticas sozinha, de tempos em tempos, e também na hora em que você salva uma alteração. Condições com data relativa a hoje (por exemplo, pontos que vencem nos próximos dias) mudam de clientes na virada do dia. Uma segmentação desativada (**Desativar** em **Clientes › Segmentações**) não é recalculada. A coluna **Atualizada em** mostra o último cálculo.
+    - **Criar a página com IA**: **Copiar pedido** copia um texto pronto para colar no Claude ou no ChatGPT, que monta a página.
+    - **Colar o código no site**: o HTML do formulário, para um bloco de HTML personalizado.
+    - **Para desenvolvedores**: o endereço do formulário e o envio por JavaScript, sem token. Cada visitante pode enviar até 10 vezes por minuto.
 
-### Quais modelos prontos de segmentação existem?
+    O formulário aceita até 15 campos além do e-mail, incluindo campos personalizados. A pessoa precisa preencher pelo menos o e-mail ou o WhatsApp.
 
-Na janela **Nova segmentação**, o bloco **Ou comece por um modelo pronto** traz segmentações com condições já preenchidas, que você pode ajustar antes de salvar:
+    Para testar, inscreva-se com o seu próprio e-mail. Você vai aparecer entre os clientes da lista.
+  </Accordion>
+  <Accordion title="Como confirmo que a pessoa pediu para receber minhas mensagens?">
+    No formulário de inscrição, ligue **Pedir confirmação por e-mail (recomendado)**. A pessoa recebe um e-mail e só entra na lista depois de clicar no link. O link vale por 7 dias.
 
-| Modelo | Condição inicial |
-| --- | --- |
-| **Todos os clientes** | Toda a base da loja |
-| **Novos clientes** | Cliente novo |
-| **Clientes fiéis** | Total em compras acima de R$ 500 e cliente ativo |
-| **Carrinho abandonado** | Status do pedido: carrinho abandonado |
-| **Clientes inativos** | Mais de 60 dias desde a última compra |
-| **Aniversariantes do mês** | Aniversário no mês atual |
-| **Maior ticket médio** | Última compra acima de R$ 300 |
-| **Recuperação de clientes** | Mais de 30 dias desde a última compra e cliente ativo |
-| **Alta frequência de compra** | Até 15 dias desde a última compra |
-| **Esperando avise-me** | Pediu aviso e ainda espera o produto voltar |
-| **Avisados pelo avise-me** | Já recebeu o aviso do [Avise-me](/cashing/recursos/vendas/avise-me/como-funciona) |
+    Isso ajuda de três jeitos:
 
-### Por que um cliente continua na segmentação depois que eu o removi?
+    - evita e-mails digitados errado e cadastros de robôs;
+    - protege a reputação dos seus envios;
+    - registra que a pessoa pediu para receber.
 
-O cliente continua porque a segmentação se atualiza pelos critérios: **Remover da lista** não tira quem ainda atende às condições, e o painel avisa que o cliente segue na lista. Para removê-lo de fato, ajuste as condições da segmentação. Na segmentação **Manual**, que não tem critérios, **Remover da lista** tira o cliente na hora.
+    Para usar essa opção, o e-mail precisa estar no formulário e ser obrigatório.
 
-### Como coloco um formulário de inscrição no meu site?
+    Quem pede para não receber mais mensagens aparece em **Pós-venda › Descadastramentos**.
+  </Accordion>
+  <Accordion title="Como uso uma segmentação numa campanha?">
+    Ao criar a campanha em **Pós-venda › Campanhas**, escolha **Clientes** no passo **Público** e selecione a segmentação.
 
-Crie uma segmentação **Pelo formulário do site** em **Clientes › Segmentações**, escolha os campos e salve. Depois, em **Como colocar no site**, escolha um caminho:
+    - A Mizui mostra quantas pessoas a segmentação tem agora.
+    - O público é fechado na hora do envio. Ficam de fora quem não tem contato para aquele canal e quem se descadastrou.
+    - Se a segmentação ainda não existe, use **Criar segmentação** na própria campanha.
 
-- **Criar a página com IA**: **Copiar pedido** copia um texto pronto para colar no Claude ou no ChatGPT, que monta a página.
-- **Colar o código no site**: o HTML do formulário, para um bloco de HTML personalizado.
-- **Para desenvolvedores**: o endereço do formulário e o envio por JavaScript, sem token. Cada visitante pode enviar até 10 vezes por minuto.
+    Só as segmentações com **Status** ativo em **Clientes › Segmentações** continuam sendo recalculadas.
 
-O formulário aceita até 15 campos além do e-mail, incluindo campos personalizados, e a pessoa precisa preencher pelo menos o e-mail ou o WhatsApp. Para testar, inscreva-se com o seu próprio e-mail: você vai aparecer entre os clientes da lista.
+    Veja o passo a passo em [Campanhas](/cashing/recursos/pos-venda/campanhas/como-funciona).
+  </Accordion>
+  <Accordion title="Dá para usar uma segmentação numa automação?">
+    Só de um jeito: pelo gatilho **Inscreveu-se pelo formulário**, nas segmentações **Pelo formulário do site**.
 
-### Como confirmo que a pessoa pediu para receber minhas mensagens?
+    As automações não têm segmentação como público. Cada uma começa por um gatilho, e entra nela quem realiza esse gatilho. O gatilho **Inscreveu-se pelo formulário** dispara para quem entra na lista de uma segmentação por formulário.
 
-No formulário de inscrição, ligue **Pedir confirmação por e-mail (recomendado)**. A pessoa recebe um e-mail e só entra na lista depois de clicar no link, que vale por 7 dias. Isso evita e-mails digitados errado e de robôs, protege a reputação dos seus envios e registra que a pessoa pediu para receber. Para usar essa opção, o e-mail precisa estar no formulário e ser obrigatório. Quem pede para não receber mais mensagens aparece em **Pós-venda › Descadastramentos**.
+    Para montar, use o botão **Criar boas-vindas** da segmentação. Ele abre o modelo pronto de boas-vindas com o gatilho já apontado para aquela lista.
 
-### Como uso uma segmentação numa campanha?
-
-Ao criar a campanha em **Pós-venda › Campanhas**, escolha **Clientes** no passo **Público** e selecione a segmentação. A Mizui mostra quantas pessoas ela tem agora, e o público é fechado no momento do envio, sem quem não tem contato para aquele canal e sem quem se descadastrou. Se a segmentação ainda não existe, use **Criar segmentação** na própria campanha. Lembre-se de que só as segmentações com **Status** ativo em **Clientes › Segmentações** continuam sendo recalculadas. Veja o passo a passo em [Campanhas](/cashing/recursos/pos-venda/campanhas/como-funciona).
-
-### Dá para usar uma segmentação numa automação?
-
-Só pelo gatilho **Inscreveu-se pelo formulário**, nas segmentações **Pelo formulário do site**. As automações não têm segmentação como público: cada uma começa por um gatilho, e entra nela quem realiza esse gatilho. O gatilho **Inscreveu-se pelo formulário** dispara para quem entra na lista de uma segmentação por formulário. Para montá-lo, use o botão **Criar boas-vindas** da segmentação, que abre o modelo pronto de boas-vindas com o gatilho já apontado para aquela lista. Veja os gatilhos em [Automações](/cashing/recursos/pos-venda/automacoes/como-funciona).
+    Veja os gatilhos em [Automações](/cashing/recursos/pos-venda/automacoes/como-funciona).
+  </Accordion>
+</AccordionGroup>
 
 ## Matriz RFM
 
 Para o passo a passo completo, veja [Métricas: visão geral](/cashing/recursos/metricas/visao-geral).
 
-### O que é a Matriz RFM da Mizui?
+<AccordionGroup>
+  <Accordion title="O que é a Matriz RFM da Mizui?">
+    A Matriz RFM separa os clientes que já compraram em dez perfis. Ela olha três coisas:
 
-A Matriz RFM classifica os clientes que já compraram em dez perfis, pela **Recência** (quão recente foi a última compra), **Frequência** (quantas vezes compraram) e **Valor** (quanto já gastaram). Ela fica em **Métricas › Matriz RFM** e mostra os indicadores **Clientes analisados**, **Receita total**, **Base engajada** e **Receita em risco**, com três formas de visualização: **Mapa**, **Lista** e **Calor**. A Matriz RFM está disponível no plano Escala e nos planos com Pós-venda.
+    - **Recência**: quão recente foi a última compra.
+    - **Frequência**: quantas vezes o cliente comprou.
+    - **Valor**: quanto o cliente já gastou.
 
-### Como a Mizui calcula as notas de recência, frequência e valor?
+    Ela fica em **Métricas › Matriz RFM** e mostra os indicadores **Clientes analisados**, **Receita total**, **Base engajada** e **Receita em risco**. Há três formas de ver: **Mapa**, **Lista** e **Calor**.
 
-Cada cliente recebe uma nota de 1 a 5 em cada eixo, comparado com os outros clientes da própria loja: os 20% melhores em um eixo ficam com nota 5, os 20% seguintes com 4, e assim por diante. Entram no cálculo só os pedidos pagos, e só clientes com pelo menos uma compra paga são classificados. A Matriz RFM é recalculada a cada hora.
+    A Matriz RFM está disponível no plano Escala e nos planos com Pós-venda.
+  </Accordion>
+  <Accordion title="Como a Mizui calcula as notas de recência, frequência e valor?">
+    Cada cliente recebe uma nota de 1 a 5 em cada eixo, comparado com os outros clientes da própria loja. Os 20% melhores num eixo ficam com nota 5, os 20% seguintes com 4, e assim por diante.
 
-Como as notas são relativas à sua base, um mesmo cliente pode mudar de perfil sem comprar de novo: basta o tempo passar ou outros clientes comprarem mais.
+    - Entram no cálculo só os pedidos pagos.
+    - Só clientes com pelo menos uma compra paga são classificados.
+    - A Matriz RFM é recalculada a cada hora.
 
-### O que significa cada perfil da Matriz RFM?
+    As notas são relativas à sua base. Por isso, um cliente pode mudar de perfil sem comprar de novo: basta o tempo passar ou outros clientes comprarem mais.
+  </Accordion>
+  <Accordion title="O que significa cada perfil da Matriz RFM?">
+    O perfil combina a nota de recência (R) com a média das notas de frequência e valor (FV). As regras são lidas na ordem da tabela, e vale o primeiro perfil que o cliente atende.
 
-O perfil de cada cliente combina a nota de recência (R) com a média das notas de frequência e valor (FV). As regras são lidas na ordem da tabela, e vale o primeiro perfil que o cliente atende.
+    | Perfil | Regra | Ação recomendada no painel |
+    | --- | --- | --- |
+    | **Campeão** | R 5 e FV 4 ou 5 | Recompense com benefícios exclusivos e peça avaliações e indicações. |
+    | **Fiel** | R 4 ou mais e FV 4 ou 5 | Ofereça programa de fidelidade, cashback e produtos complementares. |
+    | **Fiel em potencial** | R 3 ou mais e FV 3 ou mais | Incentive a próxima compra com recomendações personalizadas e cupons. |
+    | **Novo** | R 5 e FV 1 | Capriche no pós-venda e numa jornada de boas-vindas. |
+    | **Promissor** | R 4 ou mais e FV até 2 | Crie ofertas para a segunda compra. |
+    | **Precisa de atenção** | R 3 e FV até 2 | Envie ofertas por tempo limitado baseadas no histórico de compras. |
+    | **Em risco** | R 2 e FV 3 ou mais | Dispare campanhas de reativação com incentivo forte, como giftback. |
+    | **Não pode perder** | R 1 e FV 4 ou 5 | Priorize contato direto e uma oferta exclusiva. |
+    | **Hibernando** | R 2 e FV até 2 | Teste campanhas de baixo custo com os produtos mais vendidos. |
+    | **Perdido** | Os demais | Tente uma última reativação; sem resposta, reduza o investimento. |
 
-| Perfil | Regra | Ação recomendada no painel |
-| --- | --- | --- |
-| **Campeão** | R 5 e FV 4 ou 5 | Recompense com benefícios exclusivos e peça avaliações e indicações. |
-| **Fiel** | R 4 ou mais e FV 4 ou 5 | Ofereça programa de fidelidade, cashback e produtos complementares. |
-| **Fiel em potencial** | R 3 ou mais e FV 3 ou mais | Incentive a próxima compra com recomendações personalizadas e cupons. |
-| **Novo** | R 5 e FV 1 | Capriche no pós-venda e numa jornada de boas-vindas. |
-| **Promissor** | R 4 ou mais e FV até 2 | Crie ofertas para a segunda compra. |
-| **Precisa de atenção** | R 3 e FV até 2 | Envie ofertas por tempo limitado baseadas no histórico de compras. |
-| **Em risco** | R 2 e FV 3 ou mais | Dispare campanhas de reativação com incentivo forte, como giftback. |
-| **Não pode perder** | R 1 e FV 4 ou 5 | Priorize contato direto e uma oferta exclusiva. |
-| **Hibernando** | R 2 e FV até 2 | Teste campanhas de baixo custo com os produtos mais vendidos. |
-| **Perdido** | Os demais | Tente uma última reativação; sem resposta, reduza o investimento. |
+    A **Base engajada** soma Campeões, Fiéis e Fiéis em potencial. A **Receita em risco** vem dos clientes Em risco e Não pode perder.
+  </Accordion>
+  <Accordion title="Por que a Matriz RFM está vazia?">
+    Ainda não há clientes com compra paga para classificar. A Matriz RFM aparece quando os pedidos da loja são sincronizados e os clientes, analisados.
 
-A **Base engajada** soma Campeões, Fiéis e Fiéis em potencial. A **Receita em risco** vem dos clientes Em risco e Não pode perder.
+    - Loja recém-conectada ou sem pedidos pagos: aparece **Ainda não há clientes classificados**.
+    - Aparece **Sincronização em andamento**: espere a Mizui terminar de trazer os pedidos da plataforma.
+  </Accordion>
+  <Accordion title="Como envio uma campanha para um perfil da Matriz RFM?">
+    Crie uma segmentação com o critério **Perfil RFM** em **Clientes › Segmentações**. Depois, escolha essa segmentação no passo **Público** da campanha.
 
-### Por que a Matriz RFM está vazia?
+    O critério pode ser combinado com outras condições. A segmentação acompanha sozinha quem entra e sai do perfil.
 
-A Matriz RFM aparece assim que os pedidos da loja forem sincronizados e os clientes, analisados. Clientes sem compras pagas não são classificados, então uma loja recém-integrada ou sem pedidos pagos mostra **Ainda não há clientes classificados**. Se aparecer **Sincronização em andamento**, aguarde o fim da sincronização com a plataforma.
+    Em **Métricas › Matriz RFM**, a janela de cada perfil mostra **Quem está aqui**, com busca por nome, e-mail ou telefone. Ali também ficam os atalhos **Criar campanha** e **Criar automação**. Eles abrem a criação em branco, sem o perfil já escolhido.
 
-### Como envio uma campanha para um perfil da Matriz RFM?
-
-Crie uma segmentação em **Clientes › Segmentações** com o critério **Perfil RFM** e escolha essa segmentação no passo **Público** da campanha. O critério pode ser combinado com outras condições, e a segmentação acompanha sozinha quem entra e sai do perfil. Em **Métricas › Matriz RFM**, a janela de cada perfil mostra **Quem está aqui**, com busca por nome, e-mail ou telefone, e os atalhos **Criar campanha** e **Criar automação**, que abrem a criação em branco, sem o perfil já escolhido. Veja como montar a segmentação em [Segmentações](/cashing/recursos/clientes/segmentacoes).
+    Veja como montar a segmentação em [Segmentações](/cashing/recursos/clientes/segmentacoes).
+  </Accordion>
+</AccordionGroup>
 
 ## Métricas
 
 Para o passo a passo completo, veja [Métricas: visão geral](/cashing/recursos/metricas/visao-geral).
 
-### O que mostra a Visão geral das métricas?
+<AccordionGroup>
+  <Accordion title="O que mostra a Visão geral das métricas?">
+    **Métricas › Visão geral** mostra como a loja foi no período e quanto a Mizui trouxe:
 
-**Métricas › Visão geral** mostra como a loja foi no período e quanto a Mizui trouxe:
+    - **Faturamento da loja**, com o valor do período anterior e o gráfico **Vendas no período** (total da loja e a parte **Com a Mizui**).
+    - **Resumo do período**: frases automáticas sobre o que mudou.
+    - Os indicadores:
+      - **Pedidos**;
+      - **Ticket médio**: o valor médio de cada pedido;
+      - **LTV médio**: quanto cada cliente gastou na loja, em média, somando todas as compras;
+      - **Clientes**: novos e recorrentes;
+      - **Recompra** e **Pedidos com a Mizui**.
+    - **O que a Mizui trouxe**:
+      - **Vendas com a Mizui** e quanto isso é do faturamento;
+      - a divisão entre Conversão, Pós-venda e Creaty;
+      - o cartão **Para cada R$ 1 do plano, a Mizui trouxe**, que divide as vendas com a Mizui pelo custo do plano no período.
+  </Accordion>
+  <Accordion title="Como a Mizui calcula o faturamento nas métricas?">
+    O faturamento soma só pedidos pagos e não cancelados, pela data do pagamento, sem o frete. O valor de cada pedido é o total pago menos o frete.
 
-- **Faturamento da loja**, com o valor do período anterior e o gráfico **Vendas no período** (total da loja e a parte **Com a Mizui**).
-- **Resumo do período**: frases automáticas sobre o que mudou.
-- Indicadores **Pedidos**, **Ticket médio** (o valor médio de cada pedido), **LTV médio** (quanto cada cliente gastou na loja, em média, somando todas as compras), **Clientes** (novos e recorrentes), **Recompra** e **Pedidos com a Mizui**.
-- **O que a Mizui trouxe**: **Vendas com a Mizui**, a parte disso no faturamento, a divisão entre Conversão, Pós-venda e Creaty e o cartão **Para cada R$ 1 do plano, a Mizui trouxe**, que divide as vendas com a Mizui pelo custo do plano no período.
+    Ficam de fora pedidos pendentes, cancelados e carrinhos abandonados.
 
-### Como a Mizui calcula o faturamento nas métricas?
+    A mesma regra vale para o ticket médio, as vendas com a Mizui e os painéis.
+  </Accordion>
+  <Accordion title="Como a Mizui decide quais vendas vieram dela?">
+    Cada pedido pago conta para no máximo uma frente da Mizui, nesta ordem:
 
-O faturamento das métricas soma só pedidos pagos e não cancelados, pela data do pagamento, e desconta o frete: o valor de cada pedido é o total pago menos o frete. Pedidos pendentes, cancelados e carrinhos abandonados ficam de fora. A mesma regra vale para o ticket médio, as vendas com a Mizui e os painéis.
+    1. **Creaty**: o pedido foi creditado a uma creator (pelo link ou pelo cupom dela) e a venda não foi cancelada.
+    2. **Pós-venda**: o cliente chegou pelo link de uma campanha ou de uma automação, ou usou um cupom gerado pelo cashback ou por uma automação.
+    3. **Conversão**: o pedido passou por outra ferramenta da Mizui registrada no pedido, como cupom, brinde, compre junto, desconto ou frete.
 
-### Como a Mizui decide quais vendas vieram dela?
+    Pedidos sem nenhuma dessas marcas não entram em **Vendas com a Mizui**.
 
-Cada pedido pago conta para no máximo uma frente da Mizui, nesta ordem de prioridade:
+    Como cada pedido conta uma vez só, a soma das frentes é igual ao total vendido com a Mizui.
+  </Accordion>
+  <Accordion title="Por que os números das métricas da Mizui são diferentes dos da minha plataforma?">
+    Na maioria das vezes, a Mizui e a plataforma calculam de jeitos diferentes:
 
-1. **Creaty**: o pedido foi creditado a uma creator (pelo link ou pelo cupom dela) e a venda não foi cancelada.
-2. **Pós-venda**: o cliente chegou pelo link de uma campanha ou de uma automação, ou usou um cupom gerado pelo cashback ou por uma automação.
-3. **Conversão**: o pedido passou por outra ferramenta da Mizui registrada no pedido, como cupom, brinde, compre junto, desconto ou frete.
+    - A Mizui tira o frete do faturamento. Muitas plataformas mostram o total com frete.
+    - A Mizui conta só pedidos pagos e não cancelados, pela data do pagamento. A plataforma pode contar pela data do pedido ou incluir pedidos pendentes.
+    - Com o aviso **Sincronização em andamento**, a loja ainda está sincronizando e alguns números podem estar incompletos.
+    - Com o aviso **Os números das métricas estão sendo atualizados**, a Mizui está recalculando o histórico da loja. Alguns valores se ajustam sozinhos nos próximos dias.
+  </Accordion>
+  <Accordion title="Como mudo o período das métricas?">
+    Use o filtro de período no topo de qualquer tela de **Métricas**.
 
-Pedidos sem nenhuma dessas marcas não entram em **Vendas com a Mizui**. Como cada pedido conta uma vez só, a soma das frentes é igual ao total vendido com a Mizui.
+    - Atalhos: **Hoje**, **Ontem**, **Últimos 7 dias**, **Últimos 30 dias**, **Este mês**, **Mês passado**, **Últimos 6 meses**, **Este ano** e **Ano passado**.
+    - Datas livres: use **Selecione as datas** e clique em **Aplicar**. O período pode ter até 2 anos.
 
-### Por que os números das métricas da Mizui são diferentes dos da minha plataforma?
+    Se você não escolher um período, as métricas mostram os **Últimos 30 dias**.
+  </Accordion>
+  <Accordion title="Com o que as métricas comparam os números?">
+    Com o período anterior do mesmo tamanho. Por exemplo:
 
-As diferenças mais comuns vêm de regras de cálculo diferentes:
+    - **Últimos 30 dias** contra os 30 dias antes deles;
+    - **Este mês** contra o mês passado;
+    - **Este ano** contra o ano passado.
 
-- A Mizui desconta o frete do faturamento; muitas plataformas mostram o total com frete.
-- A Mizui conta só pedidos pagos e não cancelados, pela data do pagamento; a plataforma pode contar pela data do pedido ou incluir pedidos pendentes.
-- Enquanto a loja sincroniza com a plataforma, aparece **Sincronização em andamento** e alguns números podem estar incompletos.
-- Com o aviso **Os números das métricas estão sendo atualizados**, a Mizui está reprocessando o histórico da loja; alguns valores se ajustam sozinhos nos próximos dias.
+    A variação aparece nos cartões ("+12,3% vs período anterior"). Nos gráficos, o período anterior é uma linha tracejada.
 
-### Como mudo o período das métricas?
+    Quando não houve movimento no período anterior, aparece **Sem base no período anterior**.
+  </Accordion>
+  <Accordion title="Como escondo os valores das métricas na tela?">
+    Clique no ícone de olho no topo da tela (**Esconder valores**), nas áreas **Métricas** e **Creaty**. Números, colunas de valores e gráficos ficam borrados.
 
-Use o filtro de período no cabeçalho de qualquer tela de **Métricas**. Os atalhos são **Hoje**, **Ontem**, **Últimos 7 dias**, **Últimos 30 dias**, **Este mês**, **Mês passado**, **Últimos 6 meses**, **Este ano** e **Ano passado**. Para datas livres, use **Selecione as datas** e clique em **Aplicar**; o período pode ter até 2 anos. Se você não escolher um período, as métricas mostram os **Últimos 30 dias**.
+    Isso ajuda a mostrar a tela para alguém sem expor o faturamento.
 
-### Com o que as métricas comparam os números?
+    Para voltar, clique de novo (**Mostrar valores**). A escolha fica salva só no navegador que você está usando.
+  </Accordion>
+  <Accordion title="Onde vejo as métricas de cada ferramenta da Mizui?">
+    Abra **Métricas › Conversão** ou **Métricas › Pós-venda** e escolha a ferramenta:
 
-Cada número é comparado com o período anterior equivalente: **Últimos 30 dias** contra os 30 dias antes deles, **Este mês** contra o mês passado, **Este ano** contra o ano passado. A variação aparece nos cartões ("+12,3% vs período anterior") e, nos gráficos, o período anterior é uma linha tracejada. Quando não houve movimento no período anterior, aparece **Sem base no período anterior**.
+    - **Conversão**: **Cupons**, **Brindes**, **Compre junto**, **Descontos**, **Avise-me**, **Avaliações**, **Captura de leads**, **Guia de medidas** e **Provador virtual**.
+    - **Pós-venda**: **Cashback**, **Automações** e **Campanhas**.
 
-### Como escondo os valores das métricas na tela?
+    Cada página tem números com comparação, o gráfico **Dia a dia** e rankings. Quando faz sentido, tem também o gráfico **Do interesse à compra**, que mostra quantas pessoas passaram por cada etapa até comprar.
 
-Clique no ícone de olho no cabeçalho (**Esconder valores**) nas áreas **Métricas** e **Creaty**. Números, colunas de valores e gráficos ficam borrados, o que é útil para mostrar a tela sem expor o faturamento. Clique de novo (**Mostrar valores**) para voltar. A escolha fica salva só no navegador que você está usando.
+    Para ver as métricas de uma ferramenta, você precisa ter permissão de acesso a ela.
+  </Accordion>
+  <Accordion title="Por que as métricas de uma ferramenta aparecem vazias?">
+    Nada passou por aquela ferramenta no período. A página mostra **Nenhum registro de** seguido do nome da ferramenta.
 
-### Onde vejo as métricas de cada ferramenta da Mizui?
+    Por exemplo: as métricas de [Cupons](/cashing/recursos/vendas/cupons/como-funciona) só aparecem quando um pedido pago usa um cupom criado na Mizui.
 
-Abra **Métricas › Conversão** ou **Métricas › Pós-venda** e escolha a ferramenta. Em Conversão estão **Cupons**, **Brindes**, **Compre junto**, **Descontos**, **Avise-me**, **Avaliações**, **Captura de leads**, **Guia de medidas** e **Provador virtual**; em Pós-venda, **Cashback**, **Automações** e **Campanhas**. Cada página tem números com comparação, o gráfico **Dia a dia**, rankings e, quando faz sentido, o gráfico **Do interesse à compra**, que mostra quantas pessoas passaram por cada etapa até comprar. Para ver as métricas de uma ferramenta, você precisa ter permissão de acesso a ela.
+    O que fazer:
 
-### Por que as métricas de uma ferramenta aparecem vazias?
+    - Clique em **Ver os últimos 6 meses**.
+    - Confira se a ferramenta está ligada.
 
-A página mostra **Nenhum registro de** seguido do nome da ferramenta quando nada passou por ela no período. Por exemplo, as métricas de [Cupons](/cashing/recursos/vendas/cupons/como-funciona) só aparecem quando um pedido pago usa um cupom criado na Mizui. Nesse caso, clique em **Ver os últimos 6 meses** e confira se a ferramenta está ligada. Se a frente inteira não fizer parte do seu plano, a tela aparece com cadeado e o botão **Conhecer**.
+    Se a frente inteira não faz parte do seu plano, a tela aparece com cadeado e o botão **Conhecer**.
+  </Accordion>
+  <Accordion title="Como crio um painel de métricas personalizado?">
+    Monte um painel com os números que você acompanha, a partir de um modelo ou do zero.
 
-### Como crio um painel de métricas personalizado?
+    <Steps>
+      <Step title="Criar o painel">
+        No menu de **Métricas**, clique em **Novo painel** e preencha o **Nome do painel**.
+      </Step>
+      <Step title="Escolher um modelo">
+        Comece por **Visão geral**, **Análise de vendas**, **Performance da loja**, **Clientes e recompra**, **O que a Mizui trouxe**, **Creaty** ou **Em branco**.
+      </Step>
+      <Step title="Adicionar cartões e gráficos">
+        Dentro do painel, clique em **Editar** e em **Adicionar widget**. Widget é cada cartão ou gráfico do painel. Responda **Qual métrica?**, se quiser **Cruzar com qual métrica?**, e **Como quer ver?** (Cartão, Linha, Área, Barras, Barras + linha, Barras empilhadas, Rosca ou Tabela).
+      </Step>
+      <Step title="Concluir">
+        Em **Mais opções**, ajuste o título, a largura e **Comparar com o período anterior**. Depois, clique em **Concluir**.
+      </Step>
+    </Steps>
 
-Monte um painel com os números que você acompanha, a partir de um modelo ou do zero.
+    A criação de painéis está disponível nos planos com Pós-venda.
 
-<Steps>
-  <Step title="Criar o painel">
-    No menu de **Métricas**, clique em **Novo painel** e preencha o **Nome do painel**.
-  </Step>
-  <Step title="Escolher um modelo">
-    Comece por **Visão geral**, **Análise de vendas**, **Performance da loja**, **Clientes e recompra**, **O que a Mizui trouxe**, **Creaty** ou **Em branco**.
-  </Step>
-  <Step title="Adicionar cartões e gráficos">
-    Dentro do painel, clique em **Editar** e em **Adicionar widget** (widget é cada cartão ou gráfico do painel). Responda **Qual métrica?**, opcionalmente **Cruzar com qual métrica?**, e **Como quer ver?** (Cartão, Linha, Área, Barras, Barras + linha, Barras empilhadas, Rosca ou Tabela).
-  </Step>
-  <Step title="Concluir">
-    Ajuste título, largura e **Comparar com o período anterior** em **Mais opções** e clique em **Concluir**.
-  </Step>
-</Steps>
+    No menu **…** de cada painel há **Renomear**, **Duplicar** e **Excluir**. Excluir apaga o painel e os cartões e gráficos dele. As métricas continuam disponíveis.
+  </Accordion>
+  <Accordion title="Posso ver as métricas só dos clientes de uma segmentação?">
+    Sim, nos painéis personalizados. Dentro do painel, abra os filtros e escolha a segmentação em **Quais clientes?**.
 
-A criação de painéis está disponível nos planos com Pós-venda. No menu **…** de cada painel há **Renomear**, **Duplicar** e **Excluir**; excluir apaga o painel e os cartões e gráficos dele, mas as métricas continuam disponíveis.
+    Todos os cartões e gráficos passam a mostrar só os clientes daquela segmentação. Por exemplo: o faturamento dos clientes VIP ou a recompra de quem entrou pelo formulário de inscrição.
 
-### Posso ver as métricas só dos clientes de uma segmentação?
+    O filtro aparece para quem tem acesso às segmentações.
+  </Accordion>
+  <Accordion title="Minha equipe vê os painéis de métricas que eu criei?">
+    Não. Cada painel personalizado é de quem o criou e aparece só no menu **Meus painéis** dessa pessoa.
 
-Sim, nos painéis personalizados. Dentro do painel, abra os filtros e escolha a segmentação em **Quais clientes?**: todos os cartões e gráficos passam a mostrar os números só dos clientes daquela segmentação, por exemplo o faturamento dos clientes VIP ou a recompra de quem entrou pelo formulário de inscrição. O filtro aparece para quem tem acesso às segmentações.
-
-### Minha equipe vê os painéis de métricas que eu criei?
-
-Não. Cada painel personalizado é de quem o criou e aparece só no menu **Meus painéis** dessa pessoa. Qualquer pessoa da equipe pode montar os próprios painéis, e cada cartão ou gráfico só mostra números das áreas que ela tem permissão para ver; sem permissão, ele mostra **Você não tem acesso a esta métrica**.
+    Qualquer pessoa da equipe pode montar os próprios painéis. Cada cartão ou gráfico só mostra números das áreas que ela tem permissão para ver. Sem permissão, aparece **Você não tem acesso a esta métrica**.
+  </Accordion>
+</AccordionGroup>

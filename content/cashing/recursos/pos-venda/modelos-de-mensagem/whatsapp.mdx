@@ -1,0 +1,181 @@
+---
+title: "Mensagens prontas de WhatsApp"
+sidebarTitle: "WhatsApp"
+description: "Passo a passo para criar mensagens prontas de WhatsApp na Mizui, enviar para a aprovação da Meta, escolher formatos e botões e corrigir recusas."
+---
+
+Uma mensagem pronta de WhatsApp é um texto que você escreve uma vez e a Mizui envia nas campanhas e nas automações. Antes do primeiro envio, a Meta (dona do WhatsApp) precisa aprovar a mensagem.
+
+Para criar, você precisa de um número da loja conectado pela [API Oficial da Meta](/cashing/integracoes/canais/whatsapp).
+
+## Criar uma mensagem de WhatsApp
+
+<Steps>
+  <Step title="Clicar em Cadastrar">
+    No menu da esquerda, clique em **Pós-venda** e depois em **Mensagens prontas**. Clique em **Cadastrar**, no canto de cima à direita.
+  </Step>
+  <Step title="Escolher WhatsApp">
+    Na janela **Criar mensagem**, clique em **WhatsApp**.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona/escolher-o-canal.png" alt="Janela Criar mensagem com as opções WhatsApp, E-mail, SMS e RCS, e a opção WhatsApp destacada" />
+  </Step>
+  <Step title="Escolher uma mensagem pronta ou começar do zero">
+    A Mizui mostra textos já escritos para os casos mais comuns.
+
+    - Para usar um deles, clique no que combina com você, como **Carrinho abandonado** (2).
+    - Para escrever tudo, clique em **Começar do zero** (1).
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/escolher-mensagem-pronta.png" alt="Tela Nova mensagem de WhatsApp com a opção Começar do zero marcada com o número 1 e a mensagem pronta Carrinho abandonado marcada com o número 2" />
+  </Step>
+  <Step title="Dar um nome e escolher o tipo">
+    Em **Nome da mensagem** (1), escreva um nome fácil de achar, como "Carrinho abandonado". Só você vê esse nome.
+
+    Em **Que tipo de mensagem é esta?** (2), escolha:
+
+    - **Promoções e novidades** (Marketing): ofertas, cupons, lançamentos e convites para comprar.
+    - **Avisos de pedido** (Utilidade): confirmação, envio, entrega e outros avisos de uma compra.
+
+    A **Prévia**, à direita, mostra como o cliente vai ver a mensagem no celular.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/nome-e-tipo-da-mensagem.png" alt="Cartão Sobre a mensagem com o campo Nome da mensagem marcado com o número 1, as opções Promoções e novidades e Avisos de pedido marcadas com o número 2 e a prévia da mensagem no WhatsApp ao lado" />
+  </Step>
+  <Step title="Escrever o texto e colocar os dados do cliente">
+    Em **Texto** (1), escreva a mensagem.
+
+    Para colocar o nome do cliente, o número do pedido ou outro dado, clique no dado em **Dados do cliente** (2), logo abaixo do texto. Você também pode digitar `@` no texto para buscar um dado. Veja [o que são os dados do cliente](/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona#o-que-são-os-dados-do-cliente).
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/texto-e-dados-do-cliente.png" alt="Cartão Mensagem com o campo Texto marcado com o número 1 e os botões de Dados do cliente, como Primeiro nome do cliente e Código do cupom, marcados com o número 2" />
+
+    Se quiser, complete com:
+
+    - **Cabeçalho**: um título, uma imagem, um vídeo ou um PDF no topo da mensagem.
+    - **Rodapé**: um texto curto e cinza no fim.
+  </Step>
+  <Step title="Conferir os botões, os números e a saída do marketing">
+    Abra **Botões** para ver ou adicionar botões. A mensagem pronta de carrinho abandonado já vem com o botão **Finalizar compra**, que leva cada cliente ao próprio carrinho.
+
+    Depois, abra **Mais opções** e confira:
+
+    - **Números de WhatsApp** (1): em quais números da loja a mensagem vai valer. O padrão é **Todos os números**.
+    - **Como o cliente sai do marketing?** (2): como o cliente pede para não receber mais. Em promoções, escolha **Texto no rodapé** ou o botão **Parar de receber**.
+    - **Idioma**: o idioma em que a mensagem está escrita.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/botoes-numeros-e-descadastro.png" alt="Seções Botões e Mais opções abertas, com Números de WhatsApp marcado com o número 1, as opções de Como o cliente sai do marketing marcadas com o número 2 e o botão Enviar para aprovação marcado com o número 3" />
+  </Step>
+  <Step title="Enviar para aprovação">
+    Clique em **Enviar para aprovação** (3), no fim da tela da imagem anterior. A Meta confere a mensagem em cada número escolhido.
+  </Step>
+</Steps>
+
+<Tip>
+  Enquanto você escreve, a Mizui guarda um rascunho sozinha ("Rascunho salvo às..."). Se fechar a tela sem querer, o texto continua lá quando você voltar.
+</Tip>
+
+<Note>
+  A Meta tem regras para os dados do cliente no texto:
+
+  - comece e termine a mensagem com texto, não com um dado;
+  - deixe texto entre dois dados;
+  - escreva cerca de 20 letras para cada dado.
+
+  A tela avisa quando alguma regra não foi seguida.
+</Note>
+
+## Como saber se a mensagem de WhatsApp foi aprovada?
+
+Olhe a coluna **Situação**, na lista de **Mensagens prontas**. Ela muda sozinha. A análise da Meta leva de alguns minutos a 24 horas.
+
+- **Em análise**: a Meta ainda está conferindo. É só esperar.
+- **Aprovada**: pronto. A mensagem já aparece nas campanhas e nas automações.
+- **Recusada**: a Meta não aceitou. Veja [o que fazer quando a Meta recusa a mensagem](#o-que-fazer-quando-a-meta-recusa-a-mensagem).
+
+Na lista, cada linha também mostra:
+
+- **Números**: os números da loja em que a mensagem foi enviada para aprovação.
+- **Tipo**: **Marketing** ou **Utilidade**, o tipo que a Meta aprovou.
+- **Campanhas e automações**: onde a mensagem está sendo usada.
+
+## Qualidade da mensagem de WhatsApp na Meta
+
+Clique numa mensagem aprovada. Em **Números e tipo aprovado**, você vê a qualidade em cada número: **Qualidade alta**, **Qualidade média** ou **Qualidade baixa**.
+
+A qualidade cai quando muitos clientes bloqueiam ou denunciam a mensagem. Com qualidade baixa, reescreva o texto antes que a Meta pause a mensagem.
+
+## Quais formatos de mensagem de WhatsApp existem?
+
+O formato muda como a mensagem aparece no WhatsApp. Ele fica em **Formato**, no cartão **Sobre a mensagem**. Clique em **Trocar** para escolher outro:
+
+| Formato | Para que serve |
+| --- | --- |
+| **Texto e mídia** | Texto com imagem, vídeo ou PDF e botões. Serve para tudo. |
+| **Cupom** | Um botão copia o código do cupom com um toque. |
+| **Localização** | Um mapa com o endereço da loja no topo da mensagem. |
+| **Oferta relâmpago** | Selo de oferta com contagem regressiva até o fim. |
+| **Carrossel** | De 2 a 10 cartões deslizáveis, cada um com foto, texto e botão. |
+| **Pedido de ligação** | Pergunta se a loja pode ligar para o cliente pelo WhatsApp. |
+
+Cupom, Oferta relâmpago e Carrossel só são aceitos pela Meta como **Promoções e novidades** (Marketing).
+
+## Quais botões a mensagem de WhatsApp pode ter?
+
+Os botões deixam o cliente agir sem digitar nada. Em **Botões**, clique em **Adicionar botão** e escolha:
+
+- **Resposta rápida**: o cliente toca e a resposta chega no seu WhatsApp.
+- **Link do carrinho**: leva o cliente direto ao carrinho dele.
+- **Link do pedido**: abre a página do pedido do cliente.
+- **Link do site**: abre uma página da loja.
+- **Ligar**: liga para o telefone da loja.
+- **Copiar código**: copia um cupom com um toque (só em promoções).
+
+A mensagem aceita até 3 respostas rápidas. Quando ela já tem todos os botões que a Meta permite, a tela avisa.
+
+## O que significa cada situação da mensagem na Meta?
+
+A situação diz se a mensagem de WhatsApp já pode ser enviada:
+
+| Situação | O que quer dizer |
+| --- | --- |
+| **Rascunho** | Ainda não foi enviada para a Meta. |
+| **Em análise** | A Meta está conferindo. Leva de alguns minutos a 24 horas. |
+| **Em recurso** | Você pediu para a Meta rever uma recusa. |
+| **Aprovada** | Pronta para usar em campanhas e automações. |
+| **Recusada** | A Meta não aceitou. O motivo aparece ao abrir a mensagem. |
+| **Pausada** | Muitos clientes bloquearam ou denunciaram a mensagem. Ela volta sozinha. |
+| **Desativada** | Não pode mais ser enviada. Duplique e reescreva para usar de novo. |
+| **Excluindo** | A mensagem está sendo apagada na Meta. |
+
+A aprovação vale por número. A mesma mensagem pode estar aprovada num número e recusada em outro. Ela só sai pelos números em que foi aprovada.
+
+## Problemas comuns com mensagens de WhatsApp
+
+<AccordionGroup>
+  <Accordion title="O que fazer quando a Meta recusa a mensagem?">
+    Corrija o texto e envie de novo.
+
+    1. Abra a mensagem. O motivo aparece no aviso amarelo **A Meta recusou esta mensagem**, no topo da tela.
+    2. Corrija o texto.
+    3. Clique em **Corrigir e reenviar**.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/mensagem-recusada.png" alt="Mensagem recusada aberta, com o aviso amarelo A Meta recusou esta mensagem destacado, o motivo informado pela Meta e o formulário para corrigir o texto" />
+
+    Os motivos mais comuns são:
+
+    - texto curto ou genérico demais;
+    - oferta escrita como se fosse aviso de pedido;
+    - links que não são da loja.
+  </Accordion>
+  <Accordion title="Por que não consigo mudar uma mensagem de WhatsApp aprovada?">
+    A Meta não deixa mudar o texto depois da aprovação. Para alterar, faça uma cópia:
+
+    1. Abra a mensagem.
+    2. Clique em **Duplicar para editar**.
+    3. Ajuste a cópia e envie para aprovação.
+
+    Os números da mensagem também ficam fixos. Para usar a mensagem em outro número, clique em **Duplicar para outro número**.
+  </Accordion>
+  <Accordion title="A Meta pode mudar o tipo da minha mensagem de WhatsApp?">
+    Sim. A Meta pode aprovar como **Marketing** uma mensagem que você pediu como **Avisos de pedido** (Utilidade). Quando isso acontece, a mensagem mostra o aviso **Meta mudou para Marketing**.
+
+    O tipo aprovado define o preço de cada envio, e marketing custa mais que utilidade. Para pagar como utilidade, crie uma mensagem nova só com o aviso do pedido, sem oferta, cupom ou convite para comprar.
+  </Accordion>
+</AccordionGroup>

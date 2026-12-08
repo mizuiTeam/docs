@@ -38,6 +38,7 @@
           {
             "group": "Mizui",
             "pages": [
+              "mizui/comece-aqui",
               "mizui/o-que-e",
               "mizui/suporte",
               {
@@ -178,7 +179,9 @@
               {
                 "group": "Mensagens prontas",
                 "pages": [
-                  "cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona"
+                  "cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona",
+                  "cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp",
+                  "cashing/recursos/pos-venda/modelos-de-mensagem/email"
                 ]
               },
               {
@@ -434,6 +437,7 @@
           {
             "group": "Mizui",
             "pages": [
+              "es/mizui/comece-aqui",
               "es/mizui/o-que-e",
               "es/mizui/suporte",
               {
@@ -574,7 +578,9 @@
               {
                 "group": "Mensajes listos",
                 "pages": [
-                  "es/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona"
+                  "es/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona",
+                  "es/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp",
+                  "es/cashing/recursos/pos-venda/modelos-de-mensagem/email"
                 ]
               },
               {

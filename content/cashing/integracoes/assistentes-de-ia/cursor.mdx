@@ -3,29 +3,35 @@ title: "Cursor"
 description: "Passo a passo para conectar o Cursor à Mizui em um clique, pelo botão Adicionar ao Cursor, ou à mão em Settings, e autorizar o acesso."
 ---
 
-O Cursor é um editor de código com IA. Ele é feito para quem programa: a equipe técnica ou a agência da loja. Conectado à Mizui, a IA do Cursor consulta e prepara dados da loja enquanto trabalha no código.
+O Cursor é um programa para escrever código, com uma IA dentro. Ele é feito para quem programa, como a equipe técnica ou a agência da loja. Ligada à Mizui, a IA do Cursor consulta e prepara dados da loja enquanto trabalha no código.
 
 ## Antes de conectar o Cursor
 
-- **O Cursor instalado** no computador.
-- **Uma conta na Mizui** com permissão para conectar IAs: dono, administrador ou quem tem a permissão **Apps de IA**.
+- O Cursor instalado no computador.
+- Uma conta na Mizui com permissão para conectar IAs: dono, administrador ou quem tem a permissão **Apps de IA**.
 
 ## Conectar o Cursor à Mizui
 
 <Steps>
   <Step title="Abrir o passo a passo do Cursor">
-    No menu da Mizui, abra **Aplicativos › Assistentes de IA** e clique em **Ver como conectar** no card do **Cursor**.
+    No menu da Mizui, abra **Aplicativos › Assistentes de IA**. No card do **Cursor**, clique em **Ver como conectar**.
 
     <img src="/images/cashing/integracoes/cursor/como-conectar.png" alt="Painel Como conectar o Cursor na Mizui com o botão Adicionar ao Cursor e o Endereço da Mizui com o botão Copiar" />
   </Step>
   <Step title="Clicar em Adicionar ao Cursor">
-    Clique em **Adicionar ao Cursor**. O Cursor abre com a Mizui pronta: confirme em **Install**.
+    Clique em **Adicionar ao Cursor**. O Cursor abre com a Mizui pronta. Confirme em **Install**.
+
+    <Tip>
+      O Cursor não abriu? Veja [Adicionar a Mizui no Cursor sem o botão](#adicionar-a-mizui-no-cursor-sem-o-botão).
+    </Tip>
   </Step>
   <Step title="Entrar com a conta da Mizui">
     Quando o Cursor pedir, entre com a sua conta da Mizui. O navegador abre a tela da Mizui.
   </Step>
   <Step title="Autorizar o Cursor">
-    A Mizui mostra **Cursor quer acessar** e o nome da sua loja, com a etiqueta **App no seu computador** e o aviso **Confira se foi você que pediu**. Confira as permissões e clique em **Conectar Cursor**.
+    A Mizui mostra **Cursor quer acessar** e o nome da sua loja. Também aparecem a etiqueta **App no seu computador** e o aviso **Confira se foi você que pediu**.
+
+    Confira as permissões e clique em **Conectar Cursor**.
 
     <img src="/images/cashing/integracoes/cursor/autorizar-na-mizui.png" alt="Tela de autorização da Mizui com Cursor quer acessar Loja Florescer, a etiqueta App no seu computador e o aviso Confira se foi você que pediu" />
 
@@ -35,19 +41,25 @@ O Cursor é um editor de código com IA. Ele é feito para quem programa: a equi
 
 ### Adicionar a Mizui no Cursor sem o botão
 
-Se o Cursor não abrir pelo botão, no Cursor vá em **Settings › MCP › Add new MCP server**, dê o nome `mizui` e cole o endereço:
+Use este caminho se o botão **Adicionar ao Cursor** não abrir o Cursor. No painel da Mizui, ele é o passo 2.
+
+1. No Cursor, vá em **Settings › MCP › Add new MCP server**.
+2. Dê o nome `mizui`.
+3. Cole o endereço:
 
 ```text
 https://api.cashing.com.br/mcp
 ```
 
-Depois, siga os passos 3 e 4 acima.
+Depois, siga os passos 3 e 4 de [Conectar o Cursor à Mizui](#conectar-o-cursor-à-mizui).
 
 ## Fazer a primeira pergunta ao Cursor
 
 No chat do Cursor, peça, por exemplo: "Use a Mizui e liste os cupons ativos da loja".
 
 ## Desconectar o Cursor da Mizui
+
+Você pode desconectar de dois jeitos:
 
 - **Pela Mizui:** em **Conta pessoal › Desenvolvedores › Tokens de API**, clique nos três pontinhos do **Cursor** e em **Revogar**.
 - **No Cursor:** em **Settings › MCP**, remova o servidor da Mizui.

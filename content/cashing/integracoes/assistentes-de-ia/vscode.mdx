@@ -3,45 +3,57 @@ title: "Visual Studio Code"
 description: "Passo a passo para conectar o Visual Studio Code com o GitHub Copilot à Mizui pelo botão Adicionar ao VS Code ou pela paleta de comandos."
 ---
 
-O Visual Studio Code (VS Code) é um editor de código. Com o GitHub Copilot, a IA do editor, ele pode usar a Mizui: consultar e preparar dados da loja enquanto a equipe técnica trabalha no código.
+O Visual Studio Code (VS Code) é um programa para escrever código. A IA dele se chama GitHub Copilot. Ligado à Mizui, o Copilot consulta e prepara dados da loja enquanto a equipe técnica trabalha no código.
 
 ## Antes de conectar o VS Code
 
-- **O VS Code instalado**, com o GitHub Copilot.
-- **Uma conta na Mizui** com permissão para conectar IAs: dono, administrador ou quem tem a permissão **Apps de IA**.
+- O VS Code instalado, com o GitHub Copilot.
+- Uma conta na Mizui com permissão para conectar IAs: dono, administrador ou quem tem a permissão **Apps de IA**.
 
 ## Conectar o VS Code à Mizui
 
 <Steps>
   <Step title="Abrir o passo a passo do VS Code">
-    No menu da Mizui, abra **Aplicativos › Assistentes de IA** e clique em **Ver como conectar** no card do **Visual Studio Code**.
+    No menu da Mizui, abra **Aplicativos › Assistentes de IA**. No card do **Visual Studio Code**, clique em **Ver como conectar**.
 
     <img src="/images/cashing/integracoes/vscode/como-conectar.png" alt="Painel Como conectar o Visual Studio Code na Mizui com o botão Adicionar ao VS Code e o Endereço da Mizui com o botão Copiar" />
   </Step>
   <Step title="Clicar em Adicionar ao VS Code">
-    Clique em **Adicionar ao VS Code**. O VS Code abre com a Mizui pronta: confirme em **Install**.
+    Clique em **Adicionar ao VS Code**. O VS Code abre com a Mizui pronta. Confirme em **Install**.
+
+    <Tip>
+      O VS Code não abriu? Veja [Adicionar a Mizui no VS Code sem o botão](#adicionar-a-mizui-no-vs-code-sem-o-botão).
+    </Tip>
   </Step>
   <Step title="Entrar com a conta da Mizui">
     Quando o VS Code pedir, entre com a sua conta da Mizui. O navegador abre a tela da Mizui.
   </Step>
   <Step title="Autorizar o VS Code">
-    A Mizui mostra **Visual Studio Code quer acessar** e o nome da sua loja, com a etiqueta **App no seu computador**. Confira as permissões e clique em **Conectar Visual Studio Code**.
+    A Mizui mostra **Visual Studio Code quer acessar** e o nome da sua loja, com a etiqueta **App no seu computador**.
+
+    Confira as permissões e clique em **Conectar Visual Studio Code**.
   </Step>
 </Steps>
 
-A tela de autorização é a mesma das outras IAs. Veja o que cada parte quer dizer em [A IA conectada à Mizui é segura?](/cashing/integracoes/assistentes-de-ia/visao-geral#a-ia-conectada-à-mizui-é-segura).
+A tela de autorização é a mesma de todas as IAs. Veja o que cada parte quer dizer em [A IA conectada à Mizui é segura?](/cashing/integracoes/assistentes-de-ia/visao-geral#a-ia-conectada-à-mizui-é-segura).
 
 ### Adicionar a Mizui no VS Code sem o botão
 
-Se o VS Code não abrir pelo botão, abra a paleta de comandos (`Ctrl+Shift+P`), rode **MCP: Add Server**, escolha **HTTP**, cole o endereço abaixo e dê o nome `mizui`:
+Use este caminho se o botão **Adicionar ao VS Code** não abrir o VS Code. No painel da Mizui, ele é o passo 2.
+
+1. Abra a paleta de comandos com `Ctrl+Shift+P`.
+2. Rode **MCP: Add Server** e escolha **HTTP**.
+3. Cole o endereço abaixo e dê o nome `mizui`.
 
 ```text
 https://api.cashing.com.br/mcp
 ```
 
-Depois, siga os passos 3 e 4 acima.
+Depois, siga os passos 3 e 4 de [Conectar o VS Code à Mizui](#conectar-o-vs-code-à-mizui).
 
 ## Desconectar o VS Code da Mizui
+
+Você pode desconectar de dois jeitos:
 
 - **Pela Mizui:** em **Conta pessoal › Desenvolvedores › Tokens de API**, clique nos três pontinhos do **Visual Studio Code** e em **Revogar**.
 - **No VS Code:** rode **MCP: List Servers** na paleta de comandos e remova o servidor da Mizui.

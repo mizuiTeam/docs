@@ -1,0 +1,181 @@
+---
+title: "Mensajes listos de WhatsApp"
+sidebarTitle: "WhatsApp"
+description: "Paso a paso para crear mensajes listos de WhatsApp en Mizui, enviarlos a aprobación de Meta, elegir formatos y botones y corregir rechazos."
+---
+
+Un mensaje listo de WhatsApp es un texto que escribes una vez y Mizui envía en las campañas y en las automatizaciones. Antes del primer envío, Meta (dueña de WhatsApp) tiene que aprobar el mensaje.
+
+Para crearlo, necesitas un número de la tienda conectado por la [API oficial de Meta](/es/cashing/integracoes/canais/whatsapp).
+
+## Crear un mensaje de WhatsApp
+
+<Steps>
+  <Step title="Hacer clic en Registrar">
+    En el menú de la izquierda, haz clic en **Postventa** y luego en **Mensajes listos**. Haz clic en **Registrar**, en la esquina superior derecha.
+  </Step>
+  <Step title="Elegir WhatsApp">
+    En la ventana **Crear mensaje**, haz clic en **WhatsApp**.
+
+    <img src="/images/es/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona/escolher-o-canal.png" alt="Ventana Crear mensaje con las opciones WhatsApp, Correo, SMS y RCS, y la opción WhatsApp destacada" />
+  </Step>
+  <Step title="Elegir un mensaje listo o empezar de cero">
+    Mizui muestra textos ya escritos para los casos más comunes.
+
+    - Para usar uno, haz clic en el que te sirva, como **Carrito abandonado** (2).
+    - Para escribir todo, haz clic en **Empezar de cero** (1).
+
+    <img src="/images/es/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/escolher-mensagem-pronta.png" alt="Pantalla Nuevo mensaje de WhatsApp con la opción Empezar de cero marcada con el número 1 y el mensaje listo Carrito abandonado marcado con el número 2" />
+  </Step>
+  <Step title="Ponerle un nombre y elegir el tipo">
+    En **Nombre del mensaje** (1), escribe un nombre fácil de encontrar, como "Carrito abandonado". Solo tú ves ese nombre.
+
+    En **¿Qué tipo de mensaje es?** (2), elige:
+
+    - **Promociones y novedades** (Marketing): ofertas, cupones, lanzamientos e invitaciones a comprar.
+    - **Avisos de pedido** (Utilidad): confirmación, envío, entrega y otros avisos de una compra.
+
+    La **Vista previa**, a la derecha, muestra cómo verá el cliente el mensaje en el celular.
+
+    <img src="/images/es/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/nome-e-tipo-da-mensagem.png" alt="Tarjeta Sobre el mensaje con el campo Nombre del mensaje marcado con el número 1, las opciones Promociones y novedades y Avisos de pedido marcadas con el número 2 y la vista previa del mensaje en WhatsApp al lado" />
+  </Step>
+  <Step title="Escribir el texto y agregar los datos del cliente">
+    En **Texto** (1), escribe el mensaje.
+
+    Para agregar el nombre del cliente, el número del pedido u otro dato, haz clic en el dato en **Datos del cliente** (2), justo debajo del texto. También puedes escribir `@` en el texto para buscar un dato. Mira [qué son los datos del cliente](/es/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona#qué-son-los-datos-del-cliente).
+
+    <img src="/images/es/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/texto-e-dados-do-cliente.png" alt="Tarjeta Mensaje con el campo Texto marcado con el número 1 y los botones de Datos del cliente, como el nombre del cliente y el código del cupón, marcados con el número 2" />
+
+    Si quieres, complétalo con:
+
+    - **Encabezado**: un título, una imagen, un video o un PDF arriba del mensaje.
+    - **Pie**: un texto corto y gris al final.
+  </Step>
+  <Step title="Revisar los botones, los números y la salida del marketing">
+    Abre **Botones** para ver o agregar botones. El mensaje listo de carrito abandonado ya trae el botón **Finalizar compra**, que lleva a cada cliente a su propio carrito.
+
+    Después, abre **Más opciones** y revisa:
+
+    - **Números de WhatsApp** (1): en qué números de la tienda valdrá el mensaje. Por defecto, **Todos los números**.
+    - **¿Cómo sale el cliente del marketing?** (2): cómo pide el cliente no recibir más. En promociones, elige **Texto en el pie** o el botón **Dejar de recibir**.
+    - **Idioma**: el idioma en el que está escrito el mensaje.
+
+    <img src="/images/es/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/botoes-numeros-e-descadastro.png" alt="Secciones Botones y Más opciones abiertas, con Números de WhatsApp marcado con el número 1, las opciones de cómo sale el cliente del marketing marcadas con el número 2 y el botón Enviar para aprobación marcado con el número 3" />
+  </Step>
+  <Step title="Enviar para aprobación">
+    Haz clic en **Enviar para aprobación** (3), al final de la pantalla de la imagen anterior. Meta revisa el mensaje en cada número elegido.
+  </Step>
+</Steps>
+
+<Tip>
+  Mientras escribes, Mizui guarda un borrador sola. Si cierras la pantalla sin querer, el texto sigue ahí cuando vuelves.
+</Tip>
+
+<Note>
+  Meta tiene reglas para los datos del cliente en el texto:
+
+  - empieza y termina el mensaje con texto, no con un dato;
+  - deja texto entre dos datos;
+  - escribe unas 20 letras por cada dato.
+
+  La pantalla avisa cuando no se cumple alguna regla.
+</Note>
+
+## ¿Cómo sé si el mensaje de WhatsApp fue aprobado?
+
+Mira la columna **Estado**, en la lista de **Mensajes listos**. Cambia sola. La revisión de Meta tarda de unos minutos a 24 horas.
+
+- **En revisión**: Meta todavía lo está revisando. Solo hay que esperar.
+- **Aprobada**: listo. El mensaje ya aparece en las campañas y en las automatizaciones.
+- **Rechazada**: Meta no lo aceptó. Mira [qué hacer cuando Meta rechaza el mensaje](#qué-hacer-cuando-meta-rechaza-el-mensaje).
+
+En la lista, cada fila también muestra:
+
+- **Números**: los números de la tienda en los que el mensaje se envió a aprobación.
+- **Tipo**: **Marketing** o **Utilidad**, el tipo que Meta aprobó.
+- **Campañas y automatizaciones**: dónde se está usando el mensaje.
+
+## Calidad del mensaje de WhatsApp en Meta
+
+Haz clic en un mensaje aprobado. En **Números y tipo aprobado**, ves la calidad en cada número: **Calidad alta**, **Calidad media** o **Calidad baja**.
+
+La calidad baja cuando muchos clientes bloquean o denuncian el mensaje. Con calidad baja, reescribe el texto antes de que Meta pause el mensaje.
+
+## ¿Qué formatos de mensaje de WhatsApp existen?
+
+El formato cambia cómo aparece el mensaje en WhatsApp. Está en **Formato**, en la tarjeta **Sobre el mensaje**. Haz clic en **Cambiar** para elegir otro:
+
+| Formato | Para qué sirve |
+| --- | --- |
+| **Texto y multimedia** | Texto con imagen, video o PDF y botones. Sirve para todo. |
+| **Cupón** | Un botón copia el código del cupón con un toque. |
+| **Ubicación** | Un mapa con la dirección de la tienda arriba del mensaje. |
+| **Oferta relámpago** | Sello de oferta con cuenta regresiva hasta el final. |
+| **Carrusel** | De 2 a 10 tarjetas deslizables, cada una con foto, texto y botón. |
+| **Solicitud de llamada** | Pregunta si la tienda puede llamar al cliente por WhatsApp. |
+
+Meta solo acepta Cupón, Oferta relámpago y Carrusel como **Promociones y novedades** (Marketing).
+
+## ¿Qué botones puede tener el mensaje de WhatsApp?
+
+Los botones dejan que el cliente actúe sin escribir nada. En **Botones**, haz clic en **Agregar botón** y elige:
+
+- **Respuesta rápida**: el cliente toca y la respuesta llega a tu WhatsApp.
+- **Enlace del carrito**: lleva al cliente directo a su carrito.
+- **Enlace del pedido**: abre la página del pedido del cliente.
+- **Enlace del sitio**: abre una página de la tienda.
+- **Llamar**: llama al teléfono de la tienda.
+- **Copiar código**: copia un cupón con un toque (solo en promociones).
+
+El mensaje acepta hasta 3 respuestas rápidas. Cuando ya tiene todos los botones que Meta permite, la pantalla avisa.
+
+## ¿Qué significa cada estado del mensaje en Meta?
+
+El estado dice si el mensaje de WhatsApp ya se puede enviar:
+
+| Estado | Qué quiere decir |
+| --- | --- |
+| **Borrador** | Todavía no se envió a Meta. |
+| **En revisión** | Meta lo está revisando. Tarda de unos minutos a 24 horas. |
+| **En apelación** | Pediste a Meta que revise un rechazo. |
+| **Aprobada** | Listo para usar en campañas y automatizaciones. |
+| **Rechazada** | Meta no lo aceptó. El motivo aparece al abrir el mensaje. |
+| **Pausada** | Muchos clientes bloquearon o denunciaron el mensaje. Vuelve solo. |
+| **Desactivado** | Ya no se puede enviar. Duplícalo y reescríbelo para usarlo de nuevo. |
+| **Eliminando** | El mensaje se está borrando en Meta. |
+
+La aprobación vale por número. El mismo mensaje puede estar aprobado en un número y rechazado en otro. Solo sale por los números en los que fue aprobado.
+
+## Problemas comunes con mensajes de WhatsApp
+
+<AccordionGroup>
+  <Accordion title="¿Qué hacer cuando Meta rechaza el mensaje?">
+    Corrige el texto y envíalo de nuevo.
+
+    1. Abre el mensaje. El motivo aparece en el aviso amarillo **Meta rechazó este mensaje**, arriba de la pantalla.
+    2. Corrige el texto.
+    3. Haz clic en **Corregir y reenviar**.
+
+    <img src="/images/es/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp/mensagem-recusada.png" alt="Mensaje rechazado abierto, con el aviso amarillo Meta rechazó este mensaje destacado, el motivo que informó Meta y el formulario para corregir el texto" />
+
+    Los motivos más comunes son:
+
+    - texto demasiado corto o genérico;
+    - una oferta escrita como si fuera un aviso de pedido;
+    - enlaces que no son de la tienda.
+  </Accordion>
+  <Accordion title="¿Por qué no puedo cambiar un mensaje de WhatsApp aprobado?">
+    Meta no permite cambiar el texto después de la aprobación. Para modificarlo, haz una copia:
+
+    1. Abre el mensaje.
+    2. Haz clic en **Duplicar para editar**.
+    3. Ajusta la copia y envíala a aprobación.
+
+    Los números del mensaje también quedan fijos. Para usar el mensaje en otro número, haz clic en **Duplicar para otro número**.
+  </Accordion>
+  <Accordion title="¿Meta puede cambiar el tipo de mi mensaje de WhatsApp?">
+    Sí. Meta puede aprobar como **Marketing** un mensaje que pediste como **Avisos de pedido** (Utilidad). Cuando eso pasa, el mensaje muestra un aviso de que Meta cambió el tipo a Marketing.
+
+    El tipo aprobado define el precio de cada envío, y marketing cuesta más que utilidad. Para pagar como utilidad, crea un mensaje nuevo solo con el aviso del pedido, sin oferta, cupón ni invitación a comprar.
+  </Accordion>
+</AccordionGroup>

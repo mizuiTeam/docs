@@ -5,40 +5,42 @@ description: "Passo a passo para conectar o Bling à Mizui e levar clientes, ped
 
 import AbrirAplicativos from '/snippets/cashing/abrir-aplicativos.mdx';
 
-O Bling é um ERP, o sistema de gestão onde a empresa emite notas fiscais, controla o estoque e junta as vendas de vários canais. Com o Bling conectado, as vendas da sua empresa no Bling entram na Mizui: clientes, pedidos e métricas passam a alimentar as automações, as campanhas e o cashback.
+O Bling é um ERP: o sistema onde a empresa emite notas fiscais, controla o estoque e junta as vendas de vários lugares.
+
+Com o Bling conectado, as vendas do Bling entram na Mizui. Os clientes, os pedidos e as métricas passam a valer para as automações, as campanhas e o cashback.
 
 Exemplo: a Loja Florescer vende no site (Nuvemshop), na Shopee e na loja física. As vendas da Shopee e do balcão passam pelo Bling. Com o Bling conectado, essas clientes também entram na Mizui e ganham cashback.
 
-## O que a conexão com o Bling faz
+## O que a Mizui faz com o Bling conectado
 
-- **Traz as vendas, os clientes e os produtos** do Bling, dos canais que você escolher.
-- **Recebe as vendas novas na hora**: o próprio Bling avisa a Mizui. Não é preciso configurar webhooks.
-- **Convive com a loja virtual**: o Bling e uma plataforma de e-commerce, como a Nuvemshop, podem ficar conectados juntos.
+- **Traz as vendas, os clientes e os produtos do Bling.** Só dos canais de venda que você escolher.
+- **Recebe cada venda nova na hora.** O próprio Bling avisa a Mizui. Você não precisa configurar nada a mais.
+- **Funciona junto com a sua loja virtual.** O Bling e uma plataforma como a Nuvemshop podem ficar conectados ao mesmo tempo.
 
-A Mizui usa a API v3 do Bling e só lê os dados que você autorizar.
+A Mizui usa a API v3 do Bling. Ela só lê os dados que você autorizar.
 
-## Antes de conectar o Bling
+## O que você precisa antes de conectar o Bling
 
-- **Acesso de administrador no Bling**, para autorizar aplicativos.
-- **Uma conta na Mizui.** Se ainda não tem, crie em [app.cashing.com.br/register](https://app.cashing.com.br/register).
-- **Nenhum outro ERP conectado na Mizui.** A Mizui mantém um ERP por vez.
+- Acesso de administrador no Bling, para autorizar aplicativos.
+- Uma conta na Mizui. Se ainda não tem, crie em [app.cashing.com.br/register](https://app.cashing.com.br/register).
+- Nenhum outro ERP conectado na Mizui. A Mizui funciona com um ERP por vez.
 
 ## Conectar o Bling pela Mizui
 
 <Steps>
   <AbrirAplicativos />
   <Step title="Clicar em Conectar no card do Bling">
-    Clique no filtro **ERP** e depois em **Conectar** no card do **Bling**.
+    Clique no filtro **ERP**. No card do **Bling**, clique em **Conectar**.
 
     <img src="/images/cashing/integracoes/bling/card-na-mizui.png" alt="Catálogo de Aplicativos filtrado por ERP com o card do Bling destacado" />
   </Step>
   <Step title="Clicar em Conectar no painel do Bling">
-    Abre um painel do lado direito com os três passos da conexão. Clique em **Conectar**, no canto de baixo.
+    Abre um painel do lado direito. Clique em **Conectar**, no canto de baixo.
 
     <img src="/images/cashing/integracoes/bling/conectar-na-mizui.png" alt="Painel do Bling na Mizui com os passos da conexão e o botão Conectar destacado" />
   </Step>
   <Step title="Autorizar a Mizui no Bling">
-    A Mizui leva você para o Bling. Entre com a sua conta, se ele pedir, confira as permissões e clique em **Autorizar**.
+    A Mizui leva você para o Bling. Se o Bling pedir, entre com a sua conta. Confira as permissões e clique em **Autorizar**.
   </Step>
   <Step title="Voltar para a Mizui">
     O Bling traz você de volta para a Mizui, com o aviso **Bling conectado**. Os dados começam a chegar em alguns minutos.
@@ -51,59 +53,79 @@ Você também pode começar pelo Bling. O resultado é o mesmo.
 
 <Steps>
   <Step title="Abrir a Central de Extensões">
-    Na sua conta do Bling, abra o menu **Central de Extensões** e pesquise o aplicativo da Mizui. No Bling, ele ainda aparece com o nome antigo da Mizui.
+    No Bling, abra o menu **Central de Extensões**. Pesquise o aplicativo da Mizui.
+
+    No Bling, o aplicativo ainda aparece com o nome antigo da Mizui.
   </Step>
   <Step title="Instalar e autorizar o aplicativo">
-    Clique em **Instalar aplicativo**, confira as permissões e clique em **Autorizar**.
+    Clique em **Instalar aplicativo**. Confira as permissões e clique em **Autorizar**.
   </Step>
   <Step title="Concluir na Mizui">
-    O Bling leva você para a tela **Aplicativos** da Mizui. Se a Mizui pedir login, entre com a sua conta. A Mizui abre o Bling e conclui a conexão sozinha; se o Bling mostrar a tela de autorização de novo, clique em **Autorizar**. Isso confirma que a empresa do Bling é desta conta da Mizui.
+    O Bling leva você para a tela **Aplicativos** da Mizui. Se a Mizui pedir, entre com a sua conta.
+
+    A Mizui termina a conexão sozinha. Se o Bling mostrar a tela de autorização de novo, clique em **Autorizar**. Isso confirma que a empresa do Bling é desta conta da Mizui.
   </Step>
 </Steps>
 
 ## Escolher as vendas do Bling que entram na Mizui
 
-Depois de conectar, clique em **Gerenciar** no card do Bling. O painel mostra **Conectado desde**, a **Empresa no Bling** e a lista **Vendas que entram na Mizui**.
+Depois de conectar, clique em **Gerenciar** no card do Bling. O painel mostra:
+
+- **Conectado desde**: o dia em que você conectou.
+- **Empresa no Bling**: o nome da empresa conectada.
+- **Vendas que entram na Mizui**: a lista dos canais de venda do Bling.
 
 <img src="/images/cashing/integracoes/bling/configuracoes-do-erp.png" alt="Painel do Bling conectado na Mizui com a empresa, a lista Vendas que entram na Mizui com a Loja Nuvemshop desligada, Shopee, Mercado Livre e Balcão ligados, e Ajustes avançados" />
 
-Ligue os canais de venda do Bling que devem alimentar clientes, métricas e automações: loja virtual, marketplaces e **Balcão e pedidos digitados no ERP**.
+Ligue os canais que devem entrar na Mizui. Podem ser a loja virtual, os marketplaces (como Shopee e Mercado Livre) e o **Balcão e pedidos digitados no ERP**.
 
 <Warning>
-  Se a sua loja virtual também está conectada à Mizui, deixe desligado o canal dela no Bling. Ele aparece com a etiqueta **Sua loja na** plataforma. Ligado, a Mizui mostra o aviso **Esta venda pode aparecer duas vezes**.
+  A sua loja virtual também está conectada à Mizui? Então deixe o canal dela desligado no Bling. Ele aparece com a etiqueta **Sua loja na** plataforma.
+
+  Se ficar ligado, a mesma venda entra duas vezes. A Mizui mostra o aviso **Esta venda pode aparecer duas vezes**.
 </Warning>
 
 ## Ajustes avançados do Bling
 
-Em **Ajustes avançados**, ficam as outras escolhas:
+Em **Ajustes avançados**, ficam as outras escolhas.
 
 <img src="/images/cashing/integracoes/bling/ajustes-avancados.png" alt="Ajustes avançados do Bling na Mizui com Catálogo de produtos, O que conta como venda paga, Importar o cadastro de clientes e Reconectar o Bling" />
 
-- **Catálogo de produtos**: de onde vêm os produtos. Em **Automático**, com uma loja virtual conectada, os produtos vêm dela e as vendas do Bling são ligadas a eles pelo SKU (o código do produto).
-- **O que conta como venda paga**: o Bling não informa o pagamento, então você marca quais situações do pedido contam como venda (para métricas, cashback e automações de pedido pago). **Usar o padrão** volta à escolha original.
-- **Importar o cadastro de clientes**: além de quem comprou, traz os contatos do tipo Cliente do Bling. Desligado, os clientes chegam só pelos pedidos.
-- **Reconectar o Bling**: para trocar de conta ou se o acesso foi removido no Bling.
+- **Catálogo de produtos**: de onde vêm os produtos. Em **Automático**, se houver uma loja virtual conectada, os produtos vêm dela. As vendas do Bling são ligadas a esses produtos pelo SKU (o código do produto).
+- **O que conta como venda paga**: o Bling não diz se o pedido foi pago. Por isso, você marca quais situações do pedido contam como venda. Isso vale para as métricas, o cashback e as automações de pedido pago. **Usar o padrão** volta à escolha original.
+- **Importar o cadastro de clientes**: traz também os contatos do tipo Cliente do Bling, mesmo quem ainda não comprou. Desligado, os clientes chegam só pelos pedidos.
+- **Reconectar o Bling**: use para trocar de conta ou se o acesso foi removido no Bling.
 
-Cada mudança vale para as próximas vendas. Para aplicar ao que já entrou, use o botão **Reprocessar dados do Bling**, que aparece depois da mudança.
+Cada mudança vale para as próximas vendas.
+
+<Tip>
+  Quer aplicar a mudança às vendas que já entraram? Clique em **Reprocessar dados do Bling**. O botão aparece depois que você muda algo.
+</Tip>
 
 ## Desconectar o Bling da Mizui
 
-- **Pela Mizui:** em **Aplicativos**, clique em **Gerenciar** no card do Bling, depois em **Desconectar**, e confirme.
-- **Pelo Bling:** na **Central de Extensões**, aba **Minhas instalações**, desinstale o aplicativo da Mizui.
+Você pode desconectar de dois jeitos:
+
+- **Pela Mizui:** em **Aplicativos**, clique em **Gerenciar** no card do Bling. Depois, clique em **Desconectar** e confirme.
+- **Pelo Bling:** na **Central de Extensões**, abra a aba **Minhas instalações** e desinstale o aplicativo da Mizui.
 
 ## Problemas comuns com o Bling
 
-### Por que a Mizui não conecta a minha empresa do Bling?
+<AccordionGroup>
+  <Accordion title="Por que a Mizui não conecta a minha empresa do Bling?">
+    A empresa do Bling já está em outra conta da Mizui, ou a sua conta já tem outro ERP. Cada empresa do Bling só pode estar em uma conta da Mizui.
 
-Porque cada empresa do Bling só pode estar conectada a uma conta da Mizui. Se ela já estiver ligada a outra conta, o painel avisa "Esta loja já está integrada em outra conta." e não conecta. O mesmo acontece quando a sua conta já tem outro ERP conectado, como o [Olist](/cashing/integracoes/erp/olist): desconecte o outro ERP antes.
+    - **Empresa em outra conta:** o painel mostra "Esta loja já está integrada em outra conta." Desconecte o Bling na outra conta da Mizui e tente de novo.
+    - **Outro ERP conectado:** se a sua conta já tem um ERP, como o [Olist](/cashing/integracoes/erp/olist), desconecte esse ERP antes.
+  </Accordion>
+  <Accordion title="Por que uma venda do Bling não aparece na Mizui?">
+    O canal da venda está desligado ou a situação do pedido não conta como venda paga. Confira em **Gerenciar**, no card do Bling:
 
-### Por que uma venda do Bling não aparece na Mizui?
+    - se o canal da venda está ligado em **Vendas que entram na Mizui**;
+    - se a situação do pedido está marcada em **O que conta como venda paga**.
 
-Confira em **Gerenciar**:
+    Depois de ajustar, clique em **Reprocessar dados do Bling** para trazer as vendas antigas.
+  </Accordion>
+</AccordionGroup>
 
-- se o canal da venda está ligado em **Vendas que entram na Mizui**;
-- se a situação do pedido está marcada em **O que conta como venda paga**.
-
-Depois de ajustar, use **Reprocessar dados do Bling** para trazer as vendas antigas.
-
-Dúvidas ou problemas na instalação? Fale com o suporte da Mizui pelo [WhatsApp (73) 98103-6437](https://api.whatsapp.com/send/?phone=5573981036437&text&type=phone_number&app_absent=0), de segunda a sexta, das 9h às 17h30, e aos sábados, das 9h às 11h30 (horário de Brasília).
+Dúvidas ou problemas na instalação? Fale com o suporte da Mizui pelo [WhatsApp (73) 98103-6437](https://api.whatsapp.com/send/?phone=5573981036437&text&type=phone_number&app_absent=0). O atendimento é de segunda a sexta, das 9h às 17h30, e aos sábados, das 9h às 11h30 (horário de Brasília).

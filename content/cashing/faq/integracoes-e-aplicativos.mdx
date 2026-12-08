@@ -10,221 +10,320 @@ Respostas rápidas sobre os **Aplicativos** da Mizui: plataformas de loja virtua
 
 Para conectar a loja passo a passo, veja [Aplicativos e integrações](/cashing/integracoes/visao-geral).
 
-### Onde ficam as integrações na Mizui?
+<AccordionGroup>
+  <Accordion title="Onde ficam as integrações na Mizui?">
+    No item **Aplicativos** do menu da Mizui. Ele tem quatro entradas, e todas abrem o mesmo catálogo, já filtrado:
 
-As integrações ficam no item **Aplicativos** do menu da Mizui, que tem quatro entradas. Todas abrem o mesmo catálogo, já filtrado:
+    - **Aplicativos › Todos os apps**: tudo o que pode ser conectado.
+    - **Aplicativos › Plataformas**: as plataformas de loja virtual, como Nuvemshop e Tray.
+    - **Aplicativos › Canais de comunicação**: WhatsApp, E-mail, Instagram e outros canais.
+    - **Aplicativos › Assistentes de IA**: Claude, ChatGPT e outras IAs (veja a pergunta sobre IA mais abaixo).
 
-- **Aplicativos › Todos os apps**: tudo o que pode ser conectado.
-- **Aplicativos › Plataformas**: as plataformas de loja virtual, como Nuvemshop e Tray.
-- **Aplicativos › Canais de comunicação**: WhatsApp, E-mail, Instagram e outros canais.
-- **Aplicativos › Assistentes de IA**: Claude, ChatGPT e outras IAs (veja a pergunta sobre IA mais abaixo).
+    No topo do catálogo fica a busca **Buscar por um aplicativo**. Os aplicativos já ligados aparecem primeiro, na seção **Conectados**.
 
-No topo do catálogo fica a busca **Buscar por um aplicativo**, e os aplicativos já ligados aparecem primeiro, na seção **Conectados**. Já os tokens de API e os webhooks ficam em outro lugar: **Conta pessoal › Desenvolvedores**.
+    Os tokens de API e os webhooks ficam em outro lugar: **Conta pessoal › Desenvolvedores**.
+  </Accordion>
+  <Accordion title="O que significa a situação mostrada no card de um aplicativo?">
+    A situação diz se o aplicativo pode ser conectado. O botão do card mostra a ação possível:
 
-### O que significa a situação mostrada no card de um aplicativo?
-
-Cada card do catálogo de **Aplicativos** da Mizui mostra uma situação e o botão da ação possível:
-
-- **Conectado**: o aplicativo já está ligado à sua conta. O botão é **Gerenciar**.
-- **Disponível**: pode ser conectado agora. O botão é **Conectar**.
-- **Faz parte do Pós-venda**: o seu plano não inclui o Pós-venda, que libera os canais de comunicação (WhatsApp, E-mail, Instagram) e as ferramentas de tickets, como o Linear. O botão **Liberar** mostra a oferta; veja também [Planos e cobrança](/cashing/planos-e-cobranca). As plataformas de loja virtual não dependem desse plano.
-- **Em breve**: ainda não pode ser conectado.
-- Botão **Trocar de plataforma**: já existe outra plataforma da mesma categoria conectada (veja a pergunta sobre conectar uma plataforma por vez).
+    - **Conectado**: o aplicativo já está ligado à sua conta. O botão é **Gerenciar**.
+    - **Disponível**: pode ser conectado agora. O botão é **Conectar**.
+    - **Faz parte do Pós-venda**: o seu plano não inclui o Pós-venda. É ele que libera os canais de comunicação (WhatsApp, E-mail, Instagram) e as ferramentas de tickets, como o Linear. O botão **Liberar** mostra a oferta. Veja também [Planos e cobrança](/cashing/planos-e-cobranca). As plataformas de loja virtual não dependem desse plano.
+    - **Em breve**: ainda não pode ser conectado.
+    - Botão **Trocar de plataforma**: já existe outra plataforma da mesma categoria conectada (veja a pergunta sobre conectar uma plataforma por vez).
+  </Accordion>
+</AccordionGroup>
 
 ## Plataformas de loja virtual
 
 Para o passo a passo completo, veja [Aplicativos e integrações](/cashing/integracoes/visao-geral) e [Como começar na Mizui](/cashing/primeiros-passos/como-comecar).
 
-### Com quais plataformas de loja virtual a Mizui funciona?
+<AccordionGroup>
+  <Accordion title="Com quais plataformas de loja virtual a Mizui funciona?">
+    A Nuvemshop tem integração direta com a Mizui. A lista completa e atualizada fica no painel, em **Aplicativos › Plataformas**:
 
-A Nuvemshop tem integração direta com a Mizui. A lista completa e atualizada fica no painel, em **Aplicativos › Plataformas**: as plataformas que mostram **Conectar** já podem ser conectadas, e as que mostram **Em breve** ainda não. Ao clicar em **Conectar**, o painel lateral mostra o **Como conectar** daquela plataforma: os dados que você precisa copiar do painel dela ou a tela em que você autoriza a Mizui.
+    - as plataformas com **Conectar** já podem ser conectadas;
+    - as plataformas com **Em breve** ainda não.
 
-### Como conecto minha loja Nuvemshop à Mizui?
+    Ao clicar em **Conectar**, o painel lateral mostra o **Como conectar** daquela plataforma: os dados que você copia do painel dela ou a tela em que você autoriza a Mizui.
+  </Accordion>
+  <Accordion title="Como conecto minha loja Nuvemshop à Mizui?">
+    1. Abra **Aplicativos › Plataformas**.
+    2. No card da Nuvemshop, clique em **Conectar**.
+    3. Entre na sua conta da Nuvemshop e autorize a Mizui.
 
-Abra **Aplicativos › Plataformas**, clique em **Conectar** no card da Nuvemshop, entre na sua conta da Nuvemshop e autorize a Mizui. Ao voltar para o painel, a loja já está conectada e a sincronização começa. Você também pode instalar a Mizui pela [loja de aplicativos da Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/cashing) e entrar no painel pelo botão **Entrar com a Nuvemshop**.
+    Ao voltar para o painel, a loja já está conectada e a sincronização começa.
 
-### Por que só posso conectar uma plataforma de loja virtual por vez e como troco de plataforma?
+    Você também pode instalar a Mizui pela [loja de aplicativos da Nuvemshop](https://www.nuvemshop.com.br/loja-aplicativos-nuvem/cashing) e entrar no painel pelo botão **Entrar com a Nuvemshop**.
+  </Accordion>
+  <Accordion title="Por que só posso conectar uma plataforma de loja virtual por vez e como troco de plataforma?">
+    A Mizui precisa de uma única loja virtual por conta: é dela que vêm os produtos, os pedidos e os clientes. Se uma plataforma de loja virtual já está conectada, as outras mostram o botão **Trocar de plataforma** e o aviso "Para usar esta plataforma, troque a" plataforma atual.
 
-A Mizui mantém uma única plataforma de cada categoria conectada por conta: a loja virtual de onde vêm produtos, pedidos e clientes precisa ser uma só. Se outra plataforma de loja virtual já está conectada, as demais mostram o botão **Trocar de plataforma** e o aviso "Para usar esta plataforma, troque a" plataforma atual. Você sempre pode reconectar a mesma plataforma para renovar o acesso.
+    A regra vale dentro de cada categoria. Uma loja virtual e um sistema de gestão (ERP), como o Bling, podem ficar conectados ao mesmo tempo. E você sempre pode reconectar a mesma plataforma para renovar o acesso.
 
-A regra vale dentro de cada categoria: uma loja virtual e um sistema de gestão, o ERP (como o Bling), podem ficar conectados ao mesmo tempo.
+    Para trocar de plataforma:
 
-Para trocar, em **Aplicativos › Plataformas**, clique em **Gerenciar** no card da plataforma conectada, depois em **Desconectar** e confirme. Em seguida, clique em **Conectar** no card da nova plataforma. Assim que a nova plataforma é conectada, a Mizui sincroniza os dados da nova loja.
+    1. Em **Aplicativos › Plataformas**, clique em **Gerenciar** no card da plataforma conectada.
+    2. Clique em **Desconectar** e confirme.
+    3. No card da nova plataforma, clique em **Conectar**.
 
-### Como atualizo as credenciais ou reconecto a plataforma?
+    Assim que a nova plataforma é conectada, a Mizui traz os dados da nova loja.
+  </Accordion>
+  <Accordion title="Como atualizo as credenciais ou reconecto a plataforma?">
+    Em **Aplicativos › Plataformas**, clique em **Gerenciar** no card da plataforma conectada. Abra **Atualizar credenciais**, preencha os dados e clique em **Salvar credenciais**.
 
-Em **Aplicativos › Plataformas**, clique em **Gerenciar** no card da plataforma conectada e abra **Atualizar credenciais** (os dados de acesso à plataforma: "Para trocar de conta ou renovar o acesso"). Preencha os dados e clique em **Salvar credenciais**. No mesmo painel aparecem **Conectado desde** e **Loja na plataforma**, para você conferir qual loja está ligada.
+    As credenciais são os dados de acesso à plataforma. Use essa opção para trocar de conta ou renovar o acesso.
 
-### O que acontece quando desconecto a plataforma da loja virtual?
+    No mesmo painel aparecem **Conectado desde** e **Loja na plataforma**, para você conferir qual loja está ligada.
+  </Accordion>
+  <Accordion title="O que acontece quando desconecto a plataforma da loja virtual?">
+    A Mizui remove a integração, e isso não pode ser desfeito. Por isso, o painel pede confirmação antes. Ao desconectar:
 
-A Mizui remove a integração, e essa ação não pode ser desfeita. Por isso, o painel pede confirmação antes: todas as configurações associadas à integração são perdidas. Ao desconectar, a Mizui também retira da loja o código que ela tinha colocado (script) e os avisos automáticos (webhooks) que tinha registrado na plataforma, e os pedidos novos param de chegar à Mizui.
+    - todas as configurações da integração são perdidas;
+    - a Mizui tira da loja o código que tinha colocado (script);
+    - a Mizui apaga os avisos automáticos (webhooks) que tinha registrado na plataforma;
+    - os pedidos novos param de chegar à Mizui.
+  </Accordion>
+  <Accordion title="O que a Mizui sincroniza da minha loja?">
+    A Mizui traz da plataforma os **produtos**, os **pedidos** e os **clientes** da loja.
 
-### O que a Mizui sincroniza da minha loja?
+    Na primeira vez, ela busca o histórico nesta ordem: produtos, depois pedidos, depois clientes. Depois disso, as novidades da loja continuam chegando sozinhas.
+  </Accordion>
+  <Accordion title="Quanto tempo leva a primeira sincronização da loja?">
+    Depende do tamanho da loja. A primeira sincronização começa em alguns minutos. Em lojas com muitos pedidos, pode levar horas.
 
-A Mizui traz da plataforma da loja virtual os **produtos**, os **pedidos** e os **clientes** da loja. Na primeira carga, ela importa o histórico nessa ordem: produtos, depois pedidos, depois clientes. Depois disso, as novidades da loja continuam chegando sozinhas.
+    Enquanto ela acontece, o painel mostra **Sincronização em andamento** ("Alguns números podem estar incompletos até o fim do processo").
 
-### Quanto tempo leva a primeira sincronização da loja?
+    A busca do histórico começa quando a conta tem uma assinatura da Mizui ativa, inclusive no período de teste.
+  </Accordion>
+  <Accordion title="Os pedidos novos chegam na hora na Mizui?">
+    Sim. Depois da primeira sincronização, os pedidos novos chegam à Mizui sozinhos, sem você fazer nada.
 
-A primeira sincronização começa em alguns minutos, e o tempo total depende do tamanho da loja: em lojas com muitos pedidos, pode levar horas. Enquanto ela acontece, o painel mostra **Sincronização em andamento** ("Alguns números podem estar incompletos até o fim do processo"). A carga do histórico começa quando a conta tem uma assinatura da Mizui ativa, inclusive no período de teste.
+    Na Nuvemshop, a própria plataforma avisa a Mizui a cada pedido, produto ou cliente novo ou alterado.
+  </Accordion>
+  <Accordion title="Por que um pedido ou produto não aparece na Mizui?">
+    Os motivos mais comuns são:
 
-### Os pedidos novos chegam na hora na Mizui?
+    - **A primeira sincronização ainda não terminou.** Enquanto o painel mostrar **Sincronização em andamento**, alguns dados podem faltar.
+    - **A assinatura da Mizui venceu.** Sem assinatura ativa, a Mizui desliga os avisos da loja e os pedidos novos deixam de chegar. Quando a assinatura volta a valer, a Mizui sincroniza a loja de novo.
+    - **O pedido veio pelo Bling e o canal está desligado.** No Bling, só entram os canais marcados em **Vendas que entram na Mizui**. E só contam como venda as situações marcadas em **O que conta como venda paga**.
+    - **A plataforma foi desconectada ou perdeu o acesso.** Confira em **Aplicativos** se ela aparece como **Conectado**. Se preciso, use **Atualizar credenciais**.
 
-Sim. Depois da primeira sincronização, os pedidos novos chegam à Mizui automaticamente, sem que você precise fazer nada. Na Nuvemshop, a própria plataforma avisa a Mizui a cada pedido, produto ou cliente novo ou alterado.
+    Se nenhum desses motivos explicar o problema, fale com o suporte pelo botão **Precisa de ajuda? Fale com a gente**, no painel da plataforma.
+  </Accordion>
+  <Accordion title="Preciso instalar algum script ou código na minha loja?">
+    Não. Ao conectar a plataforma, a Mizui instala sozinha na loja o código (script) que mostra as ferramentas de Conversão: cupons, brindes, frete e as outras.
 
-### Por que um pedido ou produto não aparece na Mizui?
-
-Os motivos mais comuns são:
-
-- **A primeira sincronização ainda não terminou.** Enquanto o painel mostrar **Sincronização em andamento**, alguns dados podem faltar.
-- **A assinatura da Mizui venceu.** Sem assinatura ativa, a Mizui desliga os avisos da loja e os pedidos novos deixam de chegar. Quando a assinatura volta a valer, a Mizui sincroniza a loja de novo.
-- **O pedido veio pelo Bling e o canal está desligado.** No Bling, só entram os canais marcados em **Vendas que entram na Mizui** e só contam como venda as situações marcadas em **O que conta como venda paga**.
-- **A plataforma foi desconectada ou perdeu o acesso.** Confira em **Aplicativos** se ela aparece como **Conectado**; se preciso, use **Atualizar credenciais**.
-
-Se nenhum desses motivos explicar o problema, fale com o suporte pelo botão **Precisa de ajuda? Fale com a gente**, no painel da plataforma.
-
-### Preciso instalar algum script ou código na minha loja?
-
-Não. Ao conectar a plataforma da loja virtual, a Mizui instala sozinha na loja o código (script) que exibe as ferramentas de conversão (cupons, brindes, frete e as outras). Na Nuvemshop, o script vem pela própria integração do aplicativo. Ao desconectar a plataforma, a Mizui retira o script.
+    Na Nuvemshop, o script vem pela própria integração do aplicativo. Ao desconectar a plataforma, a Mizui retira o script.
+  </Accordion>
+</AccordionGroup>
 
 ## Bling
 
 Para o passo a passo completo, veja [Bling](/cashing/integracoes/erp/bling).
 
-### Como conecto o Bling à Mizui?
+<AccordionGroup>
+  <Accordion title="Como conecto o Bling à Mizui?">
+    Há dois caminhos:
 
-Instale o aplicativo da Mizui na **Central de Extensões** do Bling e autorize o acesso; o Bling leva você ao painel da Mizui, que conclui a conexão. Você também pode começar pela Mizui: em **Aplicativos › Todos os apps**, busque **Bling**, clique em **Conectar** e autorize no Bling. Não é preciso configurar webhooks: as vendas novas chegam sozinhas, pelos avisos do próprio aplicativo no Bling. O passo a passo completo está em [Bling](/cashing/integracoes/erp/bling).
+    - **Pelo Bling**: instale o aplicativo da Mizui na **Central de Extensões** do Bling e autorize o acesso. O Bling leva você ao painel da Mizui, que conclui a conexão.
+    - **Pela Mizui**: em **Aplicativos › Todos os apps**, busque **Bling**, clique em **Conectar** e autorize no Bling.
 
-### Quais vendas do Bling entram na Mizui?
+    Não é preciso configurar webhooks. As vendas novas chegam sozinhas, pelos avisos do próprio aplicativo no Bling. O passo a passo completo está em [Bling](/cashing/integracoes/erp/bling).
+  </Accordion>
+  <Accordion title="Quais vendas do Bling entram na Mizui?">
+    Entram as vendas dos canais que você deixar ligados em **Vendas que entram na Mizui**. Essa lista fica no painel do Bling dentro da Mizui: **Aplicativos › Todos os apps**, card do Bling, **Gerenciar**.
 
-Entram as vendas dos canais que você deixar ligados em **Vendas que entram na Mizui**, no painel do Bling dentro da Mizui (**Aplicativos › Todos os apps**, card do Bling, **Gerenciar**). A lista mostra os canais de venda cadastrados no Bling e o canal **Balcão e pedidos digitados no ERP**. Cada mudança vale para as próximas vendas; para aplicar ao que já entrou, use **Reprocessar dados do Bling**.
+    A lista mostra os canais de venda cadastrados no Bling e o canal **Balcão e pedidos digitados no ERP**.
 
-### Como evito que a mesma venda apareça duas vezes com o Bling e a loja virtual?
+    Cada mudança vale para as próximas vendas. Para aplicar ao que já entrou, use **Reprocessar dados do Bling**.
+  </Accordion>
+  <Accordion title="Como evito que a mesma venda apareça duas vezes com o Bling e a loja virtual?">
+    Desligue, em **Vendas que entram na Mizui**, o canal do Bling da sua loja virtual conectada à Mizui. Esse canal aparece com a etiqueta "Sua loja na" plataforma. Os pedidos dele já chegam pela própria loja.
 
-Deixe desligado, em **Vendas que entram na Mizui**, o canal do Bling que corresponde à sua loja virtual conectada à Mizui. Esse canal aparece com a etiqueta "Sua loja na" plataforma, e os pedidos dele já chegam pela própria loja. Se ele ficar ligado, o painel mostra o aviso **Esta venda pode aparecer duas vezes**: a Mizui descarta os repetidos que encontra pelo número do pedido, mas o mais seguro é deixar o canal desligado.
+    Se ele ficar ligado, o painel mostra o aviso **Esta venda pode aparecer duas vezes**. A Mizui descarta os repetidos que encontra pelo número do pedido, mas o mais seguro é deixar o canal desligado.
+  </Accordion>
+  <Accordion title="O que conta como venda paga no Bling?">
+    As situações de pedido que você escolher. O Bling não informa quando um pedido foi pago, então a Mizui usa a situação do pedido.
 
-### O que conta como venda paga no Bling?
+    Em **Ajustes avançados › O que conta como venda paga**, marque quais situações do Bling contam como venda para métricas, cashback e automações de pedido pago. **Usar o padrão** volta à escolha original.
+  </Accordion>
+  <Accordion title="Por que a Mizui não conecta a minha empresa do Bling?">
+    A empresa do Bling já está ligada a outra conta da Mizui, ou a sua conta já tem outro sistema de gestão (ERP) conectado.
 
-O Bling não informa quando um pedido foi pago, então a Mizui usa a situação do pedido. Em **Ajustes avançados › O que conta como venda paga**, você marca quais situações do Bling contam como venda para métricas, cashback e automações de pedido pago. **Usar o padrão** volta à escolha original.
+    - **Empresa em outra conta**: cada empresa do Bling só pode estar em uma conta da Mizui. O painel avisa "Esta loja já está integrada em outra conta." e não conecta.
+    - **Outro ERP conectado**: o aviso diz qual plataforma desconectar antes.
 
-### Por que a Mizui não conecta a minha empresa do Bling?
-
-Cada empresa do Bling só pode estar conectada a uma conta da Mizui. Se ela já estiver ligada a outra conta, o painel avisa "Esta loja já está integrada em outra conta." e não conecta. O mesmo acontece quando a sua conta já tem outro sistema de gestão (ERP) conectado: o aviso diz qual plataforma desconectar antes. Desconecte a outra conexão e tente de novo.
+    Desconecte a outra conexão e tente de novo.
+  </Accordion>
+</AccordionGroup>
 
 ## E-mail da loja
 
-### Como cadastro o e-mail da minha loja para enviar campanhas?
+<AccordionGroup>
+  <Accordion title="Como cadastro o e-mail da minha loja para enviar campanhas?">
+    Em **Aplicativos › Canais de comunicação**, clique em **Conectar** no card **E-mail** e siga os três passos do cadastro:
 
-Em **Aplicativos › Canais de comunicação**, clique em **Conectar** no card **E-mail** e siga os três passos do cadastro:
+    <Steps>
+      <Step title="Informar o domínio">
+        Em **Domínio**, digite só o domínio da loja, sem www e sem https (por exemplo, minhaloja.com.br). Um domínio só pode estar conectado a uma conta da Mizui.
+      </Step>
+      <Step title="Criar o remetente">
+        Em **E-mail de envio**, informe o que vem antes do @ (como contato, naoresponda ou promocoes). Em **Nome do remetente**, informe o nome que aparece na caixa de entrada do cliente. Clique em **Criar remetente**.
+      </Step>
+      <Step title="Publicar os registros DNS">
+        Os registros DNS são configurações do domínio que provam que ele é seu. Em **Registros DNS**, copie cada registro para o painel onde você gerencia o domínio (Registro.br, Cloudflare, GoDaddy, Hostinger). Depois, clique em **Verificar agora**.
+      </Step>
+    </Steps>
 
-<Steps>
-  <Step title="Informar o domínio">
-    Em **Domínio**, digite só o domínio da loja, sem www e sem https (por
-    exemplo, minhaloja.com.br). Um domínio só pode estar conectado a uma conta
-    da Mizui.
-  </Step>
-  <Step title="Criar o remetente">
-    Em **E-mail de envio**, informe o que vem antes do @ (como contato,
-    naoresponda ou promocoes). Em **Nome do remetente**, informe o nome que
-    aparece na caixa de entrada do cliente. Clique em **Criar remetente**.
-  </Step>
-  <Step title="Publicar os registros DNS">
-    Os registros DNS são configurações do domínio que provam que ele é seu. Em **Registros DNS**, copie cada registro para o painel onde você gerencia o
-    domínio (Registro.br, Cloudflare, GoDaddy, Hostinger) e clique em
-    **Verificar agora**.
-  </Step>
-</Steps>
+    O remetente precisa usar o domínio da loja. E-mails gratuitos, como Gmail, Hotmail e Outlook, não podem ser usados.
 
-O remetente precisa usar o domínio da loja: e-mails gratuitos, como Gmail, Hotmail e Outlook, não podem ser usados.
+    Depois de conectado, o card **E-mail** abre a tela **Canais de E-mail**, com os domínios e os remetentes. Para criar outro e-mail no mesmo domínio, use **Adicionar remetente**.
+  </Accordion>
+  <Accordion title="Quais registros DNS preciso publicar para o e-mail da loja?">
+    Em **Registros DNS**, a Mizui separa os registros em dois grupos:
 
-Depois de conectado, o card **E-mail** abre a tela **Canais de E-mail**, onde ficam os domínios e os remetentes. Para criar outro e-mail no mesmo domínio, use **Adicionar remetente**.
+    - **Registros para liberar o envio**: 3 registros obrigatórios, que confirmam que o domínio é seu. Sem eles, os e-mails não podem ser enviados.
+    - **Registros para melhorar a entrega**: opcionais, mas reduzem a chance de os e-mails caírem no spam. Incluem o MX e o TXT de bounce (que cuidam dos e-mails devolvidos) e um DMARC (que protege o domínio contra quem tenta se passar pela loja). Crie o DMARC só se o domínio ainda não tiver um.
 
-### Quais registros DNS preciso publicar para o e-mail da loja?
+    Copie o **Tipo**, o **Nome (ou Host)** e o **Valor** exatamente como aparecem. Se o painel do domínio pedir o nome completo, a Mizui mostra o nome completo para usar.
+  </Accordion>
+  <Accordion title="Por que meu remetente de e-mail continua “Aguardando DNS”?">
+    O domínio ainda não foi confirmado. O remetente fica **Aguardando DNS** até isso acontecer.
 
-Em **Registros DNS**, a Mizui separa os registros em dois grupos:
+    - Depois de publicar os registros, a confirmação costuma levar de minutos a algumas horas. Em alguns casos, até 72 horas.
+    - A Mizui verifica o domínio sozinha a cada 10 minutos. Para verificar na hora, use **Verificar agora**.
+    - Se demorar, confira se os 3 registros obrigatórios foram criados exatamente como aparecem em **Registros DNS**.
 
-- **Registros para liberar o envio**: 3 registros obrigatórios, que confirmam que o domínio é seu. Sem eles, os e-mails não podem ser enviados.
-- **Registros para melhorar a entrega**: opcionais, mas reduzem a chance de os e-mails caírem no spam. Incluem o MX e o TXT de bounce (que cuidam dos e-mails devolvidos) e um DMARC (que protege o domínio contra quem tenta se passar pela loja). Crie o DMARC só se o domínio ainda não tiver um.
+    Quando o status muda para **Verificado**, o remetente já pode ser usado em modelos, campanhas e automações.
+  </Accordion>
+  <Accordion title="O que acontece se eu remover um remetente de e-mail?">
+    Esse e-mail deixa de enviar campanhas e automações. Os modelos que o usam passam a precisar de outro remetente.
 
-Copie o **Tipo**, o **Nome (ou Host)** e o **Valor** exatamente como aparecem. Se o painel do domínio pedir o nome completo, a Mizui mostra o nome completo para usar.
-
-### Por que meu remetente de e-mail continua "Aguardando DNS"?
-
-O remetente fica **Aguardando DNS** até o domínio ser confirmado. Depois de publicar os registros, a confirmação costuma levar de minutos a algumas horas e, em alguns casos, até 72 horas. A Mizui verifica o domínio sozinha a cada 10 minutos, e você pode forçar a verificação com **Verificar agora**. Se demorar, confira se os 3 registros obrigatórios foram criados exatamente como aparecem em **Registros DNS**. Quando o status muda para **Verificado**, o remetente já pode ser usado em modelos, campanhas e automações.
-
-### O que acontece se eu remover um remetente de e-mail?
-
-Esse e-mail deixa de enviar campanhas e automações, e os modelos que o usam passam a precisar de outro remetente. Se for o último remetente do domínio, a verificação do domínio é apagada: um novo cadastro gera registros DNS novos, que precisam ser publicados de novo.
+    Se for o último remetente do domínio, a verificação do domínio é apagada. Um novo cadastro gera registros DNS novos, que precisam ser publicados de novo.
+  </Accordion>
+</AccordionGroup>
 
 ## Outras ferramentas do catálogo
 
 Para conectar o WhatsApp passo a passo, veja [WhatsApp API Oficial Meta](/cashing/integracoes/canais/whatsapp).
 
-### Onde conecto o WhatsApp e o Instagram da loja?
+<AccordionGroup>
+  <Accordion title="Onde conecto o WhatsApp e o Instagram da loja?">
+    Em **Aplicativos › Canais de comunicação**, nos cards **WhatsApp** e **Instagram**.
 
-Você conecta os dois em **Aplicativos › Canais de comunicação**, nos cards **WhatsApp** e **Instagram**. O WhatsApp usa a conexão oficial da Meta, a empresa dona do WhatsApp. O WhatsApp faz parte do Pós-venda; o Instagram da loja é liberado pelo Pós-venda ou pelo Creaty.
+    - **WhatsApp**: usa a conexão oficial da Meta, a empresa dona do WhatsApp. Faz parte do Pós-venda.
+    - **Instagram**: é liberado pelo Pós-venda ou pelo Creaty.
+  </Accordion>
+  <Accordion title="Posso conectar o Claude, o ChatGPT ou outra IA à Mizui?">
+    Sim. Em **Aplicativos › Assistentes de IA**, escolha a IA (Claude, ChatGPT, Cursor, VS Code e outras) e siga o passo a passo. Leva cerca de 2 minutos.
 
-### Posso conectar o Claude, o ChatGPT ou outra IA à Mizui?
+    Depois de conectada, a IA consulta vendas, clientes e segmentos da loja e prepara rascunhos de campanha. Ela segue as permissões que você escolher ao autorizar.
 
-Sim. Em **Aplicativos › Assistentes de IA**, escolha a IA (Claude, ChatGPT, Cursor, VS Code e outras) e siga o passo a passo, que leva cerca de 2 minutos. Depois de conectada, a IA consulta vendas, clientes e segmentos da loja e prepara rascunhos de campanha, com as permissões que você escolher ao autorizar. Os assistentes de IA fazem parte do Pós-venda. O administrador vê e desliga as IAs conectadas em **Conta pessoal › Desenvolvedores › Tokens de API**.
+    Os assistentes de IA fazem parte do Pós-venda. O administrador vê e desliga as IAs conectadas em **Conta pessoal › Desenvolvedores › Tokens de API**.
+  </Accordion>
+  <Accordion title="Posso abrir tickets no Linear a partir das conversas?">
+    Sim. Um ticket é uma tarefa para alguém da equipe resolver, como uma troca. Para conectar:
 
-### Posso abrir tickets no Linear a partir das conversas?
+    1. No catálogo de **Aplicativos**, clique no card do **Linear**.
+    2. Clique em **Conectar com o Linear** e autorize a Mizui.
+    3. Escolha o espaço de trabalho.
 
-Sim. No catálogo de **Aplicativos**, clique no card do **Linear** e em **Conectar com o Linear**, autorize a Mizui e escolha o espaço de trabalho. A partir daí, a equipe abre tickets (tarefas para alguém da equipe resolver, como uma troca) sem sair da conversa. No painel do Linear dentro da Mizui, você escolhe o **Time padrão** (onde o ticket nasce quando o atendente não escolhe outro) e pode **Desconectar**.
+    A partir daí, a equipe abre tickets sem sair da conversa. No painel do Linear dentro da Mizui, você escolhe o **Time padrão** (onde o ticket nasce quando o atendente não escolhe outro) e pode **Desconectar**.
+  </Accordion>
+</AccordionGroup>
 
 ## Importar dados
 
 Para o passo a passo completo, veja [Clientes](/cashing/recursos/clientes/clientes) e [Avaliações e Depoimentos](/cashing/recursos/vendas/avaliacoes/como-funciona).
 
-### Como importo clientes de outra ferramenta para a Mizui?
+<AccordionGroup>
+  <Accordion title="Como importo clientes de outra ferramenta para a Mizui?">
+    Em **Clientes › Todos clientes**, abra o menu "…" e use **Importar**, com uma planilha da sua base. Cada linha precisa ter pelo menos um e-mail ou um telefone válido.
 
-Em **Clientes › Todos clientes**, abra o menu "…" e use **Importar**, com uma planilha da sua base. Se um cliente da planilha já estiver cadastrado, ele não é duplicado: os pontos de cashback da planilha são somados ao saldo que ele já tem, e um campo vazio na planilha não apaga o dado já salvo. Cada linha precisa ter pelo menos um e-mail ou um telefone válido.
+    Se um cliente da planilha já estiver cadastrado, ele não é duplicado:
 
-### Como importo avaliações de outro aplicativo?
+    - os pontos de cashback da planilha são somados ao saldo que ele já tem;
+    - um campo vazio na planilha não apaga o dado já salvo.
+  </Accordion>
+  <Accordion title="Como importo avaliações de outro aplicativo?">
+    Em **Conversão › Avaliações**, abra o menu "…" e use **Importar avaliações**. Envie a planilha exportada da ferramenta que você usava antes ou use o modelo da Mizui.
 
-Em **Conversão › Avaliações**, abra o menu "…" e use **Importar avaliações**: envie a planilha exportada da ferramenta que você usava antes ou use o modelo da Mizui. Cada avaliação entra no produto pelo nome, e quem avaliou entra como cliente pelo e-mail. Importar a mesma planilha de novo não duplica as avaliações, e as avaliações importadas não geram cashback.
+    - Cada avaliação entra no produto pelo nome.
+    - Quem avaliou entra como cliente pelo e-mail.
+    - Importar a mesma planilha de novo não duplica as avaliações.
+    - As avaliações importadas não geram cashback.
+  </Accordion>
+</AccordionGroup>
 
 ## Desenvolvedores: tokens de API e webhooks
 
 Esta parte é para quem programa e quer ligar outro sistema à Mizui. Se a sua loja não tem um programador, pode pular. Para o passo a passo completo, veja [Tokens de API e webhooks](/cashing/conta/desenvolvedores).
 
-### Por que não vejo a categoria Desenvolvedores no menu?
+<AccordionGroup>
+  <Accordion title="Por que não vejo a categoria Desenvolvedores no menu?">
+    Você não é dono nem administrador da conta, ou o plano não inclui o Pós-venda. **Conta pessoal › Desenvolvedores** (com **Tokens de API** e **Webhooks**) só aparece nesses dois casos juntos.
 
-**Conta pessoal › Desenvolvedores** (com **Tokens de API** e **Webhooks**) só aparece para o dono e os administradores da conta, e depende de o plano da Mizui incluir o Pós-venda. Membros da equipe não a veem, mesmo com todas as áreas liberadas. Se você faz parte da equipe sem ser administrador, peça ajuda ao dono da conta; os papéis estão em [Equipe e permissões](/cashing/conta/equipe-e-permissoes).
+    Membros da equipe não veem essa área, mesmo com todas as áreas liberadas. Se você faz parte da equipe sem ser administrador, peça ajuda ao dono da conta. Os papéis estão em [Equipe e permissões](/cashing/conta/equipe-e-permissoes).
+  </Accordion>
+  <Accordion title="Como crio um token de API na Mizui?">
+    Em **Conta pessoal › Desenvolvedores › Tokens de API**, clique em **Criar token** e preencha:
 
-### Como crio um token de API na Mizui?
+    1. **Nome**: para reconhecer onde o token é usado (de 2 a 80 caracteres).
+    2. **O que a integração pode fazer?**: **Só ler** (consulta, não muda nada), **Ler e gravar** (cria e atualiza dados, nunca envia mensagens) ou **Escolher** (permissão por permissão).
+    3. **Validade**: 30, 90 ou 365 dias, **Escolher data** (até 2 anos) ou **Sem validade**.
 
-Em **Conta pessoal › Desenvolvedores › Tokens de API**, clique em **Criar token** e preencha:
+    Clique em **Criar token** e copie o token na hora: ele aparece uma única vez. O token vai no cabeçalho `Authorization: Bearer` das chamadas à API.
+  </Accordion>
+  <Accordion title="Perdi meu token de API. Como recupero?">
+    Não dá para recuperar. A Mizui guarda só uma impressão do token e não consegue mostrá-lo de novo.
 
-1. **Nome**: para reconhecer onde o token é usado (de 2 a 80 caracteres).
-2. **O que a integração pode fazer?**: **Só ler** (consulta, não muda nada), **Ler e gravar** (cria e atualiza dados, nunca envia mensagens) ou **Escolher** (permissão por permissão).
-3. **Validade**: 30, 90 ou 365 dias, **Escolher data** (até 2 anos) ou **Sem validade**.
+    Em **Conta pessoal › Desenvolvedores › Tokens de API**, revogue o token perdido e crie outro.
 
-Clique em **Criar token** e copie o token na hora: ele aparece uma única vez. O token vai no cabeçalho `Authorization: Bearer` das chamadas à API.
+    Se o token vazou, clique em **Revogar** na lista. Ele para de funcionar na hora, e as integrações que o usavam perdem o acesso.
+  </Accordion>
+  <Accordion title="Um token de API pode enviar mensagens aos meus clientes?">
+    Só se você marcar essas permissões uma a uma, na opção **Escolher**. As opções **Só ler** e **Ler e gravar** nunca incluem as permissões sensíveis, marcadas como **Envia mensagens**:
 
-### Perdi meu token de API. Como recupero?
+    - **Disparar campanhas**;
+    - **Ativar automações**;
+    - **Ler conversas**: as mensagens trocadas com os clientes no WhatsApp e no Instagram.
 
-Não dá para recuperar: a Mizui guarda só uma impressão do token e não consegue mostrá-lo de novo. Em **Conta pessoal › Desenvolvedores › Tokens de API**, revogue o token perdido e crie outro. Se o token vazou, clique em **Revogar** na lista: ele para de funcionar na hora e as integrações que o usavam perdem o acesso.
+    Com qualquer uma delas marcada, a Mizui mostra o aviso **Este token tem permissões sensíveis**. Cada uso fica registrado na auditoria da conta. Em **Ver atividade**, você vê tudo o que o token criou, alterou, enviou ou excluiu.
+  </Accordion>
+  <Accordion title="Como crio um webhook na Mizui?">
+    Em **Conta pessoal › Desenvolvedores › Webhooks**, clique em **Criar webhook**.
 
-### Um token de API pode enviar mensagens aos meus clientes?
+    1. Em **Quando avisar?**, escolha o evento: pedido criado, pago, enviado, entregue, cancelado ou atualizado; cliente criado ou atualizado; e eventos de cupons e creators.
+    2. Em **Endereço de destino**, informe o endereço do sistema que vai receber o aviso. Ele precisa começar com https://, ter no máximo 500 caracteres e responder em até 10 segundos.
+    3. Clique em **Criar webhook**.
+    4. Copie o **Segredo de assinatura**. Ele aparece uma única vez.
+  </Accordion>
+  <Accordion title="Perdi o segredo de assinatura do webhook. O que faço?">
+    Exclua o webhook e crie outro. Por segurança, a Mizui não mostra o segredo de novo depois da criação.
 
-Só se você marcar essas permissões uma a uma, na opção **Escolher**. As opções **Só ler** e **Ler e gravar** nunca incluem as permissões sensíveis, marcadas como **Envia mensagens**: **Disparar campanhas**, **Ativar automações** e **Ler conversas** (as mensagens trocadas com os clientes no WhatsApp e no Instagram). Com qualquer uma delas marcada, a Mizui mostra o aviso **Este token tem permissões sensíveis**, e cada uso fica registrado na auditoria da conta. Em **Ver atividade**, você vê tudo o que o token criou, alterou, enviou ou excluiu.
+    O segredo serve para o sistema de destino conferir o cabeçalho `X-Cashing-Hmac-Sha256` e recusar avisos que não vieram da Mizui.
+  </Accordion>
+  <Accordion title="Por que meu webhook foi pausado sozinho?">
+    O webhook falhou 10 vezes seguidas ou o endereço de destino informou que não existe mais.
 
-### Como crio um webhook na Mizui?
+    - **Pausado por falhas**: 10 avisos seguidos sem sucesso.
+    - **Pausado: endpoint removido**: o endereço de destino informou que não existe mais.
 
-Em **Conta pessoal › Desenvolvedores › Webhooks**, clique em **Criar webhook**. Em **Quando avisar?**, escolha o evento (pedido criado, pago, enviado, entregue, cancelado ou atualizado, cliente criado ou atualizado, e eventos de cupons e creators). Em **Endereço de destino**, informe o endereço do sistema que vai receber o aviso: ele precisa começar com https://, ter no máximo 500 caracteres e responder em até 10 segundos. Clique em **Criar webhook** e copie o **Segredo de assinatura**, que aparece uma única vez.
+    Um aviso só conta como sem sucesso depois de esgotar as tentativas. Sem resposta 2xx em até 10 segundos, ele é enviado de novo mais 7 vezes, com intervalos de 1 minuto a 4 horas, ao longo de quase 8 horas.
 
-### Perdi o segredo de assinatura do webhook. O que faço?
+    Corrija o sistema de destino, confira com **Enviar teste** e clique em **Ativar**.
+  </Accordion>
+  <Accordion title="Como reenvio um aviso de webhook que falhou?">
+    1. Em **Conta pessoal › Desenvolvedores › Webhooks**, clique em **Ver histórico** no webhook.
+    2. Filtre por **Com falha**.
+    3. No aviso, clique em **Reenviar**.
 
-Exclua o webhook e crie outro. Por segurança, a Mizui não mostra o segredo de novo depois da criação. O segredo serve para o sistema de destino conferir o cabeçalho `X-Cashing-Hmac-Sha256` e recusar avisos que não vieram da Mizui.
+    O aviso é enviado de novo, com o conteúdo original. O histórico guarda os avisos dos últimos 30 dias.
+  </Accordion>
+  <Accordion title="Onde fica a documentação da API da Mizui?">
+    Em [dev.mizui.com.br](https://dev.mizui.com.br). As telas **Tokens de API** e **Webhooks** têm o botão **Documentação**, que abre esse endereço.
 
-### Por que meu webhook foi pausado sozinho?
-
-A Mizui pausa o webhook depois de 10 avisos seguidos sem sucesso (**Pausado por falhas**) ou quando o endereço de destino informa que não existe mais (**Pausado: endpoint removido**). Um aviso só conta como sem sucesso depois de esgotar as tentativas: sem resposta 2xx em até 10 segundos, ele é enviado de novo mais 7 vezes, com intervalos de 1 minuto a 4 horas, ao longo de quase 8 horas. Corrija o sistema de destino, confira com **Enviar teste** e clique em **Ativar**.
-
-### Como reenvio um aviso de webhook que falhou?
-
-Em **Conta pessoal › Desenvolvedores › Webhooks**, clique em **Ver histórico** no webhook, filtre por **Com falha** e use **Reenviar** no aviso. O aviso é enviado de novo, com o conteúdo original. O histórico guarda os avisos dos últimos 30 dias.
-
-### Onde fica a documentação da API da Mizui?
-
-As telas **Tokens de API** e **Webhooks** têm o botão **Documentação**, que abre a documentação para desenvolvedores em [dev.mizui.com.br](https://dev.mizui.com.br). Lá estão os guias, os exemplos e a referência da API e dos webhooks.
+    Lá estão os guias, os exemplos e a referência da API e dos webhooks.
+  </Accordion>
+</AccordionGroup>

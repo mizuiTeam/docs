@@ -4,224 +4,410 @@ sidebarTitle: "Cashback e pós-venda"
 description: "Respostas sobre Cashback, Giftback, Mensagens prontas, Descadastramentos e Pesquisas da Mizui: como ligar, regras, validade, aprovação e envio."
 ---
 
-Respostas rápidas sobre as ferramentas de **Pós-venda** da Mizui, que ajudam a fidelizar o cliente e a falar com ele depois da compra. Cada resposta indica onde o recurso fica no painel.
+Respostas rápidas sobre as ferramentas de **Pós-venda** da Mizui. Elas ajudam a fidelizar o cliente e a falar com ele depois da compra. Cada resposta diz onde o recurso fica no painel. Clique numa pergunta para ver a resposta.
 
 ## Cashback
 
 Para o passo a passo completo, veja [Cashback](/cashing/recursos/pos-venda/cashback/como-funciona).
 
-### Como ligo o cashback na Mizui?
+<AccordionGroup>
+  <Accordion title="Como ligo o cashback na Mizui?">
+    Primeiro configure a moeda. Depois, ligue o programa em **Pós-venda › Cashback**.
 
-Primeiro configure a moeda e, depois, ligue o programa em **Pós-venda › Cashback**.
+    <Steps>
+      <Step title="Abrir a configuração do programa">
+        Em **Pós-venda › Cashback**, toque em **Configurar programa** (ou no card **Moeda e resgate**).
+      </Step>
+      <Step title="Definir a moeda">
+        Preencha o **Nome da moeda** e **Quanto da compra volta em cashback**. Salve.
+      </Step>
+      <Step title="Ligar o programa">
+        De volta a **Pós-venda › Cashback**, ligue a chave **Ativar cashback**.
+      </Step>
+    </Steps>
 
-<Steps>
-  <Step title="Abrir a configuração do programa">
-    Em **Pós-venda › Cashback**, toque em **Configurar programa** (ou no card
-    **Moeda e resgate**).
-  </Step>
-  <Step title="Definir a moeda">
-    Preencha o **Nome da moeda** e **Quanto da compra volta em cashback** e
-    salve.
-  </Step>
-  <Step title="Ligar o programa">
-    De volta a **Pós-venda › Cashback**, ligue a chave **Ativar cashback**.
-  </Step>
-</Steps>
+    Enquanto a moeda não estiver configurada, a chave fica bloqueada.
 
-Enquanto a moeda não estiver configurada, a chave fica bloqueada. Se a tela mostrar uma apresentação em vez da configuração, é porque o Cashback não está liberado no seu plano; veja [Planos e cobrança](/cashing/planos-e-cobranca).
+    Se a tela mostrar uma apresentação em vez da configuração, o Cashback não está liberado no seu plano. Veja [Planos e cobrança](/cashing/planos-e-cobranca).
+  </Accordion>
+  <Accordion title="Como é calculado o cashback de cada compra?">
+    O cliente ganha 1 ponto a cada R$ 1,00 pago em produtos. A conta já desconta os descontos e não inclui o frete.
 
-### Como é calculado o cashback de cada compra?
+    O valor de cada ponto vem de **Quanto da compra volta em cashback**, em **Pós-venda › Cashback › Moeda e resgate**. A porcentagem pode chegar a 100%.
 
-O cliente ganha 1 ponto a cada R$ 1,00 pago em produtos, já com os descontos e sem o frete. O valor de cada ponto é definido em **Quanto da compra volta em cashback**, em **Pós-venda › Cashback › Moeda e resgate**: com 5%, cada ponto vale R$ 0,05, então uma compra de R$ 199 rende 199 pontos, ou R$ 9,95 de desconto. A porcentagem pode chegar a 100%. Veja todas as regras em [Cashback](/cashing/recursos/pos-venda/cashback/como-funciona).
+    Exemplo com 5%:
 
-### Posso dar cashback em valor fixo em vez de porcentagem?
+    - cada ponto vale R$ 0,05;
+    - uma compra de R$ 199 rende 199 pontos;
+    - 199 pontos valem R$ 9,95 de desconto.
 
-Não nas compras: o cashback de compra é sempre proporcional ao valor pago. Se você quiser dar uma quantidade fixa de pontos, use as missões, o check-in diário, as ações que dão pontos ou o lançamento manual de pontos na ficha do cliente.
+    Veja todas as regras em [Cashback](/cashing/recursos/pos-venda/cashback/como-funciona).
+  </Accordion>
+  <Accordion title="Posso dar cashback em valor fixo em vez de porcentagem?">
+    Não nas compras. O cashback de compra é sempre proporcional ao valor pago.
 
-### Quando o cliente ganha os pontos de uma compra?
+    Para dar uma quantidade fixa de pontos, use:
 
-O cliente ganha os pontos quando o pedido é pago. Eles entram no extrato como **Futuro** e ficam disponíveis para uso depois dos **Dias para liberar o crédito**, que você define em **Pós-venda › Cashback › Moeda e resgate** (de 10 a 45 dias). Esperar pelo menos 10 dias evita dar crédito por pedidos que acabam cancelados ou trocados.
+    - as missões;
+    - o check-in diário;
+    - as ações que dão pontos;
+    - o lançamento manual de pontos na ficha do cliente.
+  </Accordion>
+  <Accordion title="Quando o cliente ganha os pontos de uma compra?">
+    Quando o pedido é pago. Os pontos entram no extrato como **Futuro**.
 
-### Pedidos feitos antes de ligar o cashback geram pontos?
+    Eles ficam disponíveis depois dos **Dias para liberar o crédito**, que você define em **Pós-venda › Cashback › Moeda e resgate** (de 10 a 45 dias).
 
-Não. Pedidos feitos antes de você ligar o Cashback não geram pontos, mesmo que o pagamento seja confirmado depois.
+    Esperar pelo menos 10 dias evita dar crédito por pedidos que acabam cancelados ou trocados.
+  </Accordion>
+  <Accordion title="Pedidos feitos antes de ligar o cashback geram pontos?">
+    Não. Pedidos feitos antes de você ligar o Cashback não geram pontos, mesmo que o pagamento seja confirmado depois.
+  </Accordion>
+  <Accordion title="Os pontos de cashback expiram?">
+    Depende da **Validade padrão dos pontos**, em **Pós-venda › Cashback › Moeda e resgate**. As opções são: não expiram, 7, 15, 30 ou 90 dias, ou 1 ano.
 
-### Os pontos de cashback expiram?
+    - **Pontos de compra**: a validade começa a contar quando o crédito é liberado.
+    - **Missões e check-in**: podem usar a validade do programa ou ter uma própria.
 
-Depende da **Validade padrão dos pontos** que você escolhe em **Pós-venda › Cashback › Moeda e resgate**: não expiram, 7, 15, 30 ou 90 dias, ou 1 ano. Nos pontos de compra, a validade começa a contar quando o crédito é liberado. Missões e check-in podem usar a validade do programa ou ter uma própria. Depois que a missão é criada, a validade dela não muda, e os pontos já entregues continuam seguindo a regra original.
+    Depois que a missão é criada, a validade dela não muda. Os pontos já entregues continuam seguindo a regra original.
+  </Accordion>
+  <Accordion title="Como o cliente usa o saldo de cashback na loja?">
+    O cliente troca os pontos por um cupom de desconto.
 
-### Como o cliente usa o saldo de cashback na loja?
+    1. Na loja, ele abre o botão flutuante do cashback.
+    2. Entra com o e-mail e recebe um código de confirmação.
+    3. Escolhe quantos pontos quer usar.
+    4. A Mizui gera um cupom de valor fixo em reais, de uso único.
+    5. Ele aplica o cupom na finalização da compra.
 
-O cliente troca os pontos por um cupom de desconto. No botão flutuante do cashback na loja, ele entra com o e-mail (e recebe um código de confirmação) e escolhe quantos pontos quer usar. A Mizui então gera um cupom de valor fixo em reais, de uso único, que o cliente aplica na finalização da compra. O desconto vale para a loja toda, mas não cobre o frete.
+    O desconto vale para a loja toda, mas não cobre o frete.
+  </Accordion>
+  <Accordion title="Em quais plataformas o cliente consegue resgatar o cashback?">
+    Bagy, Loja Integrada, Nuvemshop, Shopify, Tray e Yampi.
 
-### Em quais plataformas o cliente consegue resgatar o cashback?
+    O resgate gera um cupom na plataforma da loja. Em plataformas em que a integração não cria cupons, o resgate não é possível.
+  </Accordion>
+  <Accordion title="Posso limitar o valor do cupom de cashback?">
+    Sim. Os limites ficam em **Pós-venda › Cashback › Moeda e resgate**, na seção **Regras gerais do cupom**:
 
-O resgate gera um cupom na plataforma da loja, e hoje a Mizui faz isso em lojas Bagy, Loja Integrada, Nuvemshop, Shopify, Tray e Yampi. Em plataformas em que a integração não cria cupons, o resgate não é possível.
+    - **Pontos mínimos para resgate**: quantos pontos o cliente precisa juntar para gerar o cupom.
+    - **Limites do cupom**, em reais ou em porcentagem: o **Valor mínimo de compra** para usar o cupom e o **Valor máximo do cupom gerado**.
 
-### Posso limitar o valor do cupom de cashback?
+    Em porcentagem, funciona assim:
 
-Sim. Você define os limites em **Pós-venda › Cashback › Moeda e resgate**, na seção **Regras gerais do cupom**:
+    - **Compra mínima**: é calculada sobre o valor do cupom. Com 10%, um cupom de R$ 20 exige uma compra de R$ 200.
+    - **Teto**: diz quanto do saldo cada cupom pode usar. Com 50%, um saldo de R$ 80 gera um cupom de até R$ 40.
+  </Accordion>
+  <Accordion title="O cliente é avisado quando ganha cashback?">
+    Não automaticamente. O Cashback não envia mensagens sozinho.
 
-- **Pontos mínimos para resgate**: quantos pontos o cliente precisa juntar para gerar o cupom.
-- **Limites do cupom**, em reais ou em porcentagem: o **Valor mínimo de compra** para usar o cupom e o **Valor máximo do cupom gerado**.
+    - **Para avisar quando ganha**: ligue o modelo pronto **Cashback ganho** em **Pós-venda › Automações**. Ele envia no WhatsApp quanto a compra rendeu, o saldo e a validade.
+    - **Para lembrar do saldo em campanhas**: use a mensagem pronta **Cashback disponível**.
 
-Em porcentagem, a compra mínima é calculada sobre o valor do cupom (com 10%, um cupom de R$ 20 exige uma compra de R$ 200). Já o teto indica quanto do saldo cada cupom pode usar (com 50%, um saldo de R$ 80 gera um cupom de até R$ 40).
+    Veja [Automações](/cashing/recursos/pos-venda/automacoes/como-funciona).
+  </Accordion>
+  <Accordion title="O que acontece com o cashback se o pedido for cancelado ou reembolsado?">
+    Os pontos daquele pedido saem do saldo. O extrato mostra o lançamento **Reembolso de pedido**.
 
-### O cliente é avisado quando ganha cashback?
+    O progresso que o pedido tinha somado nas missões também é desfeito.
 
-Não automaticamente, porque o Cashback não envia mensagens sozinho. Para avisar o cliente, ligue o modelo pronto **Cashback ganho** em **Pós-venda › Automações**: ele envia no WhatsApp quanto a compra rendeu, o saldo e a validade. Para lembrar o cliente do saldo em campanhas, use a mensagem pronta **Cashback disponível**. Veja [Automações](/cashing/recursos/pos-venda/automacoes/como-funciona).
+    Se o cliente já tinha usado esses pontos num cupom, eles não são retirados.
+  </Accordion>
+  <Accordion title="Como adiciono pontos de cashback manualmente para um cliente?">
+    1. Abra o cliente em **Clientes › Todos clientes**.
+    2. Vá na aba **Cashback** e toque em **Adicionar Pontos**.
+    3. Informe a **Quantidade de pontos** e a **Validade dos pontos**. A validade também pode ser uma **Data de expiração** fixa.
 
-### O que acontece com o cashback se o pedido for cancelado ou reembolsado?
+    Os pontos lançados manualmente ficam disponíveis 2 dias depois.
+  </Accordion>
+  <Accordion title="Posso tirar pontos de um cliente?">
+    Só os pontos que você lançou manualmente, e só enquanto eles ainda não foram liberados nem usados.
 
-Os pontos daquele pedido saem do saldo, e o extrato mostra o lançamento **Reembolso de pedido**. O progresso que o pedido tinha somado nas missões também é desfeito. Se o cliente já tinha usado esses pontos num cupom, eles não são retirados.
+    Para isso, use **Excluir registro** no extrato da aba **Cashback** do cliente.
 
-### Como adiciono pontos de cashback manualmente para um cliente?
+    Pontos ganhos em compras, missões ou ações não podem ser tirados.
+  </Accordion>
+  <Accordion title="Onde vejo o extrato de cashback de um cliente?">
+    Na ficha do cliente. Abra o cliente em **Clientes › Todos clientes** e vá na aba **Cashback**.
 
-Abra o cliente em **Clientes › Todos clientes**, vá na aba **Cashback** e toque em **Adicionar Pontos**. Informe a **Quantidade de pontos** e a **Validade dos pontos**, que também pode ser uma **Data de expiração** fixa. Os pontos lançados manualmente ficam disponíveis 2 dias depois.
+    O **Extrato de cashback** mostra cada lançamento com a origem, os pontos e a situação: **Futuro**, **Disponíveis**, **Utilizado** ou **Expirados**.
+  </Accordion>
+  <Accordion title="Os pontos de cashback podem ser importados de outro sistema?">
+    Sim, pela importação de clientes por planilha. Use os campos **Saldo de pontos** e **Expiração dos pontos**.
 
-### Posso tirar pontos de um cliente?
+    Se o cliente já estiver cadastrado, os pontos da planilha são somados ao saldo que ele já tem.
+  </Accordion>
+  <Accordion title="Como funcionam as missões do cashback?">
+    Missões são metas de compras com prazo. Se o cliente atingir o valor em compras até a data, ele ganha os pontos.
 
-Só os pontos que você lançou manualmente, e apenas enquanto eles ainda não foram liberados nem usados. Para isso, use **Excluir registro** no extrato da aba **Cashback** do cliente. Pontos ganhos em compras, missões ou ações não podem ser debitados.
+    Para criar uma missão, vá em **Pós-venda › Cashback › Nova missão** e preencha:
 
-### Onde vejo o extrato de cashback de um cliente?
+    - **Nome**;
+    - **Valor total em compras**;
+    - **Prêmio** em pontos;
+    - **Prazo**.
 
-Na ficha do cliente: abra o cliente em **Clientes › Todos clientes** e vá na aba **Cashback**. O **Extrato de cashback** mostra cada lançamento com a origem, os pontos e a situação: **Futuro**, **Disponíveis**, **Utilizado** ou **Expirados**.
+    Você também escolhe quais compras contam (**Loja toda**, **Categorias** ou **Produtos**) e se o cliente precisa ativar a missão antes.
 
-### Os pontos de cashback podem ser importados de outro sistema?
+    Cada cliente ganha o prêmio de uma missão só uma vez.
+  </Accordion>
+  <Accordion title="Que outras ações dão pontos de cashback?">
+    Em **Pós-venda › Cashback › Ações que dão pontos**, ligue as ações que fazem sentido para a sua loja e defina quantos pontos cada uma dá:
 
-Sim, pela importação de clientes por planilha, usando os campos **Saldo de pontos** e **Expiração dos pontos**. Se o cliente já estiver cadastrado, os pontos da planilha são somados ao saldo que ele já tem.
+    - **Seguir no Instagram**
+    - **Participar da comunidade do Instagram**
+    - **Entrar no grupo VIP do WhatsApp**
+    - **Avaliar sua primeira compra**
+    - **Completar perfil**
+    - **Compartilhar loja**
 
-### Como funcionam as missões do cashback?
+    Cada ação dá pontos uma única vez por cliente.
+  </Accordion>
+  <Accordion title="Como funciona o check-in diário do cashback?">
+    O **Check-in diário** dá pontos ao cliente que volta à loja e toca no check-in, uma vez por dia.
 
-Missões são metas de compras acumuladas dentro de um prazo: se o cliente atingir o valor em compras até a data, ele ganha os pontos. Para criar uma missão, vá em **Pós-venda › Cashback › Nova missão** e preencha **Nome**, **Valor total em compras**, **Prêmio** em pontos e **Prazo**. Você também escolhe quais compras contam (**Loja toda**, **Categorias** ou **Produtos**) e se o cliente precisa ativar a missão antes. Cada cliente ganha o prêmio de uma missão só uma vez.
+    Em **Pós-venda › Cashback › Check-in diário**, defina os **Pontos por dia**. Se quiser, defina também um **Bônus por sequência** para quem faz check-in vários dias seguidos.
+  </Accordion>
+  <Accordion title="Onde o cashback aparece na loja?">
+    Você escolhe em **Pós-venda › Cashback › Personalizar**, na seção **Onde aparece**:
 
-### Que outras ações dão pontos de cashback?
+    - **Botão flutuante**
+    - **No carrinho**
+    - **Na lista de produtos**
+    - **Na página do produto**
+    - **No checkout** (a finalização da compra)
 
-Em **Pós-venda › Cashback › Ações que dão pontos**, você liga as ações que fazem sentido para a sua loja e define quantos pontos cada uma dá: **Seguir no Instagram**, **Participar da comunidade do Instagram**, **Entrar no grupo VIP do WhatsApp**, **Avaliar sua primeira compra**, **Completar perfil** e **Compartilhar loja**. Cada ação dá pontos uma única vez por cliente.
-
-### Como funciona o check-in diário do cashback?
-
-O **Check-in diário** dá pontos ao cliente que volta à loja e toca no check-in, uma vez por dia. Em **Pós-venda › Cashback › Check-in diário**, defina os **Pontos por dia** e, se quiser, um **Bônus por sequência** para quem faz check-in vários dias seguidos.
-
-### Onde o cashback aparece na loja?
-
-Você escolhe isso em **Pós-venda › Cashback › Personalizar**, na seção **Onde aparece**: **Botão flutuante**, **No carrinho**, **Na lista de produtos**, **Na página do produto** e **No checkout** (a finalização da compra). Na mesma tela, você também muda as cores, o lado e a imagem do botão flutuante.
+    Na mesma tela, você muda as cores, o lado e a imagem do botão flutuante.
+  </Accordion>
+</AccordionGroup>
 
 ## Giftback
 
 Para o passo a passo completo, veja [Giftback](/cashing/recursos/pos-venda/giftback/como-funciona).
 
-### O Giftback ainda existe na Mizui?
+<AccordionGroup>
+  <Accordion title="O Giftback ainda existe na Mizui?">
+    Sim, como um tipo de cupom das automações. Ele não tem mais uma tela própria.
 
-Sim, mas como um tipo de cupom das automações, e não como uma tela própria. Para usá-lo, crie uma automação em **Pós-venda › Automações** e escolha o modelo pronto **Giftback**, ou use a etapa **Dar um cupom** com o tipo **Giftback**. Veja [Giftback](/cashing/recursos/pos-venda/giftback/como-funciona).
+    Para usar, crie uma automação em **Pós-venda › Automações** e:
 
-### Como o valor do Giftback é calculado?
+    - escolha o modelo pronto **Giftback**; ou
+    - use a etapa **Dar um cupom** com o tipo **Giftback**.
 
-O Giftback gera um cupom de valor fixo igual a uma porcentagem do pedido que disparou a automação, definida em **Quanto do pedido volta**. Com 10% num pedido de R$ 200, o cliente recebe um cupom de R$ 20. Se o gatilho não tiver pedido (aniversário, por exemplo), o Giftback vira um cupom percentual.
+    Veja [Giftback](/cashing/recursos/pos-venda/giftback/como-funciona).
+  </Accordion>
+  <Accordion title="Como o valor do Giftback é calculado?">
+    O Giftback gera um cupom de valor fixo. O valor é uma porcentagem do pedido que disparou a automação, definida em **Quanto do pedido volta**.
 
-### Por quanto tempo vale o cupom de Giftback?
+    Exemplo: com 10% num pedido de R$ 200, o cliente recebe um cupom de R$ 20.
 
-O cupom vale pelo número de dias definido em **Vale por** (até 365 dias), contados a partir da geração. No modelo pronto **Giftback**, são 30 dias, com um lembrete por WhatsApp perto do vencimento para quem não comprou de novo. O prazo e o lembrete são etapas da automação, ajustadas em **Pós-venda › Automações**; veja [Automações](/cashing/recursos/pos-venda/automacoes/como-funciona).
+    Se o gatilho não tiver pedido (aniversário, por exemplo), o Giftback vira um cupom percentual.
+  </Accordion>
+  <Accordion title="Por quanto tempo vale o cupom de Giftback?">
+    Pelo número de dias definido em **Vale por** (até 365 dias), contados a partir da geração.
 
-### Qual a diferença entre Giftback e Cashback?
+    No modelo pronto **Giftback**, são 30 dias. Quem não comprou de novo recebe um lembrete por WhatsApp perto do vencimento.
 
-O Giftback é um cupom único que uma automação gera a partir de um pedido. Já o Cashback é um saldo em pontos que se acumula a cada compra paga e que o cliente troca por cupom quando quiser. Além disso, só o Cashback tem missões, check-in e ações que dão pontos.
+    O prazo e o lembrete são etapas da automação. Você ajusta em **Pós-venda › Automações**. Veja [Automações](/cashing/recursos/pos-venda/automacoes/como-funciona).
+  </Accordion>
+  <Accordion title="Qual a diferença entre Giftback e Cashback?">
+    O Giftback é um cupom. O Cashback é um saldo.
+
+    - **Giftback**: um cupom único que uma automação gera a partir de um pedido.
+    - **Cashback**: um saldo em pontos que cresce a cada compra paga. O cliente troca por cupom quando quiser.
+
+    Só o Cashback tem missões, check-in e ações que dão pontos.
+  </Accordion>
+</AccordionGroup>
 
 ## Mensagens prontas
 
 Para o passo a passo completo, veja [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona).
 
-### O que são as Mensagens prontas da Mizui?
+<AccordionGroup>
+  <Accordion title="O que são as Mensagens prontas da Mizui?">
+    São textos de WhatsApp e e-mails que você escreve uma vez em **Pós-venda › Mensagens prontas**. Depois, usa nas campanhas e automações.
 
-São textos de WhatsApp e e-mails que você escreve uma vez em **Pós-venda › Mensagens prontas** e usa nas campanhas e automações. Cada cliente recebe a mensagem com o próprio nome, pedido e cupom. Veja [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona).
+    Cada cliente recebe a mensagem com o próprio nome, pedido e cupom. Veja [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona).
+  </Accordion>
+  <Accordion title="Como crio uma mensagem de WhatsApp?">
+    Antes, conecte um número de WhatsApp. Sem ele, não dá para criar a mensagem.
 
-### Como crio uma mensagem de WhatsApp?
+    1. Em **Pós-venda › Mensagens prontas**, toque em **Cadastrar** e escolha **WhatsApp**.
+    2. Comece por uma mensagem pronta ou do zero.
+    3. Escreva o texto e escolha o tipo e os números de WhatsApp.
+    4. Toque em **Enviar para aprovação**.
+  </Accordion>
+  <Accordion title="Quanto tempo a Meta leva para aprovar uma mensagem de WhatsApp?">
+    De alguns minutos a 24 horas. A situação muda sozinha na lista: **Em análise**, **Aprovada** ou **Recusada**.
 
-Em **Pós-venda › Mensagens prontas**, toque em **Criar mensagem** e escolha WhatsApp. Você pode começar por uma mensagem pronta ou do zero. Depois, escreva o texto, escolha o tipo e os números de WhatsApp e toque em **Enviar para aprovação**. Para criar a mensagem, é preciso ter um número de WhatsApp conectado.
+    A mensagem só aparece nas campanhas e automações depois de aprovada. Ela sai só pelos números em que foi aprovada.
 
-### Quanto tempo a Meta leva para aprovar uma mensagem de WhatsApp?
+    Veja as regras da Meta em [WhatsApp API Oficial Meta](/cashing/integracoes/canais/whatsapp).
+  </Accordion>
+  <Accordion title="O que faço quando a Meta recusa uma mensagem?">
+    Corrija o texto e envie de novo.
 
-Costuma levar de alguns minutos a 24 horas, e a situação muda sozinha na lista: **Em análise**, **Aprovada** ou **Recusada**. A mensagem só aparece para escolha nas campanhas e automações depois de aprovada, e sai apenas pelos números em que foi aprovada. Veja as regras da Meta em [WhatsApp API Oficial Meta](/cashing/integracoes/canais/whatsapp).
+    1. Abra a mensagem em **Pós-venda › Mensagens prontas**.
+    2. Veja o motivo da recusa.
+    3. Ajuste o texto e toque em **Corrigir e reenviar**.
 
-### O que faço quando a Meta recusa uma mensagem?
+    A Meta analisa a mensagem de novo.
+  </Accordion>
+  <Accordion title="Posso editar uma mensagem de WhatsApp já aprovada?">
+    Não. Depois da aprovação, a Meta não deixa mudar o texto.
 
-Abra a mensagem em **Pós-venda › Mensagens prontas**, veja o motivo da recusa, ajuste o texto e toque em **Corrigir e reenviar**. A Meta então analisa a mensagem de novo.
+    Para mudar, use **Duplicar**, ajuste a cópia e envie a nova versão para aprovação.
 
-### Posso editar uma mensagem de WhatsApp já aprovada?
+    O mesmo vale para usar a mensagem em outro número: duplique. Os números ficam fixos depois da criação.
+  </Accordion>
+  <Accordion title="Qual a diferença entre Promoções e novidades e Avisos de pedido?">
+    São os dois tipos de mensagem da Meta:
 
-Não. Depois que a mensagem é aprovada, a Meta não permite mudar o texto. Para alterá-la, use **Duplicar**, ajuste a cópia e envie a nova versão para aprovação. O mesmo vale para usar a mensagem em outro número: duplique, porque os números ficam fixos depois da criação.
+    - **Promoções e novidades** (Marketing): ofertas, cupons, lançamentos e convites para comprar.
+    - **Avisos de pedido** (Utilidade): confirmação, envio, entrega e outros avisos de uma compra.
 
-### Qual a diferença entre Promoções e novidades e Avisos de pedido?
+    A Meta confere o tipo e pode aprovar com outro. É o tipo aprovado que define o preço de cada envio.
 
-São os dois tipos da Meta. **Promoções e novidades** (Marketing) serve para ofertas, cupons, lançamentos e convites para comprar; **Avisos de pedido** (Utilidade) serve para confirmação, envio, entrega e outros avisos de uma compra. A Meta confere o tipo e pode aprovar com outro, e é o tipo aprovado que define o preço de cada envio. Na dúvida, lembre: se o texto tem oferta, cupom ou convite para comprar, ele é de promoções.
+    Na dúvida: se o texto tem oferta, cupom ou convite para comprar, ele é de promoções.
+  </Accordion>
+  <Accordion title="Como coloco o nome do cliente e outros dados na mensagem?">
+    Toque no dado em **Dados do cliente**, logo abaixo do texto. Ou digite `@` no texto para buscar o dado.
 
-### Como coloco o nome do cliente e outros dados na mensagem?
+    Há dados do cliente, do pedido, do carrinho, do cupom e do cashback. Por exemplo: **Primeiro nome do cliente**, **Número do pedido**, **Link do carrinho** e **Saldo de cashback liberado em dinheiro**.
 
-Toque no dado em **Dados do cliente**, acima do texto, ou digite `@` no texto para buscá-lo. Há dados do cliente, do pedido, do carrinho, do cupom e do cashback, como **Primeiro nome do cliente**, **Número do pedido**, **Link do carrinho** e **Saldo de cashback liberado em dinheiro**. Você também pode criar um **Dado manual**, preenchido por quem envia a mensagem.
+    Você também pode criar um **Dado manual**, que quem envia a mensagem preenche na hora.
+  </Accordion>
+  <Accordion title="E-mails também precisam de aprovação?">
+    Não. E-mails não passam pela Meta. Assim que você toca em **Salvar e-mail**, ele já pode ser usado em campanhas e automações.
 
-### E-mails também precisam de aprovação?
+    Você monta o conteúdo no editor, a partir de um modelo pronto ou em branco. Antes de usar, pode tocar em **Enviar teste para mim**.
+  </Accordion>
+  <Accordion title="Posso tirar o link de descadastro do e-mail?">
+    Não. Todo e-mail precisa ter o link para sair da lista, porque ele é obrigatório. Você só pode mudar o texto do link.
+  </Accordion>
+  <Accordion title="Por que minha mensagem foi pausada ou desativada pela Meta?">
+    Muitos clientes bloquearam ou denunciaram a mensagem.
 
-Não. E-mails não passam pela Meta: assim que você toca em **Salvar e-mail**, ele já pode ser usado em campanhas e automações. Você monta o conteúdo no editor, a partir de um modelo pronto ou em branco, e pode usar **Enviar teste para mim** antes de colocá-lo em uso.
-
-### Posso tirar o link de descadastro do e-mail?
-
-Não. Todo e-mail precisa ter o link para sair da lista, porque ele é obrigatório. Você só pode mudar o texto do link.
-
-### Por que minha mensagem foi pausada ou desativada pela Meta?
-
-A Meta pausa a mensagem quando muitos clientes a bloqueiam ou denunciam. A pausa acaba sozinha, e enquanto isso você pode criar uma versão diferente. Já uma mensagem **Desativada** não pode mais ser enviada: para usá-la de novo, duplique e reescreva o texto.
+    - **Pausada**: a pausa acaba sozinha. Enquanto isso, você pode criar uma versão diferente.
+    - **Desativada**: a mensagem não pode mais ser enviada. Para usar de novo, duplique e reescreva o texto.
+  </Accordion>
+</AccordionGroup>
 
 ## Descadastramentos
 
 Para o passo a passo completo, veja [Descadastramentos](/cashing/recursos/pos-venda/descadastramentos/como-funciona).
 
-### Onde vejo os clientes que pediram para não receber mensagens?
+<AccordionGroup>
+  <Accordion title="Onde vejo os clientes que pediram para não receber mensagens?">
+    Em **Pós-venda › Descadastramentos**. A lista mostra o cliente, o canal (E-mail, WhatsApp ou Instagram), a origem do pedido e a data.
 
-Em **Pós-venda › Descadastramentos**. A lista mostra o cliente, o canal (E-mail, WhatsApp ou Instagram), a origem do pedido e a data. Quem está na lista para de receber marketing por aquele canal, mas as conversas do atendimento continuam normalmente.
+    Quem está na lista para de receber marketing por aquele canal. As conversas do atendimento continuam normalmente.
 
-No e-mail, o descadastro pode valer só para um tipo de envio: quem clica no link de descadastro de um e-mail de campanha sai só das campanhas, e quem clica no de uma automação sai só das automações. Nesses casos, a lista mostra o escopo ao lado da origem, como **Só campanhas** ou **Só automações**. Veja todas as origens em [Descadastramentos](/cashing/recursos/pos-venda/descadastramentos/como-funciona).
+    No e-mail, o descadastro pode valer só para um tipo de envio:
 
-### Como um cliente se descadastra pelo WhatsApp?
+    - quem clica no link de um e-mail de campanha sai só das campanhas;
+    - quem clica no link de um e-mail de automação sai só das automações.
 
-O cliente responde só com uma palavra de saída (como **SAIR** ou **PARAR**) ou toca no botão **Parar de receber** da mensagem. Você escolhe qual forma usar em cada mensagem pronta, em **Como o cliente sai do marketing?**. Além disso, o cliente pode parar o marketing da loja pelo próprio WhatsApp.
+    Nesses casos, a lista mostra o alcance ao lado da origem, como **Só campanhas** ou **Só automações**. Veja todas as origens em [Descadastramentos](/cashing/recursos/pos-venda/descadastramentos/como-funciona).
+  </Accordion>
+  <Accordion title="Como um cliente se descadastra pelo WhatsApp?">
+    De um destes jeitos:
 
-### Posso descadastrar um cliente manualmente?
+    - responde só com uma palavra de saída, como **SAIR** ou **PARAR**;
+    - toca no botão **Parar de receber** da mensagem;
+    - para o marketing da loja pelo próprio WhatsApp.
 
-Sim. Em **Pós-venda › Descadastramentos**, toque em **Adicionar descadastro**, escolha o cliente e o canal (E-mail, WhatsApp ou Instagram) e toque em **Descadastrar**.
+    Você escolhe qual forma usar em cada mensagem pronta, em **Como o cliente sai do marketing?**.
+  </Accordion>
+  <Accordion title="Posso descadastrar um cliente manualmente?">
+    Sim.
 
-### Como um cliente descadastrado volta a receber marketing?
+    1. Em **Pós-venda › Descadastramentos**, toque em **Adicionar descadastro**.
+    2. Escolha o cliente e o canal (E-mail, WhatsApp ou Instagram).
+    3. Toque em **Descadastrar**.
+  </Accordion>
+  <Accordion title="Como um cliente descadastrado volta a receber marketing?">
+    Depende de como ele saiu.
 
-Depende de como ele saiu. Nos descadastros adicionados manualmente e nos de e-mail inválido, use **Reativar** em **Pós-venda › Descadastramentos**. Nos outros casos, só o próprio cliente pode desfazer o descadastro:
+    **Você pode reativar** os descadastros adicionados manualmente e os de e-mail inválido. Use **Reativar** em **Pós-venda › Descadastramentos**.
 
-- Saiu pelo WhatsApp respondendo uma palavra ou tocando em **Parar de receber**: volta se responder **VOLTAR**.
-- Parou o marketing no próprio WhatsApp: só ele pode voltar a aceitar, também pelo WhatsApp.
-- Clicou em descadastrar no e-mail: volta pelo link de preferências do e-mail ou se cadastrando de novo num formulário com confirmação.
-- Marcou o e-mail como spam: esse descadastro não pode ser desfeito.
+    **Só o cliente pode desfazer** nos outros casos:
+
+    - **Saiu pelo WhatsApp** (respondeu uma palavra ou tocou em **Parar de receber**): volta se responder **VOLTAR**.
+    - **Parou o marketing no próprio WhatsApp**: só ele pode voltar a aceitar, também pelo WhatsApp.
+    - **Clicou em descadastrar no e-mail**: volta pelo link de preferências do e-mail ou se cadastrando de novo num formulário com confirmação.
+    - **Marcou o e-mail como spam**: esse descadastro não pode ser desfeito.
+  </Accordion>
+</AccordionGroup>
 
 ## Pesquisas
 
 Para o passo a passo completo, veja [Pesquisas de satisfação no WhatsApp](/cashing/recursos/pos-venda/pesquisas/como-funciona).
 
-### Como crio uma pesquisa de satisfação na Mizui?
+<AccordionGroup>
+  <Accordion title="Como crio uma pesquisa de satisfação na Mizui?">
+    1. Em **Pós-venda › Pesquisas**, toque em **Nova pesquisa**.
+    2. Escolha um modelo: **NPS** (a nota de 0 a 10 para "você indicaria a loja?"), **Satisfação do atendimento** ou **Personalizada**.
+    3. Ajuste a mensagem, o texto do botão e as perguntas (até 10).
+    4. Toque em **Criar pesquisa**.
 
-Em **Pós-venda › Pesquisas**, toque em **Nova pesquisa** e escolha um modelo: **NPS** (a nota de 0 a 10 para "você indicaria a loja?"), **Satisfação do atendimento** ou **Personalizada**. Depois, ajuste a mensagem, o texto do botão e as perguntas (até 10) e toque em **Criar pesquisa**. O cliente responde dentro do próprio WhatsApp.
+    O cliente responde dentro do próprio WhatsApp.
+  </Accordion>
+  <Accordion title="Que tipos de pergunta uma pesquisa aceita?">
+    Sete tipos:
 
-### Que tipos de pergunta uma pesquisa aceita?
+    - **NPS (0 a 10)**
+    - **Satisfação (1 a 5)**
+    - **Estrelas (1 a 5)**
+    - **Escolha única**
+    - **Várias escolhas**
+    - **Sim ou não**
+    - **Resposta em texto**
 
-Sete tipos: **NPS (0 a 10)**, **Satisfação (1 a 5)**, **Estrelas (1 a 5)**, **Escolha única**, **Várias escolhas**, **Sim ou não** e **Resposta em texto**. A nota da pesquisa vem da primeira pergunta de nota.
+    A nota da pesquisa vem da primeira pergunta de nota.
+  </Accordion>
+  <Accordion title="Como envio uma pesquisa para o cliente?">
+    Pela conversa com o cliente, em **Conversas**. Há dois jeitos:
 
-### Como envio uma pesquisa para o cliente?
+    - use **Enviar pesquisa** no "+" do campo de mensagem; ou
+    - envie ao encerrar o atendimento.
 
-Pela conversa com o cliente, em **Conversas**: use **Enviar pesquisa** no "+" do campo de mensagem ou envie ao encerrar o atendimento. No WhatsApp, você escolhe se a pesquisa vai **Dentro do WhatsApp** ou como **Link**; em conversas do Instagram ou do e-mail, ela vai sempre como link, que entra no campo de mensagem com o texto da pesquisa para você enviar. Se você marcar **Mandar ao encerrar o atendimento** na pesquisa, ela já vem selecionada sempre que alguém encerra uma conversa de WhatsApp (só uma pesquisa pode ficar marcada). Pela regra do WhatsApp, a pesquisa por WhatsApp só pode ser enviada até 24 horas depois da última mensagem do cliente. Veja o passo a passo em [Pesquisas de satisfação no WhatsApp](/cashing/recursos/pos-venda/pesquisas/como-funciona).
+    Como a pesquisa chega:
 
-### Posso compartilhar a pesquisa por link ou QR Code?
+    - **WhatsApp**: você escolhe **Dentro do WhatsApp** ou **Link**.
+    - **Instagram ou e-mail**: sempre como link. O link entra no campo de mensagem, com o texto da pesquisa, para você enviar.
 
-Sim. Na aba **Link e QR Code** da pesquisa, há um link geral e um QR Code que você pode colocar no site, no Instagram, na embalagem ou no balcão. As respostas por esse link são anônimas; para saber quem respondeu e quem atendeu, envie a pesquisa pela conversa.
+    Se você marcar **Mandar ao encerrar o atendimento** na pesquisa, ela já vem selecionada sempre que alguém encerra uma conversa de WhatsApp. Só uma pesquisa pode ficar marcada.
 
-### Como evito mandar a mesma pesquisa várias vezes para o cliente?
+    <Note>
+      Pela regra do WhatsApp, a pesquisa por WhatsApp só pode ser enviada até 24 horas depois da última mensagem do cliente.
+    </Note>
 
-Ligue **Não repetir para o mesmo cliente** em **Envio** e defina o **Intervalo** em dias (de 1 a 365). Assim, quem recebeu aquela pesquisa dentro do intervalo não a recebe de novo, tenha respondido ou não. Nos modelos NPS e Satisfação do atendimento, essa opção já vem ligada, com 30 dias. O intervalo vale para cada pesquisa separadamente.
+    Veja o passo a passo em [Pesquisas de satisfação no WhatsApp](/cashing/recursos/pos-venda/pesquisas/como-funciona).
+  </Accordion>
+  <Accordion title="Posso compartilhar a pesquisa por link ou QR Code?">
+    Sim. Na aba **Link e QR Code** da pesquisa, há um link geral e um QR Code. Use no site, no Instagram, na embalagem ou no balcão.
 
-### Onde vejo os resultados das pesquisas?
+    As respostas por esse link são anônimas. Para saber quem respondeu e quem atendeu, envie a pesquisa pela conversa.
+  </Accordion>
+  <Accordion title="Como evito mandar a mesma pesquisa várias vezes para o cliente?">
+    Ligue **Não repetir para o mesmo cliente** em **Envio** e defina o **Intervalo** em dias (de 1 a 365).
 
-Na própria pesquisa: abra-a em **Pós-venda › Pesquisas** e vá na aba **Resultados**. Lá aparecem os envios, as respostas, a taxa de resposta, a nota (NPS, a nota de recomendação; CSAT, a nota de satisfação; ou a média de estrelas), o dia a dia, o resultado de cada pergunta e a nota por atendente. A aba **Respostas** lista cada resposta, com o cliente e onde ele respondeu.
+    Quem recebeu aquela pesquisa dentro do intervalo não recebe de novo, tenha respondido ou não.
+
+    - Nos modelos NPS e Satisfação do atendimento, a opção já vem ligada, com 30 dias.
+    - O intervalo vale para cada pesquisa separadamente.
+  </Accordion>
+  <Accordion title="Onde vejo os resultados das pesquisas?">
+    Na própria pesquisa. Abra a pesquisa em **Pós-venda › Pesquisas** e vá na aba **Resultados**. Ali aparecem:
+
+    - os envios, as respostas e a taxa de resposta;
+    - a nota: NPS (nota de recomendação), CSAT (nota de satisfação) ou a média de estrelas;
+    - o dia a dia;
+    - o resultado de cada pergunta;
+    - a nota por atendente.
+
+    A aba **Respostas** lista cada resposta, com o cliente e onde ele respondeu.
+  </Accordion>
+</AccordionGroup>

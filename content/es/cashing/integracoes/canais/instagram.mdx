@@ -5,34 +5,50 @@ description: "Paso a paso para conectar el Instagram profesional de la tienda a 
 
 import AbrirAplicativos from '/es/snippets/cashing/abrir-aplicativos.mdx';
 
-Con Instagram conectado, los **mensajes directos** y los **comentarios** de la cuenta de la tienda llegan a Mizui. El equipo responde desde la bandeja de entrada **Conversaciones**, y las automatizaciones pueden responder solas. Cada cuenta de Instagram conectada se convierte en un canal propio.
+Con Instagram conectado, los **mensajes directos** y los **comentarios** de la cuenta de la tienda llegan a Mizui.
 
-Ejemplo: una clienta comenta "¡lo quiero!" en la publicación del Vestido Midi Floral de Loja Florescer. La automatización de Mizui responde por mensaje directo con el enlace del producto, y la conversación aparece en **Conversaciones** para que el equipo la continúe.
+- El equipo responde desde la bandeja de entrada **Conversaciones**.
+- Las automatizaciones pueden responder solas.
+- Cada cuenta de Instagram conectada se convierte en un canal separado.
 
-## Antes de conectar Instagram
+Ejemplo: una clienta comenta "¡lo quiero!" en la publicación del Vestido Midi Floral de Loja Florescer. La automatización de Mizui responde por mensaje directo con el enlace del producto. La conversación aparece en **Conversaciones** para que el equipo la continúe.
+
+## Qué necesitas antes de conectar Instagram
 
 - **Un Instagram profesional**, de tipo empresa o creador de contenido. Una cuenta personal no funciona.
-- **El Instagram vinculado a una página de Facebook.** El vínculo se hace en el propio Instagram o en Facebook.
-- **Acceso de administrador a la página de Facebook**, para entrar en la pantalla de Meta (la dueña de Instagram y Facebook) durante la conexión.
-- **El plan correcto en Mizui.** El Instagram de la tienda se habilita con Postventa o con Creaty. Sin él, la tarjeta muestra **Desbloquear**.
+- **El Instagram vinculado a una página de Facebook.** Ese vínculo se hace en el propio Instagram o en Facebook.
+- **Acceso de administrador a la página de Facebook.** Lo vas a necesitar en la pantalla de Meta, la empresa dueña de Instagram y Facebook.
+- **El plan correcto en Mizui.** El Instagram de la tienda forma parte de Postventa o de Creaty. Sin uno de ellos, la tarjeta muestra **Desbloquear**.
 
 ## Conectar el Instagram de la tienda
 
 <Steps>
   <AbrirAplicativos />
   <Step title="Abrir la tarjeta de Instagram">
-    Haz clic en el filtro **Marketing** y luego en **Conectar** en la tarjeta de **Instagram** (o en **Gestionar**, si ya hay una cuenta). Se abre la pantalla **Cuentas de Instagram**.
+    Haz clic en el filtro **Marketing**. En la tarjeta de **Instagram**, haz clic en **Conectar**. Si ya hay una cuenta, el botón se llama **Gestionar**.
+
+    Se abre la pantalla **Cuentas de Instagram**.
 
     <img src="/images/es/cashing/integracoes/instagram/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por Marketing con la tarjeta de Instagram destacada" />
   </Step>
   <Step title="Hacer clic en Conectar cuenta">
-    Haz clic en **Conectar cuenta**. Si ya hay cuentas en la lista, el botón se llama **Agregar cuentas**, arriba a la derecha.
+    Haz clic en **Conectar cuenta**.
+
+    Si ya hay cuentas en la lista, el botón se llama **Agregar cuentas** y está arriba a la derecha.
   </Step>
   <Step title="Elegir las cuentas en la pantalla de Meta">
-    Se abre una ventana de Meta. Inicia sesión con el Facebook que administra la página de la tienda, marca la página de Facebook vinculada al Instagram y deja **todos los permisos marcados**. Sin ellos, los mensajes o los comentarios no llegan.
+    Se abre una ventana de Meta.
+
+    1. Inicia sesión con el Facebook que administra la página de la tienda.
+    2. Marca la página de Facebook vinculada al Instagram.
+    3. Deja **todos los permisos marcados**.
+
+    Sin todos los permisos, los mensajes o los comentarios no llegan.
   </Step>
   <Step title="Volver a Mizui">
-    De vuelta en Mizui, aparece el aviso "Instagram conectado. La cuenta ya puede conversar y activar automatizaciones." y la cuenta entra en la lista con el estado **Conectada**.
+    De vuelta en Mizui, aparece el aviso "Instagram conectado. La cuenta ya puede conversar y activar automatizaciones."
+
+    La cuenta entra en la lista con el estado **Conectada**.
 
     <img src="/images/es/cashing/integracoes/instagram/contas-do-instagram.png" alt="Pantalla Cuentas de Instagram con la cuenta @lojaflorescer, la etiqueta Principal, el estado Conectada, los seguidores y el botón Agregar cuentas" />
   </Step>
@@ -40,41 +56,62 @@ Ejemplo: una clienta comenta "¡lo quiero!" en la publicación del Vestido Midi 
 
 ## Habilitar los mensajes en Instagram
 
-Para que las historias que mencionan a la tienda y los mensajes lleguen a Mizui, Instagram tiene que permitir el acceso de herramientas conectadas. En la app de Instagram, abre **Configuración y privacidad › Mensajes y respuestas a historias › Herramientas conectadas** y activa **Permitir acceso a los mensajes**.
+Falta un ajuste en la app de Instagram. Sin él, los mensajes y las historias que mencionan a la tienda no llegan a Mizui.
+
+1. En la app de Instagram, abre **Configuración y privacidad**.
+2. Toca **Mensajes y respuestas a historias**.
+3. Toca **Herramientas conectadas**.
+4. Activa **Permitir acceso a los mensajes**.
 
 ## Conectar más de una cuenta de Instagram
 
-Para conectar otra cuenta, haz clic en **Agregar cuentas** y, en la pantalla de Meta, marca la página de Facebook vinculada a ella. Las cuentas ya conectadas siguen.
+Haz clic en **Agregar cuentas**. En la pantalla de Meta, marca la página de Facebook vinculada a la nueva cuenta. Las cuentas que ya estaban conectadas siguen.
 
-Una de las cuentas aparece con la etiqueta **Principal**: lee los hashtags de la marca y responde por Creaty. Las demás tienen conversaciones y automatizaciones propias.
+Una de las cuentas aparece con la etiqueta **Principal**. Es la que lee los hashtags de la marca y responde por Creaty. Las demás cuentas tienen conversaciones y automatizaciones propias.
 
 ## ¿Qué significa el estado de la cuenta de Instagram?
 
 | Estado | Qué quiere decir | Qué hacer |
 | --- | --- | --- |
 | **Conectada** | Los mensajes directos y los comentarios llegan a las conversaciones y a las automatizaciones. | Nada. |
-| **Faltan permisos** | Faltó autorizar algún permiso en la pantalla de Meta. | Conecta de nuevo y mantén todos los permisos marcados. |
-| **Conectar de nuevo** | El acceso dejó de funcionar, por ejemplo porque se cambió la contraseña. | Haz clic en **Conectar de nuevo**. |
+| **Faltan permisos** | Faltó autorizar algún permiso en la pantalla de Meta. | Conecta de nuevo y deja todos los permisos marcados. |
+| **Conectar de nuevo** | El acceso dejó de funcionar. Ejemplo: se cambió la contraseña. | Haz clic en **Conectar de nuevo**. |
 | **Desconectada** | La cuenta fue desconectada. Las conversaciones que ya entraron siguen. | Conecta de nuevo, si quieres. |
 
 ## Ver los datos y desconectar una cuenta de Instagram
 
-En la lista **Cuentas de Instagram**, el ícono de gráfico abre las **Métricas de la cuenta**. Los tres puntitos de la cuenta abren **Conectar de nuevo**, **Ver cuenta**, **Actualizar ahora** y **Desconectar**.
+En la lista **Cuentas de Instagram**:
 
-Al desconectar, los mensajes directos de la cuenta dejan de llegar a las conversaciones y sus automatizaciones se detienen. Las demás cuentas siguen conectadas, y lo que ya entró se queda.
+- el ícono de gráfico abre las **Métricas de la cuenta**;
+- los tres puntitos abren **Conectar de nuevo**, **Ver cuenta**, **Actualizar ahora** y **Desconectar**.
+
+Al desconectar una cuenta:
+
+- sus mensajes directos dejan de llegar a las conversaciones;
+- sus automatizaciones se detienen;
+- las demás cuentas siguen conectadas;
+- lo que ya entró en Mizui se queda.
 
 ## Problemas comunes con Instagram
 
-### ¿Por qué Mizui dice que no hay Instagram profesional?
+<AccordionGroup>
+  <Accordion title="¿Por qué Mizui dice que no hay Instagram profesional?">
+    Ninguna de las páginas de Facebook que autorizaste tiene un Instagram profesional vinculado.
 
-Porque ninguna de las páginas de Facebook autorizadas tiene un Instagram profesional vinculado. Vincula el Instagram de la tienda a una página de Facebook, confirma que la cuenta sea de empresa o de creador de contenido e intenta de nuevo.
+    1. Vincula el Instagram de la tienda a una página de Facebook.
+    2. Confirma que la cuenta sea de tipo empresa o creador de contenido.
+    3. Intenta conectar de nuevo.
+  </Accordion>
+  <Accordion title="¿Por qué Mizui dice que ese Instagram ya está conectado en otra tienda?">
+    La cuenta de Instagram ya está vinculada a otra cuenta de Mizui.
 
-### ¿Por qué Mizui dice que ese Instagram ya está conectado en otra tienda?
+    Desconecta el Instagram en la otra cuenta de Mizui antes.
+  </Accordion>
+  <Accordion title="¿Por qué la cuenta de Instagram no aparece después de conectar?">
+    La página de Facebook de esa cuenta no se marcó en la pantalla de Meta.
 
-Porque la cuenta de Instagram ya está vinculada a otra cuenta de Mizui. Desconéctala en la otra cuenta antes.
-
-### ¿Por qué la cuenta no aparece después de conectar?
-
-Porque la cuenta no se marcó en la pantalla de Meta. Haz clic en **Agregar cuentas** y marca la página de Facebook vinculada a ella.
+    Haz clic en **Agregar cuentas** y marca la página de Facebook vinculada a ella.
+  </Accordion>
+</AccordionGroup>
 
 Consulta también [Bandeja de entrada Conversaciones](/es/cashing/recursos/conversas/caixa-de-entrada/visao-geral) y [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes/como-funciona).

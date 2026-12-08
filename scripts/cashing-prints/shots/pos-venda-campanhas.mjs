@@ -69,7 +69,7 @@ const mensagens = [
   {
     id: 'mensagens-escolher-pronta',
     path: '/message_templates/new?channel=whatsapp',
-    out: `${MT}/como-funciona/escolher-mensagem-pronta`,
+    out: `${MT}/whatsapp/escolher-mensagem-pronta`,
     prepare: async (page, { locale }) => {
       await clean(page);
       const starter = page.getByText(rx('Carrinho abandonado', 'Carrito abandonado')).first().locator('xpath=ancestor::*[contains(@class,"rounded")][1]');
@@ -81,7 +81,7 @@ const mensagens = [
   {
     id: 'mensagens-nome-e-tipo',
     path: '/message_templates/new?channel=whatsapp&starter=abandoned_cart',
-    out: `${MT}/como-funciona/nome-e-tipo-da-mensagem`,
+    out: `${MT}/whatsapp/nome-e-tipo-da-mensagem`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await clean(page);
@@ -94,7 +94,7 @@ const mensagens = [
   {
     id: 'mensagens-texto-e-dados',
     path: '/message_templates/new?channel=whatsapp&starter=abandoned_cart',
-    out: `${MT}/como-funciona/texto-e-dados-do-cliente`,
+    out: `${MT}/whatsapp/texto-e-dados-do-cliente`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await clean(page);
@@ -107,7 +107,7 @@ const mensagens = [
   {
     id: 'mensagens-botoes-e-opcoes',
     path: '/message_templates/new?channel=whatsapp&starter=abandoned_cart',
-    out: `${MT}/como-funciona/botoes-numeros-e-descadastro`,
+    out: `${MT}/whatsapp/botoes-numeros-e-descadastro`,
     viewport: { width: 1366, height: 2600 },
     prepare: async (page) => {
       await page.getByText(rx('Botões', 'Botones')).first().click();
@@ -129,7 +129,7 @@ const mensagens = [
   {
     id: 'mensagens-recusada',
     path: '/message_templates/1206',
-    out: `${MT}/como-funciona/mensagem-recusada`,
+    out: `${MT}/whatsapp/mensagem-recusada`,
     prepare: async (page) => {
       await clean(page);
       const alert = page.getByText(rx('A Meta recusou esta mensagem', 'Meta rechazó este mensaje')).first().locator('xpath=ancestor::*[contains(@class,"rounded")][1]');
@@ -140,7 +140,7 @@ const mensagens = [
   {
     id: 'mensagens-email-galeria',
     path: '/message_templates/new?channel=email',
-    out: `${MT}/como-funciona/escolher-modelo-de-email`,
+    out: `${MT}/email/escolher-modelo-de-email`,
     prepare: async (page) => {
       await page.waitForTimeout(1500);
       await clean(page);
@@ -150,7 +150,7 @@ const mensagens = [
   {
     id: 'mensagens-email-editor',
     path: '/message_templates/new?channel=email',
-    out: `${MT}/como-funciona/editor-de-email`,
+    out: `${MT}/email/editor-de-email`,
     prepare: async (page) => {
       await page.waitForTimeout(1000);
       await page.getByText('Black Friday', { exact: true }).first().click();
@@ -163,7 +163,7 @@ const mensagens = [
   {
     id: 'mensagens-email-caixa-de-entrada',
     path: '/message_templates/new?channel=email',
-    out: `${MT}/como-funciona/assunto-e-remetente-do-email`,
+    out: `${MT}/email/assunto-e-remetente-do-email`,
     viewport: TALL,
     prepare: async (page) => {
       await page.waitForTimeout(1000);

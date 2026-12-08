@@ -3,18 +3,24 @@ title: "Claude Code"
 description: "Paso a paso para conectar Claude Code a Mizui desde la terminal, con un comando, e iniciar sesión con tu cuenta de Mizui para consultar la tienda."
 ---
 
-Claude Code, de Anthropic, es la versión de Claude que se ejecuta en la terminal de la computadora. Está pensado para quien programa: el equipo técnico o la agencia de la tienda. Conectado a Mizui, consulta y prepara datos de la tienda mientras trabaja en el código.
+Claude Code, de Anthropic, es la versión de Claude que se ejecuta en la terminal. La terminal es la pantalla de la computadora donde escribes comandos en lugar de hacer clic.
 
-Si no programas, prefiere [Claude](/es/cashing/integracoes/assistentes-de-ia/claude), en el sitio.
+Claude Code está pensado para quien programa, como el equipo técnico o la agencia de la tienda. Conectado a Mizui, consulta y prepara datos de la tienda mientras trabaja en el código.
+
+<Tip>
+  ¿No programas? Usa [Claude](/es/cashing/integracoes/assistentes-de-ia/claude), en el sitio.
+</Tip>
 
 ## Antes de conectar Claude Code
 
-- **Claude Code instalado** en la computadora.
-- **Una cuenta de Mizui** con permiso para conectar IA: dueño, administrador o quien tiene el permiso **Apps de IA**.
+- Claude Code instalado en la computadora.
+- Una cuenta de Mizui con permiso para conectar IA: dueño, administrador o quien tiene el permiso **Apps de IA**.
 
 ## Ver el comando en Mizui
 
-En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en **Ver cómo conectar** en la tarjeta de **Claude**. Al final del panel, la parte **¿Usas Claude Code?** trae el comando listo para copiar.
+En el menú de Mizui, abre **Aplicaciones › Asistentes de IA**. En la tarjeta de **Claude**, haz clic en **Ver cómo conectar**.
+
+Al final del panel, la parte **¿Usas Claude Code?** trae el comando listo para copiar.
 
 <img src="/images/es/cashing/integracoes/claude-code/como-conectar.png" alt="Parte ¿Usas Claude Code? del panel de Mizui con el comando para la terminal y el botón Copiar" />
 
@@ -29,24 +35,30 @@ En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en *
     ```
   </Step>
   <Step title="Iniciar sesión con la cuenta de Mizui">
-    Abre Claude Code, escribe `/mcp`, elige **mizui** y sigue el inicio de sesión. El navegador abre la pantalla de Mizui: inicia sesión con tu cuenta.
+    Abre Claude Code y escribe `/mcp`. Elige **mizui** y sigue el inicio de sesión.
+
+    El navegador abre la pantalla de Mizui. Inicia sesión con tu cuenta.
   </Step>
   <Step title="Autorizar Claude Code">
-    Mizui muestra **Claude Code quiere acceder a** y el nombre de tu tienda, con la etiqueta **App en tu computadora**. Revisa los permisos y haz clic en **Conectar Claude Code**. Vuelve a la terminal.
+    Mizui muestra **Claude Code quiere acceder a** y el nombre de tu tienda, con la etiqueta **App en tu computadora**.
+
+    Revisa los permisos y haz clic en **Conectar Claude Code**. Después, vuelve a la terminal.
   </Step>
 </Steps>
 
 <Tip>
-  `mizui` es solo el apodo del servidor en Claude Code. Si usaste otro nombre en el comando, elige ese nombre en `/mcp`.
+  `mizui` es solo el apodo de Mizui en Claude Code. ¿Usaste otro nombre en el comando? Elige ese nombre en `/mcp`.
 </Tip>
 
-La pantalla de autorización es la misma que la de las otras IA. Mira qué quiere decir cada parte en [¿La IA conectada a Mizui es segura?](/es/cashing/integracoes/assistentes-de-ia/visao-geral#la-ia-conectada-a-mizui-es-segura).
+La pantalla de autorización es la misma para todas las IA. Mira qué quiere decir cada parte en [¿La IA conectada a Mizui es segura?](/es/cashing/integracoes/assistentes-de-ia/visao-geral#la-ia-conectada-a-mizui-es-segura).
 
 ## Hacer la primera pregunta a Claude Code
 
 En Claude Code, pide, por ejemplo: "Usa Mizui y lista los 5 productos más vendidos del mes".
 
 ## Desconectar Claude Code de Mizui
+
+Puedes desconectar de dos formas:
 
 - **Desde Mizui:** en **Cuenta personal › Desarrolladores › Tokens de API**, haz clic en los tres puntitos de **Claude Code** y en **Revocar**.
 - **En la terminal:** ejecuta `claude mcp remove mizui`.

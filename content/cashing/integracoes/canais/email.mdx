@@ -5,77 +5,120 @@ description: "Passo a passo para cadastrar o domínio e o remetente de e-mail da
 
 import AbrirAplicativos from '/snippets/cashing/abrir-aplicativos.mdx';
 
-Para a Mizui enviar campanhas e automações por e-mail, você cadastra um **remetente** com o domínio da sua loja, como `contato@lojaflorescer.com.br`, e confirma que o domínio é seu. O domínio é o endereço do site, sem o `www`: na Loja Florescer, `lojaflorescer.com.br`.
+Para a Mizui enviar campanhas e automações por e-mail, ela precisa de um **remetente**: o e-mail que aparece como "de quem" a mensagem veio.
 
-E-mails gratuitos, como Gmail, Hotmail e Outlook, não podem ser usados como remetente.
+O remetente usa o domínio da sua loja, como `contato@lojaflorescer.com.br`. O domínio é o endereço do site, sem o `www`. Na Loja Florescer, o domínio é `lojaflorescer.com.br`.
 
-## Antes de cadastrar o e-mail da loja
+Você também confirma que o domínio é seu. Isso é feito com os registros DNS, explicados abaixo.
 
-- **Um domínio próprio da loja**, como `lojaflorescer.com.br`. Um domínio só pode estar conectado a uma conta da Mizui.
-- **Acesso ao painel onde o domínio é gerenciado** (Registro.br, Cloudflare, GoDaddy, Hostinger ou outro), para publicar os registros DNS. Se quem cuida disso é uma agência, peça ajuda a ela no passo dos registros.
+<Note>
+  E-mails gratuitos, como Gmail, Hotmail e Outlook, não podem ser remetentes.
+</Note>
+
+## O que você precisa antes de cadastrar o e-mail da loja
+
+- **Um domínio próprio da loja**, como `lojaflorescer.com.br`. Cada domínio só pode estar em uma conta da Mizui.
+- **Acesso ao painel onde o domínio é gerenciado**, como Registro.br, Cloudflare, GoDaddy ou Hostinger. É lá que você publica os registros DNS.
+
+<Tip>
+  Quem cuida do seu domínio é uma agência? Peça ajuda a ela no passo dos registros DNS.
+</Tip>
 
 ## Cadastrar o domínio e o remetente
 
 <Steps>
   <AbrirAplicativos />
   <Step title="Abrir o card do E-mail">
-    Clique no filtro **Marketing** e depois em **Conectar** no card do **E-mail** (ou em **Gerenciar**, se já houver um remetente).
+    Clique no filtro **Marketing**. No card do **E-mail**, clique em **Conectar**. Se já houver um remetente, o botão se chama **Gerenciar**.
 
     <img src="/images/cashing/integracoes/email/card-na-mizui.png" alt="Catálogo de Aplicativos filtrado por Marketing com o card do E-mail destacado" />
   </Step>
   <Step title="Informar o domínio">
-    Em **Domínio**, digite só o domínio da loja, sem `www` e sem `https`, por exemplo `lojaflorescer.com.br`.
+    Em **Domínio**, escreva só o domínio da loja, sem `www` e sem `https`. Exemplo: `lojaflorescer.com.br`.
   </Step>
   <Step title="Criar o remetente">
-    Em **E-mail de envio**, digite o que vem antes do @, como `contato`, `naoresponda` ou `promocoes`. Em **Nome do remetente**, digite o nome que o cliente vê na caixa de entrada, como "Loja Florescer". Clique em **Criar remetente**.
+    Em **E-mail de envio**, escreva o que vem antes do @. Exemplos: `contato`, `naoresponda` ou `promocoes`.
+
+    Em **Nome do remetente**, escreva o nome que o cliente vê na caixa de entrada. Exemplo: "Loja Florescer".
+
+    Clique em **Criar remetente**.
   </Step>
   <Step title="Publicar os registros DNS">
-    A Mizui mostra os **Registros DNS**. Entre no site onde você gerencia o domínio, abra a área de DNS (também chamada de Zona DNS) e crie um registro para cada item, copiando o **Tipo**, o **Nome (ou Host)** e o **Valor** exatamente como aparecem.
+    A Mizui mostra os **Registros DNS**. São linhas que você copia para o painel do seu domínio.
+
+    1. Entre no site onde você gerencia o domínio.
+    2. Abra a área de DNS (às vezes chamada de Zona DNS).
+    3. Crie um registro para cada item da Mizui. Copie o **Tipo**, o **Nome (ou Host)** e o **Valor** exatamente como aparecem.
   </Step>
   <Step title="Verificar o domínio">
-    Volte para a Mizui e clique em **Verificar agora**. Se preferir, feche e volte depois pelo botão **Registros DNS**.
+    Volte para a Mizui e clique em **Verificar agora**.
+
+    Não precisa esperar com a tela aberta. Você pode fechar e voltar depois pelo botão **Registros DNS**.
   </Step>
 </Steps>
 
 ## Quais registros DNS são obrigatórios para o e-mail da loja?
 
-Os 3 registros do grupo **Registros para liberar o envio** são obrigatórios: eles confirmam que o domínio é seu. Sem eles, os e-mails não podem ser enviados.
+Os 3 registros do grupo **Registros para liberar o envio** são obrigatórios. Eles confirmam que o domínio é seu. Sem eles, os e-mails não saem.
 
-Os do grupo **Registros para melhorar a entrega** são opcionais, mas reduzem a chance de os e-mails caírem no spam. Crie o DMARC só se o domínio ainda não tiver um.
+Os registros do grupo **Registros para melhorar a entrega** são opcionais. Eles diminuem a chance de os e-mails caírem no spam.
 
-Se o painel do seu domínio pedir o nome completo do registro, a Mizui mostra o nome completo para usar.
+<Tip>
+  Crie o registro DMARC só se o seu domínio ainda não tiver um.
+</Tip>
+
+Alguns painéis de domínio pedem o nome completo do registro. Nesse caso, a Mizui mostra o nome completo para você usar.
 
 ## Como saber se o e-mail da loja está pronto?
 
-Abra o card do **E-mail** em **Aplicativos**. Abre a tela **Canais de E-mail**, com os domínios e os remetentes. Quando o domínio aparece como **Verificado**, os remetentes dele já podem ser usados em modelos, campanhas e automações.
+Em **Aplicativos**, abra o card do **E-mail**. Abre a tela **Canais de E-mail**, com os domínios e os remetentes.
+
+Quando o domínio aparece como **Verificado**, está pronto. Os remetentes desse domínio já podem ser usados em modelos, campanhas e automações.
 
 <img src="/images/cashing/integracoes/email/canais-de-email.png" alt="Tela Canais de E-mail com o domínio lojaflorescer.com.br verificado, o remetente Loja Florescer e o botão Adicionar remetente" />
 
-Enquanto isso, o domínio fica **Aguardando DNS**. A confirmação costuma levar de minutos a algumas horas e, em alguns casos, até 72 horas. A Mizui verifica sozinha a cada 10 minutos.
+<Note>
+  Antes de ficar pronto, o domínio aparece como **Aguardando DNS**. A confirmação costuma levar de minutos a algumas horas. Em alguns casos, leva até 72 horas. A Mizui confere sozinha a cada 10 minutos.
+</Note>
 
 ## Criar outro remetente ou outro domínio
 
-Na tela **Canais de E-mail**, clique em **Adicionar remetente** e escolha:
+Na tela **Canais de E-mail**, clique em **Adicionar remetente**. Depois, escolha uma opção:
 
-- **Adicionar remetente**: um e-mail novo num domínio que você já cadastrou, como `promocoes@lojaflorescer.com.br`. Não precisa publicar registros de novo.
-- **Adicionar domínio**: um domínio novo, que precisa dos próprios registros DNS.
+- **Adicionar remetente**: um e-mail novo num domínio que você já cadastrou, como `promocoes@lojaflorescer.com.br`. Não precisa publicar registros DNS de novo.
+- **Adicionar domínio**: um domínio novo. Ele precisa dos próprios registros DNS.
 
 ## Remover um remetente de e-mail
 
-Na tela **Canais de E-mail**, clique nos três pontinhos do remetente e em **Remover remetente**. Esse e-mail deixa de enviar campanhas e automações, e os modelos que o usam passam a precisar de outro remetente.
+Na tela **Canais de E-mail**, clique nos três pontinhos do remetente. Depois, clique em **Remover remetente**.
+
+Depois de remover:
+
+- esse e-mail não envia mais campanhas nem automações;
+- os modelos que usavam esse e-mail precisam de outro remetente.
 
 <Warning>
-  Se for o último remetente do domínio, a verificação do domínio é apagada. Um novo cadastro gera registros DNS novos, que precisam ser publicados de novo.
+  É o último remetente do domínio? Então a verificação do domínio é apagada. Se você cadastrar o domínio de novo, a Mizui gera registros DNS novos, e você precisa publicá-los outra vez.
 </Warning>
 
 ## Problemas comuns com o e-mail da loja
 
-### Por que o remetente continua Aguardando DNS?
+<AccordionGroup>
+  <Accordion title="Por que o remetente continua Aguardando DNS?">
+    O domínio ainda não foi confirmado.
 
-Porque o domínio ainda não foi confirmado. Confira se os 3 registros obrigatórios foram criados exatamente como aparecem em **Registros DNS**, sem espaço a mais e com o tipo certo. Depois de publicados, a confirmação pode levar até 72 horas.
+    Confira se os 3 registros obrigatórios foram criados exatamente como aparecem em **Registros DNS**:
 
-### Por que a Mizui não aceita o meu e-mail do Gmail?
+    - sem espaço a mais;
+    - com o tipo certo.
 
-Porque e-mails gratuitos (Gmail, Hotmail, Outlook) não podem ser remetentes. Use o domínio do site da sua loja.
+    Depois de publicar, a confirmação pode levar até 72 horas.
+  </Accordion>
+  <Accordion title="Por que a Mizui não aceita o meu e-mail do Gmail como remetente?">
+    E-mails gratuitos (Gmail, Hotmail, Outlook) não podem ser remetentes.
 
-Veja também [Campanhas](/cashing/recursos/pos-venda/campanhas/como-funciona) e [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona).
+    Use um e-mail com o domínio do site da sua loja.
+  </Accordion>
+</AccordionGroup>
+
+Veja também [Campanhas](/cashing/recursos/pos-venda/campanhas/como-funciona) e [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem/email).

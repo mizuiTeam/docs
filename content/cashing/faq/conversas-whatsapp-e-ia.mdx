@@ -4,399 +4,573 @@ sidebarTitle: "Conversas, WhatsApp e IA"
 description: "Respostas sobre o atendimento na Mizui: conectar o WhatsApp, janela de 24 horas, limites da Meta, caixa de entrada, agente de IA, tickets e métricas."
 ---
 
-Respostas curtas para as dúvidas mais comuns sobre a caixa de entrada **Conversas** da Mizui, os números de WhatsApp conectados pela conexão oficial da Meta (a API oficial, a forma da empresa dona do WhatsApp ligar outros sistemas a ele) e o agente de IA. Os caminhos citados seguem o menu do painel da Mizui.
+Respostas curtas para as dúvidas mais comuns sobre a caixa de entrada **Conversas** da Mizui, os números de WhatsApp e o agente de IA. Clique numa pergunta para ver a resposta.
+
+Os números de WhatsApp entram na Mizui pela conexão oficial da Meta, a empresa dona do WhatsApp. Os caminhos citados seguem o menu do painel da Mizui.
 
 ## Conectar o WhatsApp
 
 O passo a passo da conexão e as exigências da Meta estão em [WhatsApp API Oficial Meta](/cashing/integracoes/canais/whatsapp).
 
-### O que preciso para conectar um número de WhatsApp à Mizui?
+<AccordionGroup>
+  <Accordion title="O que preciso para conectar um número de WhatsApp à Mizui?">
+    Você precisa de duas coisas:
 
-Você precisa de uma conta do Facebook que administre a empresa na Meta e de um número de telefone para a loja. Pode ser o número que você já usa no app WhatsApp Business do celular ou um número novo. Se for usar o número do app, atualize o WhatsApp Business no celular antes de começar.
+    - uma conta do Facebook que administre a empresa na Meta;
+    - um número de telefone para a loja. Pode ser o número que você já usa no app WhatsApp Business do celular ou um número novo.
 
-A caixa de entrada Conversas também depende do plano: ela faz parte dos planos com o **Pós-venda**. Sem ele, o menu **Conversas** mostra uma apresentação do atendimento em vez da caixa de entrada. Veja os planos em [Planos e cobrança](/cashing/planos-e-cobranca).
+    Vai usar o número do app? Atualize o WhatsApp Business no celular antes de começar.
 
-### Como conecto um número de WhatsApp à Mizui?
+    A caixa de entrada Conversas também depende do plano: ela faz parte dos planos com o **Pós-venda**. Sem ele, o menu **Conversas** mostra uma apresentação do atendimento em vez da caixa de entrada. Veja os planos em [Planos e cobrança](/cashing/planos-e-cobranca).
+  </Accordion>
+  <Accordion title="Como conecto um número de WhatsApp à Mizui?">
+    Pelo menu **Aplicativos › Canais de comunicação**, no card do **WhatsApp**. A conexão leva cerca de 2 minutos.
 
-Pelo menu **Aplicativos › Canais de comunicação**, no card do **WhatsApp**. A conexão leva cerca de 2 minutos.
+    <Steps>
+      <Step title="Abrir os números de WhatsApp">
+        Em **Aplicativos › Canais de comunicação**, no card do WhatsApp, clique em **Conectar** (ou em **Gerenciar**, se a loja já tiver um número). Depois, clique em **Conectar número**.
+      </Step>
+      <Step title="Entrar com o Facebook da empresa">
+        Uma janela da Meta vai abrir. Entre com uma conta que administra a empresa.
+      </Step>
+      <Step title="Escolher o número">
+        Escolha o número do app WhatsApp Business ou um número novo.
 
-<Steps>
-  <Step title="Abrir os números de WhatsApp">
-    Em **Aplicativos › Canais de comunicação**, clique em **Conectar** (ou em **Gerenciar**, se a loja já tiver um número) no card do WhatsApp e, depois, em **Conectar número**.
-  </Step>
-  <Step title="Entrar com o Facebook da empresa">
-    Uma janela da Meta vai abrir. Entre com uma conta que administra a empresa.
-  </Step>
-  <Step title="Escolher o número">
-    Escolha o número do app WhatsApp Business (a confirmação é feita lendo um QR code no celular) ou um número novo (a confirmação é feita por um código enviado por SMS). Se o número tiver verificação em duas etapas, a Mizui pede o PIN de 6 dígitos.
-  </Step>
-  <Step title="Concluir os passos pendentes">
-    A Mizui confere o número na Meta e mostra o que falta, marcando cada item como **Obrigatório** ou **Pode ser depois**. Por exemplo: cadastrar o cartão na conta do WhatsApp ou verificar a empresa.
-  </Step>
-</Steps>
+        - Número do app: a confirmação é feita lendo um QR code no celular.
+        - Número novo: a confirmação é feita por um código enviado por SMS.
 
-Você também pode começar pela própria caixa de entrada: em **Conversas**, abra o menu **Mais opções** (os três pontos no topo da lista) e escolha **Conectar número**.
+        Se o número tiver verificação em duas etapas, a Mizui pede o PIN de 6 dígitos.
+      </Step>
+      <Step title="Concluir os passos pendentes">
+        A Mizui confere o número na Meta e mostra o que falta. Cada item aparece como **Obrigatório** ou **Pode ser depois**. Por exemplo: cadastrar o cartão na conta do WhatsApp ou verificar a empresa.
+      </Step>
+    </Steps>
 
-### Posso continuar usando o número no app WhatsApp Business do celular?
+    Você também pode começar pela caixa de entrada: em **Conversas**, abra o menu **Mais opções** (os três pontos no topo da lista) e escolha **Conectar número**.
+  </Accordion>
+  <Accordion title="Posso continuar usando o número no app WhatsApp Business do celular?">
+    Sim. O número que já está no app WhatsApp Business continua funcionando no celular e passa a funcionar também na Mizui.
 
-Sim. Quando você conecta o número que já está no app WhatsApp Business, ele continua funcionando no celular e passa a funcionar também na Mizui. Nesse modo, o perfil e o nome de usuário do número são editados pelo app do celular.
+    Nesse caso, o perfil e o nome de usuário do número são editados pelo app do celular.
 
-As respostas enviadas pelo celular aparecem na conversa, mas sem autor, e nas métricas contam como "Respostas pelo celular". Para que cada resposta conte para a pessoa certa, responda pela caixa de entrada da Mizui.
+    As respostas enviadas pelo celular aparecem na conversa sem autor. Nas métricas, elas contam como "Respostas pelo celular". Para cada resposta contar para a pessoa certa, responda pela caixa de entrada da Mizui.
+  </Accordion>
+  <Accordion title="Consigo trazer as conversas antigas do app WhatsApp Business para a Mizui?">
+    Sim, as conversas dos últimos 6 meses. Para isso, aceite compartilhar o histórico no app WhatsApp Business durante a conexão.
 
-### Consigo trazer as conversas antigas do app WhatsApp Business para a Mizui?
+    As conversas vão aparecendo aos poucos. Você pode continuar usando a Mizui enquanto isso.
 
-Sim, as conversas dos últimos 6 meses, desde que você aceite compartilhar o histórico no app WhatsApp Business durante a conexão. As conversas vão aparecendo no atendimento conforme a importação avança, e você pode continuar usando a Mizui enquanto isso.
+    Não compartilhou o histórico? Então só as conversas novas aparecem. Para trazer o histórico, conecte o número de novo e aceite compartilhar as conversas no app.
+  </Accordion>
+  <Accordion title="Posso conectar mais de um número de WhatsApp?">
+    Sim. Cada número aparece na lista **Canais de WhatsApp**, com o status, a qualidade e o limite de conversas por dia.
 
-Se o histórico não foi compartilhado, só as conversas novas aparecem. Para trazer o histórico, conecte o número de novo e aceite compartilhar as conversas no app.
+    Todos os números chegam na mesma caixa de entrada. O filtro **Filtrar e ordenar** separa as conversas por número.
 
-### Posso conectar mais de um número de WhatsApp?
+    Para diferenciar números com o mesmo nome, dê a cada um um **Apelido interno** na tela do número. Só a equipe vê o apelido. Os clientes continuam vendo o nome de exibição aprovado pela Meta.
+  </Accordion>
+  <Accordion title="Por que a conexão do número não foi concluída?">
+    A própria tela de conexão mostra o motivo e o que fazer. Os casos mais comuns:
 
-Sim. Cada número aparece na lista **Canais de WhatsApp**, com o status, a qualidade e o limite de conversas por dia. Todos os números chegam na mesma caixa de entrada, e o filtro **Filtrar e ordenar** separa as conversas por número.
+    - **A janela da Meta foi fechada antes do fim**: comece de novo e vá até a confirmação final.
+    - **O navegador bloqueou a janela da Meta**: desligue o bloqueador de anúncios ou de rastreio para o painel, ou use outro navegador.
+    - **Nenhum número foi escolhido**: a conta do WhatsApp Business foi criada, mas falta escolher ou adicionar um número. Conecte de novo.
+    - **O QR code ficou carregando**:
+      1. atualize o app WhatsApp Business;
+      2. confira a internet do celular;
+      3. gere um QR code novo na janela da Meta;
+      4. se o WhatsApp para Windows estiver ligado ao número, desconecte-o.
+    - **O número está conectado a outra plataforma**: desconecte essa plataforma no app WhatsApp Business, espere 15 minutos e tente de novo.
 
-Para diferenciar números com o mesmo nome, dê a cada um um **Apelido interno** na tela do número. Só a equipe vê o apelido; os clientes continuam vendo o nome de exibição aprovado pela Meta.
+    Se o problema continuar, envie ao suporte o **Código da sessão na Meta** que aparece na tela.
+  </Accordion>
+  <Accordion title="Preciso verificar a empresa na Meta?">
+    Não é obrigatório para conectar, mas é recomendado.
 
-### Por que a conexão do número não foi concluída?
+    - Sem a empresa verificada, a Meta limita quantos clientes a loja pode chamar por dia e pode barrar campanhas e automações.
+    - Com a verificação, a Meta libera mais conversas por dia.
 
-A Mizui mostra o motivo e o que fazer na própria tela de conexão. Os casos mais comuns são:
+    A Mizui pode enviar a verificação por você, pelo botão **Verificar com a Mizui** na tela do número:
 
-- **A janela da Meta foi fechada antes do fim**: comece de novo e vá até a confirmação final.
-- **O navegador bloqueou a janela da Meta**: desative o bloqueador de anúncios ou de rastreio para o painel, ou use outro navegador.
-- **Nenhum número foi escolhido**: a conta do WhatsApp Business foi criada, mas falta escolher ou adicionar um número. Conecte de novo.
-- **O QR code ficou carregando**: atualize o app WhatsApp Business, confira a internet do celular, gere um QR code novo na janela da Meta e, se o WhatsApp para Windows estiver ligado ao número, desconecte-o.
-- **O número está conectado a outra plataforma**: desconecte essa plataforma no app WhatsApp Business, espere 15 minutos e tente de novo.
+    - a Meta só verifica empresas com CNPJ (MEI também vale);
+    - envie até 3 documentos em PDF, JPG ou PNG, de até 5 MB cada, como o cartão CNPJ ou o contrato social;
+    - a resposta costuma sair em minutos, mas pode levar algumas horas;
+    - são 3 tentativas pela Mizui. Depois delas, a verificação precisa ser feita direto na Meta.
+  </Accordion>
+  <Accordion title="Como mudo o nome de exibição e a foto do perfil do WhatsApp?">
+    Na aba **Perfil** da tela do número, em **Aplicativos › Canais de comunicação › WhatsApp**.
 
-Se o problema continuar, envie ao suporte o **Código da sessão na Meta** que aparece na tela.
+    Lá ficam a foto, a categoria, a descrição, o recado, o endereço, o e-mail, o site e o Instagram. Uma prévia mostra como o cliente vê o perfil.
 
-### Preciso verificar a empresa na Meta?
+    O **Nome de exibição** é diferente: a troca é um pedido que a Meta avalia.
 
-Não é obrigatório para conectar, mas é recomendado. Sem a empresa verificada, a Meta limita quantos clientes a loja pode chamar por dia e pode barrar campanhas e automações. Com a verificação, a Meta libera mais conversas por dia.
+    - Até a aprovação, os clientes continuam vendo o nome atual.
+    - A Meta pode recusar nomes de pessoas, de empresas não relacionadas ou que não combinam com a marca.
+    - Depois de aprovado, o nome novo só passa a valer quando o número é registrado de novo, em até 14 dias.
 
-A Mizui pode enviar a verificação por você, pelo botão **Verificar com a Mizui** na tela do número:
+    Se o número também é usado no app WhatsApp Business do celular, o perfil é editado pelo app.
+  </Accordion>
+  <Accordion title="O que acontece quando removo um número de WhatsApp da Mizui?">
+    O número deixa de enviar mensagens pela Mizui.
 
-- a Meta só verifica empresas com CNPJ (MEI também vale);
-- envie até 3 documentos em PDF, JPG ou PNG, de até 5 MB cada, como o cartão CNPJ ou o contrato social;
-- a resposta costuma sair em minutos, mas pode levar algumas horas;
-- são 3 tentativas pela Mizui. Depois delas, a verificação precisa ser feita direto na Meta.
-
-### Como mudo o nome de exibição e a foto do perfil do WhatsApp?
-
-Na aba **Perfil** da tela do número, em **Aplicativos › Canais de comunicação › WhatsApp**. Lá ficam a foto, a categoria, a descrição, o recado, o endereço, o e-mail, o site e o Instagram, com uma prévia de como o cliente vê o perfil.
-
-A troca do **Nome de exibição** é um pedido que a Meta avalia. Até a aprovação, os clientes continuam vendo o nome atual, e a Meta pode recusar nomes de pessoas, de empresas não relacionadas ou que não combinam com a marca. Depois de aprovado, o nome novo só passa a valer quando o número é registrado de novo, em até 14 dias.
-
-Se o número também é usado no app WhatsApp Business do celular, o perfil é editado pelo app.
-
-### O que acontece quando removo um número de WhatsApp da Mizui?
-
-O número deixa de enviar mensagens pela Mizui. Para trazê-lo de volta, clique em **Conectar número**: a janela mostra os **Números removidos**, e o botão **Reativar** devolve o número na hora, com as conversas e o histórico, sem precisar abrir a janela da Meta.
+    Para trazer de volta, clique em **Conectar número**. A janela mostra os **Números removidos**. O botão **Reativar** devolve o número na hora, com as conversas e o histórico, sem abrir a janela da Meta.
+  </Accordion>
+</AccordionGroup>
 
 ## Envios, limites e custos do WhatsApp
 
 Como a Meta cobra as mensagens e quem paga a conta estão explicados em [WhatsApp API Oficial Meta](/cashing/integracoes/canais/whatsapp#quanto-a-meta-cobra-pelas-mensagens).
 
-### Por que meu número de WhatsApp parou de enviar?
+<AccordionGroup>
+  <Accordion title="Por que meu número de WhatsApp parou de enviar?">
+    Abra a tela do número em **Aplicativos › Canais de comunicação › WhatsApp**. O estado do número e o aviso mostram o motivo e o que fazer. O painel também mostra um alerta com o botão **Resolver**.
 
-Abra a tela do número em **Aplicativos › Canais de comunicação › WhatsApp**: o estado do número e o aviso mostram o motivo e o que fazer. Quando um número para de enviar, o painel também mostra um alerta com o botão **Resolver**.
+    Os estados possíveis são **Tudo certo**, **Pede atenção**, **Com limite**, **Risco de restrição**, **Em análise** e **Não envia**.
 
-Os estados possíveis são **Tudo certo**, **Pede atenção**, **Com limite**, **Risco de restrição**, **Em análise** e **Não envia**. Os motivos mais comuns são:
+    Os motivos mais comuns e o que fazer:
 
-- **Conexão com a Meta expirou** ou **Conta desconectada da Mizui**: use **Conectar de novo**.
-- **Número não registrado na API** ou **Registro do número pendente**: use **Concluir o registro**.
-- **Moeda de cobrança não definida** ou **Problema no pagamento**: cadastre o cartão na conta do WhatsApp em real (BRL) pelo botão **Abrir pagamentos na Meta**.
-- **Conta desativada**, **Número bloqueado** ou **Envio restringido pela Meta**: a tela mostra o motivo apontado pela Meta e o botão **Ver detalhes e contestar na Meta**.
-- **Envios recusados pela Meta**: a Mizui pausa os envios do número por até 1 hora. Resolva o problema no WhatsApp Manager.
+    - **Conexão com a Meta expirou** ou **Conta desconectada da Mizui**: use **Conectar de novo**.
+    - **Número não registrado na API** ou **Registro do número pendente**: use **Concluir o registro**.
+    - **Moeda de cobrança não definida** ou **Problema no pagamento**: cadastre o cartão na conta do WhatsApp em real (BRL), pelo botão **Abrir pagamentos na Meta**.
+    - **Conta desativada**, **Número bloqueado** ou **Envio restringido pela Meta**: a tela mostra o motivo dado pela Meta e o botão **Ver detalhes e contestar na Meta**.
+    - **Envios recusados pela Meta**: a Mizui pausa os envios do número por até 1 hora. Resolva o problema no WhatsApp Manager.
 
-Depois de resolver na Meta, clique em **Já resolvi, verificar**.
+    Depois de resolver na Meta, clique em **Já resolvi, verificar**.
+  </Accordion>
+  <Accordion title="O que é a janela de 24 horas do WhatsApp?">
+    É o prazo em que a Meta deixa a loja mandar mensagens livres: até 24 horas depois da última mensagem ou ligação do cliente.
 
-### O que é a janela de 24 horas do WhatsApp?
+    Fora dessa janela, a conversa mostra **Fora da janela de 24 horas**. Aí só dá para mandar uma mensagem pronta (template) aprovada pela Meta, pelo botão **Enviar template** ou pelo anexo **Template**.
 
-É o prazo em que a Meta permite que a loja envie mensagens livres: até 24 horas depois da última mensagem ou ligação do cliente. Fora dessa janela, a conversa mostra **Fora da janela de 24 horas** e só aceita uma mensagem pronta (template) aprovada pela Meta, enviada pelo botão **Enviar template** ou pelo anexo **Template**.
+    Quando o cliente responde, a janela abre de novo. Você volta a poder mandar texto, fotos, áudios e arquivos.
 
-Quando o cliente responde, a janela abre de novo e você volta a poder mandar texto, fotos, áudios e arquivos. No e-mail, essa regra não existe.
+    No e-mail, essa regra não existe.
+  </Accordion>
+  <Accordion title="Como mando a primeira mensagem para um cliente que nunca falou com a loja?">
+    Com uma mensagem pronta aprovada pela Meta. No WhatsApp, a primeira mensagem para um cliente é sempre uma mensagem pronta aprovada.
 
-### Como mando a primeira mensagem para um cliente que nunca falou com a loja?
+    1. Abra a conversa, ou crie o contato em **Nova conversa**.
+    2. Clique em **Escolher mensagem pronta**.
+    3. Complete os campos que faltarem.
 
-Com uma mensagem pronta aprovada pela Meta, porque no WhatsApp a primeira mensagem para um cliente é sempre uma mensagem pronta aprovada. Abra a conversa (ou crie o contato em **Nova conversa**), clique em **Escolher mensagem pronta** e complete os campos que faltarem. A Mizui preenche sozinha os dados do contato e mostra como o cliente vai receber a mensagem.
+    A Mizui preenche sozinha os dados do contato e mostra como o cliente vai receber a mensagem.
 
-Quando o cliente responder, você pode conversar livremente.
+    Quando o cliente responder, você pode conversar livremente.
+  </Accordion>
+  <Accordion title="O que faço se não houver mensagem pronta aprovada para o número?">
+    Crie uma mensagem pronta e espere a Meta aprovar. Você pode criar:
 
-### O que faço se não houver mensagem pronta aprovada para o número?
+    - pela própria conversa, com **Criar mensagem pronta**;
+    - ou pelo menu **Mais opções › Nova mensagem pronta** da caixa de entrada.
 
-Crie uma pela própria conversa, com **Criar mensagem pronta**, ou pelo menu **Mais opções › Nova mensagem pronta** da caixa de entrada. A mensagem vai para aprovação da Meta naquele número e fica disponível para envio assim que for aprovada, o que costuma levar de alguns minutos a 24 horas.
+    A mensagem vai para a aprovação da Meta naquele número. Ela fica disponível assim que for aprovada, o que costuma levar de alguns minutos a 24 horas.
 
-A Meta aprova cada mensagem em cada número separadamente. Veja como criar e gerenciar as mensagens em [Modelos de mensagem](/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona).
+    A Meta aprova cada mensagem em cada número separadamente. Veja como criar e gerenciar as mensagens em [Mensagens prontas de WhatsApp](/cashing/recursos/pos-venda/modelos-de-mensagem/whatsapp).
+  </Accordion>
+  <Accordion title="O que é o limite de conversas por dia do número?">
+    É quantos clientes diferentes a loja pode chamar por dia com mensagens prontas. Quem define esse limite, para cada número, é a Meta.
 
-### O que é o limite de conversas por dia do número?
+    Os níveis são 50, 250, 2.000, 10.000 e 100.000 conversas por dia, ou ilimitado. O limite aparece na lista de números, na coluna **Conversas por dia**.
 
-É quantos clientes diferentes a loja pode chamar por dia com mensagens prontas, e quem define esse limite para cada número é a Meta. Os níveis são 50, 250, 2.000, 10.000 e 100.000 conversas por dia, ou ilimitado, e aparecem na lista de números, na coluna **Conversas por dia**.
+    O limite sobe sozinho quando o número envia com boa qualidade e a empresa é verificada.
 
-O limite sobe sozinho conforme o número envia com boa qualidade e com a empresa verificada. Quando o limite do dia acaba, as campanhas pulam os novos destinatários e as automações não enviam, sem custo. As respostas a clientes em atendimento e os envios para quem já recebeu mensagem no dia continuam normalmente.
+    Quando o limite do dia acaba:
 
-### Por que aparece "O cliente não pode receber mensagens de marketing agora"?
+    - as campanhas pulam os novos destinatários e as automações não enviam, sem custo;
+    - as respostas a clientes em atendimento continuam normalmente;
+    - os envios para quem já recebeu mensagem no dia também continuam.
+  </Accordion>
+  <Accordion title="Por que aparece “O cliente não pode receber mensagens de marketing agora”?">
+    O cliente atingiu o limite de mensagens de marketing que a Meta deixa ele receber.
 
-Porque aquele cliente atingiu o limite de mensagens de marketing que a Meta permite que ele receba. Nesse caso, use **Enviar modelo de utilidade**: um modelo sobre o pedido, a entrega ou o atendimento não entra nesse limite e retoma a conversa.
+    Nesse caso, use **Enviar modelo de utilidade**. Um modelo sobre o pedido, a entrega ou o atendimento não entra nesse limite e retoma a conversa.
+  </Accordion>
+  <Accordion title="O que significa a qualidade do número de WhatsApp?">
+    É a nota que a Meta dá às mensagens do número: **Alta**, **Média** ou **Baixa**.
 
-### O que significa a qualidade do número de WhatsApp?
+    A qualidade cai quando muitos clientes bloqueiam ou denunciam as mensagens. Com qualidade baixa, a Meta pode limitar o número.
 
-É a avaliação que a Meta faz das mensagens do número: **Alta**, **Média** ou **Baixa**. A qualidade cai quando muitos clientes bloqueiam ou denunciam as mensagens, e uma qualidade baixa pode levar a Meta a limitar o número.
+    Para manter a qualidade:
 
-Para manter a qualidade, envie campanhas só para quem pediu e revise as que geram bloqueios. A qualidade de cada dia e as mudanças de limite aparecem em **Ver métricas do número**.
+    - envie campanhas só para quem pediu;
+    - revise as campanhas que geram bloqueios.
 
-### Quanto a Meta cobra pelas mensagens de WhatsApp?
+    A qualidade de cada dia e as mudanças de limite aparecem em **Ver métricas do número**.
+  </Accordion>
+  <Accordion title="Quanto a Meta cobra pelas mensagens de WhatsApp?">
+    Depende da categoria da mensagem: **Marketing**, **Utilidade**, **Autenticação** ou **Serviço** (respostas na conversa). Os valores seguem a tabela da Meta para o país de cada cliente.
 
-A Meta cobra cada mensagem de acordo com a categoria: **Marketing**, **Utilidade**, **Autenticação** ou **Serviço** (respostas na conversa). As respostas na conversa têm 1.000 envios grátis por mês em cada número; passado esse limite, cada resposta é cobrada. Os valores seguem a tabela da Meta para o país de cada cliente.
+    As respostas na conversa têm 1.000 envios grátis por mês em cada número. Passado esse limite, cada resposta é cobrada.
 
-Para ver a cobrança de uma mensagem, abra **Dados da mensagem** nas opções da mensagem. Para ver o custo do período, use **Ver métricas do número**. O custo mostrado ali é uma estimativa, e o valor final é o da fatura da Meta. Na tela do número, em **Conexão com a Meta**, você vê se quem paga a Meta é a Mizui (**Linha de crédito da Mizui**, cobrada na sua fatura) ou o cartão da própria conta.
+    Onde ver os custos:
 
-### Clientes que chegam por anúncio têm mensagens grátis?
+    - **Uma mensagem**: abra **Dados da mensagem** nas opções da mensagem.
+    - **O período**: use **Ver métricas do número**. O custo mostrado é uma estimativa; o valor final é o da fatura da Meta.
+    - **Quem paga a Meta**: na tela do número, em **Conexão com a Meta**. Pode ser a Mizui (**Linha de crédito da Mizui**, cobrada na sua fatura) ou o cartão da própria conta.
+  </Accordion>
+  <Accordion title="Clientes que chegam por anúncio têm mensagens grátis?">
+    Sim, quando o cliente chama a loja por um anúncio da Meta que leva ao WhatsApp. A conversa mostra o selo **Anúncio: responda até** com o prazo.
 
-Sim, quando o cliente chama a loja por um anúncio da Meta que leva ao WhatsApp. Nesse caso, a conversa mostra o selo **Anúncio: responda até** com o prazo. Se você responder até esse horário, as mensagens dos 7 dias seguintes, incluindo modelos, saem sem custo da Meta. A janela de 24 horas para mensagens livres continua valendo.
+    Se você responder até esse horário, as mensagens dos 7 dias seguintes, incluindo modelos, saem sem custo da Meta.
+
+    A janela de 24 horas para mensagens livres continua valendo.
+  </Accordion>
+</AccordionGroup>
 
 ## Caixa de entrada Conversas
 
 O atendimento do início ao fim, com equipes, notas e respostas rápidas, está em [Caixa de entrada Conversas](/cashing/recursos/conversas/caixa-de-entrada/visao-geral).
 
-### Quais canais chegam na caixa de entrada Conversas?
+<AccordionGroup>
+  <Accordion title="Quais canais chegam na caixa de entrada Conversas?">
+    - WhatsApp: todos os números da loja.
+    - Direct do Instagram.
+    - E-mail.
+    - Conversas com as creators do Creaty.
 
-WhatsApp (todos os números da loja), Direct do Instagram, e-mail e as conversas com as creators do Creaty. Cada conversa mostra o selo do canal na foto do contato, e o filtro **Filtrar e ordenar** separa as conversas por canal, número, conta do Instagram, pessoa, equipe e lista.
+    Cada conversa mostra o selo do canal na foto do contato. O filtro **Filtrar e ordenar** separa as conversas por canal, número, conta do Instagram, pessoa, equipe e lista.
 
-Para começar a atender, a loja precisa ter pelo menos um número de WhatsApp conectado.
+    Para começar a atender, a loja precisa ter pelo menos um número de WhatsApp conectado.
+  </Accordion>
+  <Accordion title="Como assumo uma conversa?">
+    Clique em **Assumir** na conversa. Se ela estiver com outra pessoa, a Mizui pede confirmação e passa a conversa para você.
 
-### Como assumo uma conversa?
+    Para escolher quem cuida da conversa, use **Atribuir** no topo da conversa.
 
-Clique em **Assumir** na conversa. Se a conversa estiver com outra pessoa, a Mizui pede confirmação e, ao assumir, ela passa para você. Para escolher quem cuida da conversa, use **Atribuir** no topo da conversa.
+    Se a opção **Quem responde assume** estiver ligada no número, basta responder uma conversa sem responsável. Você vira o responsável.
+  </Accordion>
+  <Accordion title="Como transfiro um atendimento para outra pessoa ou equipe?">
+    1. Abra a conversa e clique em **Opções da conversa** (os três pontos no topo).
+    2. Escolha **Transferir atendimento**.
+    3. Escolha a pessoa ou a equipe. Se quiser, use **Deixar um recado** para quem vai receber.
 
-Se a opção **Quem responde assume** estiver ligada no número, basta responder uma conversa sem responsável para você se tornar o responsável.
+    A pessoa é avisada, e a conversa registra a transferência.
 
-### Como transfiro um atendimento para outra pessoa ou equipe?
+    Para deixar a conversa sem ninguém, use **Tirar responsável**. Se a conta não tiver outras pessoas, convide a equipe em **Conta pessoal › Equipe**.
+  </Accordion>
+  <Accordion title="Como encerro um atendimento?">
+    Em **Opções da conversa › Encerrar atendimento**.
 
-Abra a conversa, clique em **Opções da conversa** (os três pontos no topo) e escolha **Transferir atendimento**. Escolha a pessoa ou a equipe e, se quiser, use **Deixar um recado** para quem vai receber. Essa pessoa é avisada, e a conversa registra a transferência.
+    A conversa sai da caixa de entrada e volta quando o cliente escrever de novo. Os atendimentos encerrados ficam no filtro **Encerradas**.
+  </Accordion>
+  <Accordion title="Como exijo um motivo ao encerrar um atendimento?">
+    1. Na caixa de entrada, abra o menu **Mais opções › Motivos de atendimento**.
+    2. Cadastre os motivos, por exemplo Troca, Entrega e Pagamento.
+    3. Ligue **Obrigatório ao encerrar**.
 
-Para deixar a conversa sem ninguém, use **Tirar responsável**. Se a conta não tiver outras pessoas, convide a equipe em **Conta pessoal › Equipe**.
+    Com essa opção ligada, ninguém encerra um atendimento pelo painel sem informar o motivo. Os encerramentos automáticos ficam sem motivo.
 
-### Como encerro um atendimento?
+    Cada motivo pode aparecer em todos os números ou só em alguns, e em todas as equipes ou só em algumas. Um motivo arquivado sai da lista de quem encerra, mas continua nas métricas.
+  </Accordion>
+  <Accordion title="Como deixo uma nota interna para a equipe?">
+    Pelo anexo **Nota interna** no campo de mensagem. A nota fica na conversa, só a equipe vê e ela não vai para o cliente.
 
-Em **Opções da conversa › Encerrar atendimento**. A conversa sai da caixa de entrada e volta quando o cliente escrever de novo. Os atendimentos encerrados ficam no filtro **Encerradas**.
+    Você pode mencionar alguém da equipe na nota. A pessoa é avisada.
 
-### Como exijo um motivo ao encerrar um atendimento?
+    Para algo que vale para todas as conversas com o cliente, como preferências e combinados, use **Notas do contato**. Elas ficam no painel que abre ao clicar no topo da conversa.
+  </Accordion>
+  <Accordion title="Como uso respostas rápidas?">
+    Digite **/** no campo de mensagem e escolha a resposta.
 
-No menu **Mais opções › Motivos de atendimento** da caixa de entrada, cadastre os motivos (por exemplo, Troca, Entrega, Pagamento) e ligue **Obrigatório ao encerrar**. Com essa opção ligada, ninguém consegue encerrar um atendimento pelo painel sem informar o motivo. Os encerramentos automáticos ficam sem motivo.
+    Para criar uma nova, abra **Mais opções › Respostas rápidas** na caixa de entrada e clique em **Nova resposta rápida**:
 
-Cada motivo pode aparecer em todos os números ou só em alguns, e em todas as equipes ou só em algumas. Um motivo arquivado sai da lista de quem encerra, mas continua nas métricas.
+    - **Comando**: sem espaços, com até 50 caracteres.
+    - **Mensagem**: o texto da resposta. Nele, **@** insere dados do atendimento, como o primeiro nome do cliente, o nome do atendente, a equipe, o nome da empresa e a saudação (Bom dia, Boa tarde ou Boa noite).
 
-### Como deixo uma nota interna para a equipe?
+    As respostas rápidas valem para toda a equipe. Veja o passo a passo em [Criar respostas rápidas](/cashing/recursos/conversas/caixa-de-entrada/respostas-rapidas).
+  </Accordion>
+  <Accordion title="Quem da equipe vê cada conversa do número?">
+    Depende da opção **Quem vê as conversas**, na aba **Atendimento** da tela do número:
 
-Pelo anexo **Nota interna** no campo de mensagem. A nota fica na conversa, só a equipe vê e ela não vai para o cliente. Você pode mencionar alguém da equipe na nota, e a pessoa é avisada.
+    - **Toda a equipe**: quem tem acesso ao número vê todas as conversas dele.
+    - **Só quem atende**: cada pessoa vê a fila e as conversas que estão com ela. Quando alguém assume uma conversa, ela some da tela dos outros.
 
-Para algo que vale para todas as conversas com o cliente (preferências, combinados), use **Notas do contato**, no painel que abre ao clicar no topo da conversa.
+    Donos, administradores e quem tem a permissão **Supervisão das conversas** veem tudo nos dois casos. Essa permissão é uma ação sensível, ligada à parte na equipe. Veja em [Equipe e permissões](/cashing/conta/equipe-e-permissoes#o-que-são-as-ações-sensíveis).
+  </Accordion>
+  <Accordion title="Como continuo uma conversa por outro número de WhatsApp?">
+    Em **Opções da conversa › Continuar em outro número**. O atendimento no número antigo é encerrado, e o histórico vai junto.
 
-### Como uso respostas rápidas?
+    - Se o cliente escreveu para o novo número nas últimas 24 horas, a primeira mensagem pode ser livre.
+    - Se não, a primeira mensagem precisa ser uma mensagem pronta aprovada.
 
-Digite **/** no campo de mensagem e escolha a resposta. Para criar uma nova, abra **Mais opções › Respostas rápidas** na caixa de entrada e clique em **Nova resposta rápida**:
+    Enquanto a janela do número antigo estiver aberta, você ainda pode mandar um último aviso por ele. Se o cliente responder no número antigo, a conversa volta para você.
+  </Accordion>
+  <Accordion title="Como bloqueio um contato?">
+    Em **Opções da conversa › Bloquear contato**.
 
-- **Comando**: sem espaços, com até 50 caracteres;
-- **Mensagem**: o texto da resposta. Nele, **@** insere dados do atendimento, como o primeiro nome do cliente, o nome do atendente, a equipe, o nome da empresa e a saudação (Bom dia, Boa tarde ou Boa noite).
+    - As mensagens do contato deixam de chegar em todos os números e no e-mail da loja.
+    - A loja não envia mais mensagens para ele.
+    - O histórico continua na conversa.
 
-As respostas rápidas valem para toda a equipe. Veja o passo a passo em [Criar respostas rápidas](/cashing/recursos/conversas/caixa-de-entrada/respostas-rapidas).
+    Para desbloquear, abra **Mais opções › Contatos bloqueados** na caixa de entrada.
+  </Accordion>
+  <Accordion title="Posso fazer e receber ligações do WhatsApp pela Mizui?">
+    Sim, se as ligações estiverem ligadas no número. A opção é **Ligações pelo WhatsApp**, na aba **Atendimento** da tela do número.
 
-### Quem da equipe vê cada conversa do número?
+    - Os clientes ligam pelo WhatsApp e a equipe atende no painel.
+    - Para ligar, a equipe usa o botão **Ligar pelo WhatsApp** da conversa.
 
-Depende da opção **Quem vê as conversas**, na aba **Atendimento** da tela do número:
+    As regras:
 
-- **Toda a equipe**: quem tem acesso ao número vê todas as conversas dele;
-- **Só quem atende**: cada pessoa vê a fila e as conversas que estão com ela, e a conversa some da tela dos outros quando alguém a assume.
+    - a Meta só libera ligações para números com limite de 2.000 conversas por dia ou mais;
+    - atender e ligar exigem acesso ao microfone do navegador, no Chrome, no Edge ou no Safari atualizados;
+    - a loja só liga para quem deu permissão. **Pedir permissão** envia uma mensagem ao cliente, e o WhatsApp limita esses pedidos a 1 por dia e 2 por semana.
+  </Accordion>
+  <Accordion title="Quais arquivos posso enviar pelo WhatsApp na conversa?">
+    O WhatsApp aceita estes arquivos:
 
-Donos, administradores e quem tem a permissão **Supervisão das conversas** veem tudo nos dois casos. Essa permissão é uma ação sensível, ligada à parte na equipe, como explicado em [Equipe e permissões](/cashing/conta/equipe-e-permissoes#o-que-são-as-ações-sensíveis).
+    | Tipo | Formatos | Tamanho máximo | Legenda |
+    | --- | --- | --- | --- |
+    | Imagem | JPEG e PNG | 5 MB | Sim |
+    | Vídeo | MP4 e 3GPP | 16 MB | Sim |
+    | Áudio | AAC, AMR, MP3, MP4 e OGG | 16 MB | Não |
+    | Documento | PDF, TXT, Word, Excel e PowerPoint | 100 MB | Sim |
+    | Figurinha | WEBP | 500 KB | Não |
 
-### Como continuo uma conversa por outro número de WhatsApp?
+    Os textos podem ter até 4.096 caracteres, e as legendas, até 1.024.
 
-Em **Opções da conversa › Continuar em outro número**. O atendimento no número antigo é encerrado, e o histórico vai junto. Se o cliente escreveu para o novo número nas últimas 24 horas, a primeira mensagem pode ser livre; caso contrário, precisa ser uma mensagem pronta aprovada.
-
-Enquanto a janela do número antigo estiver aberta, você ainda pode mandar um último aviso por ele. Se o cliente responder no número antigo, a conversa volta para você.
-
-### Como bloqueio um contato?
-
-Em **Opções da conversa › Bloquear contato**. As mensagens do contato deixam de chegar em todos os números e no e-mail da loja, e a loja não envia mais mensagens para ele. O histórico continua na conversa.
-
-Para desbloquear, abra **Mais opções › Contatos bloqueados** na caixa de entrada.
-
-### Posso fazer e receber ligações do WhatsApp pela Mizui?
-
-Sim, desde que as ligações estejam ligadas no número, em **Ligações pelo WhatsApp**, na aba **Atendimento** da tela do número. Os clientes ligam pelo WhatsApp e a equipe atende no painel; para ligar, a equipe usa o botão **Ligar pelo WhatsApp** da conversa. As regras são:
-
-- a Meta só libera ligações para números com limite de 2.000 conversas por dia ou mais;
-- atender e ligar exigem acesso ao microfone do navegador, no Chrome, no Edge ou no Safari atualizados;
-- a loja só liga para quem deu permissão. **Pedir permissão** envia uma mensagem ao cliente, e o WhatsApp limita esses pedidos a 1 por dia e 2 por semana.
-
-### Quais arquivos posso enviar pelo WhatsApp na conversa?
-
-O WhatsApp aceita os seguintes arquivos:
-
-| Tipo | Formatos | Tamanho máximo | Legenda |
-| --- | --- | --- | --- |
-| Imagem | JPEG e PNG | 5 MB | Sim |
-| Vídeo | MP4 e 3GPP | 16 MB | Sim |
-| Áudio | AAC, AMR, MP3, MP4 e OGG | 16 MB | Não |
-| Documento | PDF, TXT, Word, Excel e PowerPoint | 100 MB | Sim |
-| Figurinha | WEBP | 500 KB | Não |
-
-Os textos podem ter até 4.096 caracteres, e as legendas, até 1.024. Áudios recebidos podem ser transcritos pelo botão **Transcrever**.
+    Áudios recebidos podem ser transcritos pelo botão **Transcrever**.
+  </Accordion>
+</AccordionGroup>
 
 ## Horário, metas e encerramento automático
 
 Todas as regras de atendimento de cada número estão em [Configurar o atendimento de cada número](/cashing/recursos/conversas/equipe-e-regras/regras-do-numero).
 
-### Como configuro o horário de atendimento?
+<AccordionGroup>
+  <Accordion title="Como configuro o horário de atendimento?">
+    O horário padrão fica em **Conta pessoal › Marca**, no bloco **Horário de atendimento**. Ele vale para todos os canais.
 
-O horário padrão fica em **Conta pessoal › Marca**, no bloco **Horário de atendimento**, e vale para todos os canais. Escolha **Sempre aberta** ou **Horário específico**, com até 3 faixas de horário por dia, e cadastre **Feriados e datas especiais** (até 60 datas, com o botão **Adicionar feriados nacionais**).
+    - Escolha **Sempre aberta** ou **Horário específico**, com até 3 faixas de horário por dia.
+    - Cadastre **Feriados e datas especiais**: até 60 datas. O botão **Adicionar feriados nacionais** ajuda.
 
-Um número de WhatsApp pode ter um horário próprio: na aba **Atendimento** da tela do número, em **Este número usa**, escolha **Horário da marca** ou **Horário próprio deste número**. As metas contam só o tempo dentro do horário, e o agente de IA informa esse horário aos clientes. Veja os detalhes em [Horário de atendimento da loja](/cashing/conta/marca-e-perfil#horário-de-atendimento-da-loja).
+    Um número de WhatsApp pode ter um horário próprio. Na aba **Atendimento** da tela do número, em **Este número usa**, escolha **Horário da marca** ou **Horário próprio deste número**.
 
-### Como defino metas de tempo de resposta?
+    As metas contam só o tempo dentro do horário, e o agente de IA informa esse horário aos clientes. Veja os detalhes em [Horário de atendimento da loja](/cashing/conta/marca-e-perfil#horário-de-atendimento-da-loja).
+  </Accordion>
+  <Accordion title="Como defino metas de tempo de resposta?">
+    Na aba **Atendimento** da tela do número, em **Metas**:
 
-Na aba **Atendimento** da tela do número, em **Metas**:
+    - **Primeira resposta em até**: de 1 a 1.440 minutos. A sugestão é 15.
+    - **Encerrar em até**: de 1 a 720 horas. A sugestão é 24.
 
-- **Primeira resposta em até**: de 1 a 1.440 minutos, com sugestão de 15;
-- **Encerrar em até**: de 1 a 720 horas, com sugestão de 24.
+    As métricas mostram quanto do atendimento fica dentro das metas. Com as metas desligadas, as conversas do número ficam fora dessas contas.
+  </Accordion>
+  <Accordion title="Como crio etiquetas de urgência nas conversas?">
+    Na aba **Atendimento** da tela do número, em **Etiquetas de urgência**. Você pode criar até 3 etiquetas. Cada uma tem:
 
-As métricas mostram quanto do atendimento fica dentro das metas. Com as metas desligadas, as conversas do número ficam fora dessas contas.
+    - nome: até 30 caracteres;
+    - tempo de espera: de 1 minuto a 7 dias;
+    - cor: Amarelo, Laranja ou Vermelho.
 
-### Como crio etiquetas de urgência nas conversas?
+    A sugestão inicial é **Atenção** aos 10 minutos e **Atrasado** aos 30.
 
-Na aba **Atendimento** da tela do número, em **Etiquetas de urgência**. Você pode criar até 3 etiquetas, cada uma com nome (até 30 caracteres), tempo de espera (de 1 minuto a 7 dias) e cor (Amarelo, Laranja ou Vermelho). A sugestão inicial é **Atenção** aos 10 minutos e **Atrasado** aos 30.
+    A conversa ganha a etiqueta quando o cliente está esperando resposta há esse tempo. O filtro **Atrasadas** da caixa de entrada reúne essas conversas.
+  </Accordion>
+  <Accordion title="Como encerro automaticamente os atendimentos parados?">
+    Ligue o **Encerramento automático** na aba **Atendimento** da tela do número. Depois, defina as horas para cada caso:
 
-A conversa ganha a etiqueta quando o cliente está esperando resposta há esse tempo, e o filtro **Atrasadas** da caixa de entrada reúne essas conversas.
+    - **Cliente não voltou**: a loja falou por último e o cliente sumiu. A sugestão é 72 horas.
+    - **Cliente ficou sem resposta**: o cliente esperava uma resposta. Nas métricas, conta como encerrado sem resposta. A sugestão é 168 horas.
 
-### Como encerro automaticamente os atendimentos parados?
+    Os valores vão de 0 a 2.160 horas. O 0 desliga o encerramento naquele caso.
 
-Ligue o **Encerramento automático** na aba **Atendimento** da tela do número e defina as horas para cada caso:
-
-- **Cliente não voltou**: a loja falou por último e o cliente sumiu (sugestão de 72 horas);
-- **Cliente ficou sem resposta**: o cliente esperava uma resposta, e o atendimento conta como encerrado sem resposta nas métricas (sugestão de 168 horas).
-
-Os valores vão de 0 a 2.160 horas, e 0 desativa o encerramento naquele caso. A próxima mensagem do cliente abre um novo atendimento.
+    A próxima mensagem do cliente abre um novo atendimento.
+  </Accordion>
+</AccordionGroup>
 
 ## Agente de IA
 
 O passo a passo para ligar, ensinar e testar a IA está em [Agente de IA](/cashing/recursos/conversas/agente-de-ia/o-que-e).
 
-### Como ligo o agente de IA na Mizui?
+<AccordionGroup>
+  <Accordion title="Como ligo o agente de IA na Mizui?">
+    1. Em **Conversas**, abra o menu **Mais opções** (os três pontos no topo da lista) e escolha **Agente de IA**.
+    2. Clique em **Adicionar canal** e escolha o número de WhatsApp, a conta do Instagram ou o remetente de e-mail.
+    3. Ligue **Responder com IA**.
 
-Em **Conversas**, abra o menu **Mais opções** (os três pontos no topo da lista) e escolha **Agente de IA**. Clique em **Adicionar canal**, escolha o número de WhatsApp, a conta do Instagram ou o remetente de e-mail e ligue **Responder com IA**.
+    Em cada canal, você define:
 
-Em cada canal, você define o **Nome da IA** (até 60 caracteres; sem nome, ela fala em nome da loja), quando ela atende, quem ela atende e as **Orientações** daquele canal. Antes de ligar, teste pelo botão **Testar** e, por fim, clique em **Salvar**. Veja cada opção em [Ligar o agente de IA num canal](/cashing/recursos/conversas/agente-de-ia/ligar-num-canal).
+    - o **Nome da IA**: até 60 caracteres. Sem nome, ela fala em nome da loja;
+    - quando ela atende;
+    - quem ela atende;
+    - as **Orientações** daquele canal.
 
-### Em quais canais o agente de IA atende?
+    Antes de ligar, teste pelo botão **Testar**. Por fim, clique em **Salvar**. Veja cada opção em [Ligar o agente de IA num canal](/cashing/recursos/conversas/agente-de-ia/ligar-num-canal).
+  </Accordion>
+  <Accordion title="Em quais canais o agente de IA atende?">
+    Em números de WhatsApp, contas do Instagram e remetentes de e-mail. Cada canal tem a sua própria configuração.
 
-Em números de WhatsApp, contas do Instagram e remetentes de e-mail, e cada canal tem a sua própria configuração. A IA nas conversas com as creators do Creaty aparece como **Em breve**.
+    A IA nas conversas com as creators do Creaty aparece como **Em breve**.
+  </Accordion>
+  <Accordion title="Em que momentos o agente de IA atende as conversas?">
+    Você escolhe em **Quando a IA atende**, no canal:
 
-### Em que momentos o agente de IA atende as conversas?
+    - **Sempre**: toda conversa, a qualquer hora.
+    - **Fora do horário**: à noite, nos feriados e nos dias em que a loja está fechada. Segue o horário de atendimento do canal.
+    - **Quando passarem**: só as conversas que a equipe passar para a IA.
 
-Você escolhe isso em **Quando a IA atende**, no canal:
+    Em **IA o dia todo também em**, você adiciona até 60 datas de muito movimento, como Black Friday ou um lançamento. Nesses dias, a IA atende toda conversa nova.
 
-- **Sempre**: toda conversa, a qualquer hora;
-- **Fora do horário**: à noite, nos feriados e nos dias em que a loja está fechada, de acordo com o horário de atendimento do canal;
-- **Quando passarem**: só as conversas que a equipe passar para a IA.
+    Uma conversa que a IA já está atendendo continua com ela, mesmo depois que a loja abre.
+  </Accordion>
+  <Accordion title="Que informações o agente de IA usa para responder?">
+    O agente de IA usa três fontes, em todos os canais:
 
-Em **IA o dia todo também em**, você adiciona até 60 datas de muito movimento (Black Friday, lançamento) em que a IA atende toda conversa nova. Uma conversa que a IA já está atendendo continua com ela mesmo depois que a loja abre.
+    - **Marca**: informações sobre a loja, tom de voz, entrega e frete, trocas e devoluções, formas de pagamento, horário de atendimento e feriados, endereço, contatos e redes sociais. Se você muda algo na Marca, a IA usa a informação nova na hora.
+    - **Dados da loja**, consultados no momento da pergunta:
+      - produtos, estoque, preços e tamanhos;
+      - pedidos do cliente, pagamento e rastreio;
+      - cupons, frete grátis e promoções ativas;
+      - saldo de cashback do cliente.
+    - **Base de conhecimento**: os arquivos, páginas e respostas que você ensinar.
 
-### Que informações o agente de IA usa para responder?
+    Quando as **Orientações** de um canal e a base de conhecimento dizem coisas diferentes, valem as Orientações.
 
-O agente de IA usa três fontes, em todos os canais:
+    Não envie planilha de produtos para a base. A IA já consulta o catálogo atualizado.
+  </Accordion>
+  <Accordion title="Como ensino o agente de IA sobre a minha loja?">
+    Pela **Base de conhecimento**, no **Agente de IA**, com o botão **Ensinar a IA** ou **Adicionar**. Os tipos de fonte são:
 
-- **Marca**: informações sobre a loja, tom de voz, entrega e frete, trocas e devoluções, formas de pagamento, horário de atendimento e feriados, endereço, contatos e redes sociais. Se você muda algo na Marca, a IA passa a usar a informação nova na hora.
-- **Dados da loja**, consultados no momento da pergunta: produtos, estoque, preços e tamanhos; pedidos do cliente, pagamento e rastreio; cupons, frete grátis e promoções ativas; saldo de cashback do cliente.
-- **Base de conhecimento**: os arquivos, páginas e respostas que você ensinar.
+    - **Arquivo**: PDF, Word, PowerPoint, TXT, Markdown, HTML ou planilha (CSV, XLSX), com até 20 MB.
+    - **Página**: uma página do seu site, como a de trocas.
+    - **Site**: as páginas do site a partir de um endereço, até 50 páginas.
+    - **Texto**: o que não está escrito em nenhum lugar.
+    - **Pergunta e resposta**: para uma dúvida que se repete ou para corrigir a IA.
 
-Quando as **Orientações** de um canal e a base de conhecimento dizem coisas diferentes, valem as Orientações. Não envie planilha de produtos para a base: a IA já consulta o catálogo atualizado.
+    A base aceita até 100 fontes. Páginas e sites podem ser lidos de novo toda semana.
 
-### Como ensino o agente de IA sobre a minha loja?
+    Em **A IA não soube responder**, a Mizui lista as perguntas dos últimos 30 dias que a IA passou para a equipe por não saber a resposta. O botão **Ensinar resposta** resolve cada uma.
+  </Accordion>
+  <Accordion title="Quando o agente de IA passa a conversa para a equipe?">
+    A IA passa a conversa nestes casos:
 
-Pela **Base de conhecimento**, no **Agente de IA**, com o botão **Ensinar a IA** ou **Adicionar**. Os tipos de fonte são:
+    - o cliente pede para falar com uma pessoa;
+    - a IA não sabe responder;
+    - o assunto pede atenção da equipe;
+    - acabam as conversas incluídas e os créditos;
+    - há uma falha ao responder.
 
-- **Arquivo**: PDF, Word, PowerPoint, TXT, Markdown, HTML ou planilha (CSV, XLSX), com até 20 MB;
-- **Página**: uma página do seu site, como a de trocas;
-- **Site**: as páginas do site a partir de um endereço, até 50 páginas;
-- **Texto**: o que não está escrito em nenhum lugar;
-- **Pergunta e resposta**: para uma dúvida que se repete ou para corrigir a IA.
+    Nesses casos, a IA avisa o cliente, deixa uma nota interna com o motivo e um resumo, e para de responder.
 
-A base aceita até 100 fontes, e páginas e sites podem ser lidos de novo toda semana. Em **A IA não soube responder**, a Mizui lista as perguntas dos últimos 30 dias que a IA passou para a equipe por não saber a resposta, com o botão **Ensinar resposta**.
+    A conversa vai para a **Equipe que recebe a conversa**, escolhida em **Passagem para a equipe** no canal. Sem equipe escolhida, ela vai para a fila geral. Só administradores da conta podem escolher a equipe.
+  </Accordion>
+  <Accordion title="A IA volta a responder se ninguém da equipe atender?">
+    Sim, quando foi a própria IA que passou a conversa: porque o cliente pediu uma pessoa, porque ela não soube responder ou porque o assunto pedia a equipe.
 
-### Quando o agente de IA passa a conversa para a equipe?
+    Em **A IA volta a responder depois de**, defina de 0 a 240 minutos. O padrão é 10. Se ninguém da equipe responder nesse tempo, a IA volta a atender e avisa que a equipe já foi chamada. Com 0, ela não volta sozinha.
 
-Quando o cliente pede para falar com uma pessoa, quando a IA não sabe responder, quando o assunto pede atenção da equipe, quando acabam as conversas incluídas e os créditos ou quando há uma falha ao responder. Nesses casos, a IA avisa o cliente, deixa uma nota interna com o motivo e um resumo e para de responder.
+    Quando a passagem aconteceu por falta de créditos ou por falha, a IA não volta sozinha.
+  </Accordion>
+  <Accordion title="Como assumo uma conversa que a IA está atendendo?">
+    Clique em **Assumir conversa** na conversa com o selo **IA atendendo**, ou simplesmente envie uma mensagem. A partir daí, a IA não responde mais naquele atendimento.
 
-A conversa vai para a **Equipe que recebe a conversa**, escolhida em **Passagem para a equipe** no canal. Se nenhuma equipe for escolhida, ela vai para a fila geral. Só administradores da conta podem escolher a equipe.
+    Para a IA voltar, use **Devolver para a IA**.
 
-### A IA volta a responder se ninguém da equipe atender?
+    As respostas da IA aparecem na conversa com o autor **IA**, ou com o nome que você deu a ela.
+  </Accordion>
+  <Accordion title="O que a IA faz quando o cliente para de responder?">
+    Depende da seção **Conversa parada** do canal:
 
-Sim, quando foi a própria IA que passou a conversa (porque o cliente pediu uma pessoa, porque ela não soube responder ou porque o assunto pedia a equipe). Em **A IA volta a responder depois de**, defina de 0 a 240 minutos (o padrão é 10). Se ninguém da equipe responder nesse tempo, a IA volta a atender e avisa que a equipe já foi chamada. Com 0, ela não volta sozinha.
+    1. O cliente some depois de uma pergunta da IA. Depois do tempo definido, a IA pergunta se ele ainda está ali. O padrão é 30 minutos.
+    2. Continua sem resposta? A IA encerra o atendimento com uma despedida, depois do tempo de encerramento. O padrão é 180 minutos.
 
-Quando a passagem aconteceu por falta de créditos ou por falha, a IA não volta sozinha.
+    Os dois tempos vão de 0 a 1.440 minutos. O 0 desliga a ação.
+  </Accordion>
+  <Accordion title="Como testo o agente de IA antes de ligar?">
+    Pelo botão **Testar**, na configuração do canal dentro do **Agente de IA**.
 
-### Como assumo uma conversa que a IA está atendendo?
+    Você conversa como se fosse um cliente. Nada é enviado e o teste não gasta crédito.
 
-Clique em **Assumir conversa** na conversa com o selo **IA atendendo**, ou simplesmente envie uma mensagem. A partir daí, a IA não responde mais naquele atendimento. Para a IA voltar, use **Devolver para a IA**.
+    - Em **Testar como**, escolha um cliente para a IA consultar os pedidos e o cashback dele.
+    - A conversa de teste aceita até 30 mensagens. Depois disso, clique em **Recomeçar**.
+  </Accordion>
+  <Accordion title="Como o agente de IA é cobrado?">
+    Cada atendimento em que a IA responde consome 1 conversa com IA, uma única vez, antes da primeira resposta.
 
-As respostas da IA aparecem na conversa com o autor **IA**, ou com o nome que você deu a ela.
+    - O consumo sai primeiro das conversas com IA incluídas no plano.
+    - Depois, sai dos créditos adicionais.
+    - Sem conversas nem créditos, a IA não responde e passa o atendimento para a equipe.
 
-### O que a IA faz quando o cliente para de responder?
-
-Depende da seção **Conversa parada** do canal. Se o cliente some depois de uma pergunta da IA, ela pergunta se ele ainda está ali depois do tempo definido (padrão de 30 minutos). Se continuar sem resposta, a IA encerra o atendimento com uma despedida depois do tempo de encerramento (padrão de 180 minutos). Os dois tempos vão de 0 a 1.440 minutos, e 0 desliga a ação.
-
-### Como testo o agente de IA antes de ligar?
-
-Pelo botão **Testar**, na configuração do canal dentro do **Agente de IA**. Você conversa como se fosse um cliente: nada é enviado e o teste não gasta crédito. Em **Testar como**, escolha um cliente para que a IA consulte os pedidos e o cashback dele. A conversa de teste aceita até 30 mensagens; depois disso, clique em **Recomeçar**.
-
-### Como o agente de IA é cobrado?
-
-Cada atendimento em que a IA responde consome 1 conversa com IA, uma única vez, antes da primeira resposta. O consumo sai primeiro das conversas com IA incluídas no plano e, depois, dos créditos adicionais. Sem conversas nem créditos, a IA não responde e passa o atendimento para a equipe. O saldo fica em **Conta pessoal › Pagamentos e Planos › Limites de uso**, na linha **Conversas com IA**. Veja os planos em [Planos e cobrança](/cashing/planos-e-cobranca).
+    O saldo fica em **Conta pessoal › Pagamentos e Planos › Limites de uso**, na linha **Conversas com IA**. Veja os planos em [Planos e cobrança](/cashing/planos-e-cobranca).
+  </Accordion>
+</AccordionGroup>
 
 ## Instagram e e-mail
 
 A conexão do Instagram e dos remetentes de e-mail está em [Caixa de entrada Conversas](/cashing/recursos/conversas/caixa-de-entrada/visao-geral#antes-de-começar-a-usar-a-caixa-de-entrada).
 
-### Como recebo as mensagens do Direct do Instagram na Mizui?
+<AccordionGroup>
+  <Accordion title="Como recebo as mensagens do Direct do Instagram na Mizui?">
+    Conecte a conta em **Aplicativos › Canais de comunicação**, no card do **Instagram**. A conta precisa:
 
-Conecte a conta em **Aplicativos › Canais de comunicação**, no card do **Instagram**. A conta precisa ser profissional (empresa ou criador de conteúdo) e estar ligada a uma página do Facebook. Depois disso, as mensagens diretas chegam na caixa de entrada **Conversas** com o selo do Instagram.
+    - ser profissional (empresa ou criador de conteúdo);
+    - estar ligada a uma página do Facebook.
 
-Se a conta aparecer como **Faltam permissões** ou **Conectar de novo**, conecte-a de novo e mantenha todas as permissões marcadas na tela da Meta.
+    Depois disso, as mensagens diretas chegam na caixa de entrada **Conversas** com o selo do Instagram.
 
-### Por quanto tempo posso responder uma mensagem do Instagram?
+    Se a conta aparecer como **Faltam permissões** ou **Conectar de novo**, conecte de novo e mantenha todas as permissões marcadas na tela da Meta.
+  </Accordion>
+  <Accordion title="Por quanto tempo posso responder uma mensagem do Instagram?">
+    Até 24 horas depois da última mensagem da pessoa.
 
-Até 24 horas depois da última mensagem da pessoa. Depois desse prazo, você só pode responder quando ela mandar uma nova mensagem, porque o Instagram não tem mensagem pronta para retomar a conversa. Em contas com atendimento humano liberado pela Meta, a equipe pode responder por até 7 dias.
+    Depois desse prazo, você só pode responder quando ela mandar uma nova mensagem. O Instagram não tem mensagem pronta para retomar a conversa.
 
-### Como respondo um cliente por e-mail pela caixa de entrada?
+    Em contas com atendimento humano liberado pela Meta, a equipe pode responder por até 7 dias.
+  </Accordion>
+  <Accordion title="Como respondo um cliente por e-mail pela caixa de entrada?">
+    Pelo anexo **E-mail** no campo de mensagem, ou por **Responder por e-mail**, quando o cliente tem e-mail cadastrado.
 
-Pelo anexo **E-mail** no campo de mensagem, ou por **Responder por e-mail**, quando o cliente tem e-mail cadastrado. Você escreve o assunto e o texto sem a regra da janela de 24 horas, e a resposta do cliente volta para a mesma conversa.
+    Você escreve o assunto e o texto, sem a regra da janela de 24 horas. A resposta do cliente volta para a mesma conversa.
 
-Os remetentes de e-mail da loja ficam em **Aplicativos › Canais de comunicação**, no card do **E-mail**.
+    Os remetentes de e-mail da loja ficam em **Aplicativos › Canais de comunicação**, no card do **E-mail**.
+  </Accordion>
+</AccordionGroup>
 
 ## Tickets
 
-### Como abro um ticket a partir de uma conversa?
+<AccordionGroup>
+  <Accordion title="Como abro um ticket a partir de uma conversa?">
+    Conecte o **Linear** e clique em **Novo ticket** no painel do contato, ou em **Abrir ticket** nas opções de uma mensagem.
 
-Conecte o **Linear** e, depois, clique em **Novo ticket** no painel do contato ou em **Abrir ticket** nas opções de uma mensagem. O ticket é criado no Linear com os dados do cliente, o pedido relacionado e a mensagem na descrição, e a equipe acompanha o status, o responsável e os comentários sem sair da conversa.
+    O ticket é criado no Linear com os dados do cliente, o pedido relacionado e a mensagem na descrição. A equipe acompanha o status, o responsável e os comentários sem sair da conversa.
 
-Para conectar, use **Conectar o Linear** no painel do contato. Em **Time padrão**, escolha onde o ticket é criado quando o atendente não escolhe outro time; com um time padrão definido, o agente de IA também abre tickets. Os tickets aparecem para quem tem a permissão **Tickets** da área Conversas.
+    Para conectar, use **Conectar o Linear** no painel do contato.
+
+    - Em **Time padrão**, escolha onde o ticket é criado quando o atendente não escolhe outro time.
+    - Com um time padrão definido, o agente de IA também abre tickets.
+
+    Os tickets aparecem para quem tem a permissão **Tickets** da área Conversas.
+  </Accordion>
+</AccordionGroup>
 
 ## Métricas do atendimento
 
 As telas de métricas estão descritas em [Acompanhar as métricas do atendimento](/cashing/recursos/conversas/equipe-e-regras/metricas-do-atendimento).
 
-### Onde vejo as métricas do atendimento?
+<AccordionGroup>
+  <Accordion title="Onde vejo as métricas do atendimento?">
+    Em **Métricas › Conversas**, que tem estas telas:
 
-Em **Métricas › Conversas**, que tem estas telas:
+    - **Visão geral**: tempos, metas, canais, motivos de atendimento e gargalos.
+    - **Ao vivo**: quem está esperando resposta agora, há quanto tempo e com quem.
+    - **Desempenho**: tempos e metas, volume e horários de pico.
+    - **Equipe**: pessoas e equipes lado a lado, com volume, tempo de resposta, metas e encerramentos.
+    - **Assuntos**: o que os clientes escrevem e os motivos dos atendimentos.
+    - **Tickets**: o que está pendente na ferramenta de tickets.
 
-- **Visão geral**: tempos, metas, canais, motivos de atendimento e gargalos;
-- **Ao vivo**: quem está esperando resposta agora, há quanto tempo e com quem;
-- **Desempenho**: tempos e metas, volume e horários de pico;
-- **Equipe**: pessoas e equipes lado a lado, com volume, tempo de resposta, metas e encerramentos;
-- **Assuntos**: o que os clientes escrevem e os motivos dos atendimentos;
-- **Tickets**: o que está pendente na ferramenta de tickets.
+    Os tempos contam só o horário de atendimento definido.
 
-Os tempos contam só o horário de atendimento definido. Para ver as métricas do atendimento, é preciso ter a permissão específica das métricas de Conversas.
+    Para ver as métricas do atendimento, é preciso ter a permissão específica das métricas de Conversas.
+  </Accordion>
+  <Accordion title="Onde vejo as métricas de um número de WhatsApp?">
+    Em **Aplicativos › Canais de comunicação › WhatsApp**, pela opção **Ver métricas do número** na lista de números. A tela mostra:
 
-### Onde vejo as métricas de um número de WhatsApp?
-
-Em **Aplicativos › Canais de comunicação › WhatsApp**, pela opção **Ver métricas do número** na lista de números. A tela mostra as mensagens enviadas, recebidas, entregues e lidas, a taxa de leitura, o custo estimado na Meta por categoria, as falhas mais comuns, os atendimentos abertos e encerrados, a origem dos envios (conversas, campanhas, automações, Creaty e agente de IA) e a qualidade do número por dia.
+    - as mensagens enviadas, recebidas, entregues e lidas, e a taxa de leitura;
+    - o custo estimado na Meta por categoria;
+    - as falhas mais comuns;
+    - os atendimentos abertos e encerrados;
+    - a origem dos envios: conversas, campanhas, automações, Creaty e agente de IA;
+    - a qualidade do número por dia.
+  </Accordion>
+</AccordionGroup>

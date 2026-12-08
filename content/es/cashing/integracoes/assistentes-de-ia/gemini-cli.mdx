@@ -3,16 +3,18 @@ title: "Gemini CLI"
 description: "Paso a paso para conectar Gemini CLI, de Google, a Mizui con el archivo de configuración e iniciar sesión con tu cuenta de Mizui en el navegador."
 ---
 
-Gemini CLI, de Google, es la versión de Gemini que se ejecuta en la terminal de la computadora. Está pensado para quien programa: el equipo técnico o la agencia de la tienda. Conectado a Mizui, consulta y prepara datos de la tienda mientras trabaja en el código.
+Gemini CLI, de Google, es la versión de Gemini que se ejecuta en la terminal. La terminal es la pantalla de la computadora donde escribes comandos en lugar de hacer clic.
+
+Gemini CLI está pensado para quien programa, como el equipo técnico o la agencia de la tienda. Conectado a Mizui, consulta y prepara datos de la tienda mientras trabaja en el código.
 
 ## Antes de conectar Gemini CLI
 
-- **Gemini CLI instalado** en la computadora.
-- **Una cuenta de Mizui** con permiso para conectar IA: dueño, administrador o quien tiene el permiso **Apps de IA**.
+- Gemini CLI instalado en la computadora.
+- Una cuenta de Mizui con permiso para conectar IA: dueño, administrador o quien tiene el permiso **Apps de IA**.
 
 ## Ver la configuración en Mizui
 
-En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en **Ver cómo conectar** en la tarjeta de **Gemini CLI**. El panel trae la configuración lista para copiar.
+En el menú de Mizui, abre **Aplicaciones › Asistentes de IA**. En la tarjeta de **Gemini CLI**, haz clic en **Ver cómo conectar**. El panel trae la configuración lista para copiar.
 
 <img src="/images/es/cashing/integracoes/gemini-cli/como-conectar.png" alt="Panel Cómo conectar Gemini CLI en Mizui con la configuración para el settings.json y el botón Copiar" />
 
@@ -20,7 +22,7 @@ En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en *
 
 <Steps>
   <Step title="Agregar Mizui en el settings.json">
-    Abre el archivo `settings.json` de Gemini CLI, en la carpeta `.gemini`, y agrega a lo que ya existe:
+    Abre el archivo `settings.json` de Gemini CLI. Está en la carpeta `.gemini`. Agrega esto a lo que ya existe en el archivo:
 
     ```json
     {
@@ -30,19 +32,25 @@ En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en *
     }
     ```
 
-    Si el archivo ya tiene un `mcpServers`, pon solo la línea de `mizui` dentro de él.
+    <Tip>
+      ¿El archivo ya tiene un `mcpServers`? Pon solo la línea de `mizui` dentro de él.
+    </Tip>
   </Step>
   <Step title="Iniciar sesión con la cuenta de Mizui">
-    Abre Gemini CLI y escribe `/mcp auth mizui`. El inicio de sesión se abre en el navegador: entra con tu cuenta de Mizui.
+    Abre Gemini CLI y escribe `/mcp auth mizui`. El inicio de sesión se abre en el navegador. Entra con tu cuenta de Mizui.
   </Step>
   <Step title="Autorizar Gemini CLI">
-    Mizui muestra **Gemini CLI quiere acceder a** y el nombre de tu tienda, con la etiqueta **App en tu computadora**. Revisa los permisos y haz clic en **Conectar Gemini CLI**. Vuelve a la terminal.
+    Mizui muestra **Gemini CLI quiere acceder a** y el nombre de tu tienda, con la etiqueta **App en tu computadora**.
+
+    Revisa los permisos y haz clic en **Conectar Gemini CLI**. Después, vuelve a la terminal.
   </Step>
 </Steps>
 
-La pantalla de autorización es la misma que la de las otras IA. Mira qué quiere decir cada parte en [¿La IA conectada a Mizui es segura?](/es/cashing/integracoes/assistentes-de-ia/visao-geral#la-ia-conectada-a-mizui-es-segura).
+La pantalla de autorización es la misma para todas las IA. Mira qué quiere decir cada parte en [¿La IA conectada a Mizui es segura?](/es/cashing/integracoes/assistentes-de-ia/visao-geral#la-ia-conectada-a-mizui-es-segura).
 
 ## Desconectar Gemini CLI de Mizui
+
+Puedes desconectar de dos formas:
 
 - **Desde Mizui:** en **Cuenta personal › Desarrolladores › Tokens de API**, haz clic en los tres puntitos de **Gemini CLI** y en **Revocar**.
 - **En la computadora:** borra la línea de `mizui` en el `settings.json`.
