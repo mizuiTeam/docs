@@ -1,0 +1,195 @@
+---
+title: "Descuentos: cómo funciona"
+sidebarTitle: "Cómo funciona"
+description: "Paso a paso para crear descuentos automáticos en Mizui: progresivo por cantidad, por valor del carrito o lleva X paga Y, con fechas y reglas para combinarlos."
+---
+
+Un **descuento** en Mizui es automático: el cliente no necesita escribir un código. Gana el descuento cuando la compra cumple la regla. Por ejemplo: "lleva 2 productos y gana 5% OFF, lleva 3 y gana 10%, lleva 5 y gana 15%".
+
+El cliente ve cuánto falta para el próximo tramo ("Lleva 1 más y gana 5% de descuento") y tiende a llevar más. Así, el valor del pedido sube sin bajar el precio de todo.
+
+Esta página muestra cómo crear y gestionar los descuentos. Para cambiar la etiqueta, los colores y la posición del bloque en la tienda, mira [Personalizar los descuentos](/es/cashing/recursos/vendas/descontos/personalizar). Para ver cuánto vendieron, mira [Métricas de los descuentos](/es/cashing/recursos/vendas/descontos/metricas).
+
+## Antes de empezar
+
+- Ten el plan **Elite** o superior. Los Descuentos están disponibles desde ese plan.
+- Decide el tipo: por cantidad de productos, por valor del carrito o lleva X paga Y. El tipo no cambia después.
+- Decide si vale para toda la tienda o solo para algunas categorías o productos. Esta elección tampoco cambia después.
+
+## Abrir la pantalla de Descuentos
+
+Los descuentos están en **Conversión › Descuentos**. La lista muestra cada **Descuento**, el **Tipo**, las **Condiciones**, la **Validez** y el **Estado**.
+
+<img src="/images/es/cashing/recursos/vendas/descontos/como-funciona/lista-de-descontos.png" alt="Lista de descuentos con Lleva más, paga menos, Cuanto más compras, más ganas, Lleva 3, paga 2 en blusas, Semana del Cliente y Black Friday progresivo, y el botón Registrar destacado" />
+
+## Crear un descuento progresivo
+
+<Steps>
+  <Step title="Hacer clic en Registrar">
+    En **Conversión › Descuentos**, haz clic en **Registrar**. El formulario se abre con una vista previa al lado.
+  </Step>
+  <Step title="Poner un nombre y elegir el tipo">
+    En **Nombre del descuento**, escribe un nombre para encontrarlo en la lista (el cliente no lo ve). En **¿Cómo funciona el descuento?**, elige **Progresivo**, **Por valor del carrito** o **Lleva X, paga Y**.
+  </Step>
+  <Step title="Armar los tramos de descuento">
+    En **Tramos de descuento**, completa cada tramo: **Desde** cuántos productos y el **Descuento**, en **%** o **R$**. Haz clic en **Agregar tramo** para crear otro. Cada tramo tiene que ser mayor que el anterior.
+
+    <img src="/images/es/cashing/recursos/vendas/descontos/como-funciona/nome-tipo-e-faixas.png" alt="Formulario del descuento con el nombre (1), el tipo Progresivo marcado (2) y los tramos de descuento de 2, 3 y 5 productos con 5%, 10% y 15% (3), con la vista previa al lado" />
+  </Step>
+  <Step title="Definir cuándo vale">
+    Abre **Cuándo vale**. En **Pedido mínimo**, elige **Sin mínimo** o un mínimo. En **Validez**, elige **Sin plazo** o **Con fechas**.
+
+    <img src="/images/es/cashing/recursos/vendas/descontos/como-funciona/quando-vale.png" alt="Sección Cuándo vale con Sin mínimo marcado y la validez Con fechas del 13 al 19 de septiembre de 2027" />
+  </Step>
+  <Step title="Elegir dónde vale y con qué se suma">
+    Abre **Dónde vale** y elige **Toda la tienda**, **Categorías** o **Productos**. Después, abre **Junto con otras promociones** y desmarca lo que no se puede usar junto (mira la sección de abajo).
+  </Step>
+  <Step title="Elegir dónde aparece el descuento">
+    Abre **En la tienda** y marca, en **Dónde aparece el descuento**, los lugares de la tienda. Escribe el **Texto de la etiqueta**, que aparece sobre la foto de los productos. Mira todas las opciones en [Personalizar los descuentos](/es/cashing/recursos/vendas/descontos/personalizar#elegir-dónde-aparece-cada-descuento).
+  </Step>
+  <Step title="Crear el descuento">
+    Revisa la vista previa y haz clic en **Crear descuento**.
+  </Step>
+</Steps>
+
+## Cómo saber si el descuento funcionó
+
+El descuento aparece en la lista de **Conversión › Descuentos** con el estado **Activo**. Si elegiste fechas, aparece como **Programado** hasta la fecha de inicio. Abre tu tienda: la etiqueta aparece en la foto de los productos, y el carrito muestra el descuento cuando la compra alcanza un tramo.
+
+## Cómo se ve el descuento progresivo en la tienda
+
+En el ejemplo de abajo, el descuento progresivo **Hasta 20% OFF** da 10% desde 2 unidades, 15% desde 3 y 20% desde 4.
+
+En la vitrina, los productos que participan del descuento llevan la etiqueta en la foto, con el texto y los colores que elegiste.
+
+<img src="/images/es/conversao/descontos/loja/etiqueta-na-vitrine.png" alt="Vitrina de la tienda con cuatro productos, cada uno con la etiqueta Hasta 20% OFF en la esquina de la foto" />
+
+En la página del producto, un bloque muestra cada tramo con el precio completo tachado, el precio con descuento y el porcentaje.
+
+<img src="/images/es/conversao/descontos/loja/faixas-na-pagina-do-produto.png" alt="Página del Vestido Midi Floral con la etiqueta Hasta 20% OFF en la foto y el bloque de niveles Lleva 2, Lleva 3 y Lleva 4 sobre el talle" />
+
+El cliente elige un tramo (1). La cantidad cambia sola al número de unidades del tramo, y el cliente hace clic en **Comprar** (2).
+
+<img src="/images/es/conversao/descontos/loja/escolher-faixa.png" alt="Bloque de niveles con Lleva 3 seleccionado y resaltado como paso 1, cantidad 3 y el botón Comprar resaltado como paso 2" />
+
+En el carrito, con 1 unidad, la barra muestra el primer tramo por alcanzar y, en **Próximo descuento**, el tramo siguiente.
+
+<img src="/images/es/conversao/descontos/loja/carrinho-falta-para-o-desconto.png" alt="Resumen del carrito con subtotal de $ 189,90 y la barra del descuento progresivo al inicio, indicando 10% OFF desde 2 unidades" />
+
+Cuando el cliente llega al último tramo, la barra se completa y el carrito lo confirma: **¡Felicidades! ¡Has obtenido 20% de descuento!**
+
+<img src="/images/es/conversao/descontos/loja/carrinho-desconto-conquistado.png" alt="Resumen del carrito con subtotal de $ 659,60, la barra del descuento completa y el mensaje ¡Felicidades! ¡Has obtenido 20% de descuento!" />
+
+## Tipos de descuento
+
+| Tipo | Cómo funciona | Ejemplo |
+| --- | --- | --- |
+| **Progresivo** | Más productos en el carrito, más descuento | Desde 3 productos, 10% OFF |
+| **Por valor del carrito** | Carrito más grande, descuento más grande | Desde R$ 350, R$ 50 OFF |
+| **Lleva X, paga Y** | El cliente lleva varios y paga solo una parte | Lleva 3, paga 2 |
+
+El tipo no cambia después de creado.
+
+## Descuento por valor del carrito
+
+En el tipo **Por valor del carrito**, cada tramo empieza en un valor de carrito. Por ejemplo:
+
+- Desde R$ 200: R$ 20 de descuento.
+- Desde R$ 350: R$ 50 de descuento.
+- Desde R$ 500: R$ 100 de descuento.
+
+Cada tramo tiene un descuento en % o R$ y tiene que ser mayor que el anterior. Vale el tramo más alto alcanzado, y un descuento puede tener hasta 10 tramos. Este tipo aparece solo en el carrito.
+
+En el carrito, la barra mide el valor de la compra hasta el próximo tramo. En el ejemplo, el descuento da 10% desde $ 300,00 y 15% desde $ 500,00. Con $ 189,90 en el carrito, la barra muestra el primer tramo y el próximo descuento.
+
+<img src="/images/es/conversao/descontos/loja/subtotal-falta-no-carrinho.png" alt="Resumen del carrito con subtotal de $ 189,90 y la barra 10% OFF en compras mayores a $ 300,00" />
+
+Desde $ 500,00, la barra se completa y el carrito confirma el tramo más alto.
+
+<img src="/images/es/conversao/descontos/loja/subtotal-conquistado-no-carrinho.png" alt="Resumen del carrito con subtotal de $ 539,70, la barra completa y el mensaje ¡Felicidades! ¡Has obtenido 15% de descuento!" />
+
+## Lleva X, paga Y
+
+En el tipo **Lleva X, paga Y**, completa **Lleva** y **Paga**. El número de artículos pagados tiene que ser menor que el de artículos llevados.
+
+<img src="/images/es/cashing/recursos/vendas/descontos/como-funciona/leve-x-pague-y.png" alt="Descuento Lleva 3, paga 2 en blusas con Lleva 3 artículos, Paga 2 artículos y Repetir cada X artículos activado, con la vista previa al lado" />
+
+Con **Repetir cada X artículos** activado, cada grupo completo recibe el beneficio: con "Lleva 5, paga 4", quien lleva 10 gana 2 gratis. Los artículos gratis son los más baratos entre los productos en los que vale el descuento.
+
+En la tienda, la página del producto muestra la etiqueta en la foto y un bloque con el precio de las unidades de la oferta. En el ejemplo "Lleva 3, paga 2", tres faldas de $ 139,90 salen $ 279,80 en lugar de $ 419,70.
+
+<img src="/images/es/conversao/descontos/loja/leve-pague-na-pagina-do-produto.png" alt="Página de la Falda Plisada Rosa con la etiqueta Lleva 3, paga 2 y el bloque de la oferta con $ 419,70 tachado y $ 279,80" />
+
+En el carrito lateral, la barra muestra cuánto falta para la oferta. Con 2 de las 3 unidades, queda parcialmente completa.
+
+<img src="/images/es/conversao/descontos/loja/leve-pague-no-carrinho.png" alt="Carrito lateral con 2 Faldas Plisadas Rosa y la barra Lleva 3 productos y paga 2 parcialmente completa" />
+
+La oferta vale para productos distintos de la misma regla. Con la tercera prenda, aunque sea otro producto, la barra se completa.
+
+<img src="/images/es/conversao/descontos/loja/leve-pague-conquistado-no-carrinho.png" alt="Carrito lateral con 2 Faldas Plisadas Rosa y 1 Short Sastrero Verde y la barra Lleva 3 productos y paga 2 completa" />
+
+## Sumar el descuento con cupones y regalos
+
+En **Junto con otras promociones**, la opción **Puede sumarse con** muestra lo que vale junto con el descuento. Desmarca lo que no:
+
+- **Regalos** en el carrito.
+- **Cupones** que aplique el cliente.
+- **Productos en promoción**.
+
+<img src="/images/es/cashing/recursos/vendas/descontos/como-funciona/junto-com-outras-promocoes.png" alt="Sección Junto con otras promociones con Regalos y Cupones marcados, Productos en promoción desmarcado y las opciones Contar regalos como productos y Vale para kits de Nuvemshop" />
+
+Un descuento que no se suma con **Regalos** tiene prioridad: cuando el carrito alcanza ese descuento, ningún regalo vale en esa compra.
+
+En la tienda, el cliente ve estas reglas al hacer clic en **Ver regla**, en el bloque de la página del producto o en el carrito. La ventana muestra cuánto tiempo falta para que termine el descuento y con qué se suma.
+
+<img src="/images/es/conversao/descontos/loja/regra-do-desconto.png" alt="Ventana Descuento progresivo con el plazo Acaba en 10 día(s) y las reglas de acumulación con regalos, cupones y productos promocionales" />
+
+En la misma sección:
+
+- **Contar regalos como productos**: los regalos en el carrito cuentan para alcanzar los tramos.
+- **Vale para kits de Nuvemshop** (tiendas Nuvemshop): los kits armados en Nuvemshop también reciben el descuento.
+
+Así, sumas incentivos cuando tiene sentido (ej.: Black Friday) y proteges el margen en las fechas comunes.
+
+## Programar las fechas del descuento
+
+En **Cuándo vale**, elige **Con fechas** en la **Validez** para que el descuento se encienda y se apague solo. La fecha final cuenta el día entero. Usa las fechas para:
+
+- Promociones de fin de semana.
+- Campañas cortas, como una semana de ofertas.
+- Fechas especiales (Navidad, Día de la Madre, aniversario de la tienda), sin que tengas que acordarte de encender y apagar.
+
+Antes de la fecha de inicio, el descuento aparece como **Programado**. Después de la fecha final, aparece como **Vencido**.
+
+## Pausar, editar o eliminar un descuento
+
+En la lista, haz clic en los tres puntos (**…**) al lado del descuento.
+
+<img src="/images/es/cashing/recursos/vendas/descontos/como-funciona/acoes-do-desconto.png" alt="Menú de acciones de un descuento con las opciones Pausar, Editar y Eliminar descuento" />
+
+- **Pausar**: apaga el descuento. Para encenderlo de nuevo, usa **Activar**. El interruptor de la columna **Estado** hace lo mismo.
+- **Editar**: abre el formulario. El tipo y **Dónde vale** no cambian.
+- **Eliminar descuento**: borra el descuento.
+
+## El descuento no aparece en el carrito. ¿Por qué?
+
+El descuento solo entra cuando el carrito alcanza el primer tramo y cumple el **Pedido mínimo**. Revisa también si el descuento está **Activo** (y no **Programado** o **Pausado**), si los productos están en **Dónde vale** y si el carrito tiene algo desmarcado en **Puede sumarse con**, como un cupón o un producto en promoción.
+
+Cuando el descuento no se suma con cupones y el cliente aplica un cupón, la barra del descuento queda gris y el carrito avisa **No acumulable con cupones.**
+
+<img src="/images/es/conversao/descontos/loja/carrinho-nao-acumula-com-cupom.png" alt="Resumen del carrito con el cupón BEMVINDO10 aplicado y el aviso amarillo No acumulable con cupones. debajo de la barra del descuento" />
+
+## El cliente perdió el regalo al ganar el descuento. ¿Por qué?
+
+El descuento no se suma con **Regalos** y tiene prioridad. Cuando el carrito alcanza ese descuento, ningún regalo vale en esa compra. Para que el cliente gane los dos, marca **Regalos** en **Puede sumarse con**.
+
+## ¿Puedo cambiar el tipo de un descuento?
+
+No. El tipo y **Dónde vale** no cambian después de creado. Para cambiarlo, crea un descuento nuevo y pausa o elimina el anterior.
+
+## Próximos pasos
+
+- [Personalizar los descuentos](/es/cashing/recursos/vendas/descontos/personalizar): cambia la etiqueta, los colores y la posición del bloque en la tienda.
+- [Métricas de los descuentos](/es/cashing/recursos/vendas/descontos/metricas): mira cuánto vendieron los descuentos.
+- [Regalos](/es/cashing/recursos/vendas/brindes/como-funciona): da un regalo desde un valor de pedido.
+- [Cupones](/es/cashing/recursos/vendas/cupons/como-funciona): crea cupones y muéstralos en la tienda.

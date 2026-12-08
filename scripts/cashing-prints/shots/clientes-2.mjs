@@ -40,8 +40,8 @@ const moreActions = (page, locale) => page.getByRole('button', { name: t(locale,
 const card = (page, title) =>
   page.locator('.rounded-card').filter({ has: page.getByRole('heading', { name: title, exact: true }) }).last();
 
-/** O painel lateral ou a janela aberta por cima da tela */
-const dialog = (page) => page.getByRole('dialog').last();
+/** O painel lateral ou a janela aberta por cima da tela (sem o aviso de erro do modo de desenvolvimento) */
+const dialog = (page) => page.getByRole('dialog').filter({ hasNotText: 'Element not found' }).last();
 
 /** Abre o painel Filtros e, nele, a escolha do critério de "Mais filtros" */
 async function openCriteria(page, locale) {

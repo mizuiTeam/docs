@@ -1,0 +1,121 @@
+---
+title: "Olist"
+description: "Paso a paso para crear una aplicación en Olist ERP, pegar el Client ID y el Client Secret en Mizui, autorizar y registrar los webhooks de ventas."
+---
+
+import AbrirAplicativos from '/es/snippets/cashing/abrir-aplicativos.mdx';
+
+Olist ERP (el antiguo Tiny) es un sistema de gestión donde la empresa emite facturas, controla el stock y reúne las ventas de varios canales. Con Olist conectado, las ventas de tu empresa en Olist entran en Mizui: clientes, pedidos y métricas pasan a alimentar las automatizaciones, las campañas y el cashback.
+
+En Olist, cada empresa crea **su propia aplicación** para conectar otro sistema. Por eso, la conexión tiene tres partes: crear la aplicación en Olist, pegar sus claves en Mizui y registrar los avisos de venta (webhooks) en Olist.
+
+## Qué hace la conexión con Olist
+
+- **Trae las ventas, los clientes y los productos** de Olist, de los canales que elijas.
+- **Recibe las ventas nuevas al instante**, a través de los webhooks que registras en Olist. Un webhook es un aviso automático: Olist llama a Mizui en cada venta.
+- **Convive con la tienda online**: Olist y una plataforma de e-commerce, como Nuvemshop, pueden estar conectados juntos.
+
+## Antes de conectar Olist
+
+- **Acceso de administrador en Olist ERP**, para crear aplicaciones. Olist solo habilita la creación de aplicaciones en algunos planes y con la extensión **Gestão de Aplicativos** (Gestión de aplicaciones) instalada. Si la opción no aparece, consúltalo con Olist.
+- **Una cuenta en Mizui.** Si todavía no tienes, créala en [app.cashing.com.br/register](https://app.cashing.com.br/register).
+- **Ningún otro ERP conectado en Mizui.** Mizui mantiene un ERP a la vez.
+
+## Copiar la URL de redirección en Mizui
+
+Empieza por Mizui y deja esa pestaña abierta: volverás a ella.
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Hacer clic en Conectar en la tarjeta de Olist">
+    Haz clic en el filtro **ERP** y luego en **Conectar** en la tarjeta de **Olist**.
+
+    <img src="/images/es/cashing/integracoes/olist/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por ERP con la tarjeta de Olist destacada" />
+  </Step>
+  <Step title="Copiar la URL de redirección">
+    En el panel que se abre, en **URL de redirecionamento (cole no aplicativo criado no Olist)** (URL de redirección: pégala en la aplicación creada en Olist), haz clic en **Copiar**. Es la dirección a la que Olist te devuelve después de autorizar.
+  </Step>
+</Steps>
+
+## Crear la aplicación en Olist
+
+En otra pestaña del navegador, entra en Olist ERP.
+
+<Steps>
+  <Step title="Abrir las aplicaciones de Olist">
+    En Olist, ve a **Menu › Configurações › Geral › Aplicativos** (Menú › Configuración › General › Aplicaciones) y haz clic en **novo aplicativo** (nueva aplicación).
+  </Step>
+  <Step title="Ponerle un nombre y pegar la URL">
+    Ponle el nombre **Mizui** a la aplicación. En **URLs de Redirecionamento** (URLs de redirección), pega la URL que copiaste en Mizui.
+  </Step>
+  <Step title="Elegir los permisos">
+    Marca los permisos que Mizui usa para leer los datos: información de la cuenta, pedidos, productos, contactos y stock. Guarda la aplicación.
+  </Step>
+  <Step title="Copiar el Client ID y el Client Secret">
+    Abre de nuevo la aplicación que guardaste. En **Chaves de acesso** (Claves de acceso), copia el **Client ID** y el **Client Secret**.
+  </Step>
+</Steps>
+
+## Conectar Olist en Mizui
+
+<Steps>
+  <Step title="Pegar las claves y hacer clic en Conectar">
+    Vuelve a la pestaña de Mizui. Pega el **Client ID** y el **Client Secret** en los campos con esos nombres y haz clic en **Conectar**.
+
+    <img src="/images/es/cashing/integracoes/olist/conectar-na-mizui.png" alt="Panel de Olist en Mizui con la URL de redirección para copiar, el campo Client ID marcado como 1, el campo Client Secret marcado como 2 y el botón Conectar marcado como 3" />
+  </Step>
+  <Step title="Autorizar en Olist">
+    Mizui te lleva a Olist. Inicia sesión con tu cuenta, si te lo pide, y autoriza. Olist te devuelve a Mizui, con Olist conectado.
+  </Step>
+</Steps>
+
+## Registrar los webhooks de Olist
+
+Sin los webhooks, las ventas nuevas no llegan al instante. Hazlo justo después de conectar.
+
+<Steps>
+  <Step title="Copiar la dirección para los webhooks">
+    En Mizui, haz clic en **Gestionar** en la tarjeta de Olist. En **Dirección para los webhooks**, haz clic en **Copiar**.
+
+    <img src="/images/es/cashing/integracoes/olist/configuracoes-do-erp.png" alt="Panel de Olist conectado en Mizui con la empresa, la Dirección para los webhooks con el botón Copiar, la lista Ventas que entran en Mizui y Ajustes avanzados" />
+  </Step>
+  <Step title="Pegar la dirección en Olist">
+    En Olist, ve a **Configurações › Webhooks** (Configuración › Webhooks) y pega la dirección en las notificaciones de **ventas**, de **pedidos enviados** y de **movimientos de stock**. Guarda.
+  </Step>
+</Steps>
+
+## Elegir las ventas de Olist que entran en Mizui
+
+En el mismo panel, la lista **Ventas que entran en Mizui** muestra los canales de venta de Olist y el canal **Mostrador y pedidos cargados en el ERP**. Enciende los que deben alimentar clientes, métricas y automatizaciones.
+
+<Warning>
+  Si tu tienda online también está conectada a Mizui, deja apagado su canal en Olist. Aparece con la etiqueta **Tu tienda en** la plataforma. Encendido, Mizui muestra el aviso **Esta venta puede aparecer dos veces**.
+</Warning>
+
+<img src="/images/es/cashing/integracoes/olist/ajustes-avancados.png" alt="Ajustes avanzados de Olist en Mizui con Catálogo de productos, Qué cuenta como venta pagada, Importar el registro de clientes y Reconectar Olist" />
+
+En **Ajustes avanzados** están el **Catálogo de productos** (de dónde vienen los productos), **Qué cuenta como venta pagada** (qué estados del pedido cuentan como venta), **Importar el registro de clientes** y **Reconectar Olist**. Funcionan igual que en Bling: consulta los detalles en [Ajustes avanzados de Bling](/es/cashing/integracoes/erp/bling#ajustes-avanzados-de-bling). Para aplicar un cambio a las ventas que ya entraron, usa **Reprocesar datos de Olist**.
+
+## Desconectar Olist de Mizui
+
+En **Aplicaciones**, haz clic en **Gestionar** en la tarjeta de Olist, luego en **Desconectar**, y confirma. Si ya no lo vas a usar, borra también la aplicación **Mizui** y los webhooks en Olist.
+
+## Problemas comunes con Olist
+
+### ¿Por qué las ventas nuevas de Olist tardan en aparecer en Mizui?
+
+Porque los webhooks no se registraron en Olist o se registraron con otra dirección. Copia de nuevo la **Dirección para los webhooks** en Mizui y revisa las tres notificaciones en Olist.
+
+### ¿Por qué Olist no acepta la autorización de Mizui?
+
+Los motivos más comunes son:
+
+- la **URL de redirección** en la aplicación de Olist no es igual a la de Mizui. Cópiala de nuevo con el botón **Copiar** y pégala sin espacios;
+- el **Client ID** o el **Client Secret** se copió a medias;
+- cambiaste los permisos de la aplicación en Olist después de copiar las claves. En ese caso, renueva el Client Secret en Olist y usa **Reconectar Olist**, en **Ajustes avanzados**.
+
+### ¿Por qué Mizui no conecta mi empresa de Olist?
+
+Porque cada empresa solo puede estar conectada a una cuenta de Mizui, y Mizui mantiene un ERP a la vez. Si aparece "Esta loja já está integrada em outra conta." (Esta tienda ya está integrada en otra cuenta), desconecta la empresa en la otra cuenta. Si tu cuenta ya tiene [Bling](/es/cashing/integracoes/erp/bling) conectado, desconéctalo antes.
+
+¿Todavía tienes dudas? Usa el enlace **¿Necesitas ayuda? Habla con nosotros**, en el panel de Olist dentro de Mizui.

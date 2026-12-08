@@ -1,0 +1,49 @@
+---
+title: "Grok"
+description: "Passo a passo para conectar o Grok, da xAI, à Mizui pela API da xAI, com um token de API da Mizui só com as permissões que ele precisa."
+---
+
+O Grok, da xAI, se conecta à Mizui pela API da xAI, num programa feito pela sua equipe técnica ou agência. Diferente das outras IAs, o Grok não faz login com a sua conta da Mizui: ele usa um **token de API**, uma senha própria para sistemas, que você cria na Mizui.
+
+## Antes de conectar o Grok
+
+- **Alguém que programe** a chamada à API da xAI.
+- **Acesso a Conta pessoal › Desenvolvedores › Tokens de API** na Mizui: dono ou administrador da conta. Veja [Tokens de API e webhooks](/cashing/conta/desenvolvedores).
+
+## Ver o passo a passo do Grok na Mizui
+
+No menu da Mizui, abra **Aplicativos › Assistentes de IA** e clique em **Ver como conectar** no card do **Grok**. O painel tem o botão **Criar token** e o **Endereço da Mizui** pronto para copiar.
+
+<img src="/images/cashing/integracoes/grok/como-conectar.png" alt="Painel Como conectar o Grok na Mizui com o botão Criar token e o Endereço da Mizui com o botão Copiar" />
+
+## Conectar o Grok à Mizui
+
+<Steps>
+  <Step title="Criar um token só com o que o Grok precisa">
+    Clique em **Criar token**. Dê um nome, como "Grok", e escolha o que ele pode fazer: **Só ler** é o mais seguro para começar. Escolha a validade e clique em **Criar token**.
+
+    <img src="/images/cashing/conta/desenvolvedores/novo-token.png" alt="Tela Novo token da Mizui com o nome, o que a integração pode fazer, a validade e o botão Criar token" />
+  </Step>
+  <Step title="Copiar o token">
+    Copie o token na hora: ele aparece uma única vez. Guarde num lugar seguro e entregue só a quem vai programar.
+
+    <img src="/images/cashing/conta/desenvolvedores/token-criado.png" alt="Token criado na Mizui com o botão para copiar o token" />
+  </Step>
+  <Step title="Informar a Mizui na chamada à xAI">
+    Na chamada à API da xAI, informe o endereço da Mizui como servidor MCP e o token em `authorization`:
+
+    ```text
+    https://api.cashing.com.br/mcp
+    ```
+  </Step>
+</Steps>
+
+## Desconectar o Grok da Mizui
+
+Em **Conta pessoal › Desenvolvedores › Tokens de API**, clique nos três pontinhos do token do Grok e em **Revogar**. O token para de funcionar na hora. Não dá para desfazer: para conectar de novo, crie um token novo.
+
+## O token do Grok pode enviar mensagens aos meus clientes?
+
+Só se você marcar essas permissões uma a uma, na opção **Escolher**. As opções **Só ler** e **Ler e gravar** nunca incluem **Disparar campanhas**, **Ativar automações** e **Ler conversas**. Veja [Tokens de API e webhooks](/cashing/conta/desenvolvedores).
+
+Veja mais em [Assistentes de IA](/cashing/integracoes/assistentes-de-ia/visao-geral).

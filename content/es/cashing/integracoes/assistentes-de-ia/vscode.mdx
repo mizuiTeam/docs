@@ -1,0 +1,49 @@
+---
+title: "Visual Studio Code"
+description: "Paso a paso para conectar Visual Studio Code con GitHub Copilot a Mizui con el botón Agregar a VS Code o desde la paleta de comandos."
+---
+
+Visual Studio Code (VS Code) es un editor de código. Con GitHub Copilot, la IA del editor, puede usar Mizui: consultar y preparar datos de la tienda mientras el equipo técnico trabaja en el código.
+
+## Antes de conectar VS Code
+
+- **VS Code instalado**, con GitHub Copilot.
+- **Una cuenta de Mizui** con permiso para conectar IA: dueño, administrador o quien tiene el permiso **Apps de IA**.
+
+## Conectar VS Code a Mizui
+
+<Steps>
+  <Step title="Abrir el paso a paso de VS Code">
+    En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en **Ver cómo conectar** en la tarjeta de **Visual Studio Code**.
+
+    <img src="/images/es/cashing/integracoes/vscode/como-conectar.png" alt="Panel Cómo conectar Visual Studio Code en Mizui con el botón Agregar a VS Code y la Dirección de Mizui con el botón Copiar" />
+  </Step>
+  <Step title="Hacer clic en Agregar a VS Code">
+    Haz clic en **Agregar a VS Code**. VS Code se abre con Mizui lista: confirma en **Install**.
+  </Step>
+  <Step title="Iniciar sesión con la cuenta de Mizui">
+    Cuando VS Code lo pida, inicia sesión con tu cuenta de Mizui. El navegador abre la pantalla de Mizui.
+  </Step>
+  <Step title="Autorizar VS Code">
+    Mizui muestra **Visual Studio Code quiere acceder a** y el nombre de tu tienda, con la etiqueta **App en tu computadora**. Revisa los permisos y haz clic en **Conectar Visual Studio Code**.
+  </Step>
+</Steps>
+
+La pantalla de autorización es la misma que la de las otras IA. Mira qué quiere decir cada parte en [¿La IA conectada a Mizui es segura?](/es/cashing/integracoes/assistentes-de-ia/visao-geral#la-ia-conectada-a-mizui-es-segura).
+
+### Agregar Mizui en VS Code sin el botón
+
+Si VS Code no se abre con el botón, abre la paleta de comandos (`Ctrl+Shift+P`), ejecuta **MCP: Add Server**, elige **HTTP**, pega la dirección de abajo y ponle el nombre `mizui`:
+
+```text
+https://api.cashing.com.br/mcp
+```
+
+Después, sigue los pasos 3 y 4 de arriba.
+
+## Desconectar VS Code de Mizui
+
+- **Desde Mizui:** en **Cuenta personal › Desarrolladores › Tokens de API**, haz clic en los tres puntitos de **Visual Studio Code** y en **Revocar**.
+- **En VS Code:** ejecuta **MCP: List Servers** en la paleta de comandos y elimina el servidor de Mizui.
+
+Más información en [Asistentes de IA](/es/cashing/integracoes/assistentes-de-ia/visao-geral).

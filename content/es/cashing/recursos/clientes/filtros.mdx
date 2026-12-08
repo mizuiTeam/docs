@@ -1,0 +1,201 @@
+---
+title: "Filtros de la lista de clientes"
+sidebarTitle: "Filtros"
+description: "Filtra la lista de clientes de Mizui por origen, fecha de registro, compras, productos, cupones, cashback y campos personalizados, con ejemplos de cada filtro."
+---
+
+Los filtros muestran solo una parte de la lista de clientes: quienes cumplen lo que elegiste. Por ejemplo, "clientes que gastaron más de R$ 500" o "clientes que vinieron de WhatsApp este mes".
+
+Loja Florescer, por ejemplo, filtra a quienes gastaron más de R$ 500 y no compran hace 60 días, exporta esa lista y llama a cada cliente con una oferta.
+
+## Antes de empezar
+
+- Ten acceso al panel de Mizui con permiso para ver clientes.
+- Los filtros de origen y de fecha de registro aparecen para todos los que ven la lista. Los filtros de **Más filtros** están en los planes con Postventa. Mira [Planes y cobro](/es/cashing/planos-e-cobranca).
+
+## Abrir los filtros de la lista de clientes
+
+<Steps>
+  <Step title="Abrir la lista de clientes">
+    En el menú de Mizui, toca **Clientes** y después **Todos los clientes**.
+  </Step>
+  <Step title="Tocar Filtros">
+    Toca **Filtros**, al lado de **Buscar por cliente**. Se abre un panel a la derecha.
+  </Step>
+  <Step title="Elegir los filtros">
+    Usa **¿De dónde vino el cliente?**, **Fecha de registro** y **Más filtros** (mira cada uno abajo).
+  </Step>
+  <Step title="Ver el resultado">
+    Toca **Ver resultados**. El botón muestra cuántos clientes van a aparecer, por ejemplo **Ver 1243 resultados**. Para empezar de nuevo, toca **Limpiar filtros**.
+  </Step>
+</Steps>
+
+<img src="/images/es/cashing/recursos/clientes/filtros/painel-de-filtros.png" alt="Panel Filtros abierto junto a la lista de clientes, con ¿De dónde vino el cliente?, Fecha de registro, Más filtros con el botón Agregar filtro destacado y los botones Limpiar filtros y Ver 8412 resultados" />
+
+Cuando hay filtros activados, el botón **Filtros** muestra cuántos son. El cliente tiene que cumplir todos los filtros elegidos para aparecer en la lista.
+
+## Filtrar por el origen del cliente
+
+**¿De dónde vino el cliente?** muestra solo a quienes llegaron a la tienda por un camino. Las opciones son **Cashback**, **Evaluaciones**, **Captura de leads**, **Avísame**, **Probador virtual**, **Formulario de suscripción**, **Creaty**, **WhatsApp**, **Instagram**, **Tienda**, **Importación** y **Registro manual**.
+
+Ejemplo: elige **WhatsApp** para ver solo a quienes entraron en la lista por las conversaciones de WhatsApp. Mira qué es cada origen en [Clientes](/es/cashing/recursos/clientes/clientes).
+
+## Filtrar por la fecha de registro
+
+**Fecha de registro** muestra solo a quienes entraron en la lista en un período. Usa un atajo (**Hoy**, **Ayer**, **Últimos 7 días**, **Últimos 30 días**, **Este mes**, **Mes pasado**, **Últimos 6 meses**, **Este año** o **Año pasado**) o toca **Elegir fechas** y marca el primer y el último día.
+
+Ejemplo: elige **Este mes** para ver los clientes nuevos del mes y enviarles un mensaje de bienvenida.
+
+## Agregar un filtro en Más filtros
+
+**Más filtros** usa las mismas reglas de las [segmentaciones](/es/cashing/recursos/clientes/segmentacoes): total gastado, última compra, productos, cupones, cashback, campos personalizados y otras.
+
+<Steps>
+  <Step title="Tocar Agregar filtro">
+    En el panel **Filtros**, en **Más filtros**, toca **Agregar filtro**.
+  </Step>
+  <Step title="Elegir el criterio">
+    En la ventana **Elige un criterio**, búscalo por el nombre en **Buscar criterio** o por los temas (**Compra**, **Clientes**, **Productos** y otros) y tócalo. Ejemplo: **Valor total en compras ($)**.
+  </Step>
+  <Step title="Indicar la condición y el valor">
+    En **Condición**, elige cómo comparar (**Mayor que**, **Menor que**, **Entre** y otras) y completa el valor. Ejemplo: **Mayor que** 500.
+  </Step>
+  <Step title="Aplicar el filtro">
+    Toca **Aplicar filtro**. Después, toca **Ver resultados**.
+  </Step>
+</Steps>
+
+<img src="/images/es/cashing/recursos/clientes/filtros/escolher-filtro.png" alt="Ventana Elige un criterio con la búsqueda, los temas Todos, Compra, Clientes y Productos y la lista de criterios, con Valor total en compras destacado" />
+
+<img src="/images/es/cashing/recursos/clientes/filtros/valor-do-filtro.png" alt="Ventana del criterio Valor total en compras con la condición Mayor que, el valor R$ 500 y el botón Aplicar filtro destacado" />
+
+Cada filtro aplicado aparece debajo de la búsqueda, como "Valor total en compras ($) mayor que R$ 500". Toca la **X** del filtro para quitarlo, o **Limpiar más filtros** para quitar todos los de **Más filtros**. Para cambiar un filtro, abre el panel **Filtros** y tócalo.
+
+<img src="/images/es/cashing/recursos/clientes/filtros/filtros-aplicados.png" alt="Lista de clientes con el filtro Valor total en compras mayor que R$ 500 aplicado, el botón Limpiar más filtros destacado y 1,243 clientes" />
+
+<Tip>
+  Para aceptar más de una opción en el mismo filtro, marca varias opciones dentro de él. Ejemplo: **Perfil RFM** **Está en** Campeón y Fiel muestra a quien es uno u otro.
+</Tip>
+
+## ¿Qué filtros hay en Más filtros?
+
+Los filtros de **Más filtros** están separados por tema. Abajo, cada uno con un ejemplo de uso.
+
+### Filtros de compra
+
+| Filtro | Qué mira | Ejemplo |
+| --- | --- | --- |
+| **Valor de la última compra ($)** | El valor pagado en el pedido más reciente. | Última compra **Mayor que** R$ 300: quien hizo una compra grande la última vez. |
+| **Fecha de la compra** | Si el cliente tiene una compra pagada en un día o período. | **Últimos X** 7 días: quien compró la última semana. |
+| **Estado del pedido** | Si el cliente tiene un pedido en un estado, como **Pagado**, **Enviado**, **Entregado**, **Cancelado** o **Carrito abandonado**. | **Es** Carrito abandonado: quien dejó productos en el carrito sin finalizar. |
+| **Cantidad de artículos comprados** | La suma de las piezas en todos los pedidos pagados. | **Mayor que** 5: quien ya llevó más de 5 piezas. |
+| **Valor total en compras ($)** | Todo lo que el cliente ya gastó en pedidos pagados, con envío y descuentos. | **Mayor que** R$ 500: los clientes que más gastan. |
+| **Tiempo desde la última compra** | Cuántos días, semanas, meses o años pasaron desde la última compra pagada. | **Mayor que** 60 días: quien desapareció. |
+| **Forma de pago** | Cómo pagó el cliente: Pix, tarjeta de crédito, boleto y otras. | **Es** Pix: quien paga con Pix. |
+| **Dispositivo de la compra** | Si la compra se hizo en el móvil o en la computadora. | **Es** Móvil: quien compra desde el móvil. |
+| **Origen (UTM) de la compra** | La marca de campaña (UTM) que vino en el enlace de la compra. | Quien compró por el enlace de una campaña de Black Friday. |
+| **Canal de origen de la compra** | El canal que llevó a la compra, como búsqueda paga, redes sociales, WhatsApp, correo o creators. | **Es** WhatsApp: quien compró después de un mensaje de WhatsApp. |
+
+### Filtros sobre el cliente
+
+| Filtro | Qué mira | Ejemplo |
+| --- | --- | --- |
+| **Canal de adquisición** | El canal de la primera compra del cliente. | **Es** Social pago: quien llegó por un anuncio en redes sociales. |
+| **Perfil RFM** | El perfil según su forma de comprar: Campeón, Fiel, En riesgo, Hibernando y otros. | **Es** En riesgo: buenos clientes que se están alejando. |
+| **Sexo / Género** | El género del registro. | **Es** Femenino. |
+| **Día del cumpleaños** | El día y el mes del cumpleaños, sin el año. | **Entre** 20/12 y 10/01: quien cumple años en las fiestas de fin de año. |
+| **Mes de cumpleaños** | El mes del cumpleaños. | **Es** Diciembre: los cumpleañeros de diciembre. |
+| **Cliente activo** | **Sí** para quien tiene una compra pagada en los últimos 90 días. **No** para quien no la tiene. | **Es** No: quien no compra hace más de 90 días. |
+| **Cliente nuevo** | **Sí** para quien entró en la lista en los últimos 30 días. | **Es** Sí: los clientes del último mes. |
+| **Ciudad** y **Estado** | La ciudad o el estado de los pedidos del cliente. | Ciudad **Es** Campinas: para avisar de un evento en la tienda física. |
+| **Edad** | La edad, según la fecha de nacimiento. | **Entre** 18 y 25. |
+| **Datos del cliente** | Si el registro tiene correo, teléfono, cumpleaños o CPF/CNPJ completos. | Teléfono **Está vacío**: quien todavía no tiene WhatsApp en el registro. |
+| **Propiedad personalizada** | El valor de un [campo personalizado](/es/cashing/recursos/clientes/campos-personalizados) de la tienda. | Talla que usa **Es** M. |
+| **Evento realizado** | Un evento que la tienda envía por la API, como "la suscripción va a vencer". | Quien recibió el evento en los últimos 7 días. |
+| **Todos los clientes** | Toda la lista, sin recorte. | Se usa en las segmentaciones que quieren hablar con todos. |
+
+### Filtros de productos
+
+| Filtro | Qué mira | Ejemplo |
+| --- | --- | --- |
+| **Categoría del producto** | Las categorías de los productos que compró el cliente. | **Es** Vestidos: quien ya compró un vestido. |
+| **Producto** | Los productos que compró el cliente. | **No está en** Sandália de Couro Caramelo: quien todavía no llevó la sandalia. |
+| **Valor del producto ($)** | El precio de hoy de los productos que compró el cliente. | **Mayor que** R$ 300: quien ya compró piezas más caras. |
+| **En stock** | Si algún producto que compró el cliente tiene stock hoy. | **Es** Sí. |
+| **Avísame** | Si el cliente pidió aviso de un producto agotado, si todavía espera o si ya fue avisado. | Pidió, **Esperando aviso**: quien espera que vuelva un producto. Mira [Avísame](/es/cashing/recursos/vendas/avise-me/como-funciona). |
+
+### Filtros de cupones
+
+| Filtro | Qué mira | Ejemplo |
+| --- | --- | --- |
+| **Usó cupón** | Si el cliente tiene una compra pagada con cupón. | **Es** No: quien nunca usó cupón. |
+| **Tipo de cupón** | El tipo del cupón usado: **Valor fijo**, **Porcentaje** o **Envío gratis**. | **Es** Envío gratis. |
+| **Valor del cupón aplicado ($)** | El descuento del cupón usado. | **Mayor que** R$ 50. |
+
+### Filtros de cashback
+
+| Filtro | Qué mira | Ejemplo |
+| --- | --- | --- |
+| **Saldo de puntos de cashback** | Los puntos que el cliente puede usar hoy. | **Mayor que** 100: quien tiene puntos para gastar. |
+| **Puntos de cashback por vencer** | Puntos que vencen en los próximos días. | **En los próximos N días** 7: para avisar al cliente antes de que pierda los puntos. |
+| **Puntos por liberar** | Puntos ganados que todavía no se pueden usar. | **Mayor que** 0. |
+| **Canjeó cashback** | Si el cliente ya cambió puntos por un cupón, en cualquier fecha o en los últimos días. | Quien canjeó en los últimos 30 días. |
+| **Total de puntos ganados** | Todos los puntos que el cliente ya ganó. | **Mayor que** 500: los clientes más fieles al cashback. |
+
+### Filtros de leads
+
+Un lead es la persona que dejó su contacto, pero todavía no compró.
+
+| Filtro | Qué mira | Ejemplo |
+| --- | --- | --- |
+| **Origen del lead** | La herramienta o el canal de donde vino el contacto. | **Es** Captura de leads: quien dejó el contacto en el pop-up. |
+| **Fecha de captura** | Cuándo entró el contacto. | **Últimos X** 15 días. |
+| **Se suscribió por el formulario** | Quien entró por el formulario de suscripción de una segmentación. | Quien se suscribió a la Lista VIP de lanzamientos. |
+
+## Guardar y compartir un filtro
+
+Mizui no tiene un botón para guardar filtros, pero la búsqueda, los filtros y el orden quedan en la dirección de la página. Para guardar un filtro:
+
+- Guarda la página en los favoritos del navegador o copia el enlace y envíalo a alguien del equipo. La lista se abre igual.
+- Para usar el grupo en una campaña y mantener la lista actualizada sola, crea una [segmentación](/es/cashing/recursos/clientes/segmentacoes) con las mismas condiciones.
+
+## Qué hacer con la lista filtrada
+
+- **Exportar**: en el botón **…** de arriba, elige **Exportar**. La planilla sale solo con los clientes filtrados. Mira [Clientes](/es/cashing/recursos/clientes/clientes).
+- **Ordenar**: en el botón de orden, a la derecha, elige **Más recientes**, **Más antiguos**, **Mayor total gastado**, **Menor total gastado**, **Más pedidos**, **Compra más reciente**, **Nombre (A–Z)** o **Nombre (Z–A)**.
+- **Abrir la ficha**: toca un cliente. Las flechas de arriba de la ficha pasan al siguiente cliente de la lista filtrada.
+
+## Problemas comunes
+
+### ¿Se puede filtrar a quien compró más de 2 veces?
+
+No hay un filtro por número de pedidos. Para encontrar a quien compra más veces, ordena la lista por **Más pedidos** y mira la columna **Pedidos**, o usa el filtro **Perfil RFM** con **Campeón** y **Fiel**, que reúne a quien compra con frecuencia. El filtro **Cantidad de artículos comprados** cuenta piezas, no pedidos: un pedido con 3 piezas cuenta 3.
+
+### ¿Por qué no puedo usar Más filtros?
+
+**Más filtros** forma parte de los planes con Postventa. En los demás planes, al tocar **Agregar filtro**, Mizui muestra los planes que liberan este recurso. Igual puedes buscar y filtrar por origen y por fecha de registro.
+
+### ¿Por qué la lista quedó vacía?
+
+La lista queda vacía cuando ningún cliente cumple todos los filtros al mismo tiempo. Quita un filtro a la vez, con la **X**, y mira cómo vuelve la lista. Para empezar de nuevo, toca **Limpiar filtros**.
+
+### ¿Por qué el cliente no aparece en el filtro de ciudad?
+
+La ciudad y el estado vienen de los pedidos del cliente, no del registro. Quien todavía no compró, o solo tiene pedidos cancelados, no aparece en esos filtros.
+
+## Próximos pasos
+
+<CardGroup cols={2}>
+  <Card title="Segmentaciones" icon="users" href="/es/cashing/recursos/clientes/segmentacoes">
+    Convierte el filtro en un grupo que se actualiza solo y úsalo en las campañas.
+  </Card>
+  <Card title="Clientes" icon="address-book" href="/es/cashing/recursos/clientes/clientes">
+    Mira la lista, la ficha de cada cliente, la importación y la exportación.
+  </Card>
+  <Card title="Campos personalizados" icon="list-check" href="/es/cashing/recursos/clientes/campos-personalizados">
+    Crea campos propios de la tienda y filtra por ellos.
+  </Card>
+  <Card title="Campañas" icon="bullhorn" href="/es/cashing/recursos/pos-venda/campanhas/como-funciona">
+    Envía un mensaje a un grupo de clientes.
+  </Card>
+</CardGroup>

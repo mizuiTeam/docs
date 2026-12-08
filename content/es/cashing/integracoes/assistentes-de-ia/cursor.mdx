@@ -1,0 +1,55 @@
+---
+title: "Cursor"
+description: "Paso a paso para conectar Cursor a Mizui en un clic, con el botón Agregar a Cursor, o a mano en Settings, y autorizar el acceso."
+---
+
+Cursor es un editor de código con IA. Está pensado para quien programa: el equipo técnico o la agencia de la tienda. Conectado a Mizui, la IA de Cursor consulta y prepara datos de la tienda mientras trabaja en el código.
+
+## Antes de conectar Cursor
+
+- **Cursor instalado** en la computadora.
+- **Una cuenta de Mizui** con permiso para conectar IA: dueño, administrador o quien tiene el permiso **Apps de IA**.
+
+## Conectar Cursor a Mizui
+
+<Steps>
+  <Step title="Abrir el paso a paso de Cursor">
+    En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en **Ver cómo conectar** en la tarjeta de **Cursor**.
+
+    <img src="/images/es/cashing/integracoes/cursor/como-conectar.png" alt="Panel Cómo conectar Cursor en Mizui con el botón Agregar a Cursor y la Dirección de Mizui con el botón Copiar" />
+  </Step>
+  <Step title="Hacer clic en Agregar a Cursor">
+    Haz clic en **Agregar a Cursor**. Cursor se abre con Mizui lista: confirma en **Install**.
+  </Step>
+  <Step title="Iniciar sesión con la cuenta de Mizui">
+    Cuando Cursor lo pida, inicia sesión con tu cuenta de Mizui. El navegador abre la pantalla de Mizui.
+  </Step>
+  <Step title="Autorizar Cursor">
+    Mizui muestra **Cursor quiere acceder a** y el nombre de tu tienda, con la etiqueta **App en tu computadora** y el aviso **Confirma que fuiste tú**. Revisa los permisos y haz clic en **Conectar Cursor**.
+
+    <img src="/images/es/cashing/integracoes/cursor/autorizar-na-mizui.png" alt="Pantalla de autorización de Mizui con Cursor quiere acceder a Loja Florescer, la etiqueta App en tu computadora y el aviso Confirma que fuiste tú" />
+
+    <img src="/images/es/cashing/integracoes/cursor/autorizar-na-mizui-confirmar.png" alt="Final de la pantalla de autorización con el recuadro Tú mantienes el control y el botón Conectar Cursor destacado" />
+  </Step>
+</Steps>
+
+### Agregar Mizui en Cursor sin el botón
+
+Si Cursor no se abre con el botón, en Cursor ve a **Settings › MCP › Add new MCP server**, ponle el nombre `mizui` y pega la dirección:
+
+```text
+https://api.cashing.com.br/mcp
+```
+
+Después, sigue los pasos 3 y 4 de arriba.
+
+## Hacer la primera pregunta a Cursor
+
+En el chat de Cursor, pide, por ejemplo: "Usa Mizui y lista los cupones activos de la tienda".
+
+## Desconectar Cursor de Mizui
+
+- **Desde Mizui:** en **Cuenta personal › Desarrolladores › Tokens de API**, haz clic en los tres puntitos de **Cursor** y en **Revocar**.
+- **En Cursor:** en **Settings › MCP**, elimina el servidor de Mizui.
+
+Más información en [Asistentes de IA](/es/cashing/integracoes/assistentes-de-ia/visao-geral).

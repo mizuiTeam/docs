@@ -1,0 +1,87 @@
+---
+title: "Base de conhecimento"
+description: "Ensine o agente de IA da Mizui sobre a sua loja com arquivos, páginas do site, textos e perguntas e respostas, e corrija o que a IA não soube responder."
+---
+
+A **Base de conhecimento** é o que o agente de IA consulta, além da Marca e dos dados da loja, para responder em todos os canais. Você ensina com arquivos, páginas do seu site, textos e perguntas e respostas.
+
+Exemplo: a Loja Florescer envia o PDF da política de trocas e a planilha da tabela de medidas. Quando uma cliente pergunta se o vestido M serve em quem veste 40, a IA consulta a tabela e responde certinho.
+
+## O que a IA já sabe sem você enviar nada
+
+Dois itens já vêm prontos, no topo do menu **Adicionar** da base:
+
+- **Marca**: a IA lê o que você preencheu em **Marca** (sobre a loja, tom de voz, entrega, trocas, pagamento, horário e contatos). Se mudar algo na Marca, a IA responde com a informação nova na hora.
+- **Dados da loja**: produtos, estoque, preços, tamanhos, pedidos, rastreio, promoções e cashback, consultados no momento da pergunta.
+
+<img src="/images/cashing/recursos/conversas/agente-de-ia/base-de-conhecimento/o-que-a-ia-le-da-marca.png" alt="Janela Marca com o aviso A IA já usa o que está na sua Marca e a lista do que ela lê" />
+
+<Tip>
+  Não envie planilha de produtos para a base de conhecimento. A IA já
+  consulta o catálogo atualizado, e a planilha ficaria desatualizada no dia
+  seguinte.
+</Tip>
+
+## Ensinar o agente de IA sobre a loja
+
+<Steps>
+  <Step title="Abrir a base de conhecimento">
+    Em **Conversas**, clique em **Mais opções › Agente de IA** e, no painel,
+    em **O que a IA sabe** (ou em **Ensinar a IA**, se a base estiver vazia).
+    A lista mostra cada fonte, se ela está **Pronta** e em quantas respostas a
+    IA já a usou.
+
+    <img src="/images/cashing/recursos/conversas/agente-de-ia/base-de-conhecimento/base-de-conhecimento.png" alt="Base de conhecimento com o quadro A IA não soube responder e a lista de fontes, como a política de trocas pronta" />
+  </Step>
+  <Step title="Escolher o tipo de fonte">
+    Clique em **Adicionar** e escolha o tipo: **Arquivo**, **Site**,
+    **Página**, **Pergunta e resposta** ou **Texto**.
+
+    <img src="/images/cashing/recursos/conversas/agente-de-ia/base-de-conhecimento/adicionar-fonte.png" alt="Menu Adicionar da base de conhecimento com Marca, Dados da loja, Arquivo, Site, Página, Pergunta e resposta e Texto" />
+  </Step>
+  <Step title="Preencher e salvar">
+    Dê um **Título** (por exemplo, "Política de trocas"), envie o arquivo,
+    cole o endereço ou escreva o texto e clique em **Salvar**. Aparece o aviso
+    **Recebido. A IA começa a usar assim que a leitura terminar.**
+  </Step>
+</Steps>
+
+## Os tipos de fonte e os limites
+
+| Tipo | Para que serve | Limite |
+| --- | --- | --- |
+| **Arquivo** | Política de trocas, tabela de medidas, manuais: PDF, Word, PowerPoint, TXT, Markdown, HTML ou planilha (CSV, XLSX) | Até 20 MB por arquivo |
+| **Página** | Uma página do seu site, como a de trocas | Pode ser lida de novo toda semana |
+| **Site** | As páginas do site a partir de um endereço, como a central de ajuda | Até 50 páginas, com leitura semanal opcional |
+| **Texto** | O que não está escrito em nenhum lugar | Sem limite próprio |
+| **Pergunta e resposta** | Uma dúvida que se repete ou uma resposta que a IA errou | Até 10 outras formas de perguntar |
+
+A base aceita até 100 fontes. Cada fonte passa por uma leitura (**Lendo**) antes de ficar **Pronta**. Ligue **Ler de novo toda semana** numa página ou num site para que o que você mudar no site chegue à IA sem enviar de novo.
+
+No menu **⋯** de cada fonte, você pode **Editar**, **Ler de novo**, **Abrir endereço** ou **Remover**. Ao remover, a IA deixa de saber o que estava naquela fonte, em todos os canais.
+
+## Ensinar o que a IA não soube responder
+
+O quadro **A IA não soube responder**, no topo da base, lista as perguntas dos últimos 30 dias que a IA passou para a equipe por não saber a resposta. Em cada uma:
+
+- clique em **Ensinar resposta**, escreva a resposta certa e salve. A partir daí, a IA responde sozinha;
+- ou clique em **Dispensar**, se a pergunta não precisa de resposta.
+
+## Por que a IA respondeu uma informação errada?
+
+Porque a Marca ou a base de conhecimento está incompleta ou desatualizada. Corrija a informação na **Marca** ou ensine a resposta certa com uma **Pergunta e resposta**. Para uma regra só daquele canal, escreva nas **Orientações** do canal: elas valem mais que a base de conhecimento.
+
+## Por que uma fonte ficou Com problema?
+
+Porque a Mizui não conseguiu ler o arquivo ou o endereço. Confira se o arquivo está num formato aceito e tem até 20 MB, ou se o endereço começa com `https://` e abre sem senha. Depois, use **Ler de novo** no menu **⋯** da fonte.
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Testar o agente de IA" href="/cashing/recursos/conversas/agente-de-ia/testar">
+    Converse como um cliente e veja as fontes usadas.
+  </Card>
+  <Card title="Perfil, preferências e marca da loja" href="/cashing/conta/marca-e-perfil">
+    Preencha a Marca que a IA lê.
+  </Card>
+</CardGroup>

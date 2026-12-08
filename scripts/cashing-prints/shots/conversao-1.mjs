@@ -1,6 +1,6 @@
 // Prints da área: conversao-1 (Cupons, Frete +, Brindes, Compre junto e Descontos): as telas de
 // personalizar e de métricas que completam os prints de conversao-ofertas.mjs.
-import { highlight, areaOf, t } from '../helpers.mjs';
+import { highlight, areaOf, openInPanel, t } from '../helpers.mjs';
 
 const BASE = 'cashing/recursos/vendas';
 const TALL = { width: 1366, height: 1100 };
@@ -22,8 +22,16 @@ async function charts(page, count = 1) {
   await page.waitForTimeout(800);
 }
 
+/** Abre a tela pelo painel e espera os gráficos desenharem (abrir direto deixa o gráfico em branco) */
+async function go(page, href, count = 1) {
+  await openInPanel(page, href);
+  await page.waitForURL((url) => url.pathname === href);
+  await charts(page, count);
+  await hideNotices(page);
+}
+
 /** O card (UiCard) que contém o texto */
-const cardWith = (page, text) => page.getByText(text, { exact: true }).first().locator('xpath=ancestor::*[contains(@class,"rounded-card")][1]');
+const cardWith = (page, text) => page.locator('main').getByText(text, { exact: true }).first().locator('xpath=ancestor::*[contains(@class,"rounded-card")][1]');
 
 /** A janela aberta */
 const dialog = (page) => page.getByRole('dialog').first();
@@ -62,9 +70,11 @@ const liftShot = (id, tool, folder, name, [pt, es], extra) => ({
   path: `/metrics/conversion/${tool}`,
   out: `${BASE}/${folder}/metricas/${name}`,
   viewport: { width: 1366, height: 1500 },
-  prepare: async (page) => {
+  prepare: async (page, { locale }) => {
     await hideNotices(page);
-    await charts(page, extra ? 2 : 1);
+    await page.getByText(t(locale, `Pedidos com e sem ${pt}`, `Pedidos con y sin ${es}`), { exact: true }).first().waitFor({ timeout: 30000 });
+    if (extra) await charts(page, 2);
+    await page.waitForTimeout(800);
   },
   clip: async (page, { locale }) => {
     const lift = cardWith(page, t(locale, `Pedidos com e sem ${pt}`, `Pedidos con y sin ${es}`));
@@ -86,8 +96,20 @@ const colorsShot = (id, path, folder) => ({
     await dialog(page).waitFor();
     await page.waitForTimeout(800);
   },
-  clip: async (page) => areaOf(page, [dialog(page)], 12),
+  clip: async (page) => areaOf(page, [dialog(page)], 0),
 });
+
+/** A janela lateral só até o último item: ela ocupa a altura toda da tela e deixaria um vão branco */
+async function sheetClip(page) {
+  const box = await dialog(page).boundingBox();
+  const items = dialog(page).locator('[role="radio"], [role="option"], button, label, p');
+  let bottom = box.y + 120;
+  for (let index = 0; index < (await items.count()); index += 1) {
+    const item = await items.nth(index).boundingBox();
+    if (item && item.height > 0) bottom = Math.max(bottom, item.y + item.height);
+  }
+  return { x: box.x, y: box.y, width: box.width, height: Math.min(box.height, bottom - box.y + 24) };
+}
 
 /** A janela de estilos (o "Trocar" do Estilo ou do Visual) */
 const styleShot = (id, path, folder, label) => ({
@@ -96,11 +118,11 @@ const styleShot = (id, path, folder, label) => ({
   out: `${BASE}/${folder}/personalizar/${label}`,
   viewport: TALL,
   prepare: async (page, { locale }) => {
-    await page.locator('form, main').getByRole('button', { name: new RegExp(t(locale, 'Trocar', 'Cambiar')) }).filter({ hasNotText: t(locale, 'cores', 'colores') }).first().click();
+    await page.locator('main').getByText(t(locale, 'Trocar', 'Cambiar'), { exact: true }).first().click();
     await dialog(page).waitFor();
     await page.waitForTimeout(800);
   },
-  clip: async (page) => areaOf(page, [dialog(page)], 12),
+  clip: sheetClip,
 });
 
 /** Uma seção "Personalizar mensagens" aberta */
@@ -128,18 +150,18 @@ export const shots = [
   textsShot('conversao1-frete-mensagens', '/shipping/settings', 'frete', 'personalizar-mensagens', (locale) => t(locale, 'Personalizar mensagens', 'Personalizar mensajes')),
   {
     id: 'conversao1-frete-visao-geral',
-    path: '/metrics',
+    path: '/customers',
     out: `${BASE}/frete/metricas/frete-na-visao-geral`,
     viewport: { width: 1366, height: 1600 },
-    prepare: async (page, { locale }) => {
-      await hideNotices(page);
-      await charts(page, 1);
-      const card = cardWith(page, t(locale, 'Conversão', 'Conversión'));
-      await card.scrollIntoViewIfNeeded();
-      const row = card.getByRole('link').filter({ hasText: t(locale, 'Frete', 'Envío') }).first();
+    prepare: async (page) => {
+      await go(page, '/metrics', 1);
+      const row = page.locator('main a[href="/shipping"]').first();
+      await row.waitFor({ timeout: 30000 });
+      await row.scrollIntoViewIfNeeded();
+      await page.waitForTimeout(800);
       await highlight(page, row, { padding: 6 });
     },
-    clip: async (page, { locale }) => areaOf(page, [cardWith(page, t(locale, 'Conversão', 'Conversión'))], 16),
+    clip: async (page) => areaOf(page, [page.locator('main a[href="/shipping"]').first().locator('xpath=ancestor::*[contains(@class,"rounded-card")][1]')], 16),
   },
   {
     id: 'conversao1-frete-widget',
@@ -174,12 +196,13 @@ export const shots = [
   liftShot('conversao1-compre-junto-com-e-sem', 'offers', 'compre-junto', 'com-e-sem-compre-junto', ['Compre junto', 'Compra conjunta']),
   {
     id: 'conversao1-compre-junto-produtos',
-    path: '/metrics/conversion/offers',
+    path: '/offers',
     out: `${BASE}/compre-junto/metricas/produtos-em-destaque`,
     viewport: { width: 1366, height: 1500 },
-    prepare: async (page) => {
-      await hideNotices(page);
-      await charts(page, 1);
+    prepare: async (page, { locale }) => {
+      await go(page, '/metrics/conversion/offers', 1);
+      await page.getByText(t(locale, 'Produtos em destaque', 'Productos destacados'), { exact: true }).first().waitFor({ timeout: 30000 });
+      await page.waitForTimeout(800);
     },
     clip: async (page, { locale }) => {
       const card = cardWith(page, t(locale, 'Produtos em destaque', 'Productos destacados'));

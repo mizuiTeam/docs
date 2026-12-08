@@ -1,0 +1,85 @@
+---
+title: "ChatGPT"
+description: "Paso a paso para conectar ChatGPT a Mizui como servidor MCP personalizado y preguntar por ventas, clientes y campañas de tu tienda."
+---
+
+ChatGPT, de OpenAI, es una IA que funciona en el sitio [chatgpt.com](https://chatgpt.com). Conectado a Mizui como un **plugin** (en ChatGPT, un servidor MCP personalizado), consulta los datos de la tienda y prepara segmentos, cupones y borradores de campaña. Todo se hace con clics, sin código.
+
+## Antes de conectar ChatGPT
+
+- **Una cuenta de ChatGPT** que permita agregar servidores MCP personalizados.
+- **Una cuenta de Mizui** con permiso para conectar IA: dueño, administrador o quien tiene el permiso **Apps de IA**. Consulta [quién puede conectar](/es/cashing/integracoes/assistentes-de-ia/visao-geral#quién-puede-conectar-una-ia-a-mizui).
+
+## Copiar la dirección de Mizui
+
+En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en **Ver cómo conectar** en la tarjeta de **ChatGPT**. En **Dirección de Mizui**, haz clic en **Copiar**. La dirección es esta:
+
+```text
+https://api.cashing.com.br/mcp
+```
+
+<img src="/images/es/cashing/integracoes/chatgpt/como-conectar.png" alt="Panel Cómo conectar ChatGPT en Mizui con el botón Abrir la configuración de ChatGPT y la Dirección de Mizui con el botón Copiar" />
+
+<Note>
+  El paso a paso del panel de Mizui todavía menciona el camino anterior de ChatGPT (Apps y conectores › Crear). ChatGPT cambió: sigue los pasos de esta página.
+</Note>
+
+## Conectar ChatGPT a Mizui
+
+Las imágenes de esta sección muestran ChatGPT en portugués. En tu idioma, los nombres pueden variar un poco.
+
+<Steps>
+  <Step title="Abrir los plugins de ChatGPT">
+    En ChatGPT, abre **Plugins**. Arriba a la derecha, haz clic en **Adicionar** (Agregar) y elige **Adicionar servidor MCP personalizado** (Agregar servidor MCP personalizado).
+
+    <img src="/images/cashing/integracoes/chatgpt/adicionar-servidor-mcp.png" alt="Pantalla de plugins de ChatGPT con el menú Agregar abierto y la opción Agregar servidor MCP personalizado destacada" />
+  </Step>
+  <Step title="Completar el servidor de Mizui">
+    En el formulario **Adicionar servidor MCP personalizado**, completa:
+
+    - **Nome** (Nombre): Mizui;
+    - **Descrição** (Descripción, opcional): por ejemplo, "Clientes, pedidos, campañas y automatizaciones de mi tienda";
+    - **Conexão** (Conexión): deja **URL do servidor** (URL del servidor) y pega `https://api.cashing.com.br/mcp`;
+    - **Autenticação** (Autenticación): deja **OAuth**.
+
+    <img src="/images/cashing/integracoes/chatgpt/formulario-do-servidor-mcp.png" alt="Formulario Agregar servidor MCP personalizado de ChatGPT con el nombre Mizui, la descripción, la URL del servidor de Mizui y la autenticación OAuth" />
+  </Step>
+  <Step title="Confirmar y crear el plugin">
+    Marca **Entendo e quero continuar** (Entiendo y quiero continuar) y haz clic en **Criar como plugin** (Crear como plugin).
+
+    <img src="/images/cashing/integracoes/chatgpt/confirmar-e-criar.png" alt="Final del formulario de ChatGPT con la casilla Entiendo y quiero continuar y el botón Crear como plugin" />
+  </Step>
+  <Step title="Iniciar sesión con la cuenta de Mizui">
+    La pantalla de Mizui se abre en una ventana. Si lo pide, inicia sesión con el correo electrónico y la contraseña de tu cuenta de Mizui. Mizui muestra **ChatGPT quiere acceder a** y el nombre de tu tienda.
+  </Step>
+  <Step title="Elegir lo que ChatGPT puede hacer y conectar">
+    Revisa los permisos: ver y crear borradores vienen marcados; enviar campañas, activar automatizaciones y leer conversaciones solo si los marcas. Haz clic en **Conectar ChatGPT**. La ventana se cierra y vuelves a ChatGPT, con Mizui conectada.
+  </Step>
+</Steps>
+
+La pantalla de autorización es la misma que la de las otras IA. Mira las imágenes y qué quiere decir cada parte en [¿La IA conectada a Mizui es segura?](/es/cashing/integracoes/assistentes-de-ia/visao-geral#la-ia-conectada-a-mizui-es-segura).
+
+## Hacer la primera pregunta a ChatGPT
+
+Abre una conversación nueva, activa el plugin **Mizui** en la conversación, si ChatGPT lo pide, y pregunta, por ejemplo:
+
+- "¿Qué clientes compraron más este mes?"
+- "¿Cuánto vendí ayer y cuál fue el ticket promedio?"
+- "Prepara el borrador de una campaña de correo electrónico para las clientas VIP."
+
+## Desconectar ChatGPT de Mizui
+
+- **Desde Mizui:** en **Cuenta personal › Desarrolladores › Tokens de API**, haz clic en los tres puntitos de **ChatGPT** y en **Revocar**. El acceso termina al instante.
+- **Desde ChatGPT:** en **Plugins**, elimina el plugin **Mizui**.
+
+## Problemas comunes con ChatGPT
+
+### ¿Por qué no aparece Agregar servidor MCP personalizado en ChatGPT?
+
+Porque tu plan o tu organización en ChatGPT no habilita servidores MCP personalizados. Consúltalo con ChatGPT o con quien administra la cuenta de tu empresa en ChatGPT.
+
+### ¿Por qué Mizui dice que no puedo conectar apps de IA?
+
+Porque tu función en el equipo no tiene el permiso **Apps de IA**, o el plan de Mizui no incluye las herramientas de desarrollador. Pídeselo al dueño o a un administrador de la cuenta.
+
+Más información en [Asistentes de IA](/es/cashing/integracoes/assistentes-de-ia/visao-geral).

@@ -62,43 +62,196 @@
           {
             "group": "Conversão",
             "pages": [
-              "cashing/recursos/vendas/cupons",
-              "cashing/recursos/vendas/frete",
-              "cashing/recursos/vendas/brindes",
-              "cashing/recursos/vendas/compre-junto",
-              "cashing/recursos/vendas/descontos",
-              "cashing/recursos/vendas/avise-me",
-              "cashing/recursos/vendas/avaliacoes",
-              "cashing/recursos/vendas/captura-de-leads",
-              "cashing/recursos/vendas/guia-de-medidas",
-              "cashing/recursos/vendas/provador-virtual"
+              {
+                "group": "Cupons",
+                "pages": [
+                  "cashing/recursos/vendas/cupons/como-funciona",
+                  "cashing/recursos/vendas/cupons/personalizar",
+                  "cashing/recursos/vendas/cupons/metricas"
+                ]
+              },
+              {
+                "group": "Frete +",
+                "pages": [
+                  "cashing/recursos/vendas/frete/como-funciona",
+                  "cashing/recursos/vendas/frete/personalizar",
+                  "cashing/recursos/vendas/frete/metricas"
+                ]
+              },
+              {
+                "group": "Brindes",
+                "pages": [
+                  "cashing/recursos/vendas/brindes/como-funciona",
+                  "cashing/recursos/vendas/brindes/personalizar",
+                  "cashing/recursos/vendas/brindes/metricas"
+                ]
+              },
+              {
+                "group": "Compre junto",
+                "pages": [
+                  "cashing/recursos/vendas/compre-junto/como-funciona",
+                  "cashing/recursos/vendas/compre-junto/personalizar",
+                  "cashing/recursos/vendas/compre-junto/metricas"
+                ]
+              },
+              {
+                "group": "Descontos",
+                "pages": [
+                  "cashing/recursos/vendas/descontos/como-funciona",
+                  "cashing/recursos/vendas/descontos/personalizar",
+                  "cashing/recursos/vendas/descontos/metricas"
+                ]
+              },
+              {
+                "group": "Avise-me",
+                "pages": [
+                  "cashing/recursos/vendas/avise-me/como-funciona",
+                  "cashing/recursos/vendas/avise-me/personalizar",
+                  "cashing/recursos/vendas/avise-me/metricas"
+                ]
+              },
+              {
+                "group": "Avaliações",
+                "pages": [
+                  "cashing/recursos/vendas/avaliacoes/como-funciona",
+                  "cashing/recursos/vendas/avaliacoes/personalizar",
+                  "cashing/recursos/vendas/avaliacoes/metricas"
+                ]
+              },
+              {
+                "group": "Captura de leads",
+                "pages": [
+                  "cashing/recursos/vendas/captura-de-leads/como-funciona",
+                  "cashing/recursos/vendas/captura-de-leads/personalizar",
+                  "cashing/recursos/vendas/captura-de-leads/metricas"
+                ]
+              },
+              {
+                "group": "Guia de medidas",
+                "pages": [
+                  "cashing/recursos/vendas/guia-de-medidas/como-funciona",
+                  "cashing/recursos/vendas/guia-de-medidas/personalizar",
+                  "cashing/recursos/vendas/guia-de-medidas/metricas"
+                ]
+              },
+              {
+                "group": "Provador virtual",
+                "pages": [
+                  "cashing/recursos/vendas/provador-virtual/como-funciona",
+                  "cashing/recursos/vendas/provador-virtual/personalizar",
+                  "cashing/recursos/vendas/provador-virtual/metricas"
+                ]
+              }
             ]
           },
           {
             "group": "Pós-venda",
             "pages": [
-              "cashing/recursos/pos-venda/automacoes",
-              "cashing/recursos/pos-venda/cashback",
-              "cashing/recursos/pos-venda/giftback",
-              "cashing/recursos/pos-venda/campanhas",
-              "cashing/recursos/pos-venda/modelos-de-mensagem",
-              "cashing/recursos/pos-venda/pesquisas",
-              "cashing/recursos/pos-venda/descadastramentos"
+              {
+                "group": "Automações",
+                "pages": [
+                  "cashing/recursos/pos-venda/automacoes/como-funciona",
+                  "cashing/recursos/pos-venda/automacoes/metricas"
+                ]
+              },
+              {
+                "group": "Cashback",
+                "pages": [
+                  "cashing/recursos/pos-venda/cashback/como-funciona",
+                  "cashing/recursos/pos-venda/cashback/metricas"
+                ]
+              },
+              {
+                "group": "Giftback",
+                "pages": [
+                  "cashing/recursos/pos-venda/giftback/como-funciona",
+                  "cashing/recursos/pos-venda/giftback/metricas"
+                ]
+              },
+              {
+                "group": "Campanhas",
+                "pages": [
+                  "cashing/recursos/pos-venda/campanhas/como-funciona",
+                  "cashing/recursos/pos-venda/campanhas/metricas"
+                ]
+              },
+              {
+                "group": "Mensagens prontas",
+                "pages": [
+                  "cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona"
+                ]
+              },
+              {
+                "group": "Pesquisas",
+                "pages": [
+                  "cashing/recursos/pos-venda/pesquisas/como-funciona",
+                  "cashing/recursos/pos-venda/pesquisas/metricas"
+                ]
+              },
+              {
+                "group": "Descadastramentos",
+                "pages": [
+                  "cashing/recursos/pos-venda/descadastramentos/como-funciona",
+                  "cashing/recursos/pos-venda/descadastramentos/metricas"
+                ]
+              }
             ]
           },
           {
             "group": "Conversas",
             "pages": [
-              "cashing/recursos/conversas/caixa-de-entrada",
-              "cashing/recursos/conversas/agente-de-ia",
-              "cashing/recursos/pos-venda/whatsapp-api"
+              {
+                "group": "Caixa de entrada",
+                "pages": [
+                  "cashing/recursos/conversas/caixa-de-entrada/visao-geral",
+                  "cashing/recursos/conversas/caixa-de-entrada/responder-mensagens",
+                  "cashing/recursos/conversas/caixa-de-entrada/comecar-uma-conversa",
+                  "cashing/recursos/conversas/caixa-de-entrada/assumir-transferir-e-encerrar",
+                  "cashing/recursos/conversas/caixa-de-entrada/notas-internas",
+                  "cashing/recursos/conversas/caixa-de-entrada/respostas-rapidas",
+                  "cashing/recursos/conversas/caixa-de-entrada/encontrar-conversas",
+                  "cashing/recursos/conversas/caixa-de-entrada/listas-de-clientes",
+                  "cashing/recursos/conversas/caixa-de-entrada/dados-do-cliente",
+                  "cashing/recursos/conversas/caixa-de-entrada/ligacoes-pelo-whatsapp",
+                  "cashing/recursos/conversas/caixa-de-entrada/preferencias"
+                ]
+              },
+              {
+                "group": "Agente de IA",
+                "pages": [
+                  "cashing/recursos/conversas/agente-de-ia/o-que-e",
+                  "cashing/recursos/conversas/agente-de-ia/ligar-num-canal",
+                  "cashing/recursos/conversas/agente-de-ia/quando-a-ia-atende",
+                  "cashing/recursos/conversas/agente-de-ia/base-de-conhecimento",
+                  "cashing/recursos/conversas/agente-de-ia/testar",
+                  "cashing/recursos/conversas/agente-de-ia/passagem-para-a-equipe",
+                  "cashing/recursos/conversas/agente-de-ia/custo-e-resultados"
+                ]
+              },
+              {
+                "group": "Equipe e regras",
+                "pages": [
+                  "cashing/recursos/conversas/equipe-e-regras/equipes-e-visibilidade",
+                  "cashing/recursos/conversas/equipe-e-regras/regras-do-numero",
+                  "cashing/recursos/conversas/equipe-e-regras/horario-de-atendimento",
+                  "cashing/recursos/conversas/equipe-e-regras/motivos-de-atendimento",
+                  "cashing/recursos/conversas/equipe-e-regras/metricas-do-atendimento"
+                ]
+              }
             ]
           },
           {
-            "group": "Clientes e métricas",
+            "group": "Clientes",
             "pages": [
-              "cashing/recursos/clientes/base-de-clientes",
+              "cashing/recursos/clientes/clientes",
+              "cashing/recursos/clientes/filtros",
               "cashing/recursos/clientes/segmentacoes",
+              "cashing/recursos/clientes/campos-personalizados"
+            ]
+          },
+          {
+            "group": "Métricas",
+            "pages": [
               "cashing/recursos/metricas/visao-geral"
             ]
           },
@@ -171,8 +324,52 @@
           {
             "group": "Integrações",
             "pages": [
-              "cashing/integracoes/compatibilidade",
-              "cashing/integracoes/bling"
+              "cashing/integracoes/visao-geral",
+              {
+                "group": "E-commerce",
+                "pages": [
+                  "cashing/integracoes/plataformas/nuvemshop",
+                  "cashing/integracoes/plataformas/tray",
+                  "cashing/integracoes/plataformas/bagy",
+                  "cashing/integracoes/plataformas/loja-integrada",
+                  "cashing/integracoes/plataformas/yampi"
+                ]
+              },
+              {
+                "group": "ERP",
+                "pages": [
+                  "cashing/integracoes/erp/bling",
+                  "cashing/integracoes/erp/olist"
+                ]
+              },
+              {
+                "group": "Canais de comunicação",
+                "pages": [
+                  "cashing/integracoes/canais/whatsapp",
+                  "cashing/integracoes/canais/instagram",
+                  "cashing/integracoes/canais/email"
+                ]
+              },
+              {
+                "group": "Gestão de projetos",
+                "pages": [
+                  "cashing/integracoes/gestao-de-projetos/linear"
+                ]
+              },
+              {
+                "group": "Assistentes de IA",
+                "pages": [
+                  "cashing/integracoes/assistentes-de-ia/visao-geral",
+                  "cashing/integracoes/assistentes-de-ia/claude",
+                  "cashing/integracoes/assistentes-de-ia/chatgpt",
+                  "cashing/integracoes/assistentes-de-ia/claude-code",
+                  "cashing/integracoes/assistentes-de-ia/codex",
+                  "cashing/integracoes/assistentes-de-ia/gemini-cli",
+                  "cashing/integracoes/assistentes-de-ia/cursor",
+                  "cashing/integracoes/assistentes-de-ia/vscode",
+                  "cashing/integracoes/assistentes-de-ia/grok"
+                ]
+              }
             ]
           },
           {
@@ -261,43 +458,196 @@
           {
             "group": "Conversión",
             "pages": [
-              "es/cashing/recursos/vendas/cupons",
-              "es/cashing/recursos/vendas/frete",
-              "es/cashing/recursos/vendas/brindes",
-              "es/cashing/recursos/vendas/compre-junto",
-              "es/cashing/recursos/vendas/descontos",
-              "es/cashing/recursos/vendas/avise-me",
-              "es/cashing/recursos/vendas/avaliacoes",
-              "es/cashing/recursos/vendas/captura-de-leads",
-              "es/cashing/recursos/vendas/guia-de-medidas",
-              "es/cashing/recursos/vendas/provador-virtual"
+              {
+                "group": "Cupones",
+                "pages": [
+                  "es/cashing/recursos/vendas/cupons/como-funciona",
+                  "es/cashing/recursos/vendas/cupons/personalizar",
+                  "es/cashing/recursos/vendas/cupons/metricas"
+                ]
+              },
+              {
+                "group": "Envío +",
+                "pages": [
+                  "es/cashing/recursos/vendas/frete/como-funciona",
+                  "es/cashing/recursos/vendas/frete/personalizar",
+                  "es/cashing/recursos/vendas/frete/metricas"
+                ]
+              },
+              {
+                "group": "Regalos",
+                "pages": [
+                  "es/cashing/recursos/vendas/brindes/como-funciona",
+                  "es/cashing/recursos/vendas/brindes/personalizar",
+                  "es/cashing/recursos/vendas/brindes/metricas"
+                ]
+              },
+              {
+                "group": "Compra conjunta",
+                "pages": [
+                  "es/cashing/recursos/vendas/compre-junto/como-funciona",
+                  "es/cashing/recursos/vendas/compre-junto/personalizar",
+                  "es/cashing/recursos/vendas/compre-junto/metricas"
+                ]
+              },
+              {
+                "group": "Descuentos",
+                "pages": [
+                  "es/cashing/recursos/vendas/descontos/como-funciona",
+                  "es/cashing/recursos/vendas/descontos/personalizar",
+                  "es/cashing/recursos/vendas/descontos/metricas"
+                ]
+              },
+              {
+                "group": "Avísame",
+                "pages": [
+                  "es/cashing/recursos/vendas/avise-me/como-funciona",
+                  "es/cashing/recursos/vendas/avise-me/personalizar",
+                  "es/cashing/recursos/vendas/avise-me/metricas"
+                ]
+              },
+              {
+                "group": "Evaluaciones",
+                "pages": [
+                  "es/cashing/recursos/vendas/avaliacoes/como-funciona",
+                  "es/cashing/recursos/vendas/avaliacoes/personalizar",
+                  "es/cashing/recursos/vendas/avaliacoes/metricas"
+                ]
+              },
+              {
+                "group": "Captura de prospectos",
+                "pages": [
+                  "es/cashing/recursos/vendas/captura-de-leads/como-funciona",
+                  "es/cashing/recursos/vendas/captura-de-leads/personalizar",
+                  "es/cashing/recursos/vendas/captura-de-leads/metricas"
+                ]
+              },
+              {
+                "group": "Guía de medidas",
+                "pages": [
+                  "es/cashing/recursos/vendas/guia-de-medidas/como-funciona",
+                  "es/cashing/recursos/vendas/guia-de-medidas/personalizar",
+                  "es/cashing/recursos/vendas/guia-de-medidas/metricas"
+                ]
+              },
+              {
+                "group": "Probador virtual",
+                "pages": [
+                  "es/cashing/recursos/vendas/provador-virtual/como-funciona",
+                  "es/cashing/recursos/vendas/provador-virtual/personalizar",
+                  "es/cashing/recursos/vendas/provador-virtual/metricas"
+                ]
+              }
             ]
           },
           {
             "group": "Postventa",
             "pages": [
-              "es/cashing/recursos/pos-venda/automacoes",
-              "es/cashing/recursos/pos-venda/cashback",
-              "es/cashing/recursos/pos-venda/giftback",
-              "es/cashing/recursos/pos-venda/campanhas",
-              "es/cashing/recursos/pos-venda/modelos-de-mensagem",
-              "es/cashing/recursos/pos-venda/pesquisas",
-              "es/cashing/recursos/pos-venda/descadastramentos"
+              {
+                "group": "Automatizaciones",
+                "pages": [
+                  "es/cashing/recursos/pos-venda/automacoes/como-funciona",
+                  "es/cashing/recursos/pos-venda/automacoes/metricas"
+                ]
+              },
+              {
+                "group": "Cashback",
+                "pages": [
+                  "es/cashing/recursos/pos-venda/cashback/como-funciona",
+                  "es/cashing/recursos/pos-venda/cashback/metricas"
+                ]
+              },
+              {
+                "group": "Giftback",
+                "pages": [
+                  "es/cashing/recursos/pos-venda/giftback/como-funciona",
+                  "es/cashing/recursos/pos-venda/giftback/metricas"
+                ]
+              },
+              {
+                "group": "Campañas",
+                "pages": [
+                  "es/cashing/recursos/pos-venda/campanhas/como-funciona",
+                  "es/cashing/recursos/pos-venda/campanhas/metricas"
+                ]
+              },
+              {
+                "group": "Mensajes listos",
+                "pages": [
+                  "es/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona"
+                ]
+              },
+              {
+                "group": "Encuestas",
+                "pages": [
+                  "es/cashing/recursos/pos-venda/pesquisas/como-funciona",
+                  "es/cashing/recursos/pos-venda/pesquisas/metricas"
+                ]
+              },
+              {
+                "group": "Bajas",
+                "pages": [
+                  "es/cashing/recursos/pos-venda/descadastramentos/como-funciona",
+                  "es/cashing/recursos/pos-venda/descadastramentos/metricas"
+                ]
+              }
             ]
           },
           {
             "group": "Conversaciones",
             "pages": [
-              "es/cashing/recursos/conversas/caixa-de-entrada",
-              "es/cashing/recursos/conversas/agente-de-ia",
-              "es/cashing/recursos/pos-venda/whatsapp-api"
+              {
+                "group": "Bandeja de entrada",
+                "pages": [
+                  "es/cashing/recursos/conversas/caixa-de-entrada/visao-geral",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/responder-mensagens",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/comecar-uma-conversa",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/assumir-transferir-e-encerrar",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/notas-internas",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/respostas-rapidas",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/encontrar-conversas",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/listas-de-clientes",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/dados-do-cliente",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/ligacoes-pelo-whatsapp",
+                  "es/cashing/recursos/conversas/caixa-de-entrada/preferencias"
+                ]
+              },
+              {
+                "group": "Agente de IA",
+                "pages": [
+                  "es/cashing/recursos/conversas/agente-de-ia/o-que-e",
+                  "es/cashing/recursos/conversas/agente-de-ia/ligar-num-canal",
+                  "es/cashing/recursos/conversas/agente-de-ia/quando-a-ia-atende",
+                  "es/cashing/recursos/conversas/agente-de-ia/base-de-conhecimento",
+                  "es/cashing/recursos/conversas/agente-de-ia/testar",
+                  "es/cashing/recursos/conversas/agente-de-ia/passagem-para-a-equipe",
+                  "es/cashing/recursos/conversas/agente-de-ia/custo-e-resultados"
+                ]
+              },
+              {
+                "group": "Equipo y reglas",
+                "pages": [
+                  "es/cashing/recursos/conversas/equipe-e-regras/equipes-e-visibilidade",
+                  "es/cashing/recursos/conversas/equipe-e-regras/regras-do-numero",
+                  "es/cashing/recursos/conversas/equipe-e-regras/horario-de-atendimento",
+                  "es/cashing/recursos/conversas/equipe-e-regras/motivos-de-atendimento",
+                  "es/cashing/recursos/conversas/equipe-e-regras/metricas-do-atendimento"
+                ]
+              }
             ]
           },
           {
-            "group": "Clientes y métricas",
+            "group": "Clientes",
             "pages": [
-              "es/cashing/recursos/clientes/base-de-clientes",
+              "es/cashing/recursos/clientes/clientes",
+              "es/cashing/recursos/clientes/filtros",
               "es/cashing/recursos/clientes/segmentacoes",
+              "es/cashing/recursos/clientes/campos-personalizados"
+            ]
+          },
+          {
+            "group": "Métricas",
+            "pages": [
               "es/cashing/recursos/metricas/visao-geral"
             ]
           },
@@ -370,8 +720,52 @@
           {
             "group": "Integraciones",
             "pages": [
-              "es/cashing/integracoes/compatibilidade",
-              "es/cashing/integracoes/bling"
+              "es/cashing/integracoes/visao-geral",
+              {
+                "group": "E-commerce",
+                "pages": [
+                  "es/cashing/integracoes/plataformas/nuvemshop",
+                  "es/cashing/integracoes/plataformas/tray",
+                  "es/cashing/integracoes/plataformas/bagy",
+                  "es/cashing/integracoes/plataformas/loja-integrada",
+                  "es/cashing/integracoes/plataformas/yampi"
+                ]
+              },
+              {
+                "group": "ERP",
+                "pages": [
+                  "es/cashing/integracoes/erp/bling",
+                  "es/cashing/integracoes/erp/olist"
+                ]
+              },
+              {
+                "group": "Canales de comunicación",
+                "pages": [
+                  "es/cashing/integracoes/canais/whatsapp",
+                  "es/cashing/integracoes/canais/instagram",
+                  "es/cashing/integracoes/canais/email"
+                ]
+              },
+              {
+                "group": "Gestión de proyectos",
+                "pages": [
+                  "es/cashing/integracoes/gestao-de-projetos/linear"
+                ]
+              },
+              {
+                "group": "Asistentes de IA",
+                "pages": [
+                  "es/cashing/integracoes/assistentes-de-ia/visao-geral",
+                  "es/cashing/integracoes/assistentes-de-ia/claude",
+                  "es/cashing/integracoes/assistentes-de-ia/chatgpt",
+                  "es/cashing/integracoes/assistentes-de-ia/claude-code",
+                  "es/cashing/integracoes/assistentes-de-ia/codex",
+                  "es/cashing/integracoes/assistentes-de-ia/gemini-cli",
+                  "es/cashing/integracoes/assistentes-de-ia/cursor",
+                  "es/cashing/integracoes/assistentes-de-ia/vscode",
+                  "es/cashing/integracoes/assistentes-de-ia/grok"
+                ]
+              }
             ]
           },
           {
@@ -512,6 +906,190 @@
     {
       "source": "/es/mefavorita/:path*",
       "destination": "/es"
+    },
+    {
+      "source": "/cashing/integracoes/compatibilidade",
+      "destination": "/cashing/integracoes/visao-geral"
+    },
+    {
+      "source": "/es/cashing/integracoes/compatibilidade",
+      "destination": "/es/cashing/integracoes/visao-geral"
+    },
+    {
+      "source": "/cashing/integracoes/bling",
+      "destination": "/cashing/integracoes/erp/bling"
+    },
+    {
+      "source": "/es/cashing/integracoes/bling",
+      "destination": "/es/cashing/integracoes/erp/bling"
+    },
+    {
+      "source": "/cashing/recursos/pos-venda/whatsapp-api",
+      "destination": "/cashing/integracoes/canais/whatsapp"
+    },
+    {
+      "source": "/es/cashing/recursos/pos-venda/whatsapp-api",
+      "destination": "/es/cashing/integracoes/canais/whatsapp"
+    },
+    {
+      "source": "/cashing/recursos/clientes/base-de-clientes",
+      "destination": "/cashing/recursos/clientes/clientes"
+    },
+    {
+      "source": "/es/cashing/recursos/clientes/base-de-clientes",
+      "destination": "/es/cashing/recursos/clientes/clientes"
+    },
+    {
+      "source": "/cashing/recursos/pos-venda/automacoes",
+      "destination": "/cashing/recursos/pos-venda/automacoes/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/pos-venda/automacoes",
+      "destination": "/es/cashing/recursos/pos-venda/automacoes/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/pos-venda/cashback",
+      "destination": "/cashing/recursos/pos-venda/cashback/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/pos-venda/cashback",
+      "destination": "/es/cashing/recursos/pos-venda/cashback/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/pos-venda/giftback",
+      "destination": "/cashing/recursos/pos-venda/giftback/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/pos-venda/giftback",
+      "destination": "/es/cashing/recursos/pos-venda/giftback/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/pos-venda/campanhas",
+      "destination": "/cashing/recursos/pos-venda/campanhas/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/pos-venda/campanhas",
+      "destination": "/es/cashing/recursos/pos-venda/campanhas/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/pos-venda/modelos-de-mensagem",
+      "destination": "/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/pos-venda/modelos-de-mensagem",
+      "destination": "/es/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/pos-venda/pesquisas",
+      "destination": "/cashing/recursos/pos-venda/pesquisas/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/pos-venda/pesquisas",
+      "destination": "/es/cashing/recursos/pos-venda/pesquisas/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/pos-venda/descadastramentos",
+      "destination": "/cashing/recursos/pos-venda/descadastramentos/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/pos-venda/descadastramentos",
+      "destination": "/es/cashing/recursos/pos-venda/descadastramentos/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/cupons",
+      "destination": "/cashing/recursos/vendas/cupons/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/cupons",
+      "destination": "/es/cashing/recursos/vendas/cupons/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/frete",
+      "destination": "/cashing/recursos/vendas/frete/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/frete",
+      "destination": "/es/cashing/recursos/vendas/frete/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/brindes",
+      "destination": "/cashing/recursos/vendas/brindes/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/brindes",
+      "destination": "/es/cashing/recursos/vendas/brindes/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/compre-junto",
+      "destination": "/cashing/recursos/vendas/compre-junto/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/compre-junto",
+      "destination": "/es/cashing/recursos/vendas/compre-junto/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/descontos",
+      "destination": "/cashing/recursos/vendas/descontos/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/descontos",
+      "destination": "/es/cashing/recursos/vendas/descontos/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/avise-me",
+      "destination": "/cashing/recursos/vendas/avise-me/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/avise-me",
+      "destination": "/es/cashing/recursos/vendas/avise-me/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/avaliacoes",
+      "destination": "/cashing/recursos/vendas/avaliacoes/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/avaliacoes",
+      "destination": "/es/cashing/recursos/vendas/avaliacoes/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/captura-de-leads",
+      "destination": "/cashing/recursos/vendas/captura-de-leads/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/captura-de-leads",
+      "destination": "/es/cashing/recursos/vendas/captura-de-leads/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/guia-de-medidas",
+      "destination": "/cashing/recursos/vendas/guia-de-medidas/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/guia-de-medidas",
+      "destination": "/es/cashing/recursos/vendas/guia-de-medidas/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/vendas/provador-virtual",
+      "destination": "/cashing/recursos/vendas/provador-virtual/como-funciona"
+    },
+    {
+      "source": "/es/cashing/recursos/vendas/provador-virtual",
+      "destination": "/es/cashing/recursos/vendas/provador-virtual/como-funciona"
+    },
+    {
+      "source": "/cashing/recursos/conversas/caixa-de-entrada",
+      "destination": "/cashing/recursos/conversas/caixa-de-entrada/visao-geral"
+    },
+    {
+      "source": "/es/cashing/recursos/conversas/caixa-de-entrada",
+      "destination": "/es/cashing/recursos/conversas/caixa-de-entrada/visao-geral"
+    },
+    {
+      "source": "/cashing/recursos/conversas/agente-de-ia",
+      "destination": "/cashing/recursos/conversas/agente-de-ia/o-que-e"
+    },
+    {
+      "source": "/es/cashing/recursos/conversas/agente-de-ia",
+      "destination": "/es/cashing/recursos/conversas/agente-de-ia/o-que-e"
     }
   ]
 }

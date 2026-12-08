@@ -1,0 +1,79 @@
+---
+title: "Passagem para a equipe"
+description: "Veja quando o agente de IA da Mizui passa a conversa para a equipe, escolha quem recebe, assuma ou devolva para a IA e encerre as conversas paradas."
+---
+
+O agente de IA não tenta resolver tudo sozinho. Quando o assunto pede uma pessoa, ele avisa o cliente, deixa uma nota interna com o motivo e um resumo para a equipe e para de responder. Isso é a **passagem para a equipe**.
+
+Exemplo: a cliente Camila pede para falar com uma pessoa sobre um estorno. A IA Flora responde "Vou chamar alguém da equipe", deixa a nota com o resumo do caso e a conversa vai para a equipe de Atendimento. Se ninguém responder em 10 minutos, a Flora volta e avisa a cliente que a equipe já foi chamada.
+
+## Quando o agente de IA passa a conversa para a equipe
+
+- o cliente pede para falar com uma pessoa;
+- a IA não sabe responder;
+- o assunto pede a equipe, como uma reclamação grave ou um estorno;
+- acabam as conversas com IA e os créditos;
+- há uma falha ao responder.
+
+Na conversa, o topo mostra **Com a equipe** e o aviso **A IA passou esta conversa para a equipe**, com o motivo. Se a IA vai voltar sozinha, aparece também a hora: **Se ninguém responder, a IA volta a responder às** e o horário.
+
+## Escolher quem recebe a conversa e quando a IA volta
+
+<img src="/images/cashing/recursos/conversas/agente-de-ia/passagem-para-a-equipe/passagem-para-a-equipe.png" alt="Seção Passagem para a equipe aberta, com a equipe Atendimento escolhida e a IA voltando a responder depois de 10 minutos" />
+
+<Steps>
+  <Step title="Abrir a passagem para a equipe">
+    Em **Conversas › Mais opções › Agente de IA**, abra o canal e clique em
+    **Passagem para a equipe**.
+  </Step>
+  <Step title="Escolher a equipe que recebe">
+    Em **Equipe que recebe a conversa**, escolha a equipe. Sem equipe
+    escolhida, a conversa vai para a **Fila geral**. Só administradores da
+    conta escolhem a equipe.
+  </Step>
+  <Step title="Definir quando a IA volta">
+    Em **A IA volta a responder depois de**, escolha de 0 a 240 minutos (o
+    padrão é 10). Se ninguém da equipe responder nesse tempo, a IA volta a
+    atender e avisa que a equipe já foi chamada. Com 0, ela não volta sozinha.
+  </Step>
+  <Step title="Salvar">
+    Clique em **Salvar**.
+  </Step>
+</Steps>
+
+A IA só volta sozinha quando foi ela que decidiu passar a conversa (o cliente pediu uma pessoa, ela não soube responder ou o assunto pedia a equipe). Quando a passagem aconteceu por falta de créditos ou por falha, a conversa fica com a equipe.
+
+## Assumir uma conversa que o agente de IA está atendendo
+
+Uma conversa com o agente de IA mostra o selo **IA atendendo** no topo e o aviso **A IA (Flora) está respondendo esta conversa** no pé da tela, com o nome que você deu a ela.
+
+Para assumir, clique em **Assumir** ou simplesmente envie uma mensagem. A conversa passa para você, aparece **Você assumiu a conversa. A IA não responde mais neste atendimento.**, e a IA não volta naquele atendimento.
+
+## Devolver ou passar uma conversa para a IA
+
+Abra **Opções da conversa** (os três pontinhos no topo da conversa):
+
+- **Devolver para a IA**: numa conversa que a IA já atendia, ela volta a responder. Aparece **A IA voltou a responder esta conversa.**
+- **Passar para a IA**: entrega à IA uma conversa que estava só com a equipe. É assim que funciona a opção **Quando passarem**, em [Quando o agente de IA atende](/cashing/recursos/conversas/agente-de-ia/quando-a-ia-atende).
+
+## Encerrar as conversas paradas com o agente de IA
+
+Na seção **Conversa parada** do canal, o agente de IA faz o que a equipe faria quando o cliente some depois de uma pergunta da IA.
+
+<img src="/images/cashing/recursos/conversas/agente-de-ia/passagem-para-a-equipe/conversa-parada.png" alt="Seção Conversa parada aberta com Perguntar se ainda está ali depois de 30 minutos e Encerrar o atendimento depois de 180 minutos" />
+
+- **Perguntar se ainda está ali depois de**: o padrão é 30 minutos. Vale só quando a IA fez uma pergunta e ficou esperando.
+- **Encerrar o atendimento depois de**: contando da última resposta da IA, o padrão é 180 minutos. O atendimento termina com uma despedida.
+
+Os dois tempos vão de 0 a 1.440 minutos, e 0 desliga a ação.
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Assumir, transferir e encerrar" href="/cashing/recursos/conversas/caixa-de-entrada/assumir-transferir-e-encerrar">
+    O que a equipe faz depois de receber a conversa.
+  </Card>
+  <Card title="Equipes e quem vê cada conversa" href="/cashing/recursos/conversas/equipe-e-regras/equipes-e-visibilidade">
+    Monte a equipe que recebe as conversas da IA.
+  </Card>
+</CardGroup>

@@ -1,0 +1,80 @@
+---
+title: "Yampi"
+description: "Paso a paso para conectar tu tienda Yampi a Mizui autorizando la aplicación en Yampi, sin copiar códigos, y comprobar que la conexión funcionó."
+---
+
+import AbrirAplicativos from '/es/snippets/cashing/abrir-aplicativos.mdx';
+
+Yampi se conecta a Mizui por autorización: haces clic en **Conectar** en Mizui, inicias sesión en tu cuenta de Yampi y apruebas la aplicación de Mizui. No hace falta copiar ningún código.
+
+## Qué hace la conexión con Yampi
+
+Con Yampi conectada, Mizui:
+
+- **trae los productos, los pedidos y los clientes** de la tienda. La primera vez importa el historial; después, la propia Yampi le avisa a Mizui de cada pedido o producto nuevo;
+- **crea los cupones** que Mizui usa en el cashback, el giftback y las campañas, directamente en Yampi;
+- **instala en la tienda el script de Mizui**, que muestra las herramientas de conversión (cupones, regalos, envío y las demás). No tienes que tocar el tema.
+
+## Antes de conectar Yampi
+
+- **Acceso de administrador de la tienda en Yampi**, para autorizar la aplicación.
+- **Una cuenta en Mizui.** Si todavía no tienes, créala en [app.cashing.com.br/register](https://app.cashing.com.br/register).
+- **Ninguna otra plataforma de e-commerce conectada en Mizui.** Mizui mantiene una tienda online a la vez.
+
+## Conectar Yampi desde Mizui
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Hacer clic en Conectar en la tarjeta de Yampi">
+    Haz clic en el filtro **E-commerce** y luego en **Conectar** en la tarjeta de **Yampi**.
+
+    <img src="/images/es/cashing/integracoes/yampi/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por E-commerce con la tarjeta de Yampi destacada" />
+  </Step>
+  <Step title="Hacer clic en Conectar en el panel de Yampi">
+    Se abre un panel a la derecha con los tres pasos de la conexión. Haz clic en **Conectar**, abajo.
+
+    <img src="/images/es/cashing/integracoes/yampi/conectar-na-mizui.png" alt="Panel de Yampi en Mizui con los pasos de la conexión y el botón Conectar destacado" />
+  </Step>
+  <Step title="Iniciar sesión en Yampi y autorizar a Mizui">
+    Mizui te lleva a la pantalla de inicio de sesión de Yampi. Inicia sesión con tu cuenta, elige la tienda, si tienes más de una, revisa los permisos que pide la aplicación de Mizui y apruébala.
+  </Step>
+  <Step title="Volver a Mizui">
+    Yampi te devuelve a Mizui, con la tienda conectada. Los datos empiezan a llegar en unos minutos.
+  </Step>
+</Steps>
+
+## ¿Cómo sé si Yampi quedó conectada?
+
+Abre **Aplicaciones** de nuevo. Yampi aparece en la sección **Conectadas**. Haz clic en **Gestionar** en la tarjeta para ver **Conectada desde** y **Tienda en la plataforma** (el nombre de tu tienda en Yampi).
+
+<img src="/images/es/cashing/integracoes/yampi/conectado-na-mizui.png" alt="Panel de Yampi conectada en Mizui con Conectada desde, Tienda en la plataforma, Actualizar credenciales y el botón Desconectar" />
+
+Mientras Mizui importa el historial, el panel muestra el aviso **Sincronización en curso**. En tiendas con muchos pedidos, la primera importación puede tardar algunas horas.
+
+## Cambiar la tienda de Yampi conectada
+
+Para conectar otra tienda de Yampi, desconecta la actual en Mizui (mira abajo) y conecta de nuevo, eligiendo la otra tienda en la pantalla de Yampi.
+
+## Desconectar Yampi de Mizui
+
+En **Aplicaciones**, haz clic en **Gestionar** en la tarjeta de Yampi, luego en **Desconectar**, y confirma. La acción no se puede deshacer: se borran las configuraciones de la integración, Mizui retira el script y los avisos de la tienda y los pedidos nuevos dejan de llegar.
+
+## Problemas comunes con Yampi
+
+### ¿Por qué no se completó la conexión con Yampi?
+
+Los avisos más comunes son:
+
+- **"La conexión no fue autorizada en la pantalla de Yampi"**: se canceló la autorización. Haz clic en **Conectar** de nuevo y aprueba a Mizui.
+- **"La autorización tardó demasiado"**: la pantalla de Yampi quedó abierta mucho tiempo. Haz clic en **Conectar** de nuevo.
+- **"Esta loja já está integrada em outra conta."** (Esta tienda ya está integrada en otra cuenta): esa tienda de Yampi ya está conectada a otra cuenta de Mizui. Desconecta la tienda en la otra cuenta e intenta de nuevo.
+
+### ¿Por qué aparece Cambiar de plataforma en la tarjeta de Yampi?
+
+Porque otra plataforma de e-commerce ya está conectada en tu cuenta. Desconecta la plataforma actual y luego conecta Yampi.
+
+### Conecté Yampi hace tiempo con un token. ¿Tengo que conectarla de nuevo?
+
+No es obligatorio: las conexiones antiguas, hechas con el token de Yampi, siguen funcionando. Si quieres pasar a la conexión por autorización, desconecta y conecta de nuevo desde Mizui.
+
+¿Todavía tienes dudas? Usa el enlace **¿Necesitas ayuda? Habla con nosotros**, en el panel de Yampi dentro de Mizui.

@@ -32,7 +32,7 @@ async function clean(page) {
 
 /** Espera os gráficos do ApexCharts desenharem */
 async function charts(page, count = 1) {
-  await page.waitForFunction((min) => document.querySelectorAll('.apexcharts-svg').length >= min, count, { timeout: 15000 });
+  await page.waitForFunction((min) => document.querySelectorAll('.apexcharts-svg').length >= min, count, { timeout: 40000 });
   await page.waitForTimeout(900);
 }
 
@@ -242,10 +242,13 @@ export const shots = [
     out: `${CASHBACK}/clientes-com-saldo-vencendo`,
     // As datas de vencimento contam a partir de hoje, como o painel calcula "Vence em N dias"
     mock: [['GET', /^\/stats\/after_sales\/cashback\/expiring$/, expiringFromToday]],
+    viewport: TALL,
     prepare: async (page, { locale }) => {
       await metricsReady(page);
       await page.getByRole('row').filter({ hasText: t(locale, 'Até 7 dias', 'Hasta 7 días') }).first().click();
       await page.getByRole('dialog').waitFor();
+      // A janela ocupa a altura da tela: numa tela comum, o print mostra o topo da lista
+      await page.setViewportSize({ width: 1366, height: 900 });
       await page.waitForTimeout(900);
       await clean(page);
     },
@@ -324,7 +327,8 @@ export const shots = [
   },
   {
     id: 'posvenda2-descadastros-taxa',
-    path: '/campaigns/801',
+    // As taxas de descadastro e spam aparecem só nas campanhas de e-mail
+    path: '/campaigns/803',
     out: `${DESCADASTROS}/taxa-de-descadastro-da-campanha`,
     viewport: { width: 1366, height: 1700 },
     prepare: async (page) => {

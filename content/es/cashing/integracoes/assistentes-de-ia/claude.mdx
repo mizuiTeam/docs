@@ -1,0 +1,78 @@
+---
+title: "Claude"
+description: "Paso a paso para conectar Claude a Mizui como conector personalizado y preguntar por ventas, clientes y campañas de tu tienda."
+---
+
+Claude, de Anthropic, es una IA que funciona en el sitio [claude.ai](https://claude.ai) y en la app de Claude. Conectado a Mizui como un **conector** (un vínculo con otro sistema), consulta los datos de la tienda y prepara segmentos, cupones y borradores de campaña. Todo se hace con clics, sin código.
+
+## Antes de conectar Claude
+
+- **Una cuenta de Claude** que permita agregar conectores personalizados.
+- **Una cuenta de Mizui** con permiso para conectar IA: dueño, administrador o quien tiene el permiso **Apps de IA**. Consulta [quién puede conectar](/es/cashing/integracoes/assistentes-de-ia/visao-geral#quién-puede-conectar-una-ia-a-mizui).
+
+## Ver el paso a paso de Claude en Mizui
+
+En el menú de Mizui, abre **Aplicaciones › Asistentes de IA** y haz clic en **Ver cómo conectar** en la tarjeta de **Claude**.
+
+<img src="/images/es/cashing/integracoes/claude/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por Asistentes de IA con la tarjeta de Claude destacada" />
+
+El panel muestra los 4 pasos, con el botón **Abrir los conectores de Claude** y la **Dirección de Mizui** lista para copiar.
+
+<img src="/images/es/cashing/integracoes/claude/como-conectar.png" alt="Panel Cómo conectar Claude en Mizui con los 4 pasos, el botón Abrir los conectores de Claude y la Dirección de Mizui con el botón Copiar" />
+
+## Conectar Claude a Mizui
+
+<Steps>
+  <Step title="Abrir los conectores de Claude">
+    En el panel de Mizui, haz clic en **Abrir los conectores de Claude**. O, en Claude, abre **Configuración › Conectores**.
+  </Step>
+  <Step title="Agregar el conector personalizado">
+    Haz clic en **Agregar conector personalizado**. En el nombre, escribe **Mizui**. En la dirección, pega:
+
+    ```text
+    https://api.cashing.com.br/mcp
+    ```
+
+    Haz clic en **Agregar**.
+  </Step>
+  <Step title="Hacer clic en Conectar">
+    El conector **Mizui** aparece en la lista. Haz clic en **Conectar**. La pantalla de Mizui se abre en una ventana; si lo pide, inicia sesión con el correo electrónico y la contraseña de tu cuenta de Mizui.
+  </Step>
+  <Step title="Elegir lo que Claude puede hacer">
+    Mizui muestra **Claude quiere acceder a** y el nombre de tu tienda. Revisa los permisos: ver y crear borradores vienen marcados; enviar campañas, activar automatizaciones y leer conversaciones solo si los marcas.
+
+    <img src="/images/es/cashing/integracoes/claude/autorizar-na-mizui.png" alt="Pantalla de autorización de Mizui con Claude quiere acceder a Loja Florescer, el sello Verificada, el resumen de lo que Claude podrá hacer y la lista de Permisos" />
+  </Step>
+  <Step title="Hacer clic en Conectar Claude">
+    Al final de la pantalla, haz clic en **Conectar Claude**. La ventana se cierra y vuelves a Claude, con Mizui conectada.
+
+    <img src="/images/es/cashing/integracoes/claude/autorizar-na-mizui-confirmar.png" alt="Final de la pantalla de autorización con el recuadro Tú mantienes el control y el botón Conectar Claude destacado" />
+  </Step>
+</Steps>
+
+## Hacer la primera pregunta a Claude
+
+Abre una conversación nueva en Claude y pregunta, por ejemplo:
+
+- "¿Cuánto vendí esta semana?"
+- "¿Qué clientes compraron más de 3 veces en los últimos 6 meses?"
+- "Arma un segmento con quienes compraron vestidos y no vuelven hace 60 días."
+
+Si Claude no usa Mizui por sí solo, di "usa Mizui" en la pregunta o revisa que el conector **Mizui** esté activado en la conversación.
+
+## Desconectar Claude de Mizui
+
+- **Desde Mizui:** en **Cuenta personal › Desarrolladores › Tokens de API**, haz clic en los tres puntitos de **Claude** y en **Revocar**. El acceso termina al instante.
+- **Desde Claude:** en **Configuración › Conectores**, desconecta o elimina el conector **Mizui**.
+
+## Problemas comunes con Claude
+
+### ¿Por qué no aparece Agregar conector personalizado en Claude?
+
+Porque tu plan o tu organización en Claude no habilita conectores personalizados. Consúltalo con Claude o con quien administra la cuenta de tu empresa en Claude.
+
+### ¿Por qué Mizui dice que no puedo conectar apps de IA?
+
+Porque tu función en el equipo no tiene el permiso **Apps de IA**, o el plan de Mizui no incluye las herramientas de desarrollador. Pídeselo al dueño o a un administrador de la cuenta.
+
+Más información en [Asistentes de IA](/es/cashing/integracoes/assistentes-de-ia/visao-geral).

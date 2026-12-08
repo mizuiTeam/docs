@@ -1,6 +1,6 @@
 ---
 title: "Segmentaciones"
-description: "Crea segmentaciones de clientes en Mizui por criterios, modelos listos, planilla o formulario y usa cada grupo como público de tus campañas."
+description: "Crea segmentaciones de clientes en Mizui por criterios, modelos listos, planilla o formulario, mira quién entró y usa cada grupo en tus campañas."
 ---
 
 Una **segmentación** es un grupo de clientes que separas para hablar solo con ellos. Puedes armar el grupo por reglas, por planilla, eligiendo uno a uno o con un formulario en el sitio.
@@ -10,7 +10,7 @@ Por ejemplo: "clientes que gastaron más de R$ 500 y no compran hace 60 días". 
 ## Antes de empezar
 
 - Ten un plan con Postventa. Sin él, la pantalla muestra una presentación en lugar de la lista. Mira los planes en [Planes y cobro](/es/cashing/planos-e-cobranca).
-- Ten clientes en la [base de clientes](/es/cashing/recursos/clientes/base-de-clientes).
+- Ten clientes en la [lista de clientes](/es/cashing/recursos/clientes/clientes).
 - Piensa a quién quieres llegar y por qué (ej.: "quien desapareció", "quien cumple años este mes").
 
 ## Abrir las segmentaciones
@@ -34,7 +34,7 @@ Al crear una segmentación, eliges cómo se arma la lista. El tipo no se puede c
 
 ## Crear una segmentación por criterios
 
-Un criterio es la regla que decide quién entra, como "valor total en compras mayor que R$ 500". Es el tipo más usado, porque la lista se actualiza sola.
+Un criterio es la regla que decide quién entra, como "valor total en compras mayor que R$ 500". Es el tipo más usado, porque la lista se actualiza sola. Los criterios son los mismos de **Más filtros** de la lista de clientes: mira cada uno, con ejemplo, en [Filtros de la lista de clientes](/es/cashing/recursos/clientes/filtros).
 
 <Steps>
   <Step title="Tocar Registrar">
@@ -87,13 +87,13 @@ Por ejemplo, "**Valor total en compras ($)** mayor que 500 **y** **Tiempo desde 
 Los criterios aparecen separados por tema, con búsqueda:
 
 - **Compra**: valor de la última compra, fecha de la compra, estado del pedido, cantidad de artículos, valor total en compras, tiempo desde la última compra, forma de pago, dispositivo, origen (UTM) y canal de origen de la compra.
-- **Clientes**: canal de adquisición, perfil RFM, sexo/género, día y mes del cumpleaños, todos los clientes, cliente activo, cliente nuevo, ciudad, estado, edad, datos del cliente completos, campos personalizados (**Propiedad personalizada**) y eventos enviados por la API (**Evento realizado**).
-- **Productos**: categoría, producto, marca, valor del producto, stock y Avísame.
+- **Clientes**: canal de adquisición, perfil RFM, sexo/género, día y mes del cumpleaños, todos los clientes, cliente activo (compró en los últimos 90 días), cliente nuevo (entró en los últimos 30 días), ciudad, estado, edad, datos del cliente completos, campos personalizados (**Propiedad personalizada**) y eventos enviados por la API (**Evento realizado**).
+- **Productos**: categoría, producto, valor del producto, stock y Avísame.
 - **Cupones**: usó cupón, tipo y valor del cupón.
 - **Cashback**: saldo de puntos, puntos por vencer, puntos por liberar, canje y total de puntos ganados.
 - **Leads**: origen del lead, fecha de captura y suscripción por el formulario.
 
-También hay criterios de **Instagram** y de **Creators**. Los operadores cambian según el criterio (es / no es, mayor que, entre, en los últimos N días y otros).
+Los operadores cambian según el criterio (es / no es, mayor que, entre, en los últimos N días y otros). Los criterios de **Instagram** y de **Creators** que aparecen en las automatizaciones no existen en las segmentaciones de clientes.
 
 ## Modelos listos de segmentación
 
@@ -111,7 +111,7 @@ En la ventana **Nueva segmentación**, el bloque **O empieza con un modelo listo
 | **Recuperación de clientes** | Más de 30 días desde la última compra y cliente activo |
 | **Alta frecuencia de compra** | Hasta 15 días desde la última compra |
 | **Esperando avísame** | Pidió aviso y todavía espera que el producto vuelva |
-| **Avisados por avísame** | Ya recibió el aviso de [Avísame](/es/cashing/recursos/vendas/avise-me) |
+| **Avisados por avísame** | Ya recibió el aviso de [Avísame](/es/cashing/recursos/vendas/avise-me/como-funciona) |
 
 ## Segmentaciones por planilla, manuales y por formulario
 
@@ -165,10 +165,10 @@ El menú **…** al final de cada fila de **Clientes › Segmentaciones** tiene:
 
 La segmentación se usa principalmente como público de las campañas:
 
-- **[Campañas](/es/cashing/recursos/pos-venda/campanhas)**: al crear una campaña para **Clientes**, eliges la segmentación que va a recibir el mensaje.
+- **[Campañas](/es/cashing/recursos/pos-venda/campanhas/como-funciona)**: al crear una campaña para **Clientes**, eliges la segmentación que va a recibir el mensaje.
 - **Exportación**: la acción **Exportar** de cada segmentación genera la planilla solo con sus clientes.
 - **Paneles de métricas**: en los paneles personalizados, el filtro **¿Qué clientes?** muestra los números solo de los clientes de una segmentación. Mira [Métricas](/es/cashing/recursos/metricas/visao-geral).
-- **Bienvenida de quien se suscribe**: en las segmentaciones **Por el formulario del sitio**, el disparador **Se suscribió por el formulario** de las [automatizaciones](/es/cashing/recursos/pos-venda/automacoes) se activa para quien entra en la lista.
+- **Bienvenida de quien se suscribe**: en las segmentaciones **Por el formulario del sitio**, el disparador **Se suscribió por el formulario** de las [automatizaciones](/es/cashing/recursos/pos-venda/automacoes/como-funciona) se activa para quien entra en la lista.
 
 <Info>
   Las automatizaciones no usan segmentaciones como público. Cada automatización empieza con un disparador y puede verificar condiciones en medio del flujo (valor en compras, tiempo desde la última compra, ciudad y otras). El perfil RFM y el saldo de cashback no están entre esas condiciones, y el único vínculo directo con las segmentaciones es el disparador **Se suscribió por el formulario**.
@@ -195,10 +195,10 @@ No. El tipo se elige al crearla y no cambia después. Para usar otro tipo, crea 
 ## Próximos pasos
 
 <CardGroup cols={2}>
-  <Card title="Campañas" icon="bullhorn" href="/es/cashing/recursos/pos-venda/campanhas">
+  <Card title="Campañas" icon="bullhorn" href="/es/cashing/recursos/pos-venda/campanhas/como-funciona">
     Envía un mensaje de WhatsApp o correo a tu segmentación.
   </Card>
-  <Card title="Base de clientes" icon="users" href="/es/cashing/recursos/clientes/base-de-clientes">
+  <Card title="Filtros" icon="filter" href="/es/cashing/recursos/clientes/filtros">
     Filtra la lista de clientes con los mismos criterios de las segmentaciones.
   </Card>
   <Card title="Métricas" icon="chart-line" href="/es/cashing/recursos/metricas/visao-geral">

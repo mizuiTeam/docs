@@ -1,0 +1,167 @@
+---
+title: "Métricas de las automatizaciones"
+sidebarTitle: "Métricas"
+description: "Mira cuánto vendió cada automatización de Mizui, cuántas personas entraron, dónde se detienen en el flujo y cómo usar esos números para mejorar los mensajes."
+---
+
+Después de activar una automatización, Mizui muestra lo que hizo: cuántas personas entraron, cuántos mensajes salieron, cuántos se leyeron y cuánto vendió la tienda gracias a ella. Ejemplo: la automatización **Carrito abandonado** de Loja Florescer recibió 412 personas en 30 días, y 96 de ellas compraron.
+
+Los números de las automatizaciones están en dos lugares:
+
+- **En la pantalla de cada automatización**: abre **Postventa › Automatizaciones** y haz clic en el nombre de la automatización.
+- **En las métricas de todas las automatizaciones juntas**: en **Métricas › Postventa › Automatizaciones**, o con el botón **Ver métricas** (el ícono de gráfico) arriba de la lista de automatizaciones.
+
+Para crear y activar una automatización, consulta [Cómo funcionan las automatizaciones](/es/cashing/recursos/pos-venda/automacoes/como-funciona).
+
+## Palabras que aparecen en esta página
+
+- **Período**: las fechas que muestra la pantalla. Por defecto, **Últimos 30 días**. Cámbialo en el botón de calendario, arriba.
+- **Período anterior**: la misma cantidad de días justo antes. Con **Últimos 30 días**, es el mes anterior a ese. El texto en verde o rojo debajo de un número compara los dos.
+- **Conversión**: la parte de las personas que compró. Si entraron 100 personas y compraron 20, la conversión es 20%.
+- **Ticket promedio**: el valor medio de cada pedido. Ingresos de R$ 1.000 en 5 pedidos dan un ticket promedio de R$ 200.
+- **UTM**: una etiqueta invisible que Mizui pone en los enlaces de los mensajes. Cuando la persona hace clic y compra, la etiqueta indica que la venta vino de la automatización.
+
+## Los cuatro números de arriba de la automatización
+
+Al abrir una automatización, arriba aparecen cuatro números del período:
+
+| Número | Qué quiere decir |
+| --- | --- |
+| **Entraron** | Cuántas personas cumplieron el disparador y entraron en el flujo. Debajo, la comparación con el período anterior. |
+| **En el flujo ahora** | Cuántas personas todavía están pasando por los pasos en este momento. Debajo, cuántas terminaron el flujo en el período. |
+| **Mensajes enviados** | Cuántos mensajes envió la automatización. Debajo, cuántos se entregaron y el porcentaje. |
+| **Conversión** | La parte de quienes entraron que compró. Debajo, cuántos pedidos fueron. |
+
+Justo debajo hay cinco pestañas: **Resumen**, **Día a día**, **Lo que hizo cada paso**, **Historial** y **Pedidos**.
+
+## Resumen: cuánto vendió la automatización
+
+La pestaña **Resumen** muestra las **Ventas** de la automatización en el período: **Ingresos** (el total vendido), **Pedidos** y **Ticket promedio**, cada uno comparado con el período anterior.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/visao-geral-da-automacao.png" alt="Pantalla de la automatización Carrito abandonado con Entraron 412, En el flujo ahora 38, Conversión 23.3% y las ventas de la pestaña Resumen" />
+
+Mizui cuenta como venta de la automatización el pedido pagado de quien llegó a la tienda por un enlace de la automatización o usó un cupón generado por ella. Cada pedido cuenta una vez.
+
+En **De dónde vinieron**, ves cómo llegaron las ventas:
+
+- **Por enlace (UTM)**: la persona hizo clic en un enlace del mensaje y compró.
+- **Por cupón**: la persona usó el cupón que creó la automatización.
+
+Un pedido con enlace y cupón de la automatización cuenta en los dos. El cuadro **Lo que dicen los números** resume lo más importante en frases simples, como "Las ventas de la automatización subieron 16,6% frente al período anterior".
+
+### Los números de cada canal
+
+Más abajo, en la misma pestaña, cada canal que usa la automatización tiene una tarjeta:
+
+- **WhatsApp**: **Enviados**, **Entrega** (cuántos llegaron al celular), **Lectura** (cuántos se abrieron), **Respuestas** (toques en los botones de respuesta rápida) y **Fallas en el envío**.
+- **Correo**: **Enviados**, **Entrega**, **Apertura**, **Clics** y los **Problemas**: **Rebotaron (bounce)** (el correo no existe o lo rechazó), **Marcaron como spam**, **Bajas** y **Fallas en el envío**.
+- **Cupones**: **Generados** (cuántos cupones creó la automatización), **Usados** y **Ventas con cupón**.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/numeros-por-canal.png" alt="Tarjetas WhatsApp y Cupones de la automatización Carrito abandonado con 689 mensajes enviados, 97.4% de entrega, 80.2% de lectura, 214 cupones generados y 28.5% usados" />
+
+## Día a día: el resultado de cada día
+
+La pestaña **Día a día** muestra, en un gráfico, cuántas personas entraron (las barras moradas) y cuánto vendió la automatización (la línea verde) cada día del período.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/dia-a-dia.png" alt="Pestaña Día a día de la automatización Carrito abandonado con barras de quién entró y la línea de ventas de cada día" />
+
+Usa el gráfico para encontrar días fuera de lo normal. Un día con mucha gente entrando y pocas ventas puede indicar un problema en la tienda (sitio lento, producto agotado) o un mensaje que no llegó.
+
+## Lo que hizo cada paso: dónde se detienen las personas
+
+La pestaña **Lo que hizo cada paso** muestra el flujo con los números de cada paso: cuántos mensajes se enviaron, entregaron y leyeron, cuántos fallaron, cuántos se omitieron y cuántas personas están esperando ahí ahora. En las verificaciones (**Si**), aparece cuántas personas fueron por **Sí** y por **No**.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/o-que-cada-etapa-fez.png" alt="Pestaña Lo que hizo cada paso con 405 mensajes enviados en el recordatorio, 38 personas esperando y la división Sí 214 y No 153 en la verificación" />
+
+Un mensaje **omitido** no salió, pero el flujo siguió. Pasa, por ejemplo, cuando falta un dato del mensaje o el cliente se dio de baja. El motivo de cada persona aparece en el **Historial**.
+
+## Historial: cada persona que entró
+
+La pestaña **Historial** lista cada persona que entró y dónde está ahora:
+
+- **En el flujo**: todavía está pasando por los pasos.
+- **Terminó**: llegó al final.
+- **Cancelada**: salió antes del final, por ejemplo porque compró.
+- **Con falla**: algo salió mal, como un número de WhatsApp inválido.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/historico-de-quem-entrou.png" alt="Pestaña Historial con la lista de clientes, el estado de cada uno y dónde está en el flujo" />
+
+Haz clic en el nombre de una persona para ver todo lo que le pasó, en orden: cuándo entró, cada mensaje (enviado, entregado y leído), cada espera, el cupón que ganó y cuándo terminó.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/linha-do-tempo-do-cliente.png" alt="Ventana Qué pasó con la línea de tiempo de la clienta Juliana Moreira: entró por el carrito abandonado, recibió el recordatorio, esperó 1 día, recibió el cupón y terminó el flujo" />
+
+## Pedidos: las ventas de la automatización
+
+La pestaña **Pedidos** lista los pedidos pagados que vinieron de la automatización, con el código del pedido, el cliente, el estado, la fecha y el valor. Usa la búsqueda y los filtros **Todos**, **Pagado**, **Esperando el pago** y **Vencido** para separarlos.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/pedidos-da-automacao.png" alt="Pestaña Pedidos de la automatización Carrito abandonado con la lista de pedidos pagados, el cliente, la fecha y el valor de cada uno" />
+
+## Métricas de todas las automatizaciones juntas
+
+La pantalla **Métricas › Postventa › Automatizaciones** suma todas las automatizaciones de la tienda. Para abrirla, haz clic en el ícono de gráfico (**Ver métricas**) arriba de **Postventa › Automatizaciones**.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/botao-ver-metricas.png" alt="Lista de automatizaciones con el botón Ver métricas, el ícono de gráfico junto a Registrar, destacado" />
+
+Arriba hay cuatro números del período:
+
+- **Ventas**: el total de los pedidos pagados que vinieron de las automatizaciones.
+- **Pedidos**: cuántos pedidos fueron.
+- **Mensajes enviados**: cuántos mensajes enviaron todas las automatizaciones.
+- **Mensajes que se volvieron pedido**: la parte de los mensajes que terminó en compra. Con 1.000 mensajes y 35 pedidos, son 3,5%.
+
+Justo debajo, el gráfico **Día a día** muestra las ventas y los mensajes de cada día, y el cuadro **Lo que funcionó** resume lo que cambió en el período.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/metricas-de-todas-as-automacoes.png" alt="Métricas de las automatizaciones con ventas, pedidos, mensajes enviados, mensajes que se volvieron pedido, el gráfico Día a día y el cuadro Lo que funcionó" />
+
+Más abajo están:
+
+- **Del interés a la compra**: el camino de los mensajes, de **Enviados** a **Entregados**, **Leídos**, **Con clic** y **Compraron**, con el porcentaje que siguió de un paso al otro.
+- **Mensajes por canal**: cuántos mensajes salieron por WhatsApp y cuántos por correo.
+- **Automatizaciones que más vendieron**: cada automatización con los mensajes enviados, los pedidos, los mensajes que se volvieron pedido y las ventas.
+- **Cómo llegaron las ventas**: el motivo por el que cada venta cuenta para las automatizaciones.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/caminho-e-ranking-das-automacoes.png" alt="Tarjetas Del interés a la compra, Mensajes por canal, Automatizaciones que más vendieron con Carrito abandonado en primer lugar y Cómo llegaron las ventas" />
+
+### ¿Qué significa cada línea de Cómo llegaron las ventas?
+
+Cada línea dice por qué un pedido cuenta como venta de las automatizaciones:
+
+| Línea | Qué pasó |
+| --- | --- |
+| **Hizo clic en el enlace** | El cliente hizo clic en un enlace del mensaje y compró. |
+| **Mensaje del propio pedido** | El mensaje hablaba de ese pedido (carrito abandonado, Pix o boleto pendiente) y se pagó después del mensaje. |
+| **Cupón generado** | El cliente usó un cupón creado por la automatización. |
+| **Recibió y compró en hasta 3 días** | El cliente recibió el mensaje y compró en hasta 3 días, sin hacer clic y sin ser el mismo pedido. Solo cuenta el último mensaje antes de la compra. |
+
+Cuando el mismo pedido encaja en más de una línea, cuenta solo en la más segura, en este orden: enlace, mensaje del propio pedido, recibió y compró.
+
+## Cómo usar las métricas para mejorar las automatizaciones
+
+- **¿Entra mucha gente y compra poca?** Mira la pestaña **Lo que hizo cada paso**. Si el mensaje se lee y nadie hace clic, cambia el texto o el botón. Si pocos lo leen, prueba otro horario en **Configuración**.
+- **¿La entrega de WhatsApp está baja?** Los números inválidos y los bloqueos de Meta suelen ser la causa. Mira los motivos en el **Historial**.
+- **¿Rebotan muchos correos (bounce)?** Por encima del 5%, los proveedores empiezan a enviar tus correos a spam. Revisa las direcciones de la base.
+- **¿Se generan cupones y se usan poco?** Prueba un descuento mayor, un plazo más largo o un recordatorio antes de que venza.
+- **¿Qué automatización merece más atención?** En **Automatizaciones que más vendieron**, compara los **Mensajes que se volvieron pedido**. La que vende poco para muchos mensajes es la primera que conviene revisar.
+
+## ¿Por qué un cliente no entró en la automatización?
+
+Normalmente, el cliente no entró porque cumplió el disparador antes de que se activara la automatización, o porque la automatización estaba apagada. Para descubrir el motivo exacto, abre la automatización, ve a la pestaña **Historial** y haz clic en **¿Por qué alguien no entró?**.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/metricas/por-que-alguem-nao-entrou.png" alt="Pestaña Historial con el botón ¿Por qué alguien no entró? destacado" />
+
+Elige el cliente. Mizui muestra qué le pasó en esa automatización, con las mismas reglas del envío. Algunos motivos posibles: **Automatización apagada**, **El disparador no ocurrió**, **Todavía en la cola** y **Pedido anterior a la automatización**.
+
+## ¿Por qué aparece Con falla en el historial?
+
+**Con falla** quiere decir que Mizui no pudo completar un paso para esa persona. El motivo más común es un número de WhatsApp inválido en el registro del cliente. Haz clic en la persona en el **Historial** para ver en qué paso hubo un error.
+
+## ¿Por qué las ventas de la automatización no coinciden con la facturación de la tienda?
+
+Porque la automatización solo cuenta los pedidos pagados que vinieron de ella: por un enlace del mensaje, por un cupón que generó o, en las métricas de todas las automatizaciones, por un mensaje recibido hasta 3 días antes de la compra. Los pedidos de quien nunca recibió el mensaje no entran. Los pedidos cancelados también salen de la cuenta.
+
+## Próximos pasos
+
+- [Cómo funcionan las automatizaciones](/es/cashing/recursos/pos-venda/automacoes/como-funciona): crea, ajusta y activa una automatización.
+- [Métricas del Giftback](/es/cashing/recursos/pos-venda/giftback/metricas): mira los cupones de regalo generados y usados.
+- [Métricas de las campañas](/es/cashing/recursos/pos-venda/campanhas/metricas): compara con los envíos puntuales de la tienda.
+- [Visión general de las métricas](/es/cashing/recursos/metricas/visao-geral): mira lo que toda la postventa trajo a la tienda.

@@ -1,0 +1,80 @@
+---
+title: "Reglas de atención del número"
+description: "Configura las reglas de cada número de WhatsApp en Mizui: metas de respuesta, etiquetas de urgencia, lectura, quién la asume y cierre automático."
+---
+
+Cada número de WhatsApp tiene reglas de atención propias, en la pestaña **Atención** de la pantalla del número. Definen las metas de tiempo, las etiquetas de urgencia, cómo se comportan las conversaciones en la bandeja de entrada y cuándo una atención detenida se cierra sola.
+
+Ejemplo: Loja Florescer quiere responder a todo cliente del número **Atendimento** en hasta 15 minutos. Pone la meta **Primera respuesta en hasta** 15 minutos y crea las etiquetas **Esperando** (15 min), **Atrasada** (1 h) y **Urgente** (4 h). En la bandeja de entrada, el equipo ve al instante quién espera demasiado.
+
+## Abrir las reglas de atención de un número
+
+<Steps>
+  <Step title="Ir a los números de WhatsApp">
+    Ve a **Aplicaciones › Canales de comunicación › WhatsApp**.
+  </Step>
+  <Step title="Abrir el número">
+    Haz clic en el número que quieres ajustar.
+  </Step>
+  <Step title="Abrir la pestaña Atención">
+    Haz clic en la pestaña **Atención**. Ajusta lo que quieras y guarda.
+    Aparece el aviso **Atención guardada. Las métricas se recalcularon.**
+  </Step>
+</Steps>
+
+Cómo conectar y configurar el número en sí está en [WhatsApp](/es/cashing/integracoes/canais/whatsapp).
+
+## Metas de tiempo de la atención
+
+<img src="/images/es/cashing/recursos/conversas/equipe-e-regras/regras-do-numero/metas-e-etiquetas-de-urgencia.png" alt="Secciones Metas, con Primera respuesta en hasta 15 minutos y Cerrar en hasta 24 horas, y Etiquetas de urgencia, con la regla de espera y las etiquetas Esperando, Atrasada y Urgente" />
+
+- **Primera respuesta en hasta**: desde que el cliente escribe hasta que alguien del equipo responde. De 1 a 1.440 minutos.
+- **Cerrar en hasta**: desde el inicio de la atención hasta que se cierra. De 1 a 720 horas.
+
+Las [métricas de la atención](/es/cashing/recursos/conversas/equipe-e-regras/metricas-do-atendimento) muestran cuánto de la atención queda dentro de las metas. Con las metas desactivadas, las conversaciones del número quedan fuera de esa cuenta. Los tiempos cuentan solo el [horario de atención](/es/cashing/recursos/conversas/equipe-e-regras/horario-de-atendimento).
+
+## Etiquetas de urgencia
+
+En la bandeja de entrada, la conversación recibe la etiqueta cuando el cliente espera respuesta hace cierto tiempo. Son hasta 3 etiquetas por número, cada una con **Nombre**, el tiempo (**Después de**) y el **Color**: **Amarillo**, **Naranja** o **Rojo**. La **Regla de espera** muestra su orden.
+
+Haz clic en **Agregar etiqueta** para crear una y, en el menú **⋯** de cada etiqueta, en **Editar etiqueta** o **Quitar**. El atajo **Atrasadas**, en la bandeja de entrada, reúne las conversaciones que pasaron la primera etiqueta.
+
+## Firma y comportamiento de las conversaciones
+
+<img src="/images/es/cashing/recursos/conversas/equipe-e-regras/regras-do-numero/conversas-do-numero.png" alt="Secciones Firma de quien atiende, con el ejemplo de mensaje firmado, y Conversaciones, con Quién ve las conversaciones, Queda leída para el equipo, Check azul para el cliente y otras opciones" />
+
+| Opción | Qué hace |
+| --- | --- |
+| **Firma de quien atiende** | Cada mensaje sale con el nombre de quien respondió en negrita en la primera línea. |
+| **Quién ve las conversaciones** | **Todo el equipo** o **Solo quien atiende**. Consulta [Equipos y quién ve cada conversación](/es/cashing/recursos/conversas/equipe-e-regras/equipes-e-visibilidade). |
+| **Queda leída para el equipo** | **Al abrir** (como en un chat) o **Al responder** (abrir solo para mirar no la saca de las no leídas). |
+| **Check azul para el cliente** | **Con la lectura**, **Al responder** (evita el "lo vio y no respondió") o **Nunca**. |
+| **Transferida vuelve a no leída** | Con el cliente esperando, quien recibe la conversación la ve como no leída hasta abrirla. |
+| **Quien responde la asume** | Quien responde una conversación sin responsable pasa a ser el responsable. Desactívalo para repartir solo por la cola. |
+| **Mostrar “escribiendo…”** | El cliente ve "escribiendo…" mientras alguien del equipo o el agente de IA escribe. Sin el check azul, WhatsApp no muestra el "escribiendo…". |
+
+## Cierre automático
+
+<img src="/images/es/cashing/recursos/conversas/equipe-e-regras/regras-do-numero/encerramento-automatico.png" alt="Sección Cierre automático con El cliente no volvió en 24 horas y El cliente quedó sin respuesta en 0" />
+
+La atención detenida sale de la cola sola. El próximo mensaje del cliente abre una atención nueva.
+
+- **El cliente no volvió**: la tienda habló por último y el cliente desapareció. Se cierra después de las horas que definas.
+- **El cliente quedó sin respuesta**: el cliente habló por último y nadie respondió. Cuenta como cerrada sin respuesta en las métricas.
+
+Los dos van de 0 a 2.160 horas, y 0 no cierra en ese caso.
+
+## Horario y motivos del número
+
+La misma pestaña tiene el **Horario de atención** del número y los **Motivos de atención** que aparecen en él. Consulta [Horario de atención](/es/cashing/recursos/conversas/equipe-e-regras/horario-de-atendimento) y [Motivos de atención](/es/cashing/recursos/conversas/equipe-e-regras/motivos-de-atendimento).
+
+## Próximos pasos
+
+<CardGroup cols={2}>
+  <Card title="Métricas de la atención" href="/es/cashing/recursos/conversas/equipe-e-regras/metricas-do-atendimento">
+    Ve si el equipo está dentro de las metas.
+  </Card>
+  <Card title="WhatsApp" href="/es/cashing/integracoes/canais/whatsapp">
+    Conecta y configura el número de la tienda.
+  </Card>
+</CardGroup>

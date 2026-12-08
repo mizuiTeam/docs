@@ -1,0 +1,101 @@
+---
+title: "Bagy"
+description: "Paso a paso para crear una API en Bagy, copiar el token de acceso y conectar tu tienda Bagy a Mizui, con qué revisar y los errores más comunes."
+---
+
+import AbrirAplicativos from '/es/snippets/cashing/abrir-aplicativos.mdx';
+
+Para conectar Bagy, creas una **API** en el panel de Bagy, copias su **token de acceso** y lo pegas en Mizui. Una API, aquí, es solo una "llave" que permite a Mizui leer y actualizar los datos de tu tienda.
+
+## Qué hace la conexión con Bagy
+
+Con Bagy conectada, Mizui:
+
+- **trae los productos, los pedidos y los clientes** de la tienda. La primera vez importa el historial; después, la propia Bagy le avisa a Mizui de cada pedido o producto nuevo;
+- **crea los cupones** que Mizui usa en el cashback, el giftback y las campañas, directamente en Bagy;
+- **instala en la tienda el script de Mizui**, que muestra las herramientas de conversión (cupones, regalos, envío y las demás). No tienes que tocar el tema.
+
+## Antes de conectar Bagy
+
+- **Acceso de administrador de la tienda en Bagy**, para crear la API.
+- **Una cuenta en Mizui.** Si todavía no tienes, créala en [app.cashing.com.br/register](https://app.cashing.com.br/register).
+- **Ninguna otra plataforma de e-commerce conectada en Mizui.** Mizui mantiene una tienda online a la vez.
+
+<Warning>
+  Bagy cobra un valor mensual por cada API creada en la tienda. Revisa el valor en la pantalla **APIs e Webhooks** (APIs y webhooks) de Bagy antes de crearla.
+</Warning>
+
+## Crear la API y copiar el token en Bagy
+
+Entra en el panel de tu tienda en Bagy.
+
+<Steps>
+  <Step title="Abrir APIs y webhooks">
+    En el menú de Bagy, haz clic en **Configurações** (Configuración) y luego en **APIs e Webhooks**.
+
+    <img src="/images/cashing/integracoes/bagy/menu-apis-e-webhooks.png" alt="Menú de Bagy con Configurações marcado como 1 y APIs e Webhooks marcado como 2" />
+  </Step>
+  <Step title="Hacer clic en Adicionar API">
+    En el recuadro **APIs**, haz clic en **Adicionar API** (Agregar API). Si la tienda ya tiene una API de Mizui en la lista, haz clic en **Editar** en ella y pasa al paso 4.
+
+    <img src="/images/cashing/integracoes/bagy/apis-e-webhooks.png" alt="Pantalla APIs e Webhooks de Bagy con la lista de APIs, la API Mizui con el botón Editar destacado y el botón Adicionar API" />
+  </Step>
+  <Step title="Ponerle el nombre Mizui y agregarla">
+    En **Nome da API** (Nombre de la API), escribe **Mizui** y haz clic en **Adicionar** (Agregar). El nombre es solo para que reconozcas la API después.
+
+    <img src="/images/cashing/integracoes/bagy/adicionar-api.png" alt="Panel Adicionar API de Bagy con el campo Nome da API completado con Mizui marcado como 1 y el botón Adicionar marcado como 2" />
+  </Step>
+  <Step title="Copiar el token de acceso">
+    En la pantalla de la API, en **Token de acesso** (Token de acceso), haz clic en **Copiar**.
+
+    <img src="/images/cashing/integracoes/bagy/copiar-token-da-api.png" alt="Pantalla de la API Mizui en Bagy con el Token de acesso y el botón Copiar destacado" />
+  </Step>
+</Steps>
+
+## Conectar Bagy en Mizui
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Hacer clic en Conectar en la tarjeta de Bagy">
+    Haz clic en el filtro **E-commerce** y luego en **Conectar** en la tarjeta de **Bagy**.
+
+    <img src="/images/es/cashing/integracoes/bagy/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por E-commerce con la tarjeta de Bagy destacada" />
+  </Step>
+  <Step title="Pegar el token y hacer clic en Conectar">
+    En el panel que se abre, pega el token en **Token de acesso** y haz clic en **Conectar**.
+
+    <img src="/images/es/cashing/integracoes/bagy/conectar-na-mizui.png" alt="Panel de Bagy en Mizui con el campo Token de acesso marcado como 1 y el botón Conectar marcado como 2" />
+  </Step>
+</Steps>
+
+## ¿Cómo sé si Bagy quedó conectada?
+
+Abre **Aplicaciones** de nuevo. Bagy aparece en la sección **Conectadas**. Haz clic en **Gestionar** en la tarjeta para ver **Conectada desde** y **Tienda en la plataforma** (el número de tu tienda en Bagy).
+
+<img src="/images/es/cashing/integracoes/bagy/conectado-na-mizui.png" alt="Panel de Bagy conectada en Mizui con Conectada desde, Tienda en la plataforma, Actualizar credenciales y el botón Desconectar" />
+
+Mientras Mizui importa el historial, el panel muestra el aviso **Sincronización en curso**. En tiendas con muchos pedidos, la primera importación puede tardar algunas horas.
+
+## Cambiar de tienda o de token de Bagy
+
+En el panel de Bagy dentro de Mizui, abre **Actualizar credenciales**, pega el token nuevo en **Token de acesso** y haz clic en **Guardar credenciales**. Hazlo también si usas **Resetar token** (Restablecer token) en Bagy: el token anterior deja de funcionar al instante.
+
+## Desconectar Bagy de Mizui
+
+En **Aplicaciones**, haz clic en **Gestionar** en la tarjeta de Bagy, luego en **Desconectar**, y confirma. La acción no se puede deshacer: se borran las configuraciones de la integración, Mizui retira el script y los avisos de la tienda y los pedidos nuevos dejan de llegar. Después, si ya no vas a usar la API, bórrala en **APIs e Webhooks**, en Bagy, para que deje de cobrarse.
+
+## Problemas comunes con Bagy
+
+### ¿Por qué Mizui no acepta el token de Bagy?
+
+Porque el token está incompleto o ya no es válido. El token de Bagy es largo: usa el botón **Copiar** de Bagy en lugar de seleccionar el texto. Si restableciste el token o desactivaste la API en Bagy, copia el token nuevo.
+
+### ¿Por qué Mizui dice que la tienda ya está integrada en otra cuenta?
+
+Porque esa tienda de Bagy ya está conectada a otra cuenta de Mizui, y cada tienda solo puede estar conectada a una cuenta. Desconecta la tienda en la otra cuenta de Mizui e intenta de nuevo.
+
+### ¿Por qué aparece Cambiar de plataforma en la tarjeta de Bagy?
+
+Porque otra plataforma de e-commerce ya está conectada en tu cuenta. Desconecta la plataforma actual y luego conecta Bagy.
+
+¿Todavía tienes dudas? Usa el enlace **¿Necesitas ayuda? Habla con nosotros**, en el panel de Bagy dentro de Mizui.

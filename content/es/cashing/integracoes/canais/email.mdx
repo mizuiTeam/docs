@@ -1,0 +1,81 @@
+---
+title: "Correo electrónico"
+description: "Paso a paso para registrar el dominio y el remitente de correo de la tienda en Mizui, publicar los registros DNS y enviar campañas y automatizaciones."
+---
+
+import AbrirAplicativos from '/es/snippets/cashing/abrir-aplicativos.mdx';
+
+Para que Mizui envíe campañas y automatizaciones por correo electrónico, registras un **remitente** con el dominio de tu tienda, como `contato@lojaflorescer.com.br`, y confirmas que el dominio es tuyo. El dominio es la dirección del sitio, sin el `www`: en Loja Florescer, `lojaflorescer.com.br`.
+
+Los correos gratuitos, como Gmail, Hotmail y Outlook, no se pueden usar como remitente.
+
+## Antes de registrar el correo de la tienda
+
+- **Un dominio propio de la tienda**, como `lojaflorescer.com.br`. Un dominio solo puede estar conectado a una cuenta de Mizui.
+- **Acceso al panel donde se administra el dominio** (Registro.br, Cloudflare, GoDaddy, Hostinger u otro), para publicar los registros DNS. Si de eso se encarga una agencia, pídele ayuda en el paso de los registros.
+
+## Registrar el dominio y el remitente
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Abrir la tarjeta de Correo">
+    Haz clic en el filtro **Marketing** y luego en **Conectar** en la tarjeta **Correo** (o en **Gestionar**, si ya hay un remitente).
+
+    <img src="/images/es/cashing/integracoes/email/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por Marketing con la tarjeta de Correo destacada" />
+  </Step>
+  <Step title="Ingresar el dominio">
+    En **Dominio**, escribe solo el dominio de la tienda, sin `www` y sin `https`, por ejemplo `lojaflorescer.com.br`.
+  </Step>
+  <Step title="Crear el remitente">
+    En **Correo de envío**, escribe lo que va antes de la @, como `contacto`, `noresponder` o `promociones`. En **Nombre del remitente**, escribe el nombre que el cliente ve en la bandeja de entrada, como "Loja Florescer". Haz clic en **Crear remitente**.
+  </Step>
+  <Step title="Publicar los registros DNS">
+    Mizui muestra los **Registros DNS**. Entra en el sitio donde administras el dominio, abre el área de DNS (también llamada Zona DNS) y crea un registro para cada ítem, copiando el **Tipo**, el **Nombre (o Host)** y el **Valor** exactamente como aparecen.
+  </Step>
+  <Step title="Verificar el dominio">
+    Vuelve a Mizui y haz clic en **Verificar ahora**. Si prefieres, cierra y vuelve después con el botón **Registros DNS**.
+  </Step>
+</Steps>
+
+## ¿Qué registros DNS son obligatorios para el correo de la tienda?
+
+Los 3 registros del grupo **Registros para habilitar el envío** son obligatorios: confirman que el dominio es tuyo. Sin ellos, los correos no pueden enviarse.
+
+Los del grupo **Registros para mejorar la entrega** son opcionales, pero reducen la probabilidad de que los correos caigan en spam. Crea el DMARC solo si el dominio aún no tiene uno.
+
+Si el panel de tu dominio pide el nombre completo del registro, Mizui muestra el nombre completo que debes usar.
+
+## ¿Cómo saber si el correo de la tienda está listo?
+
+Abre la tarjeta **Correo** en **Aplicaciones**. Se abre la pantalla **Canales de Correo Electrónico**, con los dominios y los remitentes. Cuando el dominio aparece como **Verificado**, sus remitentes ya se pueden usar en plantillas, campañas y automatizaciones.
+
+<img src="/images/es/cashing/integracoes/email/canais-de-email.png" alt="Pantalla Canales de Correo Electrónico con el dominio lojaflorescer.com.br verificado, el remitente Loja Florescer y el botón Agregar remitente" />
+
+Mientras tanto, el dominio queda en **Esperando DNS**. La confirmación suele tardar de minutos a algunas horas y, en algunos casos, hasta 72 horas. Mizui verifica sola cada 10 minutos.
+
+## Crear otro remitente u otro dominio
+
+En la pantalla **Canales de Correo Electrónico**, haz clic en **Agregar remitente** y elige:
+
+- **Agregar remitente**: un correo nuevo en un dominio que ya registraste, como `promociones@lojaflorescer.com.br`. No hace falta publicar registros otra vez.
+- **Agregar dominio**: un dominio nuevo, que necesita sus propios registros DNS.
+
+## Quitar un remitente de correo
+
+En la pantalla **Canales de Correo Electrónico**, haz clic en los tres puntitos del remitente y en **Quitar remitente**. Ese correo deja de enviar campañas y automatizaciones, y las plantillas que lo usan necesitan otro remitente.
+
+<Warning>
+  Si es el último remitente del dominio, se borra la verificación del dominio. Un nuevo registro genera registros DNS nuevos, que hay que publicar otra vez.
+</Warning>
+
+## Problemas comunes con el correo de la tienda
+
+### ¿Por qué el remitente sigue en Esperando DNS?
+
+Porque el dominio todavía no se confirmó. Revisa que los 3 registros obligatorios estén creados exactamente como aparecen en **Registros DNS**, sin espacios de más y con el tipo correcto. Después de publicarlos, la confirmación puede tardar hasta 72 horas.
+
+### ¿Por qué Mizui no acepta mi correo de Gmail?
+
+Porque los correos gratuitos (Gmail, Hotmail, Outlook) no pueden ser remitentes. Usa el dominio del sitio de tu tienda.
+
+Consulta también [Campañas](/es/cashing/recursos/pos-venda/campanhas/como-funciona) y [Mensajes listos](/es/cashing/recursos/pos-venda/modelos-de-mensagem/como-funciona).

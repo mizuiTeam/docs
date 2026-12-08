@@ -1,0 +1,90 @@
+---
+title: "Loja Integrada"
+description: "Paso a paso para generar la clave de API en Loja Integrada y conectar la tienda a Mizui con la URL de la tienda, qué revisar y errores comunes."
+---
+
+import AbrirAplicativos from '/es/snippets/cashing/abrir-aplicativos.mdx';
+
+Para conectar Loja Integrada, generas una **clave de API** en el panel de Loja Integrada y la pegas en Mizui junto con la **URL de la tienda**. La clave de API es un código que permite a Mizui leer y actualizar los datos de tu tienda.
+
+<Note>
+  En el catálogo de Mizui, la tarjeta puede aparecer escrita "Lojaintegrada", todo junto. Es la misma Loja Integrada.
+</Note>
+
+## Qué hace la conexión con Loja Integrada
+
+Con Loja Integrada conectada, Mizui:
+
+- **trae los productos, los pedidos y los clientes** de la tienda. La primera vez importa el historial; después, la propia Loja Integrada le avisa a Mizui de cada pedido o producto nuevo;
+- **crea los cupones** que Mizui usa en el cashback, el giftback y las campañas, directamente en Loja Integrada;
+- **instala en la tienda el script de Mizui**, que muestra las herramientas de conversión (cupones, regalos, envío y las demás). No tienes que tocar el tema.
+
+## Antes de conectar Loja Integrada
+
+- **Acceso de administrador de la tienda en Loja Integrada**, para generar la clave de API. Loja Integrada puede habilitar la clave de API solo en algunos planes: si la opción no aparece, consúltalo con ella.
+- **Una cuenta en Mizui.** Si todavía no tienes, créala en [app.cashing.com.br/register](https://app.cashing.com.br/register).
+- **Ninguna otra plataforma de e-commerce conectada en Mizui.** Mizui mantiene una tienda online a la vez.
+
+## Generar la clave de API en Loja Integrada
+
+Entra en el panel de tu tienda en [app.lojaintegrada.com.br/painel](https://app.lojaintegrada.com.br/painel/).
+
+<Steps>
+  <Step title="Abrir la clave de API">
+    En el menú de Loja Integrada, abre **Configurações** (Configuración) y luego **Chave de API** (Clave de API).
+  </Step>
+  <Step title="Registrar una clave nueva">
+    Haz clic en **Cadastrar nova chave** (Registrar nueva clave). En el nombre, escribe **Mizui**, para reconocer la clave después, y haz clic en **Cadastrar** (Registrar).
+  </Step>
+  <Step title="Copiar la clave de API">
+    Copia el código de la clave que aparece en la pantalla. Ten a mano también la dirección del sitio de la tienda, como `https://www.lojaflorescer.com.br`.
+  </Step>
+</Steps>
+
+## Conectar Loja Integrada en Mizui
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Hacer clic en Conectar en la tarjeta de Loja Integrada">
+    Haz clic en el filtro **E-commerce** y luego en **Conectar** en la tarjeta de **Loja Integrada**.
+
+    <img src="/images/es/cashing/integracoes/loja-integrada/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por E-commerce con la tarjeta de Loja Integrada destacada" />
+  </Step>
+  <Step title="Pegar la URL y la clave y hacer clic en Conectar">
+    En el panel que se abre, completa **URL da loja** (URL de la tienda) con la dirección del sitio y **Chave de API** (Clave de API) con la clave que copiaste. Haz clic en **Conectar**.
+
+    <img src="/images/es/cashing/integracoes/loja-integrada/conectar-na-mizui.png" alt="Panel de Loja Integrada en Mizui con el campo URL da loja marcado como 1, el campo Chave de API marcado como 2 y el botón Conectar marcado como 3" />
+  </Step>
+</Steps>
+
+## ¿Cómo sé si Loja Integrada quedó conectada?
+
+Abre **Aplicaciones** de nuevo. Loja Integrada aparece en la sección **Conectadas**. Haz clic en **Gestionar** en la tarjeta para ver **Conectada desde** y **Tienda en la plataforma** (el número de tu tienda en Loja Integrada).
+
+<img src="/images/es/cashing/integracoes/loja-integrada/conectado-na-mizui.png" alt="Panel de Loja Integrada conectada en Mizui con Conectada desde, Tienda en la plataforma, Actualizar credenciales y el botón Desconectar" />
+
+Mientras Mizui importa el historial, el panel muestra el aviso **Sincronización en curso**. En tiendas con muchos pedidos, la primera importación puede tardar algunas horas.
+
+## Cambiar de tienda o de clave de Loja Integrada
+
+En el panel de Loja Integrada dentro de Mizui, abre **Actualizar credenciales**, completa la **URL da loja** y la **Chave de API** nuevas y haz clic en **Guardar credenciales**. Hazlo también si borras la clave anterior en Loja Integrada.
+
+## Desconectar Loja Integrada de Mizui
+
+En **Aplicaciones**, haz clic en **Gestionar** en la tarjeta de Loja Integrada, luego en **Desconectar**, y confirma. La acción no se puede deshacer: se borran las configuraciones de la integración, Mizui retira el script y los avisos de la tienda y los pedidos nuevos dejan de llegar. Si ya no vas a usar la clave, bórrala en **Configurações › Chave de API**, en Loja Integrada.
+
+## Problemas comunes con Loja Integrada
+
+### ¿Por qué Mizui dice que no fue posible autenticar con Loja Integrada?
+
+Porque la clave de API no funcionó. Revisa que hayas copiado la clave completa, sin espacios al principio ni al final, y que no se haya borrado en Loja Integrada. Si tienes dudas, registra una clave nueva e intenta de nuevo.
+
+### ¿Por qué Mizui dice que la tienda ya está integrada en otra cuenta?
+
+Porque esa tienda ya está conectada a otra cuenta de Mizui, y cada tienda solo puede estar conectada a una cuenta. Desconecta la tienda en la otra cuenta de Mizui e intenta de nuevo.
+
+### ¿Por qué aparece Cambiar de plataforma en la tarjeta de Loja Integrada?
+
+Porque otra plataforma de e-commerce ya está conectada en tu cuenta. Desconecta la plataforma actual y luego conecta Loja Integrada.
+
+¿Todavía tienes dudas? Usa el enlace **¿Necesitas ayuda? Habla con nosotros**, en el panel de Loja Integrada dentro de Mizui.

@@ -1,9 +1,6 @@
-// Prints da área: clientes-metricas (Base de clientes, Segmentações e Métricas).
-import { highlight, areaOf, t } from '../helpers.mjs';
-import { CUSTOMERS } from '../mock/data.mjs';
+// Prints da área: clientes-metricas (Segmentações e Métricas). A lista e a ficha de clientes ficam em clientes-2.mjs.
+import { highlight, t } from '../helpers.mjs';
 
-const CUSTOMER = 70006;
-const BASE = 'cashing/recursos/clientes/base-de-clientes';
 const SEG = 'cashing/recursos/clientes/segmentacoes';
 const MET = 'cashing/recursos/metricas/visao-geral';
 
@@ -19,16 +16,6 @@ async function mainArea(page, height) {
 async function charts(page, count = 1) {
   await page.waitForFunction((min) => document.querySelectorAll('.apexcharts-svg').length >= min, count, { timeout: 15000 });
   await page.waitForTimeout(800);
-}
-
-const CUSTOMER_NAME = CUSTOMERS.find((customer) => customer.id === CUSTOMER).name;
-
-/** Abre a ficha clicando na lista, como a pessoa faz (abrir a ficha direto não desenha o gráfico) */
-async function openRecord(page) {
-  await page.locator('main input[type="search"], main input').first().fill(CUSTOMER_NAME);
-  await page.waitForTimeout(1200);
-  await page.getByText(CUSTOMER_NAME, { exact: true }).first().click();
-  await page.waitForURL(new RegExp(`/customers/${CUSTOMER}`));
 }
 
 /**
@@ -57,107 +44,6 @@ async function hideDataNotice(page) {
 const button = (page, name) => page.getByRole('button', { name, exact: true }).first();
 
 export const shots = [
-  /* ---------- Base de clientes ---------- */
-  {
-    id: 'clientes-lista',
-    path: '/customers',
-    out: `${BASE}/lista-de-clientes`,
-    prepare: async (page, { locale }) => highlight(page, button(page, t(locale, 'Cadastrar', 'Registrar'))),
-  },
-  {
-    id: 'clientes-filtros',
-    path: '/customers',
-    out: `${BASE}/filtros-da-lista`,
-    prepare: async (page, { locale }) => {
-      await button(page, 'Filtros').click();
-      await page.waitForTimeout(600);
-    },
-    clip: async (page) => mainArea(page),
-  },
-  {
-    id: 'clientes-formulario',
-    path: '/customers/new',
-    out: `${BASE}/formulario-de-cadastro`,
-    viewport: { width: 1366, height: 1340 },
-    prepare: async (page, { locale }) => {
-      const inputs = page.locator('main').first().locator('input');
-      await inputs.nth(0).fill('Helena Duarte');
-      await inputs.nth(1).fill('helena.duarte@exemplo.com');
-      await page.locator('main input[type="tel"]').first().fill('11900004321');
-      await page.locator('main h1').first().click();
-      await highlight(page, button(page, t(locale, 'Cadastrar cliente', 'Registrar cliente')));
-    },
-    clip: async (page) => mainArea(page, 1340),
-  },
-  {
-    id: 'clientes-ficha',
-    path: '/customers',
-    out: `${BASE}/ficha-do-cliente`,
-    viewport: { width: 1366, height: 1100 },
-    prepare: async (page) => {
-      await openRecord(page);
-      await charts(page);
-    },
-    clip: async (page) => mainArea(page, 1100),
-  },
-  {
-    id: 'clientes-ficha-cashback',
-    path: `/customers/${CUSTOMER}/cashback`,
-    out: `${BASE}/ficha-aba-cashback`,
-    clip: async (page) => mainArea(page),
-  },
-  {
-    id: 'clientes-menu-acoes',
-    path: '/customers',
-    out: `${BASE}/menu-mais-acoes`,
-    prepare: async (page, { locale }) => {
-      await page.getByRole('button', { name: t(locale, 'Mais ações', 'Más acciones') }).first().click();
-      await page.waitForTimeout(500);
-      await highlight(page, page.getByRole('menuitem', { name: 'Importar' }).first());
-    },
-    clip: async (page) => ({ ...(await mainArea(page)), height: 420 }),
-  },
-  {
-    id: 'clientes-importar',
-    path: '/customers',
-    out: `${BASE}/importar-planilha`,
-    prepare: async (page, { locale }) => {
-      await page.getByRole('button', { name: t(locale, 'Mais ações', 'Más acciones') }).first().click();
-      await page.getByRole('menuitem', { name: 'Importar' }).first().click();
-      await page.waitForTimeout(800);
-    },
-    clip: async (page) => page.getByRole('dialog').first(),
-  },
-  {
-    id: 'clientes-exportar',
-    path: '/customers',
-    out: `${BASE}/exportar-clientes`,
-    prepare: async (page, { locale }) => {
-      await page.getByRole('button', { name: t(locale, 'Mais ações', 'Más acciones') }).first().click();
-      await page.getByRole('menuitem', { name: 'Exportar' }).first().click();
-      await page.waitForTimeout(800);
-    },
-    clip: async (page) => page.getByRole('dialog').first(),
-  },
-  {
-    id: 'clientes-campos',
-    path: '/customers/properties',
-    out: `${BASE}/campos-personalizados`,
-    prepare: async (page, { locale }) => highlight(page, page.getByRole('link', { name: t(locale, 'Cadastrar', 'Registrar') }).first()),
-    clip: async (page) => mainArea(page, 640),
-  },
-  {
-    id: 'clientes-campo-novo',
-    path: '/customers/properties/new',
-    out: `${BASE}/novo-campo-personalizado`,
-    viewport: { width: 1366, height: 1040 },
-    prepare: async (page, { locale }) => {
-      await page.locator('main input').first().fill(t(locale, 'Tamanho que veste', 'Talla que usa'));
-      await page.waitForTimeout(300);
-      await highlight(page, button(page, t(locale, 'Criar campo', 'Crear campo')));
-    },
-    clip: async (page) => mainArea(page, 1040),
-  },
   /* ---------- Segmentações ---------- */
   {
     id: 'segmentacoes-lista',

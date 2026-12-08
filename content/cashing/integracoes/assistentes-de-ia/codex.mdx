@@ -1,0 +1,50 @@
+---
+title: "Codex"
+description: "Passo a passo para conectar o Codex, o agente de código da OpenAI, à Mizui pelo terminal e autorizar o acesso com a sua conta da Mizui."
+---
+
+O Codex, da OpenAI, é um agente de IA que roda no terminal do computador. Ele é feito para quem programa: a equipe técnica ou a agência da loja. Conectado à Mizui, ele consulta e prepara dados da loja enquanto trabalha no código.
+
+Se você não programa, prefira o [ChatGPT](/cashing/integracoes/assistentes-de-ia/chatgpt), no site.
+
+## Antes de conectar o Codex
+
+- **O Codex instalado** no computador.
+- **Uma conta na Mizui** com permissão para conectar IAs: dono, administrador ou quem tem a permissão **Apps de IA**.
+
+## Ver o comando na Mizui
+
+No menu da Mizui, abra **Aplicativos › Assistentes de IA** e clique em **Ver como conectar** no card do **Codex**. O painel traz o comando pronto para copiar.
+
+<img src="/images/cashing/integracoes/codex/como-conectar.png" alt="Painel Como conectar o Codex na Mizui com o comando para o terminal e o botão Copiar" />
+
+## Conectar o Codex à Mizui
+
+<Steps>
+  <Step title="Adicionar a Mizui no terminal">
+    No terminal, rode:
+
+    ```bash
+    codex mcp add mizui --url https://api.cashing.com.br/mcp
+    ```
+  </Step>
+  <Step title="Entrar com a conta da Mizui">
+    Na primeira vez que o Codex usar a Mizui, o login abre no navegador. Entre com a sua conta da Mizui.
+  </Step>
+  <Step title="Autorizar o Codex">
+    A Mizui mostra **Codex quer acessar** e o nome da sua loja, com a etiqueta **App no seu computador**. Confira as permissões e clique em **Conectar Codex**. Volte ao terminal.
+  </Step>
+</Steps>
+
+A tela de autorização é a mesma das outras IAs. Veja o que cada parte quer dizer em [A IA conectada à Mizui é segura?](/cashing/integracoes/assistentes-de-ia/visao-geral#a-ia-conectada-à-mizui-é-segura).
+
+## Fazer a primeira pergunta ao Codex
+
+No Codex, peça, por exemplo: "Use a Mizui e me diga quantos pedidos entraram hoje".
+
+## Desconectar o Codex da Mizui
+
+- **Pela Mizui:** em **Conta pessoal › Desenvolvedores › Tokens de API**, clique nos três pontinhos do **Codex** e em **Revogar**.
+- **No terminal:** rode `codex mcp remove mizui`.
+
+Veja mais em [Assistentes de IA](/cashing/integracoes/assistentes-de-ia/visao-geral).

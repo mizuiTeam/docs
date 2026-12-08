@@ -1,0 +1,195 @@
+---
+title: "Descontos: como funciona"
+sidebarTitle: "Como funciona"
+description: "Passo a passo para criar descontos automáticos na Mizui: progressivo por quantidade, por valor do carrinho ou leve X pague Y, com datas e regras de combinação."
+---
+
+Um **desconto** na Mizui é automático: o cliente não precisa digitar código. Ele ganha o desconto quando a compra cumpre a regra. Por exemplo: "leve 2 produtos e ganhe 5% OFF, leve 3 e ganhe 10%, leve 5 e ganhe 15%".
+
+O cliente vê quanto falta para a próxima faixa ("Leve mais 1 e ganhe 5% de desconto") e tende a levar mais. Assim, o valor do pedido sobe sem você baixar o preço de tudo.
+
+Esta página mostra como criar e gerenciar os descontos. Para mudar a etiqueta, as cores e a posição do bloco na loja, veja [Personalizar os descontos](/cashing/recursos/vendas/descontos/personalizar). Para ver quanto eles venderam, veja [Métricas dos descontos](/cashing/recursos/vendas/descontos/metricas).
+
+## Antes de começar
+
+- Tenha o plano **Elite** ou superior. Os Descontos estão disponíveis a partir dele.
+- Decida o tipo: por quantidade de produtos, por valor do carrinho ou leve X pague Y. O tipo não muda depois.
+- Decida se vale para a loja toda ou só para algumas categorias ou produtos. Essa escolha também não muda depois.
+
+## Abrir a tela de Descontos
+
+Os descontos ficam em **Conversão › Descontos**. A lista mostra cada **Desconto**, o **Tipo**, as **Condições**, a **Validade** e a **Situação**.
+
+<img src="/images/cashing/recursos/vendas/descontos/como-funciona/lista-de-descontos.png" alt="Lista de descontos com Leve mais, pague menos, Quanto mais compra, mais ganha, Leve 3, pague 2 em blusas, Semana do Cliente e Black Friday progressivo, e o botão Cadastrar em destaque" />
+
+## Criar um desconto progressivo
+
+<Steps>
+  <Step title="Clicar em Cadastrar">
+    Em **Conversão › Descontos**, clique em **Cadastrar**. O formulário abre com uma prévia ao lado.
+  </Step>
+  <Step title="Dar um nome e escolher o tipo">
+    Em **Nome do desconto**, escreva um nome para você encontrar na lista (o cliente não vê). Em **Como o desconto funciona?**, escolha **Progressivo**, **Por valor do carrinho** ou **Leve X, pague Y**.
+  </Step>
+  <Step title="Montar as faixas de desconto">
+    Em **Faixas de desconto**, preencha cada faixa: **A partir de** quantos produtos e o **Desconto**, em **%** ou **R$**. Clique em **Adicionar faixa** para criar outra. Cada faixa precisa ser maior que a anterior.
+
+    <img src="/images/cashing/recursos/vendas/descontos/como-funciona/nome-tipo-e-faixas.png" alt="Formulário do desconto com o nome Leve mais, pague menos (1), o tipo Progressivo marcado (2) e as faixas de desconto de 2, 3 e 5 produtos com 5%, 10% e 15% (3), com a prévia ao lado" />
+  </Step>
+  <Step title="Definir quando vale">
+    Abra **Quando vale**. Em **Pedido mínimo**, escolha **Sem mínimo** ou um mínimo. Em **Validade**, escolha **Sem prazo** ou **Com datas**.
+
+    <img src="/images/cashing/recursos/vendas/descontos/como-funciona/quando-vale.png" alt="Seção Quando vale com Sem mínimo marcado e a validade Com datas de 13 a 19 de setembro de 2027" />
+  </Step>
+  <Step title="Escolher onde vale e com o que soma">
+    Abra **Onde vale** e escolha **Loja toda**, **Categorias** ou **Produtos**. Depois, abra **Junto com outras promoções** e desmarque o que não pode ser usado junto (veja a seção abaixo).
+  </Step>
+  <Step title="Escolher onde o desconto aparece">
+    Abra **Na loja** e marque, em **Onde o desconto aparece**, os lugares da loja. Escreva o **Texto da etiqueta**, que aparece sobre a foto dos produtos. Veja todas as opções em [Personalizar os descontos](/cashing/recursos/vendas/descontos/personalizar#escolher-onde-cada-desconto-aparece).
+  </Step>
+  <Step title="Criar o desconto">
+    Confira a prévia e clique em **Criar desconto**.
+  </Step>
+</Steps>
+
+## Como saber se o desconto deu certo
+
+O desconto aparece na lista de **Conversão › Descontos** com a situação **No ar**. Se você escolheu datas, ele aparece como **Agendado** até a data de início. Abra a sua loja: a etiqueta aparece na foto dos produtos, e o carrinho mostra o desconto quando a compra alcança uma faixa.
+
+## Como o desconto progressivo aparece na loja
+
+No exemplo abaixo, o desconto progressivo **Até 20% OFF** dá 10% a partir de 2 unidades, 15% a partir de 3 e 20% a partir de 4.
+
+Na vitrine, os produtos que participam do desconto ganham a etiqueta na foto, com o texto e as cores que você escolheu.
+
+<img src="/images/conversao/descontos/loja/etiqueta-na-vitrine.png" alt="Vitrine da loja com quatro produtos, cada um com a etiqueta Até 20% OFF no canto da foto" />
+
+Na página do produto, um bloco mostra cada faixa com o preço cheio riscado, o preço com desconto e o percentual.
+
+<img src="/images/conversao/descontos/loja/faixas-na-pagina-do-produto.png" alt="Página do Vestido Midi Floral com a etiqueta Até 20% OFF na foto e o bloco de faixas Leve 2, Leve 3 e Leve 4 acima do tamanho" />
+
+O cliente escolhe uma faixa (1). A quantidade muda sozinha para o número de unidades da faixa, e o cliente clica em **Comprar** (2).
+
+<img src="/images/conversao/descontos/loja/escolher-faixa.png" alt="Bloco de faixas com Leve 3 selecionada e destacada como passo 1, quantidade 3 e o botão Comprar destacado como passo 2" />
+
+No carrinho, com 1 unidade, a barra mostra a primeira faixa a conquistar e, em **Próximo desconto**, a faixa seguinte.
+
+<img src="/images/conversao/descontos/loja/carrinho-falta-para-o-desconto.png" alt="Resumo do carrinho com subtotal de R$ 189,90 e a barra do desconto progressivo no começo, indicando 10% OFF a partir de 2 unidades" />
+
+Quando o cliente chega à última faixa, a barra fica completa e o carrinho confirma: **Parabéns! Você conquistou 20% de desconto!**
+
+<img src="/images/conversao/descontos/loja/carrinho-desconto-conquistado.png" alt="Resumo do carrinho com subtotal de R$ 659,60, a barra do desconto completa e a mensagem Parabéns! Você conquistou 20% de desconto!" />
+
+## Tipos de desconto
+
+| Tipo | Como funciona | Exemplo |
+| --- | --- | --- |
+| **Progressivo** | Mais produtos no carrinho, mais desconto | A partir de 3 produtos, 10% OFF |
+| **Por valor do carrinho** | Carrinho maior, desconto maior | A partir de R$ 350, R$ 50 OFF |
+| **Leve X, pague Y** | O cliente leva vários e paga só parte deles | Leve 3, pague 2 |
+
+O tipo não muda depois de criado.
+
+## Desconto por valor do carrinho
+
+No tipo **Por valor do carrinho**, cada faixa começa num valor de carrinho. Por exemplo:
+
+- A partir de R$ 200: R$ 20 de desconto.
+- A partir de R$ 350: R$ 50 de desconto.
+- A partir de R$ 500: R$ 100 de desconto.
+
+Cada faixa tem um desconto em % ou R$ e precisa ser maior que a anterior. Vale a maior faixa alcançada, e um desconto pode ter até 10 faixas. Esse tipo aparece só no carrinho.
+
+No carrinho, a barra mede o valor da compra até a próxima faixa. No exemplo, o desconto dá 10% a partir de R$ 300,00 e 15% a partir de R$ 500,00. Com R$ 189,90 no carrinho, a barra mostra a primeira faixa e o próximo desconto.
+
+<img src="/images/conversao/descontos/loja/subtotal-falta-no-carrinho.png" alt="Resumo do carrinho com subtotal de R$ 189,90 e a barra 10% OFF em compras acima de R$ 300,00" />
+
+A partir de R$ 500,00, a barra fica completa e o carrinho confirma a maior faixa.
+
+<img src="/images/conversao/descontos/loja/subtotal-conquistado-no-carrinho.png" alt="Resumo do carrinho com subtotal de R$ 539,70, a barra completa e a mensagem Parabéns! Você conquistou 15% de desconto!" />
+
+## Leve X, pague Y
+
+No tipo **Leve X, pague Y**, preencha **Leve** e **Pague**. O número de itens pagos precisa ser menor que o de itens levados.
+
+<img src="/images/cashing/recursos/vendas/descontos/como-funciona/leve-x-pague-y.png" alt="Desconto Leve 3, pague 2 em blusas com Leve 3 itens, Pague 2 itens e Repetir a cada X itens ligado, com a prévia ao lado" />
+
+Com **Repetir a cada X itens** ligado, cada grupo completo ganha o benefício: com "Leve 5, pague 4", quem leva 10 ganha 2 grátis. Os itens grátis são os mais baratos entre os produtos em que o desconto vale.
+
+Na loja, a página do produto mostra a etiqueta na foto e um bloco com o preço das unidades da oferta. No exemplo "Leve 3, pague 2", três saias de R$ 139,90 saem por R$ 279,80 em vez de R$ 419,70.
+
+<img src="/images/conversao/descontos/loja/leve-pague-na-pagina-do-produto.png" alt="Página da Saia Plissada Rosé com a etiqueta Leve 3, pague 2 e o bloco da oferta com R$ 419,70 riscado e R$ 279,80" />
+
+No carrinho lateral, a barra mostra quanto falta para a oferta. Com 2 das 3 unidades, ela fica parcialmente preenchida.
+
+<img src="/images/conversao/descontos/loja/leve-pague-no-carrinho.png" alt="Carrinho lateral com 2 Saias Plissadas Rosé e a barra Leve 3 produtos e pague 2 parcialmente preenchida" />
+
+A oferta vale para produtos diferentes da mesma regra. Com a terceira peça, mesmo que seja outro produto, a barra fica completa.
+
+<img src="/images/conversao/descontos/loja/leve-pague-conquistado-no-carrinho.png" alt="Carrinho lateral com 2 Saias Plissadas Rosé e 1 Short Alfaiataria Verde e a barra Leve 3 produtos e pague 2 completa" />
+
+## Somar o desconto com cupons e brindes
+
+Em **Junto com outras promoções**, a opção **Pode somar com** mostra o que vale junto com o desconto. Desmarque o que não pode:
+
+- **Brindes** no carrinho.
+- **Cupons** que o cliente aplicar.
+- **Produtos em promoção**.
+
+<img src="/images/cashing/recursos/vendas/descontos/como-funciona/junto-com-outras-promocoes.png" alt="Seção Junto com outras promoções com Brindes e Cupons marcados, Produtos em promoção desmarcado e as opções Contar brindes como produtos e Vale para kits da Nuvemshop" />
+
+Um desconto que não soma com **Brindes** tem prioridade: quando o carrinho alcança esse desconto, nenhum brinde vale naquela compra.
+
+Na loja, o cliente vê essas regras ao clicar em **Ver regra**, no bloco da página do produto ou no carrinho. A janela mostra quanto tempo falta para o desconto acabar e com o que ele soma.
+
+<img src="/images/conversao/descontos/loja/regra-do-desconto.png" alt="Janela Desconto progressivo com o prazo Acaba em 10 dia(s) e as regras de acumulação com brindes, cupons e produtos promocionais" />
+
+Na mesma seção:
+
+- **Contar brindes como produtos**: os brindes no carrinho contam para alcançar as faixas.
+- **Vale para kits da Nuvemshop** (lojas Nuvemshop): os kits montados na Nuvemshop também ganham o desconto.
+
+Assim, você soma incentivos quando faz sentido (ex.: Black Friday) e protege a sua margem de lucro nas datas comuns.
+
+## Programar as datas do desconto
+
+Em **Quando vale**, escolha **Com datas** na **Validade** para o desconto ligar e desligar sozinho. A data final conta o dia inteiro. Use as datas para:
+
+- Promoções de fim de semana.
+- Campanhas curtas, como uma semana de ofertas.
+- Datas especiais (Natal, Dia das Mães, aniversário da loja), sem você precisar lembrar de ligar e desligar.
+
+Antes da data de início, o desconto aparece como **Agendado**. Depois da data final, aparece como **Expirado**.
+
+## Pausar, editar ou excluir um desconto
+
+Na lista, clique nos três pontinhos (**…**) ao lado do desconto.
+
+<img src="/images/cashing/recursos/vendas/descontos/como-funciona/acoes-do-desconto.png" alt="Menu de ações de um desconto com as opções Pausar, Editar e Excluir desconto" />
+
+- **Pausar**: desliga o desconto. Para ligar de novo, use **Ativar**. A chave na coluna **Situação** faz o mesmo.
+- **Editar**: abre o formulário. O tipo e o **Onde vale** não mudam.
+- **Excluir desconto**: apaga o desconto.
+
+## O desconto não aparece no carrinho. Por quê?
+
+O desconto só entra quando o carrinho alcança a primeira faixa e cumpre o **Pedido mínimo**. Confira também se o desconto está **No ar** (e não **Agendado** ou **Pausado**), se os produtos estão em **Onde vale** e se o carrinho tem algo desmarcado em **Pode somar com**, como um cupom ou um produto em promoção.
+
+Quando o desconto não soma com cupons e o cliente aplica um cupom, a barra do desconto fica cinza e o carrinho avisa **Não acumulativo com cupons.**
+
+<img src="/images/conversao/descontos/loja/carrinho-nao-acumula-com-cupom.png" alt="Resumo do carrinho com o cupom BEMVINDO10 aplicado e o aviso amarelo Não acumulativo com cupons. abaixo da barra do desconto" />
+
+## O cliente perdeu o brinde ao ganhar o desconto. Por quê?
+
+O desconto não soma com **Brindes** e tem prioridade. Quando o carrinho alcança esse desconto, nenhum brinde vale naquela compra. Para o cliente ganhar os dois, marque **Brindes** em **Pode somar com**.
+
+## Posso trocar o tipo de um desconto?
+
+Não. O tipo e o **Onde vale** não mudam depois de criado. Para mudar, crie um desconto novo e pause ou exclua o antigo.
+
+## Próximos passos
+
+- [Personalizar os descontos](/cashing/recursos/vendas/descontos/personalizar): mude a etiqueta, as cores e a posição do bloco na loja.
+- [Métricas dos descontos](/cashing/recursos/vendas/descontos/metricas): veja quanto os descontos venderam.
+- [Brindes](/cashing/recursos/vendas/brindes/como-funciona): dê um presente a partir de um valor de pedido.
+- [Cupons](/cashing/recursos/vendas/cupons/como-funciona): crie cupons e mostre-os na loja.

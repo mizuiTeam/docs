@@ -1,0 +1,50 @@
+---
+title: "Gemini CLI"
+description: "Passo a passo para conectar o Gemini CLI, do Google, à Mizui pelo arquivo de configuração e entrar com a sua conta da Mizui no navegador."
+---
+
+O Gemini CLI, do Google, é a versão do Gemini que roda no terminal do computador. Ele é feito para quem programa: a equipe técnica ou a agência da loja. Conectado à Mizui, ele consulta e prepara dados da loja enquanto trabalha no código.
+
+## Antes de conectar o Gemini CLI
+
+- **O Gemini CLI instalado** no computador.
+- **Uma conta na Mizui** com permissão para conectar IAs: dono, administrador ou quem tem a permissão **Apps de IA**.
+
+## Ver a configuração na Mizui
+
+No menu da Mizui, abra **Aplicativos › Assistentes de IA** e clique em **Ver como conectar** no card do **Gemini CLI**. O painel traz a configuração pronta para copiar.
+
+<img src="/images/cashing/integracoes/gemini-cli/como-conectar.png" alt="Painel Como conectar o Gemini CLI na Mizui com a configuração para o settings.json e o botão Copiar" />
+
+## Conectar o Gemini CLI à Mizui
+
+<Steps>
+  <Step title="Adicionar a Mizui no settings.json">
+    Abra o arquivo `settings.json` do Gemini CLI, na pasta `.gemini`, e junte ao que já existe:
+
+    ```json
+    {
+      "mcpServers": {
+        "mizui": { "httpUrl": "https://api.cashing.com.br/mcp" }
+      }
+    }
+    ```
+
+    Se o arquivo já tiver um `mcpServers`, coloque só a linha da `mizui` dentro dele.
+  </Step>
+  <Step title="Entrar com a conta da Mizui">
+    Abra o Gemini CLI e digite `/mcp auth mizui`. O login abre no navegador: entre com a sua conta da Mizui.
+  </Step>
+  <Step title="Autorizar o Gemini CLI">
+    A Mizui mostra **Gemini CLI quer acessar** e o nome da sua loja, com a etiqueta **App no seu computador**. Confira as permissões e clique em **Conectar Gemini CLI**. Volte ao terminal.
+  </Step>
+</Steps>
+
+A tela de autorização é a mesma das outras IAs. Veja o que cada parte quer dizer em [A IA conectada à Mizui é segura?](/cashing/integracoes/assistentes-de-ia/visao-geral#a-ia-conectada-à-mizui-é-segura).
+
+## Desconectar o Gemini CLI da Mizui
+
+- **Pela Mizui:** em **Conta pessoal › Desenvolvedores › Tokens de API**, clique nos três pontinhos do **Gemini CLI** e em **Revogar**.
+- **No computador:** apague a linha da `mizui` no `settings.json`.
+
+Veja mais em [Assistentes de IA](/cashing/integracoes/assistentes-de-ia/visao-geral).

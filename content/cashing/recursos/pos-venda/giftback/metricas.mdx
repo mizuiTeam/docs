@@ -1,0 +1,71 @@
+---
+title: "Métricas do Giftback"
+sidebarTitle: "Métricas"
+description: "Veja os resultados do Giftback na Mizui: quantos cupons de presente foram gerados e usados, quanto eles venderam e como ajustar o valor e o prazo do cupom."
+---
+
+As métricas do **Giftback** mostram se o cupom de presente está trazendo o cliente para a segunda compra. Exemplo: em 30 dias, o Giftback da Loja Florescer gerou 524 cupons. 133 foram usados, e as compras com esses cupons somaram R$ 24.890,70.
+
+O Giftback funciona dentro de uma automação, por isso os números dele ficam na tela da automação **Giftback**: abra **Pós-venda › Automações** e clique em **Giftback**. Para ligar o Giftback, veja [Como funciona o Giftback](/cashing/recursos/pos-venda/giftback/como-funciona).
+
+## Palavras que aparecem nesta página
+
+- **Cupom gerado**: o cupom de presente que a automação criou para um cliente depois de uma compra paga.
+- **Cupom usado**: o cupom que o cliente aplicou numa nova compra paga.
+- **Conversão**: a parte de quem entrou no Giftback que voltou a comprar.
+- **Período anterior**: o mesmo número de dias logo antes do período escolhido. O texto em verde ou vermelho embaixo de um número compara os dois.
+
+## Os números do topo do Giftback
+
+Ao abrir o **Giftback**, o topo mostra quatro números do período escolhido no calendário (por padrão, **Últimos 30 dias**):
+
+| Número | O que quer dizer no Giftback |
+| --- | --- |
+| **Entraram** | Quantos clientes tiveram um pedido pago e entraram no Giftback. |
+| **No fluxo agora** | Quantos ainda estão no caminho, por exemplo esperando o lembrete de vencimento. No Giftback esse número costuma ser alto, porque o cupom vale 30 dias. |
+| **Mensagens enviadas** | Quantas mensagens de WhatsApp saíram (o cupom e o lembrete), e quantas foram entregues. |
+| **Conversão** | A parte de quem entrou que comprou de novo, e quantos pedidos foram. |
+
+Na aba **Visão geral**, o cartão **Vendas** mostra a **Receita**, os **Pedidos** e o **Ticket médio** das compras que vieram do Giftback. Em **De onde vieram**, quase todas as vendas aparecem **Por cupom**, porque o cliente usa o código do Giftback. Algumas também aparecem **Por link (UTM)**, quando o cliente clicou no link da mensagem antes de comprar.
+
+<img src="/images/cashing/recursos/pos-venda/giftback/metricas/numeros-do-giftback.png" alt="Tela da automação Giftback com 524 pessoas que entraram, 301 no fluxo agora, 702 mensagens, conversão de 25,4% e vendas de R$ 24.890,70" />
+
+## Os cupons do Giftback
+
+Mais abaixo, na mesma aba, ficam os cartões de cada canal. O mais importante para o Giftback é o **Cupons**:
+
+- **Gerados**: quantos cupons de presente a automação criou no período.
+- **Usados**: a parte dos cupons gerados que foi usada numa compra paga.
+- **Vendas com cupom**: o total das compras feitas com os cupons.
+
+O cartão **WhatsApp** mostra se as mensagens com o cupom chegaram e foram lidas.
+
+<img src="/images/cashing/recursos/pos-venda/giftback/metricas/resultados-do-giftback.png" alt="Resultados da automação Giftback com receita de R$ 24.890,70, 524 cupons gerados e 25,4% usados" />
+
+## Outras abas do Giftback
+
+A tela do Giftback tem as mesmas abas de toda automação:
+
+- **Dia a dia**: quantos clientes entraram e quanto o Giftback vendeu em cada dia.
+- **O que cada etapa fez**: quantas mensagens do cupom e do lembrete saíram e foram lidas, e quantas pessoas estão esperando o lembrete.
+- **Histórico**: cada cliente que ganhou o cupom. Clique no nome para ver o código do cupom e cada mensagem.
+- **Pedidos**: as compras pagas que vieram do Giftback.
+
+Veja cada aba em detalhe em [Métricas das automações](/cashing/recursos/pos-venda/automacoes/metricas).
+
+## Como usar as métricas para melhorar o Giftback
+
+- **Poucos cupons usados?** Abra **O que cada etapa fez**. Se a mensagem do cupom é lida e pouca gente compra, teste uma porcentagem maior em **Quanto do pedido volta**.
+- **As compras chegam só no fim do prazo?** Os clientes esperam o lembrete. Teste um prazo menor em **Vale por**, para a segunda compra vir mais cedo.
+- **A entrega do WhatsApp está baixa?** Confira no **Histórico** se os clientes têm telefone válido no cadastro.
+- **Giftback ou Cashback?** Compare a **Conversão** do Giftback com a métrica **Cashback usado do gerado** em [Métricas do Cashback](/cashing/recursos/pos-venda/cashback/metricas) para ver qual traz mais clientes de volta na sua loja.
+
+## Por que o número No fluxo agora do Giftback é tão alto?
+
+Porque o cliente fica no fluxo do Giftback enquanto espera o lembrete de vencimento. No modelo pronto, ele espera 1 dia para receber o cupom e mais 26 dias para o lembrete. Quem compra de novo sai do fluxo antes, se a opção **Sair do fluxo quando comprar** estiver ligada nas configurações da automação.
+
+## Próximos passos
+
+- [Como funciona o Giftback](/cashing/recursos/pos-venda/giftback/como-funciona): mude o valor e a validade do cupom.
+- [Métricas das automações](/cashing/recursos/pos-venda/automacoes/metricas): veja todas as abas da tela de uma automação.
+- [Métricas do Cashback](/cashing/recursos/pos-venda/cashback/metricas): compare com o programa de pontos.

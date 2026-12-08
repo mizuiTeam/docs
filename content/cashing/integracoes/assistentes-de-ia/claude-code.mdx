@@ -1,0 +1,54 @@
+---
+title: "Claude Code"
+description: "Passo a passo para conectar o Claude Code à Mizui pelo terminal, com um comando, e entrar com a sua conta da Mizui para consultar a loja."
+---
+
+O Claude Code, da Anthropic, é a versão do Claude que roda no terminal do computador. Ele é feito para quem programa: a equipe técnica ou a agência da loja. Conectado à Mizui, ele consulta e prepara dados da loja enquanto trabalha no código.
+
+Se você não programa, prefira o [Claude](/cashing/integracoes/assistentes-de-ia/claude), no site.
+
+## Antes de conectar o Claude Code
+
+- **O Claude Code instalado** no computador.
+- **Uma conta na Mizui** com permissão para conectar IAs: dono, administrador ou quem tem a permissão **Apps de IA**.
+
+## Ver o comando na Mizui
+
+No menu da Mizui, abra **Aplicativos › Assistentes de IA** e clique em **Ver como conectar** no card do **Claude**. No fim do painel, a parte **Usa o Claude Code?** traz o comando pronto para copiar.
+
+<img src="/images/cashing/integracoes/claude-code/como-conectar.png" alt="Parte Usa o Claude Code? do painel da Mizui com o comando para o terminal e o botão Copiar" />
+
+## Conectar o Claude Code à Mizui
+
+<Steps>
+  <Step title="Adicionar a Mizui no terminal">
+    No terminal, rode:
+
+    ```bash
+    claude mcp add --transport http mizui https://api.cashing.com.br/mcp
+    ```
+  </Step>
+  <Step title="Entrar com a conta da Mizui">
+    Abra o Claude Code, digite `/mcp`, escolha **mizui** e siga o login. O navegador abre a tela da Mizui: entre com a sua conta.
+  </Step>
+  <Step title="Autorizar o Claude Code">
+    A Mizui mostra **Claude Code quer acessar** e o nome da sua loja, com a etiqueta **App no seu computador**. Confira as permissões e clique em **Conectar Claude Code**. Volte ao terminal.
+  </Step>
+</Steps>
+
+<Tip>
+  `mizui` é só o apelido do servidor no Claude Code. Se você usou outro nome no comando, escolha esse nome no `/mcp`.
+</Tip>
+
+A tela de autorização é a mesma das outras IAs. Veja o que cada parte quer dizer em [A IA conectada à Mizui é segura?](/cashing/integracoes/assistentes-de-ia/visao-geral#a-ia-conectada-à-mizui-é-segura).
+
+## Fazer a primeira pergunta ao Claude Code
+
+No Claude Code, peça, por exemplo: "Use a Mizui e liste os 5 produtos mais vendidos do mês".
+
+## Desconectar o Claude Code da Mizui
+
+- **Pela Mizui:** em **Conta pessoal › Desenvolvedores › Tokens de API**, clique nos três pontinhos do **Claude Code** e em **Revogar**.
+- **No terminal:** rode `claude mcp remove mizui`.
+
+Veja mais em [Assistentes de IA](/cashing/integracoes/assistentes-de-ia/visao-geral).

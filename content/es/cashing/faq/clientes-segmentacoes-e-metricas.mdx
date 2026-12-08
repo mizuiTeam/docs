@@ -14,7 +14,7 @@ Para el paso a paso completo, consulta [Clientes](/es/cashing/recursos/clientes/
 
 Los clientes llegan a Mizui automáticamente, desde la tienda integrada y desde las herramientas que recopilan contactos, o entran por importación y registro manual. Para saber por dónde llegó cada registro, mira la columna **Origen** en **Clientes › Todos los clientes**:
 
-- **Tienda**: vino de la plataforma de e-commerce integrada.
+- **Tienda**: vino de la plataforma de la tienda online conectada.
 - **Cashback**, **Evaluaciones**, **Captura de leads**, **Avísame**, **Probador virtual** y **Formulario de suscripción**: vino de una herramienta de Mizui.
 - **Creaty**, **WhatsApp** e **Instagram**: vino de esos canales.
 - **Importación**: entró por planilla.
@@ -55,7 +55,7 @@ El correo electrónico identifica al cliente en Mizui y no se puede cambiar desp
 
 La ficha del cliente reúne todo lo que Mizui sabe sobre la persona, en cuatro pestañas:
 
-- **Resumen**: **Última compra**, **Pedidos** y **Total gastado** (solo pedidos pagados), **Ticket promedio**, **Puntos disponibles**, el gráfico **Comportamiento de compra**, el **Perfil RFM**, las **Previsiones** (LTV previsto, riesgo de dejar de comprar, cada cuánto tiempo compra y la próxima compra esperada), las **Preferencias** (categorías y productos más comprados) y los **Campos personalizados**.
+- **Resumen**: **Última compra**, **Pedidos** y **Total gastado** (solo pedidos pagados), **Ticket promedio**, **Puntos disponibles**, el gráfico **Comportamiento de compra**, el **Perfil RFM** (el grupo del cliente en la Matriz RFM), las **Previsiones** (LTV previsto, es decir, cuánto se espera que el cliente gaste en la tienda a lo largo del tiempo; riesgo de dejar de comprar, cada cuánto tiempo compra y la próxima compra esperada), las **Preferencias** (categorías y productos más comprados) y los **Campos personalizados**.
 - **Pedidos**: los pedidos del cliente, con estado, valor y el historial de cada pedido.
 - **Cashback**: **Puntos disponibles**, **Puntos futuros** y el **Extracto de cashback**.
 - **Datos**: los datos de registro y contacto.
@@ -74,7 +74,7 @@ Esos bloques de la ficha dependen del plan y del historial de compras del client
 
 Abre el cliente en **Clientes › Todos los clientes** y haz clic en **Agregar Puntos**. Indica la **Cantidad de puntos** y la **Validez de los puntos** (o una **Fecha de expiración**, que tiene que ser futura) y haz clic en **Agregar**. El movimiento aparece en el **Extracto de cashback** como **Registro manual**.
 
-Si necesitas deshacerlo, puedes borrar el movimiento manual del extracto en un plazo de 48 horas, con la opción **Eliminar registro**. Los puntos forman parte del [Cashback](/es/cashing/recursos/pos-venda/cashback), que depende de un plan con Postventa.
+Si necesitas deshacerlo, puedes borrar el movimiento manual del extracto en un plazo de 48 horas, con la opción **Eliminar registro**. Los puntos forman parte del [Cashback](/es/cashing/recursos/pos-venda/cashback/como-funciona), que depende de un plan con Postventa.
 
 ### ¿Cómo veo dónde está el pedido de un cliente?
 
@@ -82,7 +82,7 @@ Abre el cliente en **Clientes › Todos los clientes**, ve a la pestaña **Pedid
 
 - **Dónde está ahora**: esperando pago, pagado esperando envío, despachado, entregado o cancelado, con el código y el enlace de seguimiento.
 - **Período del pedido**: cuánto tiempo tomó cada etapa (hasta el pago, preparación, transporte y total).
-- El plazo prometido en el checkout y si la entrega se atrasó.
+- El plazo prometido al finalizar la compra y si la entrega se atrasó.
 - **Línea de tiempo**: cada cambio del pedido y de dónde vino.
 
 Para buscar al instante los datos más recientes de la plataforma, haz clic en **Actualizar**: el historial se actualiza en unos segundos. Si la transportadora no informó ningún evento de seguimiento, el pedido solo aparece como entregado cuando la tienda marca la entrega en la plataforma.
@@ -134,7 +134,7 @@ En unos minutos, el archivo .xlsx llega al correo electrónico de quien pidió l
 
 En **Clientes › Todos los clientes**, abre el menú de la fila del cliente, haz clic en **Eliminar cliente** y confirma en **Sí, eliminar**. La eliminación es irreversible, y la opción solo aparece para quien tiene permiso para eliminar clientes.
 
-### ¿Cómo pido la fecha de cumpleaños del cliente en el checkout?
+### ¿Cómo pido la fecha de cumpleaños del cliente al finalizar la compra?
 
 En **Clientes › Todos los clientes**, abre el menú **…** y haz clic en **Personalización**. Activa **Recopilar fecha de cumpleaños en el Checkout** y, en **Nombre del campo personalizado**, escribe cómo ve el campo el cliente (ej.: "Fecha de cumpleaños", hasta 50 caracteres). La fecha de nacimiento alimenta, por ejemplo, el modelo de segmentación **Cumpleaños del mes**.
 
@@ -172,7 +172,7 @@ Para el paso a paso completo, consulta [Segmentaciones](/es/cashing/recursos/cli
 
 ### ¿Qué es una segmentación en Mizui?
 
-Una segmentación es un grupo de clientes que se usa como público de las [campañas](/es/cashing/recursos/pos-venda/campanhas) de WhatsApp y correo electrónico. También sirve para exportar clientes y para filtrar los paneles de métricas. Las automatizaciones no usan segmentaciones como público: entra en una automatización quien realiza su disparador, y la única relación con las segmentaciones es el disparador **Se suscribió por el formulario**, para las segmentaciones **Por el formulario del sitio**. Las segmentaciones están en **Clientes › Segmentaciones** y están disponibles en los planes con Postventa.
+Una segmentación es un grupo de clientes que se usa como público de las [campañas](/es/cashing/recursos/pos-venda/campanhas/como-funciona) de WhatsApp y correo electrónico. También sirve para exportar clientes y para filtrar los paneles de métricas. Las automatizaciones no usan segmentaciones como público: entra en una automatización quien realiza su disparador, y la única relación con las segmentaciones es el disparador **Se suscribió por el formulario**, para las segmentaciones **Por el formulario del sitio**. Las segmentaciones están en **Clientes › Segmentaciones** y están disponibles en los planes con Postventa.
 
 ### ¿Qué tipos de segmentación existen?
 
@@ -210,14 +210,14 @@ En **Clientes › Segmentaciones**, creas la segmentación y armas las condicion
 
 Al hacer clic en **Agregar condición**, ves los criterios separados por tema. Los principales son:
 
-- **Compra**: tiempo desde la última compra, valor total en compras, valor de la última compra, fecha de la compra, estado del pedido, cantidad de artículos, forma de pago, dispositivo, origen (UTM) y canal de origen de la compra.
-- **Clientes**: perfil RFM, mes y día del cumpleaños, edad, sexo/género, ciudad, estado, canal de adquisición, cliente nuevo, cliente activo, datos del cliente completados, campos personalizados (**Propiedad personalizada**) y eventos enviados por la API.
+- **Compra**: tiempo desde la última compra, valor total en compras, valor de la última compra, fecha de la compra, estado del pedido, cantidad de artículos, forma de pago, dispositivo, origen del enlace (UTM) y canal de origen de la compra.
+- **Clientes**: perfil RFM, mes y día del cumpleaños, edad, sexo/género, ciudad, estado, canal de adquisición, cliente nuevo, cliente activo, datos del cliente completados, campos personalizados (**Propiedad personalizada**) y eventos enviados por otros sistemas (por la API).
 - **Productos**: categoría, producto, marca, valor del producto, stock y Avísame.
 - **Cupones**: usó cupón, tipo y valor del cupón.
 - **Cashback**: saldo de puntos, puntos por vencer, puntos por liberar, canje y total de puntos ganados.
-- **Leads**: origen, fecha de captura y suscripción por el formulario.
+- **Leads** (contactos captados por la tienda): origen, fecha de captura y suscripción por el formulario.
 
-También hay criterios de **Instagram** y **Creators**. Los operadores cambian según el criterio (es / no es, mayor que, entre, en los últimos N días y otros). Consulta ejemplos de combinación en [Segmentaciones](/es/cashing/recursos/clientes/segmentacoes).
+También hay criterios de **Instagram** y **Creators**. Las comparaciones cambian según el criterio (es / no es, mayor que, entre, en los últimos N días y otros). Consulta ejemplos de combinación en [Segmentaciones](/es/cashing/recursos/clientes/segmentacoes).
 
 ### ¿Cuál es la diferencia entre "Todas", "Cualquiera" y "O también…" en las condiciones?
 
@@ -243,7 +243,7 @@ En la ventana **Nueva segmentación**, el bloque **O empieza con un modelo listo
 | **Recuperación de clientes** | Más de 30 días desde la última compra y cliente activo |
 | **Alta frecuencia de compra** | Hasta 15 días desde la última compra |
 | **Esperando avísame** | Pidió aviso y todavía espera que el producto vuelva |
-| **Avisados por avísame** | Ya recibió el aviso de [Avísame](/es/cashing/recursos/vendas/avise-me) |
+| **Avisados por avísame** | Ya recibió el aviso de [Avísame](/es/cashing/recursos/vendas/avise-me/como-funciona) |
 
 ### ¿Por qué un cliente sigue en la segmentación después de quitarlo?
 
@@ -265,11 +265,11 @@ En el formulario de suscripción, activa **Pedir confirmación por correo (recom
 
 ### ¿Cómo uso una segmentación en una campaña?
 
-Al crear la campaña en **Postventa › Campañas**, elige **Clientes** en el paso **Público** y selecciona la segmentación. Mizui muestra cuántas personas tiene ahora, y el público se cierra en el momento del envío, sin quien no tiene contacto para ese canal y sin quien se dio de baja. Si la segmentación todavía no existe, usa **Crear segmentación** en la propia campaña. Recuerda que solo las segmentaciones con **Estado** activo en **Clientes › Segmentaciones** se siguen recalculando. Consulta el paso a paso en [Campañas](/es/cashing/recursos/pos-venda/campanhas).
+Al crear la campaña en **Postventa › Campañas**, elige **Clientes** en el paso **Público** y selecciona la segmentación. Mizui muestra cuántas personas tiene ahora, y el público se cierra en el momento del envío, sin quien no tiene contacto para ese canal y sin quien se dio de baja. Si la segmentación todavía no existe, usa **Crear segmentación** en la propia campaña. Recuerda que solo las segmentaciones con **Estado** activo en **Clientes › Segmentaciones** se siguen recalculando. Consulta el paso a paso en [Campañas](/es/cashing/recursos/pos-venda/campanhas/como-funciona).
 
 ### ¿Se puede usar una segmentación en una automatización?
 
-Solo con el disparador **Se suscribió por el formulario**, en las segmentaciones **Por el formulario del sitio**. Las automatizaciones no tienen una segmentación como público: cada una empieza por un disparador, y entra en ella quien realiza ese disparador. El disparador **Se suscribió por el formulario** se activa para quien entra en la lista de una segmentación por formulario. Para armarlo, usa el botón **Crear bienvenida** de la segmentación, que abre el modelo listo de bienvenida con el disparador ya apuntando a esa lista. Consulta los disparadores en [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes).
+Solo con el disparador **Se suscribió por el formulario**, en las segmentaciones **Por el formulario del sitio**. Las automatizaciones no tienen una segmentación como público: cada una empieza por un disparador, y entra en ella quien realiza ese disparador. El disparador **Se suscribió por el formulario** se activa para quien entra en la lista de una segmentación por formulario. Para armarlo, usa el botón **Crear bienvenida** de la segmentación, que abre el modelo listo de bienvenida con el disparador ya apuntando a esa lista. Consulta los disparadores en [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes/como-funciona).
 
 ## Matriz RFM
 
@@ -322,7 +322,7 @@ Para el paso a paso completo, consulta [Métricas: visión general](/es/cashing/
 
 - **Facturación de la tienda**, con el valor del período anterior y el gráfico **Ventas en el período** (total de la tienda y la parte **Con Mizui**).
 - **Resumen del período**: frases automáticas sobre lo que cambió.
-- Indicadores **Pedidos**, **Ticket promedio**, **LTV promedio**, **Clientes** (nuevos y recurrentes), **Recompra** y **Pedidos con Mizui**.
+- Indicadores **Pedidos**, **Ticket promedio** (el valor promedio de cada pedido), **LTV promedio** (cuánto gastó cada cliente en la tienda, en promedio, sumando todas sus compras), **Clientes** (nuevos y recurrentes), **Recompra** y **Pedidos con Mizui**.
 - **Lo que trajo Mizui**: **Ventas con Mizui**, la parte que representan en la facturación, la división entre Conversión, Postventa y Creaty y la tarjeta **Por cada $1 del plan, Mizui trajo**, que divide las ventas con Mizui por el costo del plan en el período.
 
 ### ¿Cómo calcula Mizui la facturación en las métricas?
@@ -362,11 +362,11 @@ Haz clic en el ícono de ojo del encabezado (**Ocultar valores**) en las áreas 
 
 ### ¿Dónde veo las métricas de cada herramienta de Mizui?
 
-Abre **Métricas › Conversión** o **Métricas › Postventa** y elige la herramienta. En Conversión están **Cupones**, **Regalos**, **Compra conjunta**, **Descuentos**, **Avísame**, **Evaluaciones**, **Captura de prospectos**, **Guía de medidas** y **Probador virtual**; en Postventa, **Cashback**, **Automatizaciones** y **Campañas**. Cada página tiene números con comparación, el gráfico **Día a día**, rankings y, cuando tiene sentido, el embudo **Del interés a la compra**. Para ver las métricas de una herramienta, necesitas tener permiso de acceso a ella.
+Abre **Métricas › Conversión** o **Métricas › Postventa** y elige la herramienta. En Conversión están **Cupones**, **Regalos**, **Compra conjunta**, **Descuentos**, **Avísame**, **Evaluaciones**, **Captura de prospectos**, **Guía de medidas** y **Probador virtual**; en Postventa, **Cashback**, **Automatizaciones** y **Campañas**. Cada página tiene números con comparación, el gráfico **Día a día**, rankings y, cuando tiene sentido, el gráfico **Del interés a la compra**, que muestra cuántas personas pasaron por cada etapa hasta comprar. Para ver las métricas de una herramienta, necesitas tener permiso de acceso a ella.
 
 ### ¿Por qué las métricas de una herramienta aparecen vacías?
 
-La página muestra **Ningún registro de** seguido del nombre de la herramienta cuando nada pasó por ella en el período. Por ejemplo, las métricas de [Cupones](/es/cashing/recursos/vendas/cupons) solo aparecen cuando un pedido pagado usa un cupón creado en Mizui. En ese caso, haz clic en **Ver los últimos 6 meses** y revisa si la herramienta está activada. Si el frente completo no forma parte de tu plan, la pantalla aparece con candado y el botón **Conocer**.
+La página muestra **Ningún registro de** seguido del nombre de la herramienta cuando nada pasó por ella en el período. Por ejemplo, las métricas de [Cupones](/es/cashing/recursos/vendas/cupons/como-funciona) solo aparecen cuando un pedido pagado usa un cupón creado en Mizui. En ese caso, haz clic en **Ver los últimos 6 meses** y revisa si la herramienta está activada. Si el frente completo no forma parte de tu plan, la pantalla aparece con candado y el botón **Conocer**.
 
 ### ¿Cómo creo un panel de métricas personalizado?
 
@@ -379,20 +379,20 @@ Arma un panel con los números que sigues, a partir de un modelo o desde cero.
   <Step title="Elegir un modelo">
     Empieza con **Visión general**, **Análisis de ventas**, **Rendimiento de la tienda**, **Clientes y recompra**, **Lo que trajo Mizui**, **Creaty** o **En blanco**.
   </Step>
-  <Step title="Agregar widgets">
-    Dentro del panel, haz clic en **Editar** y en **Agregar widget**. Responde **¿Qué métrica?**, opcionalmente **¿Cruzar con qué métrica?**, y **¿Cómo quieres verla?** (Tarjeta, Línea, Área, Barras, Barras + línea, Barras apiladas, Dona o Tabla).
+  <Step title="Agregar tarjetas y gráficos">
+    Dentro del panel, haz clic en **Editar** y en **Agregar widget** (un widget es cada tarjeta o gráfico del panel). Responde **¿Qué métrica?**, opcionalmente **¿Cruzar con qué métrica?**, y **¿Cómo quieres verla?** (Tarjeta, Línea, Área, Barras, Barras + línea, Barras apiladas, Dona o Tabla).
   </Step>
   <Step title="Finalizar">
     Ajusta el título, el ancho y **Comparar con el período anterior** en **Más opciones** y haz clic en **Finalizar**.
   </Step>
 </Steps>
 
-La creación de paneles está disponible en los planes con Postventa. En el menú **…** de cada panel están **Renombrar**, **Duplicar** y **Eliminar**; eliminar borra el panel y los widgets, pero las métricas siguen disponibles.
+La creación de paneles está disponible en los planes con Postventa. En el menú **…** de cada panel están **Renombrar**, **Duplicar** y **Eliminar**; eliminar borra el panel y sus tarjetas y gráficos, pero las métricas siguen disponibles.
 
 ### ¿Puedo ver las métricas solo de los clientes de una segmentación?
 
-Sí, en los paneles personalizados. Dentro del panel, abre los filtros y elige la segmentación en **¿Qué clientes?**: todos los widgets pasan a mostrar los números solo de los clientes de esa segmentación, por ejemplo la facturación de los clientes VIP o la recompra de quien entró por el formulario de suscripción. El filtro aparece para quien tiene acceso a las segmentaciones.
+Sí, en los paneles personalizados. Dentro del panel, abre los filtros y elige la segmentación en **¿Qué clientes?**: todas las tarjetas y gráficos pasan a mostrar los números solo de los clientes de esa segmentación, por ejemplo la facturación de los clientes VIP o la recompra de quien entró por el formulario de suscripción. El filtro aparece para quien tiene acceso a las segmentaciones.
 
 ### ¿Mi equipo ve los paneles de métricas que creé?
 
-No. Cada panel personalizado es de quien lo creó y aparece solo en el menú **Mis paneles** de esa persona. Cualquier persona del equipo puede armar sus propios paneles, y cada widget solo muestra números de las áreas que esa persona tiene permiso para ver; sin permiso, el widget muestra **No tienes acceso a esta métrica**.
+No. Cada panel personalizado es de quien lo creó y aparece solo en el menú **Mis paneles** de esa persona. Cualquier persona del equipo puede armar sus propios paneles, y cada tarjeta o gráfico solo muestra números de las áreas que esa persona tiene permiso para ver; sin permiso, muestra **No tienes acceso a esta métrica**.

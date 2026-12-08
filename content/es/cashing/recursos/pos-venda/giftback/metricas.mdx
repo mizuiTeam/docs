@@ -1,0 +1,71 @@
+---
+title: "Métricas del Giftback"
+sidebarTitle: "Métricas"
+description: "Mira los resultados del Giftback en Mizui: cuántos cupones de regalo se generaron y usaron, cuánto vendieron y cómo ajustar el valor y el plazo del cupón."
+---
+
+Las métricas del **Giftback** muestran si el cupón de regalo está trayendo al cliente a la segunda compra. Ejemplo: en 30 días, el Giftback de Loja Florescer generó 524 cupones. Se usaron 133, y las compras con esos cupones sumaron R$ 24.890,70.
+
+El Giftback funciona dentro de una automatización, por eso sus números están en la pantalla de la automatización **Giftback**: abre **Postventa › Automatizaciones** y haz clic en **Giftback**. Para activar el Giftback, consulta [Cómo funciona el Giftback](/es/cashing/recursos/pos-venda/giftback/como-funciona).
+
+## Palabras que aparecen en esta página
+
+- **Cupón generado**: el cupón de regalo que la automatización creó para un cliente después de una compra pagada.
+- **Cupón usado**: el cupón que el cliente aplicó en una nueva compra pagada.
+- **Conversión**: la parte de quienes entraron en el Giftback que volvió a comprar.
+- **Período anterior**: la misma cantidad de días justo antes del período elegido. El texto en verde o rojo debajo de un número compara los dos.
+
+## Los números de arriba del Giftback
+
+Al abrir el **Giftback**, arriba aparecen cuatro números del período elegido en el calendario (por defecto, **Últimos 30 días**):
+
+| Número | Qué quiere decir en el Giftback |
+| --- | --- |
+| **Entraron** | Cuántos clientes tuvieron un pedido pagado y entraron en el Giftback. |
+| **En el flujo ahora** | Cuántos siguen en el camino, por ejemplo esperando el recordatorio de vencimiento. En el Giftback este número suele ser alto, porque el cupón vale 30 días. |
+| **Mensajes enviados** | Cuántos mensajes de WhatsApp salieron (el cupón y el recordatorio), y cuántos se entregaron. |
+| **Conversión** | La parte de quienes entraron que volvió a comprar, y cuántos pedidos fueron. |
+
+En la pestaña **Resumen**, la tarjeta **Ventas** muestra los **Ingresos**, los **Pedidos** y el **Ticket promedio** de las compras que vinieron del Giftback. En **De dónde vinieron**, casi todas las ventas aparecen **Por cupón**, porque el cliente usa el código del Giftback. Algunas también aparecen **Por enlace (UTM)**, cuando el cliente hizo clic en el enlace del mensaje antes de comprar.
+
+<img src="/images/es/cashing/recursos/pos-venda/giftback/metricas/numeros-do-giftback.png" alt="Pantalla de la automatización Giftback con 524 personas que entraron, 301 en el flujo ahora, 702 mensajes, conversión de 25,4% y ventas de R$ 24.890,70" />
+
+## Los cupones del Giftback
+
+Más abajo, en la misma pestaña, están las tarjetas de cada canal. La más importante para el Giftback es **Cupones**:
+
+- **Generados**: cuántos cupones de regalo creó la automatización en el período.
+- **Usados**: la parte de los cupones generados que se usó en una compra pagada.
+- **Ventas con cupón**: el total de las compras hechas con los cupones.
+
+La tarjeta **WhatsApp** muestra si los mensajes con el cupón llegaron y se leyeron.
+
+<img src="/images/es/cashing/recursos/pos-venda/giftback/metricas/resultados-do-giftback.png" alt="Resultados de la automatización Giftback con ingresos de R$ 24.890,70, 524 cupones generados y 25,4% usados" />
+
+## Otras pestañas del Giftback
+
+La pantalla del Giftback tiene las mismas pestañas que toda automatización:
+
+- **Día a día**: cuántos clientes entraron y cuánto vendió el Giftback cada día.
+- **Lo que hizo cada paso**: cuántos mensajes del cupón y del recordatorio salieron y se leyeron, y cuántas personas están esperando el recordatorio.
+- **Historial**: cada cliente que ganó el cupón. Haz clic en el nombre para ver el código del cupón y cada mensaje.
+- **Pedidos**: las compras pagadas que vinieron del Giftback.
+
+Mira cada pestaña en detalle en [Métricas de las automatizaciones](/es/cashing/recursos/pos-venda/automacoes/metricas).
+
+## Cómo usar las métricas para mejorar el Giftback
+
+- **¿Pocos cupones usados?** Abre **Lo que hizo cada paso**. Si el mensaje del cupón se lee y poca gente compra, prueba un porcentaje mayor en **Cuánto del pedido vuelve**.
+- **¿Las compras llegan solo al final del plazo?** Los clientes esperan el recordatorio. Prueba un plazo menor en **Vale por**, para que la segunda compra llegue antes.
+- **¿La entrega de WhatsApp está baja?** Revisa en el **Historial** si los clientes tienen un teléfono válido en el registro.
+- **¿Giftback o Cashback?** Compara la **Conversión** del Giftback con la métrica **Cashback usado del generado** en [Métricas del Cashback](/es/cashing/recursos/pos-venda/cashback/metricas) para ver cuál trae más clientes de vuelta a tu tienda.
+
+## ¿Por qué el número En el flujo ahora del Giftback es tan alto?
+
+Porque el cliente queda en el flujo del Giftback mientras espera el recordatorio de vencimiento. En el modelo listo, espera 1 día para recibir el cupón y 26 días más para el recordatorio. Quien vuelve a comprar sale del flujo antes, si la opción **Salir del flujo al comprar** está activada en la configuración de la automatización.
+
+## Próximos pasos
+
+- [Cómo funciona el Giftback](/es/cashing/recursos/pos-venda/giftback/como-funciona): cambia el valor y la validez del cupón.
+- [Métricas de las automatizaciones](/es/cashing/recursos/pos-venda/automacoes/metricas): mira todas las pestañas de la pantalla de una automatización.
+- [Métricas del Cashback](/es/cashing/recursos/pos-venda/cashback/metricas): compara con el programa de puntos.

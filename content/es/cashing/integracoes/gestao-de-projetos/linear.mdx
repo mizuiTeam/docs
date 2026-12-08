@@ -1,0 +1,99 @@
+---
+title: "Linear"
+description: "Paso a paso para conectar Linear a Mizui, elegir el equipo predeterminado y abrir tickets para el equipo desde una conversación con el cliente."
+---
+
+import AbrirAplicativos from '/es/snippets/cashing/abrir-aplicativos.mdx';
+
+Linear es una herramienta de tickets, donde el equipo organiza las tareas. Con Linear conectado, quien atiende en Mizui abre un **ticket** (una solicitud para que el equipo la resuelva) sin salir de la conversación con el cliente. El ticket ya se crea con los datos del cliente, el pedido y el mensaje.
+
+Ejemplo: la clienta Mariana pide cambiar la talla del Vestido Midi Floral. La agente de Loja Florescer abre un ticket "Cambio de talla del Vestido Midi Floral" para el equipo de Atención y sigue el avance junto a la conversación.
+
+## Qué hace la conexión con Linear
+
+- **Ticket desde la conversación**: se abre en Linear con los datos del cliente, el pedido y el mensaje ya en la descripción.
+- **Seguimiento sin salir de la atención**: estado, responsable y comentarios del equipo aparecen junto a los datos del cliente.
+- **Con el nombre de quien atendió**: los tickets y comentarios aparecen en Linear a nombre de cada agente.
+- **El agente de IA también abre tickets**, cuando hay un equipo predeterminado elegido (mira abajo).
+
+## Antes de conectar Linear
+
+- **Una cuenta en Linear** con acceso al espacio de trabajo del equipo.
+- **El plan adecuado en Mizui.** Las herramientas de tickets se habilitan con Postventa. Sin él, la tarjeta muestra **Desbloquear**.
+
+## Conectar Linear a Mizui
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Abrir la tarjeta de Linear">
+    Haz clic en el filtro **Gestão de Projetos** (gestión de proyectos) y luego en **Conectar** en la tarjeta de **Linear**.
+
+    <img src="/images/es/cashing/integracoes/linear/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por Gestão de Projetos con la tarjeta de Linear destacada" />
+  </Step>
+  <Step title="Hacer clic en Conectar con Linear">
+    El panel muestra lo que hace la conexión. Haz clic en **Conectar con Linear**.
+
+    <img src="/images/es/cashing/integracoes/linear/conectar-na-mizui.png" alt="Panel de Linear en Mizui con los beneficios de la conexión y el botón Conectar con Linear destacado" />
+  </Step>
+  <Step title="Autorizar a Mizui en Linear">
+    Se abre Linear. Inicia sesión con tu cuenta, elige el espacio de trabajo y autoriza a Mizui. Vuelves a Mizui con el aviso "Linear conectado. Ya se pueden abrir tickets desde las conversaciones."
+  </Step>
+</Steps>
+
+## Elegir el equipo predeterminado de Linear
+
+Después de conectar, haz clic en **Gestionar** en la tarjeta de Linear. El panel muestra el **Espacio de trabajo**, quién conectó y desde cuándo.
+
+<img src="/images/es/cashing/integracoes/linear/gerenciar-na-mizui.png" alt="Panel de Linear conectado en Mizui con el espacio de trabajo Florescer, quién conectó, el Equipo predeterminado Atención y los botones Desconectar y Reconectar" />
+
+En **Equipo predeterminado**, elige el equipo donde se crea el ticket cuando el agente no elige otro, como "Atención". Con **Elegir en cada ticket**, el agente elige el equipo cada vez.
+
+<Note>
+  El agente de IA solo abre tickets cuando hay un **Equipo predeterminado** elegido. Sin él, la IA le pasa la conversación al equipo, pero no abre ticket.
+</Note>
+
+## Abrir un ticket desde una conversación
+
+<Steps>
+  <Step title="Abrir la conversación del cliente">
+    En **Conversaciones**, abre la conversación y el panel **Datos del contacto**, a la derecha. La sección **Tickets** muestra los tickets del cliente.
+
+    <img src="/images/es/cashing/integracoes/linear/tickets-na-conversa.png" alt="Conversación con la clienta Mariana Almeida y, en los datos del contacto, la sección Tickets destacada con dos tickets y el enlace Nuevo ticket" />
+  </Step>
+  <Step title="Hacer clic en Nuevo ticket">
+    En la sección **Tickets**, haz clic en **Nuevo ticket**. También puedes abrir un ticket desde un mensaje: en las opciones del mensaje, haz clic en **Abrir ticket**.
+  </Step>
+  <Step title="Completar y crear el ticket">
+    Ponle un **Título** al ticket. La **Descripción** ya empieza con los datos del cliente; complétala con lo que pasó y, si quieres, pega imágenes o videos. Elige el **Pedido relacionado**, el **Equipo**, el **Estado**, la **Prioridad**, las **Etiquetas** y el **Responsable**, si hace falta. Haz clic en **Crear ticket**.
+
+    <img src="/images/es/cashing/integracoes/linear/novo-ticket.png" alt="Ventana Nuevo ticket con el Título completado marcado como 1, la descripción con los datos de la clienta, Pedido relacionado, Equipo, Estado, Prioridad y el botón Crear ticket marcado como 2" />
+  </Step>
+</Steps>
+
+El ticket aparece en la sección **Tickets** de la conversación, con el número (como ATD-142), el estado y el responsable. Haz clic en él para ver los detalles, cambiar el estado o comentar. Lo que el equipo escribe en Linear aparece ahí.
+
+Los tickets aparecen para quien tiene el permiso **Tickets** del área Conversaciones. Consulta [Equipo y permisos](/es/cashing/conta/equipe-e-permissoes).
+
+## ¿Cómo abre tickets en Linear el agente de IA?
+
+Con Linear conectado y un **Equipo predeterminado** elegido, el [agente de IA](/es/cashing/recursos/conversas/agente-de-ia/o-que-e) abre un ticket cuando el caso del cliente necesita un análisis del equipo, como un error o un ajuste. Antes de abrirlo, revisa si el cliente ya tiene un ticket sobre el mismo problema. Después, le informa al cliente el número del ticket.
+
+## Desconectar Linear
+
+En **Gestionar**, haz clic en **Desconectar** y confirma. Nadie podrá abrir ni seguir tickets desde Mizui hasta conectar de nuevo. Los tickets siguen en Linear y vinculados a los clientes.
+
+Para cambiar de espacio de trabajo, o si la conexión deja de funcionar, haz clic en **Reconectar**.
+
+## Problemas comunes con Linear
+
+### ¿Por qué la sección Tickets pide conectar Linear de nuevo?
+
+Porque la autorización fue revocada en Linear o perdió el acceso. En la conversación, haz clic en **Conectar de nuevo**, o usa **Reconectar** en la tarjeta de Linear.
+
+### ¿Por qué no veo la sección Tickets en las conversaciones?
+
+Porque tu función en el equipo no tiene el permiso **Tickets** del área Conversaciones. Pídeselo a un administrador de la cuenta.
+
+### ¿Por qué el agente de IA no abre tickets?
+
+Porque no hay un **Equipo predeterminado** elegido. Abre **Gestionar** en la tarjeta de Linear y elige un equipo.

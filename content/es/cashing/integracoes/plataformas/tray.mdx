@@ -1,0 +1,104 @@
+---
+title: "Tray"
+description: "Paso a paso para conectar tu tienda Tray a Mizui con la URL de la tienda y el código de autorización, revisar la conexión y resolver errores."
+---
+
+import AbrirAplicativos from '/es/snippets/cashing/abrir-aplicativos.mdx';
+
+Para conectar Tray, copias dos datos del panel de Tray y los pegas en Mizui: la **URL de la tienda** y el **código de autorización**. Toma unos 5 minutos.
+
+## Qué hace la conexión con Tray
+
+Con Tray conectada, Mizui:
+
+- **trae los productos, los pedidos y los clientes** de la tienda. La primera vez importa el historial; después, los pedidos nuevos llegan solos;
+- **crea los cupones** que Mizui usa en el cashback, el giftback y las campañas, directamente en Tray;
+- **instala en la tienda el script de Mizui**, que muestra las herramientas de conversión (cupones, regalos, envío y las demás). No tienes que tocar el tema.
+
+## Antes de conectar Tray
+
+- **Acceso de administrador de la tienda en Tray**, para instalar aplicaciones.
+- **Una cuenta en Mizui.** Si todavía no tienes, créala en [app.cashing.com.br/register](https://app.cashing.com.br/register).
+- **Ninguna otra plataforma de e-commerce conectada en Mizui.** Mizui mantiene una tienda online a la vez.
+
+## Abrir Tray en Mizui
+
+Empieza por Mizui y deja esa pestaña abierta: volverás a ella al final.
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Hacer clic en Conectar en la tarjeta de Tray">
+    Haz clic en el filtro **E-commerce** y luego en **Conectar** en la tarjeta de **Tray**. Se abre un panel a la derecha con dos campos: **URL da loja** (URL de la tienda) y **Código de autorização** (código de autorización).
+
+    <img src="/images/es/cashing/integracoes/tray/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por E-commerce con la tarjeta de Tray destacada" />
+  </Step>
+</Steps>
+
+## Obtener la URL y el código de autorización en Tray
+
+En otra pestaña del navegador, entra en el panel de tu tienda en Tray.
+
+<Steps>
+  <Step title="Abrir las aplicaciones de Tray">
+    En el menú de Tray, abre **Aplicativos** (Aplicaciones) o **Meus aplicativos** (Mis aplicaciones) y haz clic en **Instalar aplicativos** (Instalar aplicaciones), para abrir la tienda de aplicaciones de Tray.
+  </Step>
+  <Step title="Instalar la aplicación de Mizui">
+    Busca la aplicación de Mizui en la tienda de aplicaciones y haz clic en **Instalar** o **Acessar** (Acceder). Confirma la autorización que pida Tray.
+  </Step>
+  <Step title="Copiar la URL de la tienda y el código">
+    Después de la instalación, la pantalla muestra la **URL** de la tienda y el **Código** de autorización. Copia los dos.
+  </Step>
+</Steps>
+
+<Tip>
+  La URL de la tienda es la dirección del sitio, como `https://www.lojaflorescer.com.br`. Si Tray muestra la dirección con `/web_api` al final, puedes pegarla así: Mizui entiende las dos formas.
+</Tip>
+
+## Conectar Tray en Mizui
+
+<Steps>
+  <Step title="Pegar los datos y hacer clic en Conectar">
+    Vuelve a la pestaña de Mizui. Pega la URL en **URL da loja** y el código en **Código de autorização**. Haz clic en **Conectar**.
+
+    <img src="/images/es/cashing/integracoes/tray/conectar-na-mizui.png" alt="Panel de Tray en Mizui con el campo URL da loja marcado como 1, el campo Código de autorização marcado como 2 y el botón Conectar marcado como 3" />
+  </Step>
+  <Step title="Revisar la conexión">
+    Mizui verifica los datos con Tray y muestra la tienda como **Conectada**. Los datos empiezan a llegar en unos minutos.
+  </Step>
+</Steps>
+
+## ¿Cómo sé si Tray quedó conectada?
+
+Abre **Aplicaciones** de nuevo. Tray aparece en la sección **Conectadas**. Haz clic en **Gestionar** en la tarjeta para ver **Conectada desde** y **Tienda en la plataforma** (el número de tu tienda en Tray).
+
+<img src="/images/es/cashing/integracoes/tray/conectado-na-mizui.png" alt="Panel de Tray conectada en Mizui con Conectada desde, Tienda en la plataforma, Actualizar credenciales y el botón Desconectar" />
+
+Mientras Mizui importa el historial, el panel muestra el aviso **Sincronización en curso**. En tiendas con muchos pedidos, la primera importación puede tardar algunas horas.
+
+## Cambiar de tienda o renovar el acceso de Tray
+
+En el panel de Tray dentro de Mizui, abre **Actualizar credenciales** ("Para cambiar de cuenta o renovar el acceso"). Genera un código nuevo en Tray, completa **URL da loja** y **Código de autorização** y haz clic en **Guardar credenciales**.
+
+## Desconectar Tray de Mizui
+
+En **Aplicaciones**, haz clic en **Gestionar** en la tarjeta de Tray, luego en **Desconectar**, y confirma. La acción no se puede deshacer: se borran las configuraciones de la integración, Mizui retira el script de la tienda y los pedidos nuevos dejan de llegar. Si quieres, desinstala también la aplicación de Mizui en el área **Aplicativos** de Tray.
+
+## Problemas comunes con Tray
+
+### ¿Por qué Mizui dice que no fue posible autenticar con Tray?
+
+Porque la URL de la tienda o el código de autorización no coinciden. Revisa:
+
+- que la URL sea de la misma tienda en la que instalaste la aplicación;
+- que hayas copiado el código completo, sin espacios al principio ni al final;
+- que el código todavía sea válido. Si tienes dudas, genera un código nuevo en Tray e intenta de nuevo.
+
+### ¿Por qué Mizui dice que la tienda ya está integrada en otra cuenta?
+
+Porque esa tienda de Tray ya está conectada a otra cuenta de Mizui, y cada tienda solo puede estar conectada a una cuenta. Desconecta la tienda en la otra cuenta de Mizui e intenta de nuevo.
+
+### ¿Por qué aparece Cambiar de plataforma en la tarjeta de Tray?
+
+Porque otra plataforma de e-commerce ya está conectada en tu cuenta. Desconecta la plataforma actual y luego conecta Tray.
+
+¿Todavía tienes dudas? Usa el enlace **¿Necesitas ayuda? Habla con nosotros**, en el panel de Tray dentro de Mizui.
