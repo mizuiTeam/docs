@@ -48,6 +48,7 @@ npm run build        # build de produção (roda o docs:check antes)
 
 ### Escrita
 
+- O público é o lojista leigo. Escreva de forma prática, como se explicasse para uma criança: frases curtas, um passo de cada vez, um exemplo concreto. Evite jargão ("call", "onboarding", "insights", "widget", "landing page", "funil"); use a palavra do dia a dia. Quando o painel usa um termo técnico como nome de tela ou botão, mantenha o nome e explique na primeira vez em que ele aparece.
 - Uma página, um assunto. Títulos de seção (`##`, `###`) dizem o que a seção resolve ("Desinstalar a integração", não "Outros").
 - Cada seção deve fazer sentido lida isoladamente: a busca e o MCP devolvem seções soltas. Repita o nome do produto em vez de "ele" ou "a ferramenta".
 - Não use `#` no corpo; o título da página vem do `title`.
@@ -78,6 +79,8 @@ O que depende de quem escreve:
 - O nome descreve o que a imagem mostra, em minúsculas, sem acentos, com hífens. Nada de `print-1.png`.
 - Mídia usada por várias páginas: `images/<produto>/painel/` (telas do aplicativo), `images/logos/` (logos), ou uma pasta com o nome do fluxo (`images/ishorts/integracoes/gtm/`).
 - Use o caminho absoluto sem `content/`: `<img src="/images/cashing/recursos/vendas/cupons/lista-de-cupons.png" alt="Lista de cupons no painel da Mizui" />`.
+- O menu do painel não entra como print (a coluna é estreita e fica ilegível). Use `<PanelMenu>` com um `<PanelMenuItem icon="..." title="..." href="...">descrição</PanelMenuItem>` por item; com `title="Conversão"`, ele mostra o menu daquele produto. Os ícones seguem os do painel (veja `content/cashing/sobre/funcionalidades.mdx`).
+- As imagens saem com borda arredondada e contorno leve (o estilo é do site); não arredonde nem recorte as bordas no próprio arquivo.
 - Logo de produto ou plataforma num card vai no `icon` do próprio card, não num `<img>` dentro dele: `<Card title="Nuvemshop" href="..." icon="/images/logos/plataformas/nuvemshop.jpeg">`. O logo aparece ao lado do título.
 - `alt` sempre preenchido e descritivo. O `docs:check` dá erro em imagem sem `alt`.
 - Vídeos entram comprimidos, no máximo 1280 px de largura: `ffmpeg -i original.mp4 -vf "scale='min(1280,iw)':-2" -c:v libx264 -preset slow -crf 27 -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 96k content/videos/<caminho>.mp4`. O deploy tem limite de tamanho.

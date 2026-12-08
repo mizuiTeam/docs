@@ -6,6 +6,7 @@ import { routes as conversaoOfertas } from './conversao-ofertas.mjs';
 import { routes as conversaoLoja } from './conversao-loja.mjs';
 import { routes as posVendaAutomacoes } from './pos-venda-automacoes.mjs';
 import { routes as posVendaCampanhas } from './pos-venda-campanhas.mjs';
+import { routes as conversas2 } from './conversas-2.mjs';
 import { routes as conversas } from './conversas.mjs';
 import { routes as clientesMetricas } from './clientes-metricas.mjs';
 import { routes as creatyComecar } from './creaty-comecar.mjs';
@@ -19,4 +20,4 @@ import { routes as creaty } from './creaty.mjs';
 import { routes as integracoes } from './integracoes.mjs';
 import { routes as contaIntegracoes } from './conta-integracoes.mjs';
 
-export const routes = [...core, ...primeirosPassos, ...conversaoOfertas, ...conversaoLoja, ...posVendaAutomacoes, ...posVendaCampanhas, ...conversas, ...clientesMetricas, ...creatyComecar, ...creatyCreators, ...creatyVendas, ...creatyPrograma, ...creatyPagamentos, ...creatyEngajamento, ...creatyConteudo, ...creaty, ...integracoes, ...contaIntegracoes];
+export const routes = [...core, ...primeirosPassos, ...conversaoOfertas, ...conversaoLoja, ...posVendaAutomacoes, ...posVendaCampanhas, ...conversas2, ...conversas, ...clientesMetricas, ...creatyComecar, ...creatyCreators, ...creatyVendas, ...creatyPrograma, ...creatyPagamentos, ...creatyEngajamento, ...creatyConteudo, ...creaty, ...integracoes, ...contaIntegracoes];

@@ -5,7 +5,32 @@ description: "Mapa de tudo o que o painel da Mizui faz, na ordem do menu: Métri
 
 O menu do painel da Mizui tem uma coluna de produtos. Ao clicar em um deles, aparecem ao lado as ferramentas daquele produto. Esta página segue a ordem do menu e leva você ao guia ou às perguntas frequentes de cada ferramenta.
 
-<img src="/images/cashing/painel/menu.png" alt="Coluna de produtos do menu do painel com Início, Métricas, Clientes, Conversas, Conversão, Pós-venda, Creaty e Aplicativos" />
+<PanelMenu>
+  <PanelMenuItem icon="house" title="Início" href="#início">
+    O passo a passo para começar e o resumo das vendas.
+  </PanelMenuItem>
+  <PanelMenuItem icon="chart-simple" title="Métricas" href="#métricas">
+    Os números da loja e quanto a Mizui ajudou.
+  </PanelMenuItem>
+  <PanelMenuItem icon="users" title="Clientes" href="#clientes">
+    A base de clientes, campos personalizados e segmentações.
+  </PanelMenuItem>
+  <PanelMenuItem icon="comment-dots" title="Conversas" href="#conversas">
+    WhatsApp, Instagram e e-mail numa caixa só, com agente de IA.
+  </PanelMenuItem>
+  <PanelMenuItem icon="shopping-bag" title="Conversão" href="#conversão">
+    Ferramentas para a visita virar pedido.
+  </PanelMenuItem>
+  <PanelMenuItem icon="filter" title="Pós-venda" href="#pós-venda">
+    Ferramentas para o cliente comprar de novo.
+  </PanelMenuItem>
+  <PanelMenuItem icon="sparkles" title="Creaty" href="#creaty">
+    O programa de divulgadoras da loja.
+  </PanelMenuItem>
+  <PanelMenuItem icon="layout-grid" title="Aplicativos" href="#aplicativos">
+    Loja virtual, sistema de gestão (ERP), canais e assistentes de IA.
+  </PanelMenuItem>
+</PanelMenu>
 
 <Note>
   Muitas ferramentas dependem do plano. Quando o plano não inclui uma ferramenta, o item continua no menu, mas abre uma página de apresentação. Além disso, cada pessoa da equipe vê só as áreas que a equipe dela libera. Veja [Planos e cobrança](/cashing/planos-e-cobranca).
@@ -19,66 +44,73 @@ A página inicial da conta mostra **Seu passo a passo** enquanto há passos por 
 
 As Métricas mostram como a loja foi no período e quanto o painel ajudou a vender. Ali ficam a **Visão geral**, números de Conversão e de Pós-venda, **Matriz RFM**, painéis personalizados e as métricas do atendimento em **Conversas**.
 
-<img src="/images/cashing/painel/menu-metricas.png" alt="Menu do painel com Métricas aberto, mostrando as telas de métricas" />
+<PanelMenu title="Métricas">
+  <PanelMenuItem icon="presentation" title="Visão geral" href="/cashing/recursos/metricas/visao-geral">
+    Como a loja foi e quanto a Mizui trouxe.
+  </PanelMenuItem>
+  <PanelMenuItem icon="shopping-bag" title="Conversão">
+    Os resultados das ferramentas de venda.
+  </PanelMenuItem>
+  <PanelMenuItem icon="filter" title="Pós-venda">
+    Os resultados de automações, cashback e campanhas.
+  </PanelMenuItem>
+  <PanelMenuItem icon="messages-square" title="Conversas">
+    Os números do atendimento.
+  </PanelMenuItem>
+  <PanelMenuItem icon="layout-panel-left" title="Matriz RFM">
+    Os clientes separados por quando, quanto e quantas vezes compraram.
+  </PanelMenuItem>
+  <PanelMenuItem icon="layout-grid" title="Meus painéis">
+    Painéis que você monta com os números que quiser, em “Novo painel”.
+  </PanelMenuItem>
+</PanelMenu>
 
 Cada pedido conta para uma única frente, na ordem Creaty, Pós-venda e Conversão. Veja [Métricas: visão geral](/cashing/recursos/metricas/visao-geral) e [Perguntas frequentes: clientes e métricas](/cashing/faq/clientes-segmentacoes-e-metricas).
 
 ## Clientes
 
-Em Clientes fica a base de clientes da loja, com a ficha de cada um, importação e exportação, **Campos personalizados** e **Segmentações**: grupos de clientes por regras, usados como público das campanhas. Veja [Base de clientes](/cashing/recursos/clientes/base-de-clientes), [Segmentações](/cashing/recursos/clientes/segmentacoes) e [Perguntas frequentes: clientes e métricas](/cashing/faq/clientes-segmentacoes-e-metricas).
+Em Clientes fica a base de clientes da loja, com a ficha de cada um, importação e exportação, **Campos personalizados** e **Segmentações**: grupos de clientes por regras, usados como público das campanhas. Veja [Clientes](/cashing/recursos/clientes/clientes), [Segmentações](/cashing/recursos/clientes/segmentacoes) e [Perguntas frequentes: clientes e métricas](/cashing/faq/clientes-segmentacoes-e-metricas).
 
 ## Conversas
 
-Conversas é a caixa de entrada única do atendimento, com WhatsApp, Instagram Direct e e-mail. Nela, a equipe atribui, transfere e encerra conversas e usa notas internas e respostas rápidas. Já o **agente de IA** responde os clientes com as informações da marca e passa para a equipe o que não souber. O WhatsApp funciona pela API oficial da Meta. Veja [Caixa de entrada](/cashing/recursos/conversas/caixa-de-entrada), [Agente de IA](/cashing/recursos/conversas/agente-de-ia), [WhatsApp API oficial](/cashing/recursos/pos-venda/whatsapp-api) e [Perguntas frequentes: conversas, WhatsApp e IA](/cashing/faq/conversas-whatsapp-e-ia).
+Conversas é a caixa de entrada única do atendimento, com WhatsApp, Instagram Direct e e-mail. Nela, a equipe atribui, transfere e encerra conversas e usa notas internas e respostas rápidas. Já o **agente de IA** responde os clientes com as informações da marca e passa para a equipe o que não souber. O WhatsApp funciona pela conexão oficial da Meta, a empresa dona do WhatsApp. Veja [Caixa de entrada](/cashing/recursos/conversas/caixa-de-entrada), [Agente de IA](/cashing/recursos/conversas/agente-de-ia), [WhatsApp API oficial](/cashing/recursos/pos-venda/whatsapp-api) e [Perguntas frequentes: conversas, WhatsApp e IA](/cashing/faq/conversas-whatsapp-e-ia).
 
 ## Conversão
 
 A Conversão reúne as ferramentas que transformam visitas em pedidos, da página do produto ao carrinho.
 
-<img src="/images/cashing/painel/menu-conversao.png" alt="Menu do painel com Conversão aberto, mostrando Cupons, Frete +, Brindes, Compre junto, Descontos, Avise-me, Avaliações, Captura de leads, Guia de medidas e Provador virtual" />
-
-<CardGroup cols={2}>
-  <Card title="Cupons" icon="ticket" href="/cashing/recursos/vendas/cupons">
-    Cupons de porcentagem, valor fixo, frete grátis ou brinde, com lista de
-    cupons na loja e no checkout.
-  </Card>
-  <Card title="Frete +" icon="truck-fast" href="/cashing/recursos/vendas/frete">
-    Frete grátis ou de valor fixo por região, com avisos na loja de quanto
-    falta para ganhar.
-  </Card>
-  <Card title="Brindes" icon="gift" href="/cashing/recursos/vendas/brindes">
-    Brinde simples, Monte seu kit, Caixa surpresa e Caça ao tesouro, liberados
-    por regras do carrinho.
-  </Card>
-  <Card title="Compre junto" icon="layer-group" href="/cashing/recursos/vendas/compre-junto">
-    Sugestões de produtos que combinam, individuais ou agrupadas, com desconto
-    nos itens adicionados pela oferta.
-  </Card>
-  <Card title="Descontos" icon="percent" href="/cashing/recursos/vendas/descontos">
-    Descontos automáticos, sem código: progressivo, por valor do carrinho e
-    Leve X, pague Y.
-  </Card>
-  <Card title="Avise-me" icon="bell" href="/cashing/recursos/vendas/avise-me">
-    O cliente pede para ser avisado sobre um produto esgotado, e o painel
-    envia o aviso quando o estoque volta.
-  </Card>
-  <Card title="Avaliações" icon="star" href="/cashing/recursos/vendas/avaliacoes">
-    Avaliações e depoimentos com nota, fotos e vídeos, pedido de avaliação por
-    e-mail e recompensa para quem avaliar.
-  </Card>
-  <Card title="Captura de leads" icon="magnet" href="/cashing/recursos/vendas/captura-de-leads">
-    Roleta, Pop-up, Cupom lateral, Cupom surpresa e Baralho para captar o
-    contato dos visitantes.
-  </Card>
-  <Card title="Guia de medidas" icon="ruler" href="/cashing/recursos/vendas/guia-de-medidas">
-    Tabela de medidas na página do produto para ajudar o cliente a escolher o
-    tamanho.
-  </Card>
-  <Card title="Provador virtual" icon="shirt" href="/cashing/recursos/vendas/provador-virtual">
-    O cliente experimenta os produtos virtualmente com IA. Faz parte do plano
-    Escala.
-  </Card>
-</CardGroup>
+<PanelMenu title="Conversão">
+  <PanelMenuItem icon="ticket" title="Cupons" href="/cashing/recursos/vendas/cupons">
+    Cupons de porcentagem, valor fixo, frete grátis ou brinde, com lista de cupons na loja e na finalização da compra.
+  </PanelMenuItem>
+  <PanelMenuItem icon="truck" title="Frete +" href="/cashing/recursos/vendas/frete">
+    Frete grátis ou de valor fixo por região, com avisos na loja de quanto falta para ganhar.
+  </PanelMenuItem>
+  <PanelMenuItem icon="gift" title="Brindes" href="/cashing/recursos/vendas/brindes">
+    Brinde simples, Monte seu kit, Caixa surpresa e Caça ao tesouro, liberados por regras do carrinho.
+  </PanelMenuItem>
+  <PanelMenuItem icon="shopping-cart" title="Compre junto" href="/cashing/recursos/vendas/compre-junto">
+    Sugestões de produtos que combinam, individuais ou agrupadas, com desconto nos itens adicionados pela oferta.
+  </PanelMenuItem>
+  <PanelMenuItem icon="badge-percent" title="Descontos" href="/cashing/recursos/vendas/descontos">
+    Descontos automáticos, sem código: progressivo, por valor do carrinho e Leve X, pague Y.
+  </PanelMenuItem>
+  <PanelMenuItem icon="bell-ring" title="Avise-me" href="/cashing/recursos/vendas/avise-me">
+    O cliente pede para ser avisado sobre um produto esgotado, e o painel envia o aviso quando o estoque volta.
+  </PanelMenuItem>
+  <PanelMenuItem icon="star" title="Avaliações" href="/cashing/recursos/vendas/avaliacoes">
+    Avaliações e depoimentos com nota, fotos e vídeos, pedido de avaliação por e-mail e recompensa para quem avaliar.
+  </PanelMenuItem>
+  <PanelMenuItem icon="magnet" title="Captura de leads" href="/cashing/recursos/vendas/captura-de-leads">
+    Roleta, Pop-up, Cupom lateral, Cupom surpresa e Baralho: trocam um cupom pelo contato de quem visita a loja.
+  </PanelMenuItem>
+  <PanelMenuItem icon="ruler" title="Guia de medidas" href="/cashing/recursos/vendas/guia-de-medidas">
+    Tabela de medidas na página do produto para ajudar o cliente a escolher o tamanho.
+  </PanelMenuItem>
+  <PanelMenuItem icon="shirt" title="Provador virtual" href="/cashing/recursos/vendas/provador-virtual">
+    O cliente experimenta os produtos virtualmente com IA. Faz parte do plano Escala.
+  </PanelMenuItem>
+</PanelMenu>
 
 Se tiver dúvidas, veja [Perguntas frequentes: cupons, frete e ofertas](/cashing/faq/cupons-frete-e-ofertas) e [Perguntas frequentes: avaliações, avise-me e loja](/cashing/faq/avaliacoes-avise-me-e-loja).
 
@@ -86,48 +118,40 @@ Se tiver dúvidas, veja [Perguntas frequentes: cupons, frete e ofertas](/cashing
 
 O Pós-venda reúne as ferramentas para recuperar vendas, fidelizar e vender de novo para quem já comprou.
 
-<img src="/images/cashing/painel/menu-pos-venda.png" alt="Menu do painel com Pós-venda aberto, mostrando Automações, Cashback, Campanhas, Mensagens prontas, Pesquisas e Descadastramentos" />
-
-<CardGroup cols={2}>
-  <Card title="Automações" icon="robot" href="/cashing/recursos/pos-venda/automacoes">
-    Fluxos que rodam sozinhos a partir de um gatilho, como carrinho abandonado,
-    status do pedido ou aniversário, com mensagens, esperas e cupons.
-  </Card>
-  <Card title="Cashback" icon="coins" href="/cashing/recursos/pos-venda/cashback">
-    O cliente ganha pontos nas compras e os troca por um cupom de desconto, com
-    missões, check-in e ações.
-  </Card>
-  <Card title="Giftback" icon="hand-holding-dollar" href="/cashing/recursos/pos-venda/giftback">
-    Cupom gerado a partir do valor da compra, criado pelas automações, para o
-    cliente voltar a comprar.
-  </Card>
-  <Card title="Campanhas" icon="bullhorn" href="/cashing/recursos/pos-venda/campanhas">
+<PanelMenu title="Pós-venda">
+  <PanelMenuItem icon="zap" title="Automações" href="/cashing/recursos/pos-venda/automacoes">
+    Mensagens que saem sozinhas quando algo acontece, como carrinho abandonado, status do pedido ou aniversário, com mensagens, esperas e cupons.
+  </PanelMenuItem>
+  <PanelMenuItem icon="circle-dollar-sign" title="Cashback" href="/cashing/recursos/pos-venda/cashback">
+    O cliente ganha pontos nas compras e os troca por um cupom de desconto, com missões, check-in e ações.
+  </PanelMenuItem>
+  <PanelMenuItem icon="gift" title="Giftback" href="/cashing/recursos/pos-venda/giftback">
+    Cupom gerado a partir do valor da compra, criado pelas automações, para o cliente voltar a comprar.
+  </PanelMenuItem>
+  <PanelMenuItem icon="megaphone" title="Campanhas" href="/cashing/recursos/pos-venda/campanhas">
     Um envio único de WhatsApp ou e-mail para um público, agora ou agendado.
-  </Card>
-  <Card title="Mensagens prontas" icon="comment-dots" href="/cashing/recursos/pos-venda/modelos-de-mensagem">
-    Modelos de WhatsApp e de e-mail usados em campanhas e automações. Os de
-    WhatsApp passam pela aprovação da Meta.
-  </Card>
-  <Card title="Pesquisas" icon="clipboard-list" href="/cashing/recursos/pos-venda/pesquisas">
-    Pesquisas de satisfação respondidas pelo próprio WhatsApp, com NPS, CSAT
-    e média das notas.
-  </Card>
-  <Card title="Descadastramentos" icon="filter" href="/cashing/recursos/pos-venda/descadastramentos">
-    A lista de quem pediu para não receber mais mensagens de marketing, por
-    canal.
-  </Card>
-</CardGroup>
+  </PanelMenuItem>
+  <PanelMenuItem icon="message-square-text" title="Mensagens prontas" href="/cashing/recursos/pos-venda/modelos-de-mensagem">
+    Modelos de WhatsApp e de e-mail usados em campanhas e automações. Os de WhatsApp passam pela aprovação da Meta.
+  </PanelMenuItem>
+  <PanelMenuItem icon="chart-pie" title="Pesquisas" href="/cashing/recursos/pos-venda/pesquisas">
+    Pesquisas de satisfação respondidas pelo próprio WhatsApp, com a nota de recomendação (NPS), a nota de satisfação (CSAT) e a média das notas.
+  </PanelMenuItem>
+  <PanelMenuItem icon="user-minus" title="Descadastramentos" href="/cashing/recursos/pos-venda/descadastramentos">
+    A lista de quem pediu para não receber mais mensagens de marketing, por canal.
+  </PanelMenuItem>
+</PanelMenu>
 
 Se tiver dúvidas, veja [Perguntas frequentes: cashback e pós-venda](/cashing/faq/cashback-e-pos-venda) e [Perguntas frequentes: automações e campanhas](/cashing/faq/automacoes-e-campanhas).
 
 ## Creaty
 
-O Creaty é o programa de creators da loja: cada creator divulga com link e cupom próprios e recebe comissão pelas vendas confirmadas. Ele tem campanhas, desafios, amostras, pontos, rankings, comunidades e pagamentos pelo painel. O menu **Creators**, logo abaixo, é o programa anterior, para quem ainda o usa. Veja [Como funciona o Creaty](/cashing/recursos/creaty/comecar/o-que-e-o-creaty) e [Perguntas frequentes: Creaty e creators](/cashing/faq/creaty-e-creators).
+O Creaty é o programa de creators da loja: cada creator divulga com link e cupom próprios e recebe comissão pelas vendas confirmadas. Ele tem campanhas, desafios, amostras, pontos, rankings, comunidades e pagamentos pelo painel. Veja [Como funciona o Creaty](/cashing/recursos/creaty/comecar/o-que-e-o-creaty) e [Perguntas frequentes: Creaty e creators](/cashing/faq/creaty-e-creators).
 
 ## Aplicativos
 
-Aplicativos é o catálogo de integrações do painel: a plataforma de e-commerce da loja, ERPs como o Bling, os canais de comunicação (WhatsApp, e-mail e Instagram) e os assistentes de IA. Veja [Plataformas compatíveis](/cashing/integracoes/compatibilidade), [Bling](/cashing/integracoes/bling) e [Perguntas frequentes: integrações e aplicativos](/cashing/faq/integracoes-e-aplicativos).
+Aplicativos é o catálogo de integrações do painel: a plataforma da loja virtual, sistemas de gestão (ERP) como o Bling, os canais de comunicação (WhatsApp, e-mail e Instagram) e os assistentes de IA. Veja [Plataformas compatíveis](/cashing/integracoes/compatibilidade), [Bling](/cashing/integracoes/bling) e [Perguntas frequentes: integrações e aplicativos](/cashing/faq/integracoes-e-aplicativos).
 
 ## Conta pessoal
 
-O menu da conta, aberto pela sua foto no pé do menu, reúne **Seu perfil**, **Marca**, **Equipe**, **Desenvolvedores** (tokens de API e webhooks), **Pagamentos e Planos** (limites de uso e cobranças) e **Adicionar ferramentas**. Veja [Equipe e permissões](/cashing/conta/equipe-e-permissoes), [Perfil, preferências e marca da loja](/cashing/conta/marca-e-perfil), [Tokens de API e webhooks](/cashing/conta/desenvolvedores) e [Perguntas frequentes: conta, equipe e planos](/cashing/faq/conta-equipe-e-planos).
+O menu da conta, aberto pela sua foto no pé do menu, reúne **Seu perfil**, **Marca**, **Equipe**, **Desenvolvedores** (chaves de acesso e avisos automáticos para quem programa), **Pagamentos e Planos** (limites de uso e cobranças) e **Adicionar ferramentas**. Veja [Equipe e permissões](/cashing/conta/equipe-e-permissoes), [Perfil, preferências e marca da loja](/cashing/conta/marca-e-perfil), [Tokens de API e webhooks](/cashing/conta/desenvolvedores) e [Perguntas frequentes: conta, equipe e planos](/cashing/faq/conta-equipe-e-planos).

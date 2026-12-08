@@ -8,7 +8,7 @@ Esta guía te lleva desde el primer acceso hasta la primera herramienta activada
 ## Antes de empezar
 
 - Un correo electrónico y una contraseña, una cuenta de Google o la tienda en Tiendanube (Nuvemshop).
-- El acceso de administrador de tu plataforma de e-commerce (Nuvemshop, Tray, Bagy y otras), para conectar la tienda. Consulta las [plataformas compatibles](/es/cashing/integracoes/compatibilidade).
+- El acceso de administrador de la plataforma donde está tu tienda online (Nuvemshop, Tray, Bagy y otras), para conectar la tienda. Consulta las [plataformas compatibles](/es/cashing/integracoes/compatibilidade).
 - No necesitas tarjeta: toda cuenta nueva empieza con **5 días de prueba gratuita**.
 
 ## Ingresar al panel
@@ -110,22 +110,46 @@ Para ver más detalles, abre el menú **Métricas** y, en **Visión general**, e
 
 El menú está en la columna de la izquierda. Cada ícono es un producto del panel. Haz clic en un ícono para abrir, al lado, las herramientas de ese producto.
 
-<img src="/images/es/cashing/painel/menu.png" alt="Columna del menú del panel destacada, con Inicio, Métricas, Clientes, Conversaciones, Conversión, Postventa, Creaty y Aplicaciones" />
-
-| Ítem del menú | Para qué sirve |
-| --- | --- |
-| **Inicio** | Resumen de la tienda y el paso a paso de los primeros días. |
-| **Métricas** | Los números de la tienda y cuánto vendió cada herramienta. |
-| **Clientes** | La lista de clientes de la tienda, con grupos (segmentaciones) y campos propios. |
-| **Conversaciones** | Los mensajes de WhatsApp, Instagram y correo electrónico de los clientes en una sola bandeja. |
-| **Conversión** | Herramientas que ayudan a cerrar la venta en la tienda: cupones, envío, regalos, evaluaciones y otras. |
-| **Postventa** | Herramientas para que el cliente vuelva a comprar: automatizaciones, cashback y campañas. |
-| **Creaty** | El programa de creators: personas que difunden la tienda y ganan comisión por venta. |
-| **Aplicaciones** | Las conexiones con la tienda, WhatsApp, el correo electrónico y otros sistemas. |
-
+<PanelMenu>
+  <PanelMenuItem icon="house" title="Inicio">
+    Resumen de la tienda y el paso a paso de los primeros días.
+  </PanelMenuItem>
+  <PanelMenuItem icon="chart-simple" title="Métricas">
+    Los números de la tienda y cuánto vendió cada herramienta.
+  </PanelMenuItem>
+  <PanelMenuItem icon="users" title="Clientes">
+    La lista de clientes de la tienda, con grupos (segmentaciones) y campos propios.
+  </PanelMenuItem>
+  <PanelMenuItem icon="comment-dots" title="Conversaciones">
+    Los mensajes de WhatsApp, Instagram y correo electrónico de los clientes en una sola bandeja.
+  </PanelMenuItem>
+  <PanelMenuItem icon="shopping-bag" title="Conversión">
+    Herramientas que ayudan a cerrar la venta en la tienda: cupones, envío, regalos, evaluaciones y otras.
+  </PanelMenuItem>
+  <PanelMenuItem icon="filter" title="Postventa">
+    Herramientas para que el cliente vuelva a comprar: automatizaciones, cashback y campañas.
+  </PanelMenuItem>
+  <PanelMenuItem icon="sparkles" title="Creaty">
+    El programa de creators: personas que difunden la tienda y ganan comisión por venta.
+  </PanelMenuItem>
+  <PanelMenuItem icon="layout-grid" title="Aplicaciones">
+    Las conexiones con la tienda, WhatsApp, el correo electrónico y otros sistemas.
+  </PanelMenuItem>
+</PanelMenu>
 Por ejemplo, al hacer clic en **Conversión**, aparecen **Cupones**, **Envío +**, **Regalos**, **Compra conjunta** y las demás herramientas de venta:
 
-<img src="/images/es/cashing/painel/menu-conversao.png" alt="Menú del panel con Conversión abierto, mostrando las herramientas de venta como Cupones, Envío +, Regalos y Compra conjunta" />
+<PanelMenu title="Conversión">
+  <PanelMenuItem icon="ticket" title="Cupones" />
+  <PanelMenuItem icon="truck" title="Envío +" />
+  <PanelMenuItem icon="gift" title="Regalos" />
+  <PanelMenuItem icon="shopping-cart" title="Compra conjunta" />
+  <PanelMenuItem icon="badge-percent" title="Descuentos" />
+  <PanelMenuItem icon="bell-ring" title="Avísame" />
+  <PanelMenuItem icon="star" title="Evaluaciones" />
+  <PanelMenuItem icon="magnet" title="Captura de prospectos" />
+  <PanelMenuItem icon="ruler" title="Guía de medidas" />
+  <PanelMenuItem icon="shirt" title="Probador virtual" />
+</PanelMenu>
 
 Si el menú muestra solo los íconos, haz clic en el ícono de panel, arriba de la columna, para abrir los nombres de las herramientas.
 
@@ -137,7 +161,7 @@ Haz clic en tu foto (o en tus iniciales), al pie de la columna del menú. Se abr
 
 - **Tu perfil** y **Marca**: tus datos y la identidad de la tienda (nombre, logo, colores, contactos). Consulta [Perfil y marca de la tienda](/es/cashing/conta/marca-e-perfil).
 - **Equipo**: **Personas**, **Equipos** y **Actividad**. Consulta [Equipo y permisos](/es/cashing/conta/equipe-e-permissoes).
-- **Desarrolladores**: **Tokens de API** y **Webhooks**, para integraciones técnicas. Consulta [Tokens de API y webhooks](/es/cashing/conta/desenvolvedores).
+- **Desarrolladores**: **Tokens de API** y **Webhooks**, para que quien programa conecte otros sistemas a Mizui. Si no programas, no necesitas tocar nada aquí. Consulta [Tokens de API y webhooks](/es/cashing/conta/desenvolvedores).
 - **Pagos y Planes**: **Límites de uso** y **Cobros**. Consulta [Planes y cobros](/es/cashing/planos-e-cobranca).
 - **Agregar herramientas**: vuelve a la pregunta **¿Qué quieres resolver?** para sumar herramientas al menú.
 - **Cerrar sesión**: termina el acceso en este navegador.
@@ -182,7 +206,7 @@ La herramienta no está en el menú porque no estaba ligada a lo que marcaste. A
 
 ### Omití la conexión de la tienda. ¿Cómo la conecto después?
 
-Conéctala desde el menú **Aplicaciones**, en la categoría de plataformas de e-commerce, o desde el paso **Conecta tu tienda** del Inicio. Después de la conexión, los productos, pedidos y clientes llegan de a poco. Sin la tienda conectada, herramientas como Cupones, Regalos y Compra conjunta no ven tus productos.
+Conéctala desde el menú **Aplicaciones**, en la categoría de plataformas de tienda online, o desde el paso **Conecta tu tienda** del Inicio. Después de la conexión, los productos, pedidos y clientes llegan de a poco. Sin la tienda conectada, herramientas como Cupones, Regalos y Compra conjunta no ven tus productos.
 
 ### Mi plataforma no aparece en "Conecta tu tienda". ¿Y ahora?
 

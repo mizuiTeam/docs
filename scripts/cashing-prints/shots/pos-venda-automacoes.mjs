@@ -69,13 +69,13 @@ export const shots = [
   {
     id: 'automacoes-lista',
     path: '/automations',
-    out: `${AUTOMACOES}/lista-de-automacoes`,
+    out: `${AUTOMACOES}/como-funciona/lista-de-automacoes`,
     prepare: async (page, { locale }) => highlight(page, page.getByRole('button', { name: t(locale, 'Cadastrar', 'Registrar') }).first()),
   },
   {
     id: 'automacoes-modelos',
     path: '/automations',
-    out: `${AUTOMACOES}/escolher-modelo-pronto`,
+    out: `${AUTOMACOES}/como-funciona/escolher-modelo-pronto`,
     prepare: async (page, { locale }) => {
       await openPicker(page, locale);
       await highlight(page, templateCard(page, t(locale, 'Carrinho abandonado', 'Carrito abandonado')));
@@ -85,13 +85,13 @@ export const shots = [
   {
     id: 'automacoes-editor',
     path: '/automations/new?template=abandoned-cart',
-    out: `${AUTOMACOES}/editor-com-modelo-pronto`,
+    out: `${AUTOMACOES}/como-funciona/editor-com-modelo-pronto`,
     clip: mainArea,
   },
   {
     id: 'automacoes-numero',
     path: '/automations/new?template=abandoned-cart',
-    out: `${AUTOMACOES}/escolher-numero-do-whatsapp`,
+    out: `${AUTOMACOES}/como-funciona/escolher-numero-do-whatsapp`,
     prepare: async (page, { locale }) => {
       await openStep(page, 'Enviar WhatsApp');
       await pickNumber(page, locale);
@@ -103,7 +103,7 @@ export const shots = [
   {
     id: 'automacoes-ligar',
     path: '/automations/new?template=abandoned-cart',
-    out: `${AUTOMACOES}/ligar-e-salvar`,
+    out: `${AUTOMACOES}/como-funciona/ligar-e-salvar`,
     prepare: async (page, { locale }) => {
       // Com o fluxo completo, "Ligar ao salvar" já vem ligado
       await pickAllNumbers(page, locale);
@@ -115,7 +115,7 @@ export const shots = [
   {
     id: 'automacoes-etapa',
     path: '/automations/new?template=abandoned-cart',
-    out: `${AUTOMACOES}/adicionar-etapa`,
+    out: `${AUTOMACOES}/como-funciona/adicionar-etapa`,
     prepare: async (page, { locale }) => {
       await page.getByRole('button', { name: t(locale, 'Adicionar etapa aqui', 'Agregar paso aquí') }).first().click();
       await dialog(page).waitFor();
@@ -132,7 +132,7 @@ export const shots = [
       running: 0,
       steps: result.steps.map((step) => ({ ...step, waiting: 0 })),
     })]],
-    out: `${AUTOMACOES}/configuracoes-da-automacao`,
+    out: `${AUTOMACOES}/como-funciona/configuracoes-da-automacao`,
     prepare: async (page, { locale }) => {
       await page.getByText(t(locale, 'Configurações', 'Configuración'), { exact: true }).click();
       await page.waitForTimeout(700);
@@ -142,27 +142,27 @@ export const shots = [
   {
     id: 'automacoes-relatorio',
     path: '/automations/1201',
-    out: `${AUTOMACOES}/visao-geral-da-automacao`,
+    out: `${AUTOMACOES}/metricas/visao-geral-da-automacao`,
     clip: mainArea,
   },
   {
     id: 'automacoes-etapas',
     path: '/automations/1201/steps',
-    out: `${AUTOMACOES}/o-que-cada-etapa-fez`,
+    out: `${AUTOMACOES}/metricas/o-que-cada-etapa-fez`,
     prepare: scrollBy(520),
     clip: mainArea,
   },
   {
     id: 'automacoes-historico',
     path: '/automations/1201/history',
-    out: `${AUTOMACOES}/historico-de-quem-entrou`,
+    out: `${AUTOMACOES}/metricas/historico-de-quem-entrou`,
     prepare: scrollBy(560),
     clip: mainArea,
   },
   {
     id: 'automacoes-linha-do-tempo',
     path: '/automations/1201/history',
-    out: `${AUTOMACOES}/linha-do-tempo-do-cliente`,
+    out: `${AUTOMACOES}/metricas/linha-do-tempo-do-cliente`,
     prepare: async (page) => {
       await page.getByText('Juliana Moreira', { exact: true }).first().click();
       await dialog(page).waitFor();
@@ -173,7 +173,7 @@ export const shots = [
   {
     id: 'automacoes-diagnostico',
     path: '/automations/1201/history',
-    out: `${AUTOMACOES}/por-que-alguem-nao-entrou`,
+    out: `${AUTOMACOES}/metricas/por-que-alguem-nao-entrou`,
     prepare: async (page, { locale }) => highlight(page, page.getByRole('button', { name: t(locale, 'Por que alguém não entrou?', '¿Por qué alguien no entró?') })),
     clip: async (page) => mainBetween(page, page.getByRole('tab').first(), page.locator('tbody tr').nth(1)),
   },
@@ -182,7 +182,7 @@ export const shots = [
   {
     id: 'giftback-modelo',
     path: '/automations',
-    out: `${GIFTBACK}/escolher-modelo-giftback`,
+    out: `${GIFTBACK}/como-funciona/escolher-modelo-giftback`,
     prepare: async (page, { locale }) => {
       await openPicker(page, locale);
       await dialog(page).getByPlaceholder(t(locale, 'Buscar modelo', 'Buscar modelo'), { exact: false }).fill('giftback');
@@ -200,20 +200,20 @@ export const shots = [
       running: 0,
       steps: result.steps.map((step) => ({ ...step, waiting: 0 })),
     })]],
-    out: `${GIFTBACK}/fluxo-do-giftback`,
+    out: `${GIFTBACK}/como-funciona/fluxo-do-giftback`,
     clip: mainArea,
   },
   {
     id: 'giftback-cupom',
     path: '/automations/new?template=giftback',
-    out: `${GIFTBACK}/etapa-dar-cupom-giftback`,
+    out: `${GIFTBACK}/como-funciona/etapa-dar-cupom-giftback`,
     prepare: async (page, { locale }) => openStep(page, t(locale, 'Dar cupom', 'Dar cupón')),
     clip: async (page) => dialog(page),
   },
   {
     id: 'giftback-relatorio',
     path: '/automations/1204',
-    out: `${GIFTBACK}/resultados-do-giftback`,
+    out: `${GIFTBACK}/metricas/resultados-do-giftback`,
     prepare: scrollBy(900),
     clip: mainArea,
   },
@@ -222,20 +222,20 @@ export const shots = [
   {
     id: 'cashback-visao-geral',
     path: '/cashback',
-    out: `${CASHBACK}/visao-geral-do-cashback`,
+    out: `${CASHBACK}/como-funciona/visao-geral-do-cashback`,
     prepare: async (page) => highlight(page, page.getByRole('switch').first()),
     clip: mainArea,
   },
   {
     id: 'cashback-moeda',
     path: '/cashback/configuration',
-    out: `${CASHBACK}/moeda-do-cashback`,
+    out: `${CASHBACK}/como-funciona/moeda-do-cashback`,
     clip: mainArea,
   },
   {
     id: 'cashback-resgate',
     path: '/cashback/configuration',
-    out: `${CASHBACK}/liberacao-validade-e-limites`,
+    out: `${CASHBACK}/como-funciona/liberacao-validade-e-limites`,
     prepare: async (page, { locale }) => {
       await page.getByText(t(locale, 'Regras gerais do cupom', 'Reglas generales del cupón'), { exact: true }).click();
       await page.waitForTimeout(600);
@@ -246,19 +246,19 @@ export const shots = [
   {
     id: 'cashback-checkin',
     path: '/cashback/checkin',
-    out: `${CASHBACK}/check-in-diario`,
+    out: `${CASHBACK}/como-funciona/check-in-diario`,
     clip: mainArea,
   },
   {
     id: 'cashback-acoes',
     path: '/cashback/actions',
-    out: `${CASHBACK}/acoes-que-dao-pontos`,
+    out: `${CASHBACK}/como-funciona/acoes-que-dao-pontos`,
     clip: mainArea,
   },
   {
     id: 'cashback-missoes',
     path: '/cashback',
-    out: `${CASHBACK}/lista-de-missoes`,
+    out: `${CASHBACK}/como-funciona/lista-de-missoes`,
     prepare: async (page, { locale }) => {
       await page.getByRole('table').last().scrollIntoViewIfNeeded();
       await highlight(page, page.getByRole('row').filter({ hasText: t(locale, 'Compre R$ 300 até o fim do ano', 'Compra R$ 300 hasta fin de año') }));
@@ -269,32 +269,32 @@ export const shots = [
   {
     id: 'cashback-missao',
     path: '/cashback/missions/502',
-    out: `${CASHBACK}/editar-missao`,
+    out: `${CASHBACK}/como-funciona/editar-missao`,
     clip: mainArea,
   },
   {
     id: 'cashback-regras',
     path: '/cashback/rules',
-    out: `${CASHBACK}/regras-de-uso`,
+    out: `${CASHBACK}/como-funciona/regras-de-uso`,
     clip: mainArea,
   },
   {
     id: 'cashback-personalizar',
     path: '/cashback/settings',
-    out: `${CASHBACK}/personalizar-cashback`,
+    out: `${CASHBACK}/como-funciona/personalizar-cashback`,
     clip: mainArea,
   },
   {
     id: 'cashback-extrato',
     path: '/customers/70001/cashback',
-    out: `${CASHBACK}/extrato-do-cliente`,
+    out: `${CASHBACK}/como-funciona/extrato-do-cliente`,
     prepare: async (page, { locale }) => highlight(page, page.getByRole('button', { name: t(locale, 'Adicionar Pontos', 'Agregar Puntos') })),
     clip: mainArea,
   },
   {
     id: 'cashback-adicionar-pontos',
     path: '/customers/70001/cashback',
-    out: `${CASHBACK}/adicionar-pontos`,
+    out: `${CASHBACK}/como-funciona/adicionar-pontos`,
     prepare: async (page, { locale }) => {
       await page.getByRole('button', { name: t(locale, 'Adicionar Pontos', 'Agregar Puntos') }).click();
       await dialog(page).waitFor();

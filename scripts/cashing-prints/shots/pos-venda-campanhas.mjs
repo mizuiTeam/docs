@@ -46,7 +46,7 @@ const mensagens = [
   {
     id: 'mensagens-lista',
     path: '/message_templates',
-    out: `${MT}/lista-de-mensagens-prontas`,
+    out: `${MT}/como-funciona/lista-de-mensagens-prontas`,
     prepare: async (page, { locale }) => {
       await clean(page);
       await highlight(page, action(page, rx('Cadastrar', 'Registrar')));
@@ -56,7 +56,7 @@ const mensagens = [
   {
     id: 'mensagens-escolher-canal',
     path: '/message_templates',
-    out: `${MT}/escolher-o-canal`,
+    out: `${MT}/como-funciona/escolher-o-canal`,
     prepare: async (page) => {
       await page.getByRole('button', { name: rx('Cadastrar', 'Registrar') }).click();
       await page.getByRole('dialog').waitFor();
@@ -69,7 +69,7 @@ const mensagens = [
   {
     id: 'mensagens-escolher-pronta',
     path: '/message_templates/new?channel=whatsapp',
-    out: `${MT}/escolher-mensagem-pronta`,
+    out: `${MT}/como-funciona/escolher-mensagem-pronta`,
     prepare: async (page, { locale }) => {
       await clean(page);
       const starter = page.getByText(rx('Carrinho abandonado', 'Carrito abandonado')).first().locator('xpath=ancestor::*[contains(@class,"rounded")][1]');
@@ -81,7 +81,7 @@ const mensagens = [
   {
     id: 'mensagens-nome-e-tipo',
     path: '/message_templates/new?channel=whatsapp&starter=abandoned_cart',
-    out: `${MT}/nome-e-tipo-da-mensagem`,
+    out: `${MT}/como-funciona/nome-e-tipo-da-mensagem`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await clean(page);
@@ -94,7 +94,7 @@ const mensagens = [
   {
     id: 'mensagens-texto-e-dados',
     path: '/message_templates/new?channel=whatsapp&starter=abandoned_cart',
-    out: `${MT}/texto-e-dados-do-cliente`,
+    out: `${MT}/como-funciona/texto-e-dados-do-cliente`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await clean(page);
@@ -107,7 +107,7 @@ const mensagens = [
   {
     id: 'mensagens-botoes-e-opcoes',
     path: '/message_templates/new?channel=whatsapp&starter=abandoned_cart',
-    out: `${MT}/botoes-numeros-e-descadastro`,
+    out: `${MT}/como-funciona/botoes-numeros-e-descadastro`,
     viewport: { width: 1366, height: 2600 },
     prepare: async (page) => {
       await page.getByText(rx('Botões', 'Botones')).first().click();
@@ -129,7 +129,7 @@ const mensagens = [
   {
     id: 'mensagens-recusada',
     path: '/message_templates/1206',
-    out: `${MT}/mensagem-recusada`,
+    out: `${MT}/como-funciona/mensagem-recusada`,
     prepare: async (page) => {
       await clean(page);
       const alert = page.getByText(rx('A Meta recusou esta mensagem', 'Meta rechazó este mensaje')).first().locator('xpath=ancestor::*[contains(@class,"rounded")][1]');
@@ -140,7 +140,7 @@ const mensagens = [
   {
     id: 'mensagens-email-galeria',
     path: '/message_templates/new?channel=email',
-    out: `${MT}/escolher-modelo-de-email`,
+    out: `${MT}/como-funciona/escolher-modelo-de-email`,
     prepare: async (page) => {
       await page.waitForTimeout(1500);
       await clean(page);
@@ -150,7 +150,7 @@ const mensagens = [
   {
     id: 'mensagens-email-editor',
     path: '/message_templates/new?channel=email',
-    out: `${MT}/editor-de-email`,
+    out: `${MT}/como-funciona/editor-de-email`,
     prepare: async (page) => {
       await page.waitForTimeout(1000);
       await page.getByText('Black Friday', { exact: true }).first().click();
@@ -163,7 +163,7 @@ const mensagens = [
   {
     id: 'mensagens-email-caixa-de-entrada',
     path: '/message_templates/new?channel=email',
-    out: `${MT}/assunto-e-remetente-do-email`,
+    out: `${MT}/como-funciona/assunto-e-remetente-do-email`,
     viewport: TALL,
     prepare: async (page) => {
       await page.waitForTimeout(1000);
@@ -199,7 +199,7 @@ const campanhas = [
   {
     id: 'campanhas-lista',
     path: '/campaigns',
-    out: `${CP}/lista-de-campanhas`,
+    out: `${CP}/como-funciona/lista-de-campanhas`,
     prepare: async (page) => {
       await clean(page);
       await highlight(page, action(page, rx('Cadastrar', 'Registrar')));
@@ -209,7 +209,7 @@ const campanhas = [
   {
     id: 'campanhas-nome-e-canal',
     path: NEW_CAMPAIGN,
-    out: `${CP}/nome-e-canal`,
+    out: `${CP}/como-funciona/nome-e-canal`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await fillCampaign(page, locale);
@@ -224,7 +224,7 @@ const campanhas = [
   {
     id: 'campanhas-publico',
     path: NEW_CAMPAIGN,
-    out: `${CP}/publico-da-campanha`,
+    out: `${CP}/como-funciona/publico-da-campanha`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await fillCampaign(page, locale);
@@ -238,7 +238,7 @@ const campanhas = [
   {
     id: 'campanhas-mensagem',
     path: NEW_CAMPAIGN,
-    out: `${CP}/mensagem-da-campanha`,
+    out: `${CP}/como-funciona/mensagem-da-campanha`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await fillCampaign(page, locale);
@@ -257,7 +257,7 @@ const campanhas = [
   {
     id: 'campanhas-teste',
     path: NEW_CAMPAIGN,
-    out: `${CP}/testar-campanha`,
+    out: `${CP}/como-funciona/testar-campanha`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await fillCampaign(page, locale);
@@ -274,7 +274,7 @@ const campanhas = [
   {
     id: 'campanhas-quando-e-descanso',
     path: NEW_CAMPAIGN,
-    out: `${CP}/quando-enviar-e-descanso`,
+    out: `${CP}/como-funciona/quando-enviar-e-descanso`,
     viewport: { width: 1366, height: 2600 },
     prepare: async (page, { locale }) => {
       await fillCampaign(page, locale);
@@ -291,7 +291,7 @@ const campanhas = [
   {
     id: 'campanhas-resumo',
     path: NEW_CAMPAIGN,
-    out: `${CP}/resumo-e-custo`,
+    out: `${CP}/como-funciona/resumo-e-custo`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await fillCampaign(page, locale);
@@ -304,7 +304,7 @@ const campanhas = [
   {
     id: 'campanhas-confirmar',
     path: NEW_CAMPAIGN,
-    out: `${CP}/confirmar-envio`,
+    out: `${CP}/como-funciona/confirmar-envio`,
     viewport: TALL,
     prepare: async (page, { locale }) => {
       await fillCampaign(page, locale);
@@ -318,7 +318,7 @@ const campanhas = [
   {
     id: 'campanhas-resultados',
     path: '/campaigns/801',
-    out: `${CP}/resultados-da-campanha`,
+    out: `${CP}/metricas/resultados-da-campanha`,
     viewport: { width: 1366, height: 1100 },
     prepare: async (page) => {
       await redrawCharts(page, rx('Mensagem', 'Mensaje'), rx('Visão geral', 'Resumen'));
@@ -329,7 +329,7 @@ const campanhas = [
   {
     id: 'campanhas-vendas-e-entrega',
     path: '/campaigns/801',
-    out: `${CP}/vendas-e-entrega`,
+    out: `${CP}/metricas/vendas-e-entrega`,
     viewport: { width: 1366, height: 1700 },
     prepare: async (page) => { await page.waitForTimeout(800); await clean(page); },
     clip: async (page) => areaOf(page, [cardOf(page, rx('Vendas da campanha', 'Ventas de la campaña')), cardOf(page, rx('Entrega', 'Entrega')), cardOf(page, rx('Botões mais clicados', 'Botones más clicados'))], 20),
@@ -337,14 +337,14 @@ const campanhas = [
   {
     id: 'campanhas-envios',
     path: '/campaigns/801/outbox',
-    out: `${CP}/envios-da-campanha`,
+    out: `${CP}/metricas/envios-da-campanha`,
     prepare: async (page) => { await page.waitForTimeout(600); await clean(page); },
     clip: mainArea(820),
   },
   {
     id: 'campanhas-pausar',
     path: '/campaigns',
-    out: `${CP}/pausar-ou-retomar`,
+    out: `${CP}/como-funciona/pausar-ou-retomar`,
     prepare: async (page) => {
       const row = page.getByRole('row').filter({ hasText: /Reativação|Reactivación/ });
       await row.getByRole('button').last().click();
@@ -366,7 +366,7 @@ const pesquisas = [
   {
     id: 'pesquisas-lista',
     path: '/surveys',
-    out: `${PQ}/lista-de-pesquisas`,
+    out: `${PQ}/como-funciona/lista-de-pesquisas`,
     prepare: async (page) => {
       await clean(page);
       await highlight(page, action(page, rx('Nova pesquisa', 'Nueva encuesta')));
@@ -376,7 +376,7 @@ const pesquisas = [
   {
     id: 'pesquisas-modelo',
     path: '/surveys',
-    out: `${PQ}/escolher-o-modelo`,
+    out: `${PQ}/como-funciona/escolher-o-modelo`,
     prepare: async (page) => {
       await action(page, rx('Nova pesquisa', 'Nueva encuesta')).click();
       const dialog = page.getByRole('dialog');
@@ -390,7 +390,7 @@ const pesquisas = [
   {
     id: 'pesquisas-editor-perguntas',
     path: `${SURVEY}/edit`,
-    out: `${PQ}/perguntas-da-pesquisa`,
+    out: `${PQ}/como-funciona/perguntas-da-pesquisa`,
     viewport: TALL,
     prepare: async (page) => {
       await page.waitForTimeout(800);
@@ -408,7 +408,7 @@ const pesquisas = [
   {
     id: 'pesquisas-editor-mensagem',
     path: `${SURVEY}/edit`,
-    out: `${PQ}/mensagem-da-pesquisa`,
+    out: `${PQ}/como-funciona/mensagem-da-pesquisa`,
     viewport: TALL,
     prepare: async (page) => {
       await page.waitForTimeout(800);
@@ -419,7 +419,7 @@ const pesquisas = [
   {
     id: 'pesquisas-editor-envio',
     path: `${SURVEY}/edit`,
-    out: `${PQ}/envio-da-pesquisa`,
+    out: `${PQ}/como-funciona/envio-da-pesquisa`,
     viewport: TALL,
     prepare: async (page) => {
       await page.waitForTimeout(800);
@@ -433,7 +433,7 @@ const pesquisas = [
   {
     id: 'pesquisas-resultados',
     path: SURVEY,
-    out: `${PQ}/resultados-da-pesquisa`,
+    out: `${PQ}/metricas/resultados-da-pesquisa`,
     viewport: { width: 1366, height: 2200 },
     prepare: async (page) => {
       await redrawCharts(page, /Respostas|Respuestas/, /Resultados/);
@@ -448,7 +448,7 @@ const pesquisas = [
   {
     id: 'pesquisas-dia-a-dia',
     path: SURVEY,
-    out: `${PQ}/dia-a-dia-e-por-atendente`,
+    out: `${PQ}/metricas/dia-a-dia-e-por-atendente`,
     viewport: { width: 1366, height: 2200 },
     prepare: async (page) => {
       await redrawCharts(page, /Respostas|Respuestas/, /Resultados/);
@@ -459,7 +459,7 @@ const pesquisas = [
   {
     id: 'pesquisas-respostas',
     path: SURVEY,
-    out: `${PQ}/respostas-da-pesquisa`,
+    out: `${PQ}/metricas/respostas-da-pesquisa`,
     prepare: async (page) => {
       await tabOf(page, 'Respostas', 'Respuestas').click();
       await page.waitForTimeout(1000);
@@ -470,7 +470,7 @@ const pesquisas = [
   {
     id: 'pesquisas-link-qr',
     path: SURVEY,
-    out: `${PQ}/link-e-qr-code`,
+    out: `${PQ}/como-funciona/link-e-qr-code`,
     prepare: async (page) => {
       await tabOf(page, 'Link e QR Code', 'Enlace y código QR').click();
       await page.waitForTimeout(1000);
@@ -489,7 +489,7 @@ const descadastros = [
   {
     id: 'descadastros-lista',
     path: '/unsubscribes',
-    out: `${DS}/lista-de-descadastros`,
+    out: `${DS}/como-funciona/lista-de-descadastros`,
     prepare: async (page) => {
       await clean(page);
       await highlight(page, action(page, rx('Adicionar descadastro', 'Agregar baja')));
@@ -499,7 +499,7 @@ const descadastros = [
   {
     id: 'descadastros-adicionar',
     path: '/unsubscribes',
-    out: `${DS}/adicionar-descadastro`,
+    out: `${DS}/como-funciona/adicionar-descadastro`,
     prepare: async (page) => {
       await action(page, rx('Adicionar descadastro', 'Agregar baja')).click();
       await page.getByRole('dialog').waitFor();
@@ -511,7 +511,7 @@ const descadastros = [
   {
     id: 'descadastros-reativar',
     path: '/unsubscribes',
-    out: `${DS}/reativar-descadastro`,
+    out: `${DS}/como-funciona/reativar-descadastro`,
     prepare: async (page) => {
       const row = page.getByRole('row').filter({ hasText: 'Luana Nascimento' });
       await row.getByRole('button').last().click();

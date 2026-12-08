@@ -99,13 +99,6 @@ async function menuArea(page) {
   return { x: 0, y: 0, width: Math.ceil(box.x + box.width) + 8, height: page.viewportSize().height };
 }
 
-/** Abre um produto do menu pela coluna da esquerda */
-async function openSection(page, label) {
-  await page.locator(`${MENU} button`).filter({ hasText: label }).first().click();
-  await page.waitForLoadState('networkidle').catch(() => {});
-  await page.waitForTimeout(600);
-}
-
 /** O botão de uma escolha pelo nome (os textos mudam com o idioma) */
 const button = (page, name) => page.getByRole('button', { name }).first();
 
@@ -168,30 +161,9 @@ async function contentUntil(page, locator) {
 }
 
 
-const sectionShot = (id, out, pt, es) => ({
-  id,
-  path: '/',
-  out: `cashing/painel/${out}`,
-  prepare: async (page, { locale }) => {
-    await openSection(page, t(locale, pt, es));
-    await page.mouse.move(900, 400);
-  },
-  clip: menuArea,
-});
-
 export const shots = [
   // O Início de quem já usa (tela inteira: onde a pessoa está)
   { id: 'inicio-tela', path: '/', out: 'cashing/painel/inicio' },
-  {
-    id: 'inicio-menu',
-    path: '/',
-    out: 'cashing/painel/menu',
-    prepare: async (page) => highlight(page, page.locator(`${MENU} ul`).first(), { padding: 4 }),
-    clip: menuArea,
-  },
-  sectionShot('inicio-menu-conversao', 'menu-conversao', 'Conversão', 'Conversión'),
-  sectionShot('inicio-menu-pos-venda', 'menu-pos-venda', 'Pós-venda', 'Postventa'),
-  sectionShot('inicio-menu-metricas', 'menu-metricas', 'Métricas', 'Métricas'),
   {
     id: 'inicio-busca',
     path: '/',

@@ -1,0 +1,101 @@
+---
+title: "Bagy"
+description: "Passo a passo para criar uma API na Bagy, copiar o token de acesso e conectar a loja Bagy à Mizui, com o que conferir e os erros mais comuns."
+---
+
+import AbrirAplicativos from '/snippets/cashing/abrir-aplicativos.mdx';
+
+Para conectar a Bagy, você cria uma **API** no painel da Bagy, copia o **Token de acesso** dela e cola na Mizui. Uma API, aqui, é só uma "chave" que deixa a Mizui ler e atualizar os dados da sua loja.
+
+## O que a conexão com a Bagy faz
+
+Com a Bagy conectada, a Mizui:
+
+- **traz os produtos, os pedidos e os clientes** da loja. Na primeira vez, ela importa o histórico; depois, a própria Bagy avisa a Mizui a cada pedido ou produto novo;
+- **cria os cupons** que a Mizui usa no cashback, no giftback e nas campanhas, direto na Bagy;
+- **instala na loja o script da Mizui**, que mostra as ferramentas de conversão (cupons, brindes, frete e as outras). Você não precisa mexer no tema.
+
+## Antes de conectar a Bagy
+
+- **Acesso de administrador da loja na Bagy**, para criar a API.
+- **Uma conta na Mizui.** Se ainda não tem, crie em [app.cashing.com.br/register](https://app.cashing.com.br/register).
+- **Nenhuma outra plataforma de e-commerce conectada na Mizui.** A Mizui mantém uma loja virtual por vez.
+
+<Warning>
+  A Bagy cobra um valor por mês para cada API criada na loja. Confira o valor na tela **APIs e Webhooks** da Bagy antes de criar.
+</Warning>
+
+## Criar a API e copiar o token na Bagy
+
+Entre no painel da sua loja na Bagy.
+
+<Steps>
+  <Step title="Abrir APIs e Webhooks">
+    No menu da Bagy, clique em **Configurações** e depois em **APIs e Webhooks**.
+
+    <img src="/images/cashing/integracoes/bagy/menu-apis-e-webhooks.png" alt="Menu da Bagy com Configurações marcado como 1 e APIs e Webhooks marcado como 2" />
+  </Step>
+  <Step title="Clicar em Adicionar API">
+    No quadro **APIs**, clique em **Adicionar API**. Se a loja já tiver uma API da Mizui na lista, clique em **Editar** nela e pule para o passo 4.
+
+    <img src="/images/cashing/integracoes/bagy/apis-e-webhooks.png" alt="Tela APIs e Webhooks da Bagy com a lista de APIs, a API Mizui com o botão Editar destacado e o botão Adicionar API" />
+  </Step>
+  <Step title="Dar o nome Mizui e adicionar">
+    Em **Nome da API**, digite **Mizui** e clique em **Adicionar**. O nome é só para você reconhecer a API depois.
+
+    <img src="/images/cashing/integracoes/bagy/adicionar-api.png" alt="Gaveta Adicionar API da Bagy com o campo Nome da API preenchido com Mizui marcado como 1 e o botão Adicionar marcado como 2" />
+  </Step>
+  <Step title="Copiar o token de acesso">
+    Na tela da API, em **Token de acesso**, clique em **Copiar**.
+
+    <img src="/images/cashing/integracoes/bagy/copiar-token-da-api.png" alt="Tela da API Mizui na Bagy com o Token de acesso e o botão Copiar destacado" />
+  </Step>
+</Steps>
+
+## Conectar a Bagy na Mizui
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Clicar em Conectar no card da Bagy">
+    Clique no filtro **E-commerce** e depois em **Conectar** no card da **Bagy**.
+
+    <img src="/images/cashing/integracoes/bagy/card-na-mizui.png" alt="Catálogo de Aplicativos filtrado por E-commerce com o card da Bagy destacado" />
+  </Step>
+  <Step title="Colar o token e clicar em Conectar">
+    No painel que abre, cole o token em **Token de acesso** e clique em **Conectar**.
+
+    <img src="/images/cashing/integracoes/bagy/conectar-na-mizui.png" alt="Painel da Bagy na Mizui com o campo Token de acesso marcado como 1 e o botão Conectar marcado como 2" />
+  </Step>
+</Steps>
+
+## Como saber se a Bagy foi conectada?
+
+Abra **Aplicativos** de novo. A Bagy aparece na seção **Conectados**. Clique em **Gerenciar** no card para ver **Conectado desde** e **Loja na plataforma** (o número da sua loja na Bagy).
+
+<img src="/images/cashing/integracoes/bagy/conectado-na-mizui.png" alt="Painel da Bagy conectada na Mizui com Conectado desde, Loja na plataforma, Atualizar credenciais e o botão Desconectar" />
+
+Enquanto a Mizui importa o histórico, o painel mostra o aviso **Sincronização em andamento**. Em lojas com muitos pedidos, a primeira importação pode levar algumas horas.
+
+## Trocar de loja ou de token da Bagy
+
+No painel da Bagy dentro da Mizui, abra **Atualizar credenciais**, cole o token novo em **Token de acesso** e clique em **Salvar credenciais**. Faça isso também se você usar **Resetar token** na Bagy: o token antigo para de funcionar na hora.
+
+## Desconectar a Bagy da Mizui
+
+Em **Aplicativos**, clique em **Gerenciar** no card da Bagy, depois em **Desconectar**, e confirme. A ação não pode ser desfeita: as configurações da integração são apagadas, a Mizui retira o script e os avisos da loja e os pedidos novos param de chegar. Depois, se não for mais usar a API, apague-a em **APIs e Webhooks**, na Bagy, para ela deixar de ser cobrada.
+
+## Problemas comuns com a Bagy
+
+### Por que a Mizui não aceita o token da Bagy?
+
+Porque o token está incompleto ou não vale mais. O token da Bagy é longo: use o botão **Copiar** da Bagy em vez de selecionar o texto. Se você resetou o token ou inativou a API na Bagy, copie o token novo.
+
+### Por que a Mizui diz que a loja já está integrada em outra conta?
+
+Porque essa loja da Bagy já está ligada a outra conta da Mizui, e cada loja só pode estar conectada a uma conta. Desconecte a loja na outra conta da Mizui e tente de novo.
+
+### Por que aparece Trocar de plataforma no card da Bagy?
+
+Porque outra plataforma de e-commerce já está conectada na sua conta. Desconecte a plataforma atual e depois conecte a Bagy.
+
+Ainda com dúvida? Use o link **Precisa de ajuda? Fale com a gente**, no painel da Bagy dentro da Mizui.

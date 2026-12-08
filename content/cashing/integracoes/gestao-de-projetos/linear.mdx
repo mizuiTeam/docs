@@ -1,0 +1,99 @@
+---
+title: "Linear"
+description: "Passo a passo para conectar o Linear à Mizui, escolher o time padrão e abrir tickets para a equipe a partir de uma conversa com o cliente."
+---
+
+import AbrirAplicativos from '/snippets/cashing/abrir-aplicativos.mdx';
+
+O Linear é uma ferramenta de chamados, onde a equipe organiza as tarefas. Com o Linear conectado, quem atende na Mizui abre um **ticket** (um chamado para a equipe resolver) sem sair da conversa com o cliente. O ticket já nasce com os dados do cliente, o pedido e a mensagem.
+
+Exemplo: a cliente Mariana pede para trocar o tamanho do Vestido Midi Floral. A atendente da Loja Florescer abre um ticket "Troca de tamanho do Vestido Midi Floral" para o time de Atendimento e acompanha o andamento ao lado da conversa.
+
+## O que a conexão com o Linear faz
+
+- **Ticket a partir da conversa**: abre no Linear com os dados do cliente, o pedido e a mensagem já na descrição.
+- **Acompanhamento sem sair do atendimento**: status, responsável e comentários da equipe aparecem ao lado dos dados do cliente.
+- **Com o nome de quem atendeu**: tickets e comentários aparecem no Linear em nome de cada atendente.
+- **O agente de IA também abre tickets**, quando há um time padrão escolhido (veja abaixo).
+
+## Antes de conectar o Linear
+
+- **Uma conta no Linear** com acesso ao espaço de trabalho da equipe.
+- **O plano certo na Mizui.** As ferramentas de tickets são liberadas pelo Pós-venda. Sem ele, o card mostra **Liberar**.
+
+## Conectar o Linear à Mizui
+
+<Steps>
+  <AbrirAplicativos />
+  <Step title="Abrir o card do Linear">
+    Clique no filtro **Gestão de Projetos** e depois em **Conectar** no card do **Linear**.
+
+    <img src="/images/cashing/integracoes/linear/card-na-mizui.png" alt="Catálogo de Aplicativos filtrado por Gestão de Projetos com o card do Linear destacado" />
+  </Step>
+  <Step title="Clicar em Conectar com o Linear">
+    O painel mostra o que a conexão faz. Clique em **Conectar com o Linear**.
+
+    <img src="/images/cashing/integracoes/linear/conectar-na-mizui.png" alt="Painel do Linear na Mizui com os benefícios da conexão e o botão Conectar com o Linear destacado" />
+  </Step>
+  <Step title="Autorizar a Mizui no Linear">
+    O Linear abre. Entre com a sua conta, escolha o espaço de trabalho e autorize a Mizui. Você volta para a Mizui com o aviso "Linear conectado. Os tickets já podem ser abertos pelas conversas."
+  </Step>
+</Steps>
+
+## Escolher o time padrão do Linear
+
+Depois de conectar, clique em **Gerenciar** no card do Linear. O painel mostra o **Espaço de trabalho**, quem conectou e desde quando.
+
+<img src="/images/cashing/integracoes/linear/gerenciar-na-mizui.png" alt="Painel do Linear conectado na Mizui com o espaço de trabalho Florescer, quem conectou, o Time padrão Atendimento e os botões Desconectar e Reconectar" />
+
+Em **Time padrão**, escolha o time onde o ticket nasce quando o atendente não escolhe outro, como "Atendimento". Com **Escolher a cada ticket**, o atendente escolhe o time toda vez.
+
+<Note>
+  O agente de IA só abre tickets quando há um **Time padrão** escolhido. Sem ele, a IA passa a conversa para a equipe, mas não abre ticket.
+</Note>
+
+## Abrir um ticket a partir de uma conversa
+
+<Steps>
+  <Step title="Abrir a conversa do cliente">
+    Em **Conversas**, abra a conversa e o painel **Dados do contato**, do lado direito. A seção **Tickets** mostra os tickets do cliente.
+
+    <img src="/images/cashing/integracoes/linear/tickets-na-conversa.png" alt="Conversa com a cliente Mariana Almeida e, nos dados do contato, a seção Tickets destacada com dois tickets e o link Novo ticket" />
+  </Step>
+  <Step title="Clicar em Novo ticket">
+    Na seção **Tickets**, clique em **Novo ticket**. Você também pode abrir um ticket por uma mensagem: nas opções da mensagem, clique em **Abrir ticket**.
+  </Step>
+  <Step title="Preencher e criar o ticket">
+    Dê um **Título** ao ticket. A **Descrição** já começa com os dados do cliente; complete com o que aconteceu e, se quiser, cole imagens ou vídeos. Escolha o **Pedido relacionado**, o **Time**, o **Status**, a **Prioridade**, as **Labels** e o **Responsável**, se precisar. Clique em **Criar ticket**.
+
+    <img src="/images/cashing/integracoes/linear/novo-ticket.png" alt="Janela Novo ticket com o Título preenchido marcado como 1, a descrição com os dados da cliente, Pedido relacionado, Time, Status, Prioridade e o botão Criar ticket marcado como 2" />
+  </Step>
+</Steps>
+
+O ticket aparece na seção **Tickets** da conversa, com o número (como ATD-142), o status e o responsável. Clique nele para ver os detalhes, trocar o status ou comentar. O que a equipe escreve no Linear aparece ali.
+
+Os tickets aparecem para quem tem a permissão **Tickets** da área Conversas. Veja [Equipe e permissões](/cashing/conta/equipe-e-permissoes).
+
+## Como o agente de IA abre tickets no Linear?
+
+Com o Linear conectado e um **Time padrão** escolhido, o [agente de IA](/cashing/recursos/conversas/agente-de-ia) abre um ticket quando o caso do cliente precisa de análise da equipe, como um erro ou um ajuste. Antes de abrir, ele confere se o cliente já tem um ticket sobre o mesmo problema. Depois, ele informa ao cliente o número do ticket.
+
+## Desconectar o Linear
+
+Em **Gerenciar**, clique em **Desconectar** e confirme. Ninguém mais abre ou acompanha tickets pela Mizui até conectar de novo. Os tickets continuam no Linear e presos aos clientes.
+
+Para trocar de espaço de trabalho, ou se a conexão parar de funcionar, clique em **Reconectar**.
+
+## Problemas comuns com o Linear
+
+### Por que a seção Tickets pede para conectar o Linear de novo?
+
+Porque a autorização foi revogada no Linear ou perdeu o acesso. Na conversa, clique em **Conectar de novo**, ou use **Reconectar** no card do Linear.
+
+### Por que não vejo a seção Tickets nas conversas?
+
+Porque a sua função na equipe não tem a permissão **Tickets** da área Conversas. Peça a um administrador da conta.
+
+### Por que o agente de IA não abre tickets?
+
+Porque não há um **Time padrão** escolhido. Abra **Gerenciar** no card do Linear e escolha um time.

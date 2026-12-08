@@ -1,0 +1,181 @@
+---
+title: "Campos personalizados"
+description: "Crie campos personalizados na Mizui para guardar em cada cliente dados como tamanho ou estilo e use esses campos em filtros, segmentações e mensagens."
+---
+
+Os campos personalizados guardam em cada cliente o que o cadastro padrão não tem. O cadastro já traz nome, e-mail, telefone, CPF e aniversário; com um campo personalizado, você guarda também o tamanho que a pessoa veste, o estilo preferido ou a data em que ela entrou no clube da loja.
+
+Por exemplo: a Loja Florescer criou o campo **Tamanho que veste**, com as opções PP, P, M, G e GG. Quando chega uma coleção nova no tamanho M, ela filtra quem veste M e manda uma mensagem só para essas clientes.
+
+## Antes de começar
+
+- Tenha um plano com Pós-venda. Fora dele, a tela mostra uma apresentação dos campos personalizados em vez da lista. Veja [Planos e cobrança](/cashing/planos-e-cobranca).
+- Para criar, mudar ou excluir campos, tenha na equipe a permissão de alterar os campos personalizados.
+
+## Abrir os campos personalizados
+
+No menu da Mizui, toque em **Clientes** e depois em **Campos personalizados**. A lista mostra cada campo com o nome, o identificador, o **Tipo** e a **Descrição**, e acima dela quantos campos a loja já criou, por exemplo "6 de 200 campos".
+
+<img src="/images/cashing/recursos/clientes/campos-personalizados/lista-de-campos.png" alt="Tela Campos personalizados com seis campos, como Tamanho que veste, Estilo preferido e Quer novidades no WhatsApp, o contador 6 de 200 campos e o botão Cadastrar em destaque" />
+
+## Criar um campo personalizado
+
+<Steps>
+  <Step title="Tocar em Cadastrar">
+    Em **Clientes › Campos personalizados**, toque em **Cadastrar**. Abre a tela **Novo campo**.
+  </Step>
+  <Step title="Dar um nome ao campo">
+    Preencha o **Nome**, que é como o campo aparece no cliente, nos filtros e nas segmentações. Exemplo: "Tamanho que veste".
+  </Step>
+  <Step title="Escolher o tipo">
+    Em **O que o campo guarda?**, escolha o tipo do campo (veja a tabela abaixo). O tipo não muda depois de criado.
+  </Step>
+  <Step title="Completar as opções e a descrição">
+    Nos tipos **Lista** e **Várias opções**, escreva as **Opções**: aperte Enter depois de cada uma ou separe várias por vírgula (ex.: P, M, G). Se quiser, escreva uma **Descrição**, que aparece como dica no cadastro do cliente.
+  </Step>
+  <Step title="Criar o campo">
+    Toque em **Criar campo**.
+  </Step>
+</Steps>
+
+<img src="/images/cashing/recursos/clientes/campos-personalizados/novo-campo.png" alt="Tela Novo campo com o nome Tamanho que veste, os tipos de O que o campo guarda?, Descrição, Identificador e o botão Criar campo em destaque" />
+
+**Como saber se deu certo:** a Mizui mostra **Campo criado**, e o campo entra na lista de **Campos personalizados** e passa a aparecer no cadastro e na ficha de todos os clientes.
+
+O **Identificador** é o nome técnico do campo, usado pela API e pelas integrações. A Mizui gera o identificador a partir do nome (ex.: "Tamanho que veste" vira `tamanho_que_veste`). Ele aceita só letras minúsculas, números e "_", começando por letra, e não muda depois de criado.
+
+## Quais tipos de campo personalizado existem?
+
+Existem seis tipos de campo. Escolha pelo tipo de resposta que você quer guardar.
+
+| Tipo | O que guarda | Exemplo na loja |
+| --- | --- | --- |
+| **Texto** | Um texto livre, de até 500 caracteres. | "Como conheceu a loja": Instagram. |
+| **Número** | Quantidades e medidas. | "Número do calçado": 37. |
+| **Data** | Um dia do calendário. | "Entrada no Clube Florescer": 30/12/2025. |
+| **Sim ou não** | Uma resposta de dois lados. | "Quer novidades no WhatsApp": Sim. |
+| **Lista** | Uma opção entre as que você definir. | "Tamanho que veste": M. |
+| **Várias opções** | Mais de uma opção entre as que você definir. | "Estilo preferido": Casual e Romântico. |
+
+Cada loja pode criar até 200 campos personalizados. O nome do campo tem até 120 caracteres, a descrição até 500, e cada campo de lista aceita até 100 opções.
+
+## Preencher os campos personalizados de um cliente
+
+Os campos personalizados de um cliente podem ser preenchidos de vários jeitos:
+
+- **No painel**: no cadastro ou na edição do cliente (veja os passos abaixo).
+- **Nas conversas**: em **Conversas**, no painel do contato, toque no lápis (**Editar**). O formulário **Editar contato** também traz os campos personalizados.
+- **Pelo próprio cliente**: coloque o campo como pergunta no formulário de inscrição de uma [segmentação](/cashing/recursos/clientes/segmentacoes). A resposta fica no cadastro de quem se inscreve.
+- **Pela API**: sistemas da loja podem ler e gravar os campos pela API da Mizui, usando o identificador.
+
+<Steps>
+  <Step title="Abrir a edição do cliente">
+    Em **Clientes › Todos clientes**, abra a ficha do cliente e toque em **Editar**.
+  </Step>
+  <Step title="Preencher os campos">
+    No bloco **Campos personalizados**, preencha os campos. Todos são opcionais. Num campo **Sim ou não**, escolha **Sim**, **Não** ou **Não informado**.
+  </Step>
+  <Step title="Salvar">
+    Toque em **Salvar**.
+  </Step>
+</Steps>
+
+<img src="/images/cashing/recursos/clientes/campos-personalizados/preencher-no-cliente.png" alt="Bloco Campos personalizados na edição do cliente com Tamanho que veste G, Estilo preferido Casual, Quer novidades no WhatsApp Sim, Entrada no Clube Florescer, Número do calçado 37, Como conheceu a loja Instagram e o botão Salvar em destaque" />
+
+Depois de salvar, os valores aparecem na aba **Dados** da ficha do cliente, no bloco **Campos personalizados**. Veja [Clientes](/cashing/recursos/clientes/clientes).
+
+## Onde usar os campos personalizados?
+
+Os campos personalizados servem para separar clientes e personalizar mensagens em toda a Mizui.
+
+### Filtrar a lista de clientes por um campo
+
+Em **Clientes › Todos clientes**, toque em **Filtros**, depois em **Adicionar filtro** e escolha **Propriedade personalizada**. Escolha o campo e o valor. Exemplo: **Tamanho que veste** **É** M. Veja [Filtros da lista de clientes](/cashing/recursos/clientes/filtros).
+
+As condições mudam com o tipo do campo:
+
+| Tipo do campo | Condições |
+| --- | --- |
+| **Texto** | É, Não é, Está em, Não está em, Contém, Não contém, Está preenchido, Está vazio |
+| **Número** | Igual a, Maior que, Maior ou igual a, Menor que, Menor ou igual a, Entre, Está preenchido, Está vazio |
+| **Data** | Igual a, Maior que, Maior ou igual a, Menor que, Menor ou igual a, Entre, Daqui a exatamente N dias, Nos próximos N dias, Há exatamente N dias, Nos últimos N dias, Está preenchido, Está vazio |
+| **Sim ou não** | É, Está preenchido, Está vazio |
+| **Lista** e **Várias opções** | É, Não é, Está em, Não está em, Está preenchido, Está vazio |
+
+Nas datas, as condições com "N dias" contam a partir de hoje. Exemplo: **Entrada no Clube Florescer** **Há exatamente N dias** 365 encontra quem faz um ano de clube hoje.
+
+### Criar uma segmentação por um campo
+
+Numa segmentação **Por critérios**, adicione a condição **Propriedade personalizada**, com as mesmas condições da tabela acima. A lista se atualiza sozinha quando o valor do campo muda no cliente. Exemplo: **Quer novidades no WhatsApp** **É** Sim. Veja [Segmentações](/cashing/recursos/clientes/segmentacoes).
+
+### Colocar um campo numa mensagem
+
+Nas mensagens das campanhas e das automações, os campos personalizados entram como dados do cliente, com o nome **Propriedade:** seguido do nome do campo, por exemplo **Propriedade: Tamanho que veste**. Na hora do envio, a Mizui troca pelo valor de cada cliente: "Chegou a coleção nova no tamanho M".
+
+A Mizui escreve datas como dd/mm/aaaa, as opções de **Várias opções** separadas por vírgula e **Sim ou não** por extenso.
+
+<Warning>
+  Se o campo estiver vazio para um cliente, a Mizui não envia a mensagem para ele e registra o motivo. Use o campo em mensagens para quem tem o campo preenchido, por exemplo com uma segmentação **Está preenchido**.
+</Warning>
+
+### Usar um campo nas automações
+
+Nas [automações](/cashing/recursos/pos-venda/automacoes), os campos personalizados aparecem de dois jeitos:
+
+- **Propriedade personalizada mudou**: um gatilho que começa a automação quando o valor de um campo muda no cliente. Exemplo: quando **Quer novidades no WhatsApp** mudar para Sim, mandar as boas-vindas.
+- **Propriedade personalizada**: uma condição no meio do fluxo. Exemplo: seguir só com quem veste M.
+
+## Editar um campo personalizado
+
+<Steps>
+  <Step title="Abrir o campo">
+    Em **Clientes › Campos personalizados**, toque no botão **…** da linha do campo e escolha **Editar**.
+  </Step>
+  <Step title="Mudar o que precisa">
+    Mude o **Nome**, a **Descrição** ou as **Opções**.
+  </Step>
+  <Step title="Salvar">
+    Toque em **Salvar**. A Mizui mostra **Campo salvo**.
+  </Step>
+</Steps>
+
+O tipo e o identificador não mudam depois de criados, porque os valores já salvos e as segmentações dependem deles. Para trocar o tipo, crie um campo novo.
+
+## Excluir um campo personalizado
+
+Em **Clientes › Campos personalizados**, toque no botão **…** da linha do campo e escolha **Excluir campo**. Antes de confirmar, a Mizui mostra **Onde este campo está em uso**: quantos clientes têm o campo preenchido e quais segmentações filtram por ele.
+
+<Warning>
+  Ao excluir um campo, o valor dele sai de todos os clientes, e as integrações que usam o campo deixam de recebê-lo. A exclusão não pode ser desfeita.
+</Warning>
+
+## Problemas comuns
+
+### Por que não consigo mudar o tipo de um campo?
+
+O tipo não muda porque os valores já salvos nos clientes e as segmentações que usam o campo dependem dele. Crie um campo novo com o tipo certo e, se precisar, exclua o antigo.
+
+### Por que não consigo criar mais campos?
+
+Cada loja pode ter até 200 campos personalizados. Quando o contador mostra "200 de 200 campos", exclua um campo que não usa mais para criar outro.
+
+### Por que a mensagem não chegou para alguns clientes?
+
+A mensagem não é enviada quando um campo personalizado usado nela está vazio para o cliente. Filtre quem tem o campo vazio com a condição **Está vazio** e preencha o campo, ou envie só para quem tem o campo preenchido.
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Filtros" icon="filter" href="/cashing/recursos/clientes/filtros">
+    Filtre a lista de clientes pelos campos personalizados.
+  </Card>
+  <Card title="Segmentações" icon="users" href="/cashing/recursos/clientes/segmentacoes">
+    Crie grupos de clientes pelos campos e use nas campanhas.
+  </Card>
+  <Card title="Clientes" icon="address-book" href="/cashing/recursos/clientes/clientes">
+    Veja os campos na ficha de cada cliente.
+  </Card>
+  <Card title="Automações" icon="bolt" href="/cashing/recursos/pos-venda/automacoes">
+    Comece uma automação quando um campo mudar.
+  </Card>
+</CardGroup>

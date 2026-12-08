@@ -1,0 +1,232 @@
+---
+title: "API oficial de WhatsApp de Meta"
+sidebarTitle: "WhatsApp"
+description: "Paso a paso para conectar el número de la tienda al WhatsApp oficial de Meta en Mizui, ajustar el perfil y la atención y entender cómo cobra Meta."
+---
+
+Mizui envía y recibe mensajes por la **API oficial de WhatsApp**, la WhatsApp Business Platform de Meta (la dueña de WhatsApp). El número de la tienda se conecta directo a Meta, sin WhatsApp Web automatizado y sin riesgo de bloqueo por una herramienta no oficial. Ejemplo: el mismo número que envía la campaña de Black Friday recibe las respuestas de los clientes en la bandeja de entrada **Conversaciones**, donde todo el equipo atiende desde la computadora.
+
+<img src="/images/es/cashing/recursos/pos-venda/whatsapp-api/canais-de-whatsapp.png" alt="Pantalla Canales de WhatsApp con los números Atendimento y Vendas, el estado, las conversaciones por día, la calidad Alta y el botón Conectar número destacado" />
+
+## Antes de empezar
+
+- **Una cuenta de Facebook que administre la empresa** en Meta. Se usa para entrar en la ventana de Meta durante la conexión.
+- **El número de la tienda.** Puede ser el que ya usas en la app WhatsApp Business del celular o un número nuevo, que reciba SMS.
+- **La app WhatsApp Business actualizada**, si vas a usar el número de la app.
+- **El PIN de 6 dígitos**, si el número tiene verificación en dos pasos.
+- **Una tarjeta de crédito de la empresa**, si Meta pide registrar el pago en la cuenta de WhatsApp.
+- Unos **2 minutos**. Es lo que tarda la conexión.
+
+## Por qué usar la API oficial
+
+- **Dentro de las reglas de Meta.** Los envíos pasan por los servidores de Meta. Meta sigue la calidad de los mensajes y solo limita o bloquea los números que no respetan sus políticas, por ejemplo con envío de spam.
+- **Perfil comercial de la tienda.** El cliente ve el nombre visible aprobado por Meta, la foto, la categoría, la descripción, la dirección y el sitio de la tienda. El sello azul de cuenta comercial oficial solo aparece cuando Meta aprueba la solicitud.
+- **Calidad y límites a la vista.** Mizui muestra la calidad de cada número (**Alta**, **Media** o **Baja**) y cuántas conversaciones por día puede iniciar. Si un número deja de enviar, Mizui avisa, con el motivo y qué hacer.
+- **Mensajes listos aprobados.** Para escribirle a quien todavía no habló con la tienda, o después de 24 horas sin respuesta del cliente, la tienda envía un mensaje listo (la plantilla) aprobado por Meta. Mizui ya trae modelos como carrito abandonado y pedido enviado.
+
+| WhatsApp común o Web automatizado | API oficial de Meta, en Mizui |
+| --- | --- |
+| Riesgo constante de bloqueo | Operación dentro de las reglas de Meta, con la calidad seguida |
+| Número de persona física | Perfil comercial con nombre visible aprobado por Meta |
+| Límite de contactos y envíos | Límite diario definido por Meta, que sube con la calidad (hasta ilimitado) |
+| Sin métricas reales | Métricas de entrega, lectura, fallas y costo por número |
+| No puede iniciar conversaciones masivas | Puede, con mensajes listos aprobados |
+
+## Conectar el número de WhatsApp
+
+<Steps>
+  <Step title="Abrir los números de WhatsApp">
+    En Mizui, ve a **Aplicaciones › Canales de comunicación** y haz clic en
+    **Conectar** en la tarjeta de WhatsApp (o en **Gestionar**, si ya hay un
+    número). Se abre la pantalla **Canales de WhatsApp**, con la lista de
+    números de la tienda.
+
+    <img src="/images/es/cashing/integracoes/whatsapp/card-na-mizui.png" alt="Catálogo de Aplicaciones filtrado por Marketing con la tarjeta de WhatsApp destacada" />
+  </Step>
+  <Step title="Hacer clic en Conectar número">
+    Haz clic en **Conectar número**, arriba a la derecha. Se abre la ventana
+    **Conectar WhatsApp**, que resume los tres pasos. Haz clic en **Conectar
+    número** otra vez.
+
+    <img src="/images/es/cashing/recursos/pos-venda/whatsapp-api/conectar-numero.png" alt="Ventana Conectar WhatsApp con los tres pasos de la conexión y el botón Conectar número" />
+  </Step>
+  <Step title="Entrar con el Facebook de la empresa">
+    Se abre una ventana de Meta sobre Mizui. Entra con la cuenta de Facebook
+    que administra la empresa y confirma la empresa (el portafolio comercial)
+    que va a usar el número.
+  </Step>
+  <Step title="Elegir el número y confirmarlo">
+    En la ventana de Meta, elige:
+
+    - **el número de la app WhatsApp Business**: Meta muestra un código QR. En
+      el celular, abre WhatsApp Business y escanea el código cuando la app lo
+      pida;
+    - **o un número nuevo**: Meta envía un código por SMS al número. Escribe el
+      código en la ventana.
+
+    Si el número tiene verificación en dos pasos, informa el PIN de 6 dígitos.
+    Con el número de la app, puedes aceptar compartir el historial y traer las
+    conversaciones de los últimos 6 meses.
+  </Step>
+  <Step title="Completar lo que pida Mizui">
+    De vuelta en Mizui, revisa el número en Meta: **Número conectado**, **Pago
+    y moneda**, **Perfil y nombre visible** y **Otras apps y plataformas**.
+    Después, muestra lo que falta, cada elemento marcado como **Obligatorio**
+    o **Puede ser después**. Los más comunes son:
+
+    - **Registrar la tarjeta en la cuenta de WhatsApp**: Meta necesita un medio
+      de pago;
+    - **Pasar el cobro a la moneda local**: la cuenta en Meta debe cobrar en la
+      moneda correcta;
+    - **Verificar la empresa**: recomendado, consulta la sección de abajo.
+
+    El botón de cada elemento lleva directo al lugar correcto, en Meta o en
+    Mizui.
+  </Step>
+</Steps>
+
+### Cómo saber si funcionó
+
+- Mizui muestra **¡Todo listo para conversar!** y cuántas conversaciones por día puede iniciar el número.
+- El número aparece en la pantalla **Canales de WhatsApp** con el estado **Todo bien** y la calidad **Alta**.
+- Con el botón **Ir a Conversaciones**, ya ves las conversaciones del número en la bandeja de entrada.
+
+<Note>
+  Si el número también está en la app WhatsApp Business del celular, sigue
+  funcionando allí. No necesitas un segundo número para la atención: el mismo
+  número envía campañas y automatizaciones y recibe las respuestas en la
+  bandeja de entrada **Conversaciones**. Si lo necesitas, el equipo de Mizui
+  te ayuda a conectar tus canales.
+</Note>
+
+## Verificar la empresa en Meta
+
+Verificar la empresa es recomendable: sin la empresa verificada, Meta limita a cuántos clientes puede escribirles la tienda por día y puede bloquear campañas. Meta solo verifica empresas con CNPJ (MEI también vale), no cuentas de persona física.
+
+<Steps>
+  <Step title="Abrir la verificación">
+    En la pantalla del número, haz clic en **Verificar con Mizui**. Se abre la
+    ventana **Verificar el negocio**.
+  </Step>
+  <Step title="Enviar los documentos">
+    Haz clic en **Elegir el documento** y envía un documento oficial con la
+    razón social, como la tarjeta CNPJ o el contrato social. Si puedes, usa
+    **Agregar otro documento** para enviar también un comprobante con la
+    dirección o el teléfono de la empresa, como una factura de luz. Son hasta
+    3 documentos, en PDF, JPG o PNG, de hasta 5 MB cada uno.
+  </Step>
+  <Step title="Confirmar y enviar">
+    Marca la declaración de que los documentos son de la empresa dueña de la
+    cuenta y haz clic en **Enviar a Meta**. La respuesta suele salir en
+    minutos, pero puede tardar algunas horas.
+  </Step>
+</Steps>
+
+Si Meta la rechaza, la ventana muestra cuántos intentos quedan para enviar otros documentos. Cuando se acaban los intentos por Mizui, la verificación pasa a hacerse directo en Meta.
+
+## Editar el perfil del número
+
+El perfil es lo que ve el cliente cuando toca el nombre de la tienda en WhatsApp. Para editarlo, haz clic en el número en la pantalla **Canales de WhatsApp**. Se abre la pestaña **Perfil**, con una **Vista previa** de cómo aparece el perfil en el celular del cliente.
+
+<img src="/images/es/cashing/recursos/pos-venda/whatsapp-api/perfil-do-numero.png" alt="Pestaña Perfil del número con el apodo interno, el nombre para mostrar aprobado, el nombre de usuario, la categoría y la vista previa del perfil" />
+
+- **Apodo interno**: un nombre que solo ve tu equipo, como "Atendimento" o "Vendas". Separa números con el mismo nombre en las conversaciones, las métricas y las plantillas. Haz clic en **Cambiar** para modificarlo.
+- **Foto de perfil**: la imagen que aparece en el perfil comercial.
+- **Nombre para mostrar**: el nombre que ve el cliente. Todo cambio pasa por la aprobación de Meta, y el sello **Aprobado** indica que el nombre actual fue aceptado.
+- **Nombre de usuario**: el @ de WhatsApp. En un número que también está en la app, se elige en la app WhatsApp Business.
+- **Categoría**, **Descripción**, **Info** (el texto debajo de la foto, como "Respondemos en hasta 1 hora"), dirección, correo y sitio.
+
+## Ajustar la atención del número
+
+Cada número de WhatsApp tiene reglas de atención propias, en la pestaña **Atención** de la pantalla del número. Valen para la bandeja de entrada [Conversaciones](/es/cashing/recursos/conversas/caixa-de-entrada).
+
+<img src="/images/es/cashing/recursos/pos-venda/whatsapp-api/atendimento-do-numero.png" alt="Pestaña Atención del número con llamadas, metas, etiquetas de urgencia, firma, conversaciones, horario, cierre automático y motivos" />
+
+- **Llamadas por WhatsApp**: los clientes llaman al número por WhatsApp y el equipo atiende en el panel. El equipo también llama desde la conversación, a quien lo permita. Atender y llamar piden el micrófono del navegador.
+- **Metas**: **Primera respuesta en hasta** (de 1 a 1.440 minutos) y **Cerrar en hasta** (de 1 a 720 horas). Las métricas muestran cuánto de la atención queda dentro de ellas.
+- **Etiquetas de urgencia**: hasta 3, cada una con nombre, tiempo de espera y color. Ejemplo: **Esperando** a partir de 15 minutos, **Atrasada** a partir de 1 hora y **Urgente** a partir de 4 horas.
+- **Firma de quien atiende**: cada mensaje sale con el nombre de quien respondió en negrita en la primera línea. Cada persona elige ese nombre en su perfil.
+- **Conversaciones**:
+  - **Quién ve las conversaciones**: **Todo el equipo** o **Solo quien atiende**;
+  - **Queda leída para el equipo**: **Al abrir** o **Al responder**;
+  - **Check azul para el cliente**: **Con la lectura**, **Al responder** o **Nunca**;
+  - **Transferida vuelve a no leída**, **Quien responde la asume** y **Mostrar “escribiendo…”**.
+- **Horario de atención**: en **Este número usa**, elige **Horario de la marca** u **Horario propio de este número**.
+- **Cierre automático**: cierra sola la atención detenida cuando **El cliente no volvió** o **El cliente quedó sin respuesta**, después de las horas que definas (de 0 a 2.160; 0 desactiva ese caso).
+- **Motivos de atención**: qué motivos aparecen en este número. Haz clic en **Gestionar** para elegirlos.
+
+## Ver la conexión con Meta y el marketing optimizado
+
+Arriba a la derecha de la pantalla del número, el botón **Más acciones** (los tres puntitos) abre dos opciones: **Conexión con Meta** y **Marketing optimizado**.
+
+<img src="/images/es/cashing/recursos/pos-venda/whatsapp-api/mais-acoes-do-numero.png" alt="Menú Más acciones del número con las opciones Conexión con Meta y Marketing optimizado" />
+
+La ventana **Conexión con Meta** muestra quién paga los mensajes, quién es dueño de la cuenta en Meta, qué otras aplicaciones usan la cuenta y si el enrutamiento de conversaciones está activado.
+
+<img src="/images/es/cashing/recursos/pos-venda/whatsapp-api/conexao-com-a-meta.png" alt="Ventana Conexión con Meta con Línea de crédito de Mizui, el dueño de la cuenta, las otras aplicaciones y el enrutamiento de conversaciones" />
+
+El **Marketing optimizado** es un recurso de Meta que entrega los mensajes de marketing de forma optimizada y mide clics y conversiones. Para activarlo, un administrador del portafolio de la empresa en Meta debe aceptar los términos. Usa **Aceptar términos en Meta** o **Pedir aceptación al administrador** y, después, **Ya acepté, verificar**. Hasta entonces, el marketing sale normalmente, sin la optimización.
+
+## ¿Cuánto cobra Meta por los mensajes?
+
+Meta cobra cada mensaje según la categoría, y los valores varían según el país del cliente:
+
+- **Marketing**: promociones, cupones, novedades y campañas;
+- **Utilidad**: avisos de pedido, pago y entrega;
+- **Autenticación**: códigos de acceso;
+- **Servicio**: respuestas en la conversación. Las primeras 1.000 del mes son gratis en cada número; pasado ese límite, se cobra cada respuesta.
+
+Las conversaciones que empiezan por un anuncio de Meta que lleva a WhatsApp pueden tener mensajes sin costo durante 7 días, siempre que la tienda responda en el plazo que muestra la conversación.
+
+Quién le paga a Meta aparece en **Conexión con Meta**:
+
+- con la **Línea de crédito de Mizui**, Mizui le paga a Meta y cobra los mensajes en tu factura;
+- con el **Medio de pago de la propia cuenta**, Meta cobra directo de la tarjeta registrada en el WhatsApp Manager.
+
+## Seguir las métricas del número
+
+En la pantalla **Canales de WhatsApp**, haz clic en el ícono de gráfico del número (**Ver métricas del número**). La pantalla **Métricas del número** tiene tres pestañas: **Resumen**, **Marketing optimizado** y **Eventos de Meta**. Elige el período arriba a la derecha, como **Últimos 30 días**.
+
+<img src="/images/es/cashing/recursos/pos-venda/whatsapp-api/metricas-do-numero.png" alt="Métricas del número con mensajes enviados y recibidos, tasa de lectura, costo estimado en Meta, categorías de cobro y mensajes por día" />
+
+- **Enviados**, **Recibidos**, **Tasa de lectura** y **Costo estimado en Meta**, comparados con el período anterior;
+- **Categorías de cobro**: cuánto salió en cada categoría y cuántas respuestas gratis del mes ya se usaron;
+- **Mensajes por día**: lo que el número envió y recibió cada día;
+- **Calidad del número**: cómo evaluó Meta el número cada día.
+
+El costo es una estimación: los mensajes cobrados por la tarifa de Meta para el país de cada cliente, convertida a la cotización del día. El valor final es siempre el de la factura de Meta.
+
+## Problemas comunes
+
+### ¿Por qué no aparece el mensaje listo para enviar?
+
+Porque Meta todavía no lo aprobó en ese número. Meta aprueba cada mensaje en cada número, en general entre algunos minutos y 24 horas. Crea y sigue los mensajes en **Postventa › Mensajes listos**. Una vez aprobado, aparece en las campañas, en las automatizaciones y en la bandeja de entrada.
+
+### ¿Por qué el número dice que sigue conectado a otra plataforma?
+
+Porque el número sigue vinculado a una plataforma de una conexión anterior. En la app WhatsApp Business, ve a **Configuración › Cuenta › Plataforma comercial** y toca **Desconectar**. Espera 15 minutos y conéctalo otra vez.
+
+### ¿Por qué el número no envía campañas?
+
+Porque falta un paso obligatorio o Meta limitó el número. Abre la pantalla del número y revisa los pasos marcados como **Obligatorio**, como registrar la tarjeta o pasar el cobro a la moneda local. Si la calidad está **Baja**, envía menos mensajes de marketing y solo a quien pidió recibirlos.
+
+### ¿Cómo quito un número?
+
+En la pantalla **Canales de WhatsApp**, haz clic en los tres puntitos del número y elige **Quitar número**. El número deja de enviar mensajes por Mizui. Para usarlo otra vez, tendrás que conectarlo de nuevo.
+
+## Próximos pasos
+
+<CardGroup cols={2}>
+  <Card title="Bandeja de entrada Conversaciones" href="/es/cashing/recursos/conversas/caixa-de-entrada">
+    Atiende a los clientes del número con todo el equipo.
+  </Card>
+  <Card title="Agente de IA" href="/es/cashing/recursos/conversas/agente-de-ia">
+    Activa la IA para responder en el número fuera del horario.
+  </Card>
+  <Card title="Mensajes listos" href="/es/cashing/recursos/pos-venda/modelos-de-mensagem">
+    Crea los mensajes listos que aprueba Meta.
+  </Card>
+  <Card title="Preguntas frecuentes" href="/es/cashing/faq/conversas-whatsapp-e-ia">
+    Respuestas rápidas sobre conversaciones, WhatsApp e IA.
+  </Card>
+</CardGroup>

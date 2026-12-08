@@ -1,0 +1,157 @@
+---
+title: "Frete+: como funciona"
+sidebarTitle: "Como funciona"
+description: "Passo a passo para criar regras de frete grátis ou fixo no Frete+ da Mizui, por estado ou faixa de CEP, e mostrar ao cliente quanto falta para ganhar."
+---
+
+O **Frete +** mostra para o cliente quanto falta para ganhar frete grátis ou um frete mais barato. Por exemplo: com a regra "frete grátis acima de R$ 199", quem tem R$ 159 no carrinho vê a frase "Adicione mais R$ 40,00 ao seu pedido e ganhe frete grátis".
+
+Com a meta à vista desde a primeira página, o cliente tende a colocar mais produtos no carrinho.
+
+Esta página mostra como criar e gerenciar as regras. Para mudar onde a barra aparece, as cores e as frases, veja [Personalizar o Frete +](/cashing/recursos/vendas/frete/personalizar). Para acompanhar os resultados, veja [Resultados do Frete +](/cashing/recursos/vendas/frete/metricas).
+
+## Antes de começar
+
+- Decida a regra: frete grátis ou um valor fixo de frete, e a partir de qual valor de pedido.
+- Decida para quem vale: todo o Brasil, alguns estados ou uma faixa de CEP (ex.: só a sua cidade).
+- Se a sua loja é Nuvemshop, tenha acesso ao painel da Nuvemshop. A mesma regra precisa ser criada lá (veja o aviso abaixo).
+
+<Warning>
+  Em lojas Nuvemshop, o frete cobrado na finalização da compra depende de uma regra de frete grátis igual criada na própria Nuvemshop. Ao criar ou editar a regra no Frete +, o painel mostra o aviso **Crie a regra também na Nuvemshop**, com o botão **Abrir a Nuvemshop**. Mantenha as duas regras iguais para o cliente pagar no fim da compra o mesmo frete que viu na loja.
+</Warning>
+
+## Abrir a tela do Frete +
+
+As regras ficam em **Conversão › Frete +**. A lista mostra cada **Regra**, o **Frete** que ela dá, o **Pedido mínimo**, **Quem recebe**, a **Validade** e a **Situação**.
+
+<img src="/images/cashing/recursos/vendas/frete/como-funciona/lista-de-regras.png" alt="Lista de regras do Frete + com frete grátis acima de R$ 199, frete R$ 9,90 no Sudeste, frete R$ 5 em Campinas e outras, e o botão Cadastrar em destaque" />
+
+## Criar uma regra de frete
+
+<Steps>
+  <Step title="Clicar em Cadastrar">
+    Em **Conversão › Frete +**, clique em **Cadastrar**. O formulário abre com uma prévia da loja ao lado.
+  </Step>
+  <Step title="Dar um nome e escolher o frete">
+    Em **Nome da regra**, escreva um nome para você encontrar a regra na lista (o cliente não vê). Em **Qual frete o cliente ganha?**, escolha **Frete grátis** ou **Valor fixo**. No valor fixo, informe quanto o cliente paga de frete (ex.: R$ 9,90).
+
+    <img src="/images/cashing/recursos/vendas/frete/como-funciona/nome-e-tipo-de-frete.png" alt="Formulário da regra de frete com o nome Frete grátis acima de R$ 199 (1) e a opção Frete grátis marcada em Qual frete o cliente ganha (2), com a prévia da loja ao lado" />
+  </Step>
+  <Step title="Informar o pedido mínimo">
+    Abra **Pedido mínimo** e digite o **Valor mínimo do pedido** (ex.: R$ 199). Deixe vazio para a regra valer em qualquer compra.
+
+    <img src="/images/cashing/recursos/vendas/frete/como-funciona/pedido-minimo.png" alt="Seção Pedido mínimo com o valor mínimo do pedido de R$ 199 em destaque" />
+  </Step>
+  <Step title="Escolher quem recebe">
+    Abra **Quem recebe** e escolha, em **Para onde vale?**, **Todo o Brasil**, **Estados** ou **Faixa de CEP**. Em **Estados**, marque uma região inteira ou toque em cada estado.
+
+    <img src="/images/cashing/recursos/vendas/frete/como-funciona/quem-recebe-estados.png" alt="Seção Quem recebe com a opção Estados marcada e a região Sudeste selecionada, com ES, MG, RJ e SP" />
+  </Step>
+  <Step title="Criar a regra">
+    Se quiser, defina a **Validade** da regra. Depois, clique em **Criar regra**. Em lojas Nuvemshop, clique também em **Abrir a Nuvemshop** e crie a mesma regra lá.
+
+    <img src="/images/cashing/recursos/vendas/frete/como-funciona/criar-regra.png" alt="Aviso Crie a regra também na Nuvemshop com o botão Abrir a Nuvemshop e o botão Criar regra em destaque" />
+  </Step>
+</Steps>
+
+## Como saber se a regra deu certo
+
+A regra aparece na lista de **Conversão › Frete +** com a situação **No ar**. Abra a sua loja: a faixa no topo mostra quanto falta para o frete grátis. Coloque um produto no carrinho e veja a barra avançar.
+
+No exemplo abaixo, a regra dá frete grátis a partir de R$ 299,00. Com o carrinho vazio, a faixa do topo anuncia o valor mínimo para ganhar frete grátis.
+
+<img src="/images/conversao/frete/loja/barra-topo-carrinho-vazio.png" alt="Barra terracota acima do menu da loja anunciando frete grátis em compras a partir de R$ 299,00" />
+
+Com um produto de R$ 159,90 no carrinho, a faixa se preenche e mostra quanto falta: R$ 139,10.
+
+<img src="/images/conversao/frete/loja/barra-topo-quanto-falta.png" alt="Barra do topo parcialmente preenchida informando que faltam R$ 139,10 para ganhar frete grátis" />
+
+## Como o cliente ganha o frete grátis na loja
+
+O cliente já tem R$ 159,90 no carrinho e abre a página de um vestido de R$ 189,90. A barra abaixo do preço mostra que faltam R$ 139,10 para o frete grátis. O cliente clica em **Comprar** (1).
+
+<img src="/images/conversao/frete/loja/adicionar-produto-para-ganhar.png" alt="Página do Vestido Midi Floral com o botão Comprar destacado abaixo da barra que mostra R$ 139,10 restantes" />
+
+O carrinho lateral abre com a barra completa e a mensagem **Parabéns, você ganhou FRETE GRÁTIS**. O subtotal passou para R$ 349,80, acima da meta.
+
+<img src="/images/conversao/frete/loja/frete-gratis-conquistado-mini-carrinho.png" alt="Carrinho lateral aberto com a barra cheia e a mensagem Parabéns, você ganhou frete grátis, subtotal de R$ 349,80" />
+
+A partir daí, a faixa do topo confirma o frete grátis em todas as páginas da loja.
+
+<img src="/images/conversao/frete/loja/barra-topo-frete-gratis.png" alt="Barra do topo da loja confirmando que o cliente ganhou frete grátis, com 2 itens no carrinho" />
+
+## Tipos de frete do Frete +
+
+Em **Qual frete o cliente ganha?**, escolha:
+
+- **Frete grátis**: o cliente não paga o frete. Ex.: frete grátis acima de R$ 199.
+- **Valor fixo**: o cliente paga um valor fixo de frete. Ex.: frete a R$ 9,90 para o Sudeste.
+
+O tipo **Percentual** só aparece em regras antigas que já o usam.
+
+Com uma regra de **Valor fixo**, a barra mostra quanto falta para o frete mais barato. No exemplo, o frete custa R$ 9,90 a partir de R$ 150,00. Com R$ 69,90 no carrinho, faltam R$ 80,10.
+
+<img src="/images/conversao/frete/loja/barra-carrinho-frete-fixo.png" alt="Resumo do carrinho com subtotal de R$ 69,90 e a barra informando que faltam R$ 80,10 para pagar apenas R$ 9,90 de frete" />
+
+Se a loja também tem uma regra de frete grátis maior (no exemplo, a partir de R$ 299,00), a barra passa a mostrar quanto falta para o frete grátis assim que o cliente alcança o frete fixo.
+
+## Para quem a regra de frete vale
+
+Em **Quem recebe**, a pergunta **Para onde vale?** define a região da regra. Essa escolha não pode ser trocada depois que a regra é criada.
+
+- **Todo o Brasil**: qualquer endereço de entrega.
+- **Estados**: um ou mais estados, agrupados por região.
+- **Faixa de CEP**: todos os CEPs entre o **CEP inicial** e o **CEP final**. Bom para campanhas só na sua cidade.
+
+<img src="/images/cashing/recursos/vendas/frete/como-funciona/quem-recebe-faixa-de-cep.png" alt="Seção Quem recebe com a opção Faixa de CEP marcada, CEP inicial 13000-000 e CEP final 13139-999" />
+
+Na loja, as regras por estado ou faixa de CEP só aparecem depois que o cliente informa o CEP. Enquanto isso, a barra convida o cliente a informar o CEP na janela "Frete com desconto no seu CEP".
+
+No exemplo abaixo, a regra dá frete grátis a partir de R$ 199,00 só para o Sudeste. O cliente ainda não informou o CEP, então a faixa do topo convida a clicar (1).
+
+<img src="/images/conversao/frete/loja/barra-topo-informe-cep.png" alt="Barra do topo convidando o cliente a clicar para conhecer as condições especiais de frete" />
+
+Abre a janela **Frete com desconto no seu CEP**. O cliente digita o CEP e clica em **Buscar** (2).
+
+<img src="/images/conversao/frete/loja/modal-informar-cep.png" alt="Janela Frete com desconto no seu CEP com o CEP 01310100 preenchido e o botão Buscar destacado" />
+
+A janela mostra a condição de frete da região do CEP.
+
+<img src="/images/conversao/frete/loja/modal-cep-condicao-encontrada.png" alt="Janela de CEP mostrando frete grátis para São Paulo em compras acima de R$ 199,00" />
+
+Depois disso, a faixa do topo mostra quanto falta e cita a região.
+
+<img src="/images/conversao/frete/loja/barra-topo-regiao-do-cep.png" alt="Barra do topo informando que faltam R$ 129,10 para ganhar frete grátis em São Paulo" />
+
+<Tip>
+  Não sabe a faixa de CEP da sua cidade? Pesquise no Google algo como `faixa de cep Campinas SP`.
+</Tip>
+
+## Pausar, editar ou excluir uma regra de frete
+
+Na lista, clique nos três pontinhos (**…**) ao lado da regra.
+
+<img src="/images/cashing/recursos/vendas/frete/como-funciona/acoes-da-regra.png" alt="Menu de ações de uma regra de frete com as opções Pausar, Editar e Excluir regra" />
+
+- **Pausar**: desliga a regra. Para ligar de novo, use **Ativar**. A chave na coluna **Situação** faz o mesmo.
+- **Editar**: abre o formulário. A região de **Quem recebe** não muda.
+- **Excluir regra**: apaga a regra.
+
+## Como a barra calcula quanto falta?
+
+A barra usa o total dos produtos do carrinho, já com cupons e promoções descontados e sem o frete. Com várias regras de valores diferentes, a barra mostra sempre a próxima meta e avança de faixa em faixa.
+
+## A barra aparece, mas o fim da compra cobra frete. Por quê?
+
+Em lojas Nuvemshop, isso acontece quando a regra não foi criada também na Nuvemshop. O Frete + mostra a barra, mas quem calcula o frete na finalização da compra é a Nuvemshop. Crie lá uma regra de frete grátis igual, com o mesmo valor mínimo e a mesma região.
+
+## A regra por estado não aparece na loja. Por quê?
+
+Regras por estado ou faixa de CEP só aparecem depois que o cliente informa o CEP. Antes disso, a loja não sabe onde o cliente mora. Confira também se a regra está **No ar** e se a data de **Validade** já começou.
+
+## Próximos passos
+
+- [Personalizar o Frete +](/cashing/recursos/vendas/frete/personalizar): escolha onde a barra aparece, as cores e as frases.
+- [Resultados do Frete +](/cashing/recursos/vendas/frete/metricas): veja onde acompanhar os pedidos com frete grátis.
+- [Cupons](/cashing/recursos/vendas/cupons/como-funciona): crie um cupom de frete grátis com código.
+- [Brindes](/cashing/recursos/vendas/brindes/como-funciona): dê um presente a partir de um valor de pedido.

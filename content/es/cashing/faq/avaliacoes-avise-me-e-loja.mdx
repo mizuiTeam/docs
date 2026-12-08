@@ -45,7 +45,7 @@ Las reseñas aparecen en hasta cuatro lugares, que controlas en **Conversión �
 - **En la página del producto:** la sección de reseñas debajo de cada producto, con la nota media y, si las activas, las notas por característica.
 - **Resumen de notas:** las estrellas en las tarjetas del escaparate (listas y búsqueda) y cerca del nombre del producto.
 - **Testimonios:** la sección con las opiniones sobre la tienda.
-- **Checkout:** los testimonios, si activas **Mostrar testimonios en el checkout** en **Configuración**.
+- **Finalización de la compra (checkout):** los testimonios, si activas **Mostrar testimonios en el checkout** en **Configuración**.
 
 ### ¿Por qué las reseñas no aparecen en mi tienda?
 
@@ -146,7 +146,7 @@ La reseña que registras tú ya entra aprobada. El origen solo aparece en el pan
 
 Sí, por medio de una hoja de cálculo. En **Conversión › Evaluaciones**, abre **⋯ › Importar evaluaciones** y envía la hoja exportada de la herramienta anterior (CSV o XLSX) o usa el modelo de Mizui. Los campos obligatorios son el correo electrónico de quien hizo la reseña y la nota de 1 a 5.
 
-- Mizui vincula cada reseña al producto de la tienda por el nombre del producto; el SKU y el ID ayudan a encontrarlo.
+- Mizui vincula cada reseña al producto de la tienda por el nombre del producto; el código del producto (SKU) y el número de identificación (ID) ayudan a encontrarlo.
 - Quien hizo la reseña queda registrado como cliente, identificado por el correo electrónico.
 - Las fotos y los videos llegan por los enlaces de la hoja, hasta 10 por reseña.
 - Importar la misma hoja de nuevo no duplica las reseñas.
@@ -216,7 +216,7 @@ Para el paso a paso completo, consulta [Captura de prospectos](/es/cashing/recur
 
 ### ¿Qué es la Captura de prospectos?
 
-La Captura de prospectos muestra un widget en la tienda que cambia un cupón de descuento por el contacto del visitante. La creas en **Conversión › Captura de prospectos** y eliges entre cinco formatos:
+La Captura de prospectos muestra en la tienda una ventana o un juego que cambia un cupón de descuento por el contacto del visitante. Un prospecto es la persona que dejó su contacto y todavía puede convertirse en cliente. La creas en **Conversión › Captura de prospectos** y eliges entre cinco formatos:
 
 - **Ruleta de cupones:** el cliente gira la ruleta y gana uno de los cupones (de 2 a 10 cupones, con la probabilidad de cada uno).
 - **Pop-up de cupón:** una ventana en el centro de la pantalla ofrece el cupón.
@@ -228,14 +228,14 @@ La Captura de prospectos muestra un widget en la tienda que cambia un cupón de 
 
 En **Conversión › Captura de prospectos**, haz clic en **Registrar**, ponle un nombre, elige el formato y los cupones de recompensa. Los cupones vienen de [Cupones](/es/cashing/recursos/vendas/cupons), así que créalos antes. Después define **Cuándo aparece**, los datos que se piden, la **Validez** y los colores, y haz clic en **Crear captura**. En el **Pop-up de cupón** y en el **Cupón lateral**, escribe también el **Texto de la invitación**, de hasta 255 caracteres.
 
-### ¿Cuándo aparece el widget de captura para el cliente?
+### ¿Cuándo aparece la captura de prospectos para el cliente?
 
 Lo eliges en **Cuándo aparece**:
 
 - **Después de un tiempo:** después de 1 a 120 segundos de navegación en la tienda (el valor predeterminado es 10 segundos).
 - **En páginas elegidas:** solo en las páginas que indiques, con la dirección completa, igual a la del navegador.
 - **Al comprar:** cuando el cliente pone un producto en el carrito, antes de cerrar el pedido. En **¿En qué compras?**, elige **Cualquier producto** o **Productos elegidos**.
-- **Al intentar salir:** cuando el cliente está por cerrar la tienda. Este disparador funciona mejor en la computadora, porque detecta la salida por el movimiento del mouse.
+- **Al intentar salir:** cuando el cliente está por cerrar la tienda. Esta opción funciona mejor en la computadora, porque detecta la salida por el movimiento del mouse.
 
 En cada visita, el cliente ve la misma captura como máximo una vez.
 
@@ -243,9 +243,9 @@ En cada visita, el cliente ve la misma captura como máximo una vez.
 
 La captura pide nombre y correo electrónico. También puedes activar **Pedir teléfono**, para hablar con el cliente por WhatsApp o SMS, y **Pedir fecha de nacimiento**, para campañas de cumpleaños. Para liberar el cupón, el cliente debe marcar la opción de recibir ofertas por correo electrónico o WhatsApp.
 
-### ¿Adónde van los prospectos capturados?
+### ¿Adónde van los contactos capturados?
 
-Los prospectos entran en tus clientes, en **Clientes › Todos los clientes**, y los contactos nuevos reciben el origen **Captura de leads**. Si el correo electrónico ya es de un cliente de la tienda, Mizui solo completa los datos que faltan, sin cambiar el nombre, el teléfono ni el origen que ya tenía. Los prospectos siguen en tus clientes aunque elimines la captura. Usas esos contactos en segmentaciones, [Campañas](/es/cashing/recursos/pos-venda/campanhas) y [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes): el disparador **Contacto capturado** y el modelo **Cupón de bienvenida** atienden a quien acaba de registrarse.
+Los contactos entran en tus clientes, en **Clientes › Todos los clientes**, y los contactos nuevos reciben el origen **Captura de leads**. Si el correo electrónico ya es de un cliente de la tienda, Mizui solo completa los datos que faltan, sin cambiar el nombre, el teléfono ni el origen que ya tenía. Los prospectos siguen en tus clientes aunque elimines la captura. Usas esos contactos en segmentaciones, [Campañas](/es/cashing/recursos/pos-venda/campanhas) y [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes): el disparador **Contacto capturado** y el modelo **Cupón de bienvenida** atienden a quien acaba de registrarse.
 
 ### ¿Por qué la captura de prospectos no aparece en la tienda?
 
@@ -253,7 +253,7 @@ En la mayoría de los casos, la captura está pausada, fuera de la validez o ya 
 
 - **La captura está activa:** filtra la lista por **¿Está activa?** y mira su situación.
 - **La fecha está dentro de la Validez:** con **Con fechas**, la captura solo aparece entre las fechas elegidas.
-- **El disparador ocurrió:** pasó el tiempo de navegación, la página abierta es una de la lista o el producto está en el carrito.
+- **La condición de Cuándo aparece ocurrió:** pasó el tiempo de navegación, la página abierta es una de la lista o el producto está en el carrito.
 - **Ya la viste o ya te registraste:** la captura aparece una vez por visita y deja de aparecer durante 15 días después de que el visitante envía sus datos. Para probar, usa una ventana de incógnito.
 - **Los cupones todavía existen:** si los cupones de la captura se eliminan en [Cupones](/es/cashing/recursos/vendas/cupons), el cliente no recibe el premio.
 

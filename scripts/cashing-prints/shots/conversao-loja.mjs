@@ -6,7 +6,7 @@ import { userMe } from '../mock/session.mjs';
 const MAIN = 'main';
 
 /** A área do conteúdo (sem o menu lateral), do topo até `bottom` (px da tela) */
-async function contentArea(page, bottom) {
+export async function contentArea(page, bottom) {
   const box = await page.locator(MAIN).first().boundingBox();
   const viewport = page.viewportSize();
   return { x: box.x, y: 0, width: viewport.width - box.x, height: Math.min(bottom ?? viewport.height, viewport.height) };
@@ -21,14 +21,14 @@ async function contentUntil(page, locator, padding = 24) {
 const byName = (page, role, name) => page.getByRole(role, { name, exact: true }).first();
 const menuItem = (page, name) => page.getByRole('menuitem', { name, exact: true }).first();
 
-async function openMenu(page, label) {
+export async function openMenu(page, label) {
   await page.getByRole('button', { name: label, exact: true }).first().click();
   await page.getByRole('menuitem').first().waitFor();
   await page.waitForTimeout(300);
 }
 
 /** As seções que abrem e fecham nos formulários (o cabeçalho é um botão com o título) */
-async function expand(page, title) {
+export async function expand(page, title) {
   const header = page.getByRole('button', { name: new RegExp(`^${title}`) }).first();
   await header.scrollIntoViewIfNeeded();
   if ((await header.getAttribute('aria-expanded')) !== 'true') await header.click();
@@ -37,7 +37,7 @@ async function expand(page, title) {
 }
 
 /** Abre a seção e a leva para o topo da tela (a prévia ao lado acompanha a rolagem) */
-async function openSection(page, title) {
+export async function openSection(page, title) {
   const header = await expand(page, title);
   await header.evaluate((element) => element.scrollIntoView({ block: 'start' }));
   await page.waitForTimeout(600);
@@ -49,7 +49,7 @@ async function openSection(page, title) {
  * faz). Abrir a URL direto deixa os gráficos em branco no painel em modo de desenvolvimento.
  * O aviso temporário de "números sendo atualizados" sai do print.
  */
-async function openMetrics(page, feature) {
+export async function openMetrics(page, feature) {
   await page.locator(`a[href="/metrics/conversion/${feature}"]`).first().click();
   await page.waitForURL(new RegExp(`/metrics/conversion/${feature}`));
   await page.waitForSelector('.apexcharts-svg', { timeout: 15000 });
@@ -62,7 +62,7 @@ async function openMetrics(page, feature) {
  * o cadastro do provador volta para a lista. Aqui o /user/me sai com a assinatura paga e em dia.
  */
 /** As métricas até o fim do quadro do funil ("Do interesse à compra"): números, gráfico diário e funil */
-async function metricsArea(page, { locale }) {
+export async function metricsArea(page, { locale }) {
   // O recorte vai até o card mais baixo entre o funil e o "com e sem"; sem nenhum deles, até o fim do primeiro gráfico (o dia a dia)
   const funnel = page.getByText(t(locale, 'Do interesse à compra', 'Del interés a la compra'), { exact: true }).first();
   const lift = page.getByText(new RegExp(t(locale, '^Pedidos com e sem ', '^Pedidos con y sin '))).first();
@@ -80,7 +80,7 @@ async function metricsArea(page, { locale }) {
   return contentArea(page, Math.ceil(bottom + 24));
 }
 
-async function withPaidPlan(page, locale) {
+export async function withPaidPlan(page, locale) {
   const user = userMe(locale);
   user.plan = { ...user.plan, status: 'paid', next_billing_at: '2030-01-01 00:00:00' };
   await page.route('**/apiBase/user/me', (route) => route.fulfill({ json: { data: user } }));
@@ -97,14 +97,14 @@ const avise = [
   {
     id: 'avise-me-lista',
     path: '/warn_me',
-    out: `${IMG}/avise-me/lista-de-produtos-esperando-aviso`,
+    out: `${IMG}/avise-me/como-funciona/lista-de-produtos-esperando-aviso`,
     prepare: async (page, { locale }) => highlight(page, page.getByRole('tablist').first(), { padding: 4 }),
     clip: (page) => contentArea(page),
   },
   {
     id: 'avise-me-menu-produto',
     path: '/warn_me',
-    out: `${IMG}/avise-me/menu-do-produto`,
+    out: `${IMG}/avise-me/como-funciona/menu-do-produto`,
     prepare: async (page, { locale }) => {
       await openMenu(page, t(locale, 'Ações de Vestido Midi Floral', 'Acciones de Vestido Midi Floral'));
       await highlight(page, menuItem(page, t(locale, 'Ver quem pediu', 'Ver quién pidió')), { padding: 2 });
@@ -114,7 +114,7 @@ const avise = [
   {
     id: 'avise-me-quem-pediu',
     path: '/warn_me',
-    out: `${IMG}/avise-me/quem-pediu-aviso`,
+    out: `${IMG}/avise-me/como-funciona/quem-pediu-aviso`,
     prepare: async (page, { locale }) => {
       await openMenu(page, t(locale, 'Ações de Vestido Midi Floral', 'Acciones de Vestido Midi Floral'));
       await menuItem(page, t(locale, 'Ver quem pediu', 'Ver quién pidió')).click();
@@ -126,7 +126,7 @@ const avise = [
   {
     id: 'avise-me-abrir-personalizar',
     path: '/warn_me',
-    out: `${IMG}/avise-me/abrir-personalizar`,
+    out: `${IMG}/avise-me/personalizar/abrir-personalizar`,
     prepare: async (page, { locale }) => {
       await openMenu(page, t(locale, 'Mais ações', 'Más acciones'));
       await highlight(page, menuItem(page, 'Personalizar'), { padding: 2 });
@@ -139,7 +139,7 @@ const avise = [
   {
     id: 'avise-me-personalizar-botao',
     path: '/warn_me/settings',
-    out: `${IMG}/avise-me/personalizar-botao`,
+    out: `${IMG}/avise-me/personalizar/personalizar-botao`,
     viewport: { width: 1366, height: 1100 },
     prepare: async (page, { locale }) => highlight(page, page.getByText(t(locale, 'Cores do botão', 'Colores del botón'), { exact: true }).first().locator('..'), { padding: 6 }),
     clip: async (page, { locale }) => contentUntil(page, page.getByRole('button', { name: t(locale, 'Salvar', 'Guardar'), exact: true }).first()),
@@ -147,7 +147,7 @@ const avise = [
   {
     id: 'avise-me-personalizar-janela',
     path: '/warn_me/settings',
-    out: `${IMG}/avise-me/personalizar-janela-do-pedido`,
+    out: `${IMG}/avise-me/personalizar/personalizar-janela-do-pedido`,
     viewport: { width: 1366, height: 900 },
     prepare: async (page, { locale }) => {
       await byName(page, 'tab', t(locale, 'Janela', 'Ventana')).click().catch(() => {});
@@ -158,7 +158,7 @@ const avise = [
   {
     id: 'avise-me-personalizar-email',
     path: '/warn_me/settings',
-    out: `${IMG}/avise-me/personalizar-email-de-aviso`,
+    out: `${IMG}/avise-me/personalizar/personalizar-email-de-aviso`,
     viewport: { width: 1366, height: 1000 },
     prepare: async (page, { locale }) => {
       await byName(page, 'tab', t(locale, 'E-mail', 'Correo')).click().catch(() => {});
@@ -169,7 +169,7 @@ const avise = [
   {
     id: 'avise-me-metricas',
     path: '/warn_me',
-    out: `${IMG}/avise-me/metricas-do-avise-me`,
+    out: `${IMG}/avise-me/metricas/metricas-do-avise-me`,
     viewport: { width: 1366, height: 1500 },
     prepare: async (page) => openMetrics(page, 'warn_me'),
     clip: (page, context) => metricsArea(page, context),
@@ -186,7 +186,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-lista',
     path: '/evaluations',
-    out: `${IMG}/avaliacoes/lista-de-avaliacoes`,
+    out: `${IMG}/avaliacoes/como-funciona/lista-de-avaliacoes`,
     viewport: { width: 1920, height: 900 },
     prepare: async (page, { locale }) => highlight(page, byName(page, 'button', t(locale, 'Cadastrar', 'Registrar')), { padding: 4 }),
     clip: (page) => contentArea(page),
@@ -194,7 +194,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-cadastrar',
     path: '/evaluations/new',
-    out: `${IMG}/avaliacoes/cadastrar-avaliacao`,
+    out: `${IMG}/avaliacoes/como-funciona/cadastrar-avaliacao`,
     viewport: { width: 1366, height: 900 },
     prepare: async (page, { locale }) => {
       await page.getByRole('textbox').filter({ hasNot: page.locator('[type=search]') }).last().fill(t(locale, 'A saia é exatamente como na foto. Recebi muitos elogios!', 'La falda es exactamente como en la foto. ¡Recibí muchos elogios!'));
@@ -208,7 +208,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-cadastrar-cliente',
     path: '/evaluations/new',
-    out: `${IMG}/avaliacoes/cadastrar-avaliacao-cliente`,
+    out: `${IMG}/avaliacoes/como-funciona/cadastrar-avaliacao-cliente`,
     viewport: { width: 1366, height: 900 },
     prepare: async (page, { locale }) => {
       const title = page.getByText(t(locale, 'Quem escreveu', 'Quién la escribió'), { exact: true }).first();
@@ -222,7 +222,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-moderar',
     path: '/evaluations',
-    out: `${IMG}/avaliacoes/aprovar-ou-recusar`,
+    out: `${IMG}/avaliacoes/como-funciona/aprovar-ou-recusar`,
     // Largo o bastante para a tabela não rolar para o lado ao abrir o menu
     viewport: { width: 1920, height: 900 },
     prepare: async (page, { locale }) => {
@@ -238,7 +238,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-pedidos',
     path: '/evaluations/requests',
-    out: `${IMG}/avaliacoes/pedidos-de-avaliacao`,
+    out: `${IMG}/avaliacoes/como-funciona/pedidos-de-avaliacao`,
     viewport: { width: 1366, height: 900 },
     prepare: async (page, { locale }) => {
       await openMenu(page, t(locale, 'Ações de #10466', 'Acciones de #10466'));
@@ -249,7 +249,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-mais-acoes',
     path: '/evaluations',
-    out: `${IMG}/avaliacoes/menu-mais-acoes`,
+    out: `${IMG}/avaliacoes/como-funciona/menu-mais-acoes`,
     prepare: async (page, { locale }) => {
       await openMenu(page, t(locale, 'Mais ações', 'Más acciones'));
       await highlight(page, menuItem(page, t(locale, 'Configurações', 'Configuración')), { padding: 2 });
@@ -262,7 +262,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-configuracoes',
     path: '/evaluations/settings',
-    out: `${IMG}/avaliacoes/configuracoes`,
+    out: `${IMG}/avaliacoes/personalizar/configuracoes`,
     viewport: { width: 1366, height: 1050 },
     prepare: async (page, { locale }) => highlight(page, field(page, t(locale, 'Aprovação automática', 'Aprobación automática')), { padding: 6 }),
     clip: (page) => contentArea(page),
@@ -270,7 +270,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-configuracoes-recompensa',
     path: '/evaluations/settings',
-    out: `${IMG}/avaliacoes/pedido-por-email-e-recompensa`,
+    out: `${IMG}/avaliacoes/como-funciona/pedido-por-email-e-recompensa`,
     viewport: { width: 1366, height: 1000 },
     prepare: async (page, { locale }) => {
       await expand(page, t(locale, 'Recompensa', 'Recompensa'));
@@ -281,14 +281,14 @@ const avaliacoes = [
   {
     id: 'avaliacoes-personalizar',
     path: '/evaluations/customizations',
-    out: `${IMG}/avaliacoes/personalizar`,
+    out: `${IMG}/avaliacoes/personalizar/personalizar`,
     viewport: { width: 1366, height: 1150 },
     clip: (page) => contentArea(page),
   },
   {
     id: 'avaliacoes-caracteristicas',
     path: '/evaluations/characteristics/601',
-    out: `${IMG}/avaliacoes/grupo-de-caracteristicas`,
+    out: `${IMG}/avaliacoes/personalizar/grupo-de-caracteristicas`,
     viewport: { width: 1366, height: 900 },
     prepare: async (page, { locale }) => highlight(page, byName(page, 'button', t(locale, 'Adicionar característica', 'Agregar característica')), { padding: 4 }),
     clip: (page) => contentArea(page),
@@ -296,7 +296,7 @@ const avaliacoes = [
   {
     id: 'avaliacoes-metricas',
     path: '/evaluations',
-    out: `${IMG}/avaliacoes/metricas-das-avaliacoes`,
+    out: `${IMG}/avaliacoes/metricas/metricas-das-avaliacoes`,
     viewport: { width: 1366, height: 1500 },
     prepare: async (page) => openMetrics(page, 'evaluations'),
     clip: (page, context) => metricsArea(page, context),
@@ -309,14 +309,14 @@ const leads = [
   {
     id: 'leads-lista',
     path: '/leads',
-    out: `${IMG}/captura-de-leads/lista-de-capturas`,
+    out: `${IMG}/captura-de-leads/como-funciona/lista-de-capturas`,
     prepare: async (page, { locale }) => highlight(page, byName(page, 'button', t(locale, 'Cadastrar', 'Registrar')), { padding: 4 }),
     clip: (page) => contentArea(page, 720),
   },
   {
     id: 'leads-nova',
     path: '/leads/new',
-    out: `${IMG}/captura-de-leads/nova-captura-formato`,
+    out: `${IMG}/captura-de-leads/como-funciona/nova-captura-formato`,
     viewport: { width: 1366, height: 900 },
     prepare: async (page, { locale }) => {
       await page.getByRole('textbox').first().fill(t(locale, 'Roleta de boas-vindas', 'Ruleta de bienvenida'));
@@ -330,7 +330,7 @@ const leads = [
   {
     id: 'leads-cupons',
     path: '/leads/7101',
-    out: `${IMG}/captura-de-leads/cupom-de-recompensa`,
+    out: `${IMG}/captura-de-leads/como-funciona/cupom-de-recompensa`,
     viewport: { width: 1366, height: 1000 },
     prepare: async (page, { locale }) => openSection(page, t(locale, 'Cupom de recompensa', 'Cupón de recompensa')),
     clip: (page) => contentArea(page),
@@ -338,7 +338,7 @@ const leads = [
   {
     id: 'leads-quando-aparece',
     path: '/leads/7101',
-    out: `${IMG}/captura-de-leads/quando-aparece`,
+    out: `${IMG}/captura-de-leads/como-funciona/quando-aparece`,
     viewport: { width: 1366, height: 1000 },
     prepare: async (page, { locale }) => openSection(page, t(locale, 'Quando aparece', 'Cuándo aparece')),
     clip: (page) => contentArea(page),
@@ -346,7 +346,7 @@ const leads = [
   {
     id: 'leads-texto',
     path: '/leads/7101',
-    out: `${IMG}/captura-de-leads/texto-e-dados-do-cliente`,
+    out: `${IMG}/captura-de-leads/personalizar/texto-e-dados-do-cliente`,
     viewport: { width: 1366, height: 1000 },
     prepare: async (page, { locale }) => openSection(page, t(locale, 'Texto e dados do cliente', 'Texto y datos del cliente')),
     clip: (page) => contentArea(page),
@@ -354,7 +354,7 @@ const leads = [
   {
     id: 'leads-validade-cores',
     path: '/leads/7101',
-    out: `${IMG}/captura-de-leads/validade-e-cores`,
+    out: `${IMG}/captura-de-leads/personalizar/validade-e-cores`,
     viewport: { width: 1366, height: 1100 },
     prepare: async (page, { locale }) => {
       await expand(page, t(locale, 'Cores', 'Colores'));
@@ -365,7 +365,7 @@ const leads = [
   {
     id: 'leads-menu',
     path: '/leads',
-    out: `${IMG}/captura-de-leads/menu-da-captura`,
+    out: `${IMG}/captura-de-leads/como-funciona/menu-da-captura`,
     prepare: async (page, { locale }) => {
       await openMenu(page, t(locale, 'Ações de Roleta de boas-vindas', 'Acciones de Ruleta de bienvenida'));
       await highlight(page, menuItem(page, 'Editar'), { padding: 2 });
@@ -379,7 +379,7 @@ const leads = [
   {
     id: 'leads-metricas',
     path: '/leads',
-    out: `${IMG}/captura-de-leads/metricas-da-captura-de-leads`,
+    out: `${IMG}/captura-de-leads/metricas/metricas-da-captura-de-leads`,
     viewport: { width: 1366, height: 1500 },
     prepare: async (page) => openMetrics(page, 'leads'),
     clip: (page, context) => metricsArea(page, context),
@@ -404,7 +404,7 @@ const medidas = [
   {
     id: 'medidas-lista',
     path: '/measurement_guide',
-    out: `${IMG}/guia-de-medidas/lista-de-guias`,
+    out: `${IMG}/guia-de-medidas/como-funciona/lista-de-guias`,
     viewport: { width: 1920, height: 820 },
     prepare: async (page, { locale }) => highlight(page, byName(page, 'button', t(locale, 'Cadastrar', 'Registrar')), { padding: 4 }),
     clip: (page) => contentArea(page),
@@ -412,7 +412,7 @@ const medidas = [
   {
     id: 'medidas-peca',
     path: '/measurement_guide/new',
-    out: `${IMG}/guia-de-medidas/novo-guia-peca`,
+    out: `${IMG}/guia-de-medidas/como-funciona/novo-guia-peca`,
     viewport: { width: 1366, height: 900 },
     prepare: async (page, { locale }) => {
       await guideStep(page, locale, 1);
@@ -427,7 +427,7 @@ const medidas = [
   {
     id: 'medidas-tabela',
     path: '/measurement_guide/new',
-    out: `${IMG}/guia-de-medidas/novo-guia-tabela`,
+    out: `${IMG}/guia-de-medidas/como-funciona/novo-guia-tabela`,
     viewport: { width: 1366, height: 1100 },
     prepare: async (page, { locale }) => guideStep(page, locale, 2),
     clip: (page) => contentArea(page),
@@ -435,7 +435,7 @@ const medidas = [
   {
     id: 'medidas-na-loja',
     path: '/measurement_guide/new',
-    out: `${IMG}/guia-de-medidas/novo-guia-na-loja`,
+    out: `${IMG}/guia-de-medidas/como-funciona/novo-guia-na-loja`,
     viewport: { width: 1366, height: 1100 },
     prepare: async (page, { locale }) => guideStep(page, locale, 3),
     clip: (page) => contentArea(page),
@@ -443,14 +443,14 @@ const medidas = [
   {
     id: 'medidas-editar',
     path: '/measurement_guide/8201',
-    out: `${IMG}/guia-de-medidas/guia-com-resultados`,
+    out: `${IMG}/guia-de-medidas/metricas/guia-com-resultados`,
     viewport: { width: 1366, height: 1000 },
     clip: (page) => contentArea(page),
   },
   {
     id: 'medidas-dica-e-como-medir',
     path: '/measurement_guide/8201',
-    out: `${IMG}/guia-de-medidas/dica-de-caimento-e-como-medir`,
+    out: `${IMG}/guia-de-medidas/personalizar/dica-de-caimento-e-como-medir`,
     viewport: { width: 1366, height: 1000 },
     prepare: async (page, { locale }) => {
       await expand(page, t(locale, 'Como medir', 'Cómo medir'));
@@ -461,14 +461,14 @@ const medidas = [
   {
     id: 'medidas-personalizar',
     path: '/measurement_guide/settings',
-    out: `${IMG}/guia-de-medidas/personalizar`,
+    out: `${IMG}/guia-de-medidas/personalizar/personalizar`,
     viewport: { width: 1366, height: 1100 },
     clip: (page) => contentArea(page),
   },
   {
     id: 'medidas-menu',
     path: '/measurement_guide',
-    out: `${IMG}/guia-de-medidas/menu-do-guia`,
+    out: `${IMG}/guia-de-medidas/como-funciona/menu-do-guia`,
     viewport: { width: 1920, height: 820 },
     prepare: async (page, { locale }) => {
       await openMenu(page, t(locale, 'Ações de Vestidos · Feminino', 'Acciones de Vestidos · Femenino'));
@@ -483,7 +483,7 @@ const medidas = [
   {
     id: 'medidas-metricas',
     path: '/measurement_guide',
-    out: `${IMG}/guia-de-medidas/metricas-do-guia-de-medidas`,
+    out: `${IMG}/guia-de-medidas/metricas/metricas-do-guia-de-medidas`,
     viewport: { width: 1366, height: 1500 },
     prepare: async (page) => openMetrics(page, 'measurement_guide'),
     clip: (page, context) => metricsArea(page, context),
@@ -496,14 +496,14 @@ const provador = [
   {
     id: 'provador-lista',
     path: '/virtual_taster',
-    out: `${IMG}/provador-virtual/lista-de-provadores`,
+    out: `${IMG}/provador-virtual/como-funciona/lista-de-provadores`,
     prepare: async (page, { locale }) => highlight(page, byName(page, 'button', t(locale, 'Cadastrar', 'Registrar')), { padding: 4 }),
     clip: (page) => contentArea(page),
   },
   {
     id: 'provador-novo',
     path: '/virtual_taster',
-    out: `${IMG}/provador-virtual/novo-provador`,
+    out: `${IMG}/provador-virtual/como-funciona/novo-provador`,
     viewport: { width: 1366, height: 900 },
     prepare: async (page, { locale }) => {
       await withPaidPlan(page, locale);
@@ -519,21 +519,21 @@ const provador = [
   {
     id: 'provador-editar',
     path: '/virtual_taster/6301',
-    out: `${IMG}/provador-virtual/provador-com-produtos`,
+    out: `${IMG}/provador-virtual/como-funciona/provador-com-produtos`,
     viewport: { width: 1366, height: 1000 },
     clip: (page) => contentArea(page),
   },
   {
     id: 'provador-personalizar',
     path: '/virtual_taster/settings',
-    out: `${IMG}/provador-virtual/personalizar`,
+    out: `${IMG}/provador-virtual/personalizar/personalizar`,
     viewport: { width: 1366, height: 1300 },
     clip: (page) => contentArea(page),
   },
   {
     id: 'provador-menu',
     path: '/virtual_taster',
-    out: `${IMG}/provador-virtual/menu-do-provador`,
+    out: `${IMG}/provador-virtual/como-funciona/menu-do-provador`,
     prepare: async (page, { locale }) => {
       await openMenu(page, t(locale, 'Ações de Vestidos da coleção verão', 'Acciones de Vestidos de la colección verano'));
       await highlight(page, menuItem(page, 'Editar'), { padding: 2 });
@@ -547,7 +547,7 @@ const provador = [
   {
     id: 'provador-metricas',
     path: '/virtual_taster',
-    out: `${IMG}/provador-virtual/metricas-do-provador-virtual`,
+    out: `${IMG}/provador-virtual/metricas/metricas-do-provador-virtual`,
     viewport: { width: 1366, height: 1500 },
     prepare: async (page) => openMetrics(page, 'virtual_try_on'),
     clip: (page, context) => metricsArea(page, context),
@@ -565,7 +565,7 @@ async function hideDevErrors(page) {
   });
 }
 
-const withCleanUp = (shot) => ({
+export const withCleanUp = (shot) => ({
   ...shot,
   prepare: async (page, context) => {
     await hideDevErrors(page);

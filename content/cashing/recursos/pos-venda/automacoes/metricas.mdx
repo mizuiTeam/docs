@@ -1,0 +1,167 @@
+---
+title: "Métricas das automações"
+sidebarTitle: "Métricas"
+description: "Veja quanto cada automação da Mizui vendeu, quantas pessoas entraram, onde elas param no fluxo e como usar esses números para melhorar as mensagens."
+---
+
+Depois de ligar uma automação, a Mizui mostra o que ela fez: quantas pessoas entraram, quantas mensagens saíram, quantas foram lidas e quanto a loja vendeu por causa dela. Exemplo: a automação **Carrinho abandonado** da Loja Florescer recebeu 412 pessoas em 30 dias, e 96 delas compraram.
+
+Os números das automações ficam em dois lugares:
+
+- **Na tela de cada automação**: abra **Pós-venda › Automações** e clique no nome da automação.
+- **Nas métricas de todas as automações juntas**: em **Métricas › Pós-venda › Automações**, ou pelo botão **Ver métricas** (o ícone de gráfico) no topo da lista de automações.
+
+Para criar e ligar uma automação, veja [Como funcionam as automações](/cashing/recursos/pos-venda/automacoes/como-funciona).
+
+## Palavras que aparecem nesta página
+
+- **Período**: as datas que a tela está mostrando. Por padrão, **Últimos 30 dias**. Troque no botão de calendário, no topo.
+- **Período anterior**: o mesmo número de dias logo antes. Com **Últimos 30 dias**, é o mês anterior a esse. O texto em verde ou vermelho embaixo de um número compara os dois.
+- **Conversão**: a parte das pessoas que comprou. Se 100 pessoas entraram e 20 compraram, a conversão é 20%.
+- **Ticket médio**: o valor médio de cada pedido. Receita de R$ 1.000 em 5 pedidos dá ticket médio de R$ 200.
+- **UTM**: uma etiqueta invisível que a Mizui põe nos links das mensagens. Quando a pessoa clica e compra, a etiqueta conta que a venda veio da automação.
+
+## Os quatro números do topo da automação
+
+Ao abrir uma automação, o topo mostra quatro números do período:
+
+| Número | O que quer dizer |
+| --- | --- |
+| **Entraram** | Quantas pessoas fizeram o gatilho e entraram no fluxo. Embaixo, a comparação com o período anterior. |
+| **No fluxo agora** | Quantas pessoas ainda estão passando pelas etapas neste momento. Embaixo, quantas concluíram o fluxo no período. |
+| **Mensagens enviadas** | Quantas mensagens a automação mandou. Embaixo, quantas foram entregues e a porcentagem. |
+| **Conversão** | A parte de quem entrou que comprou. Embaixo, quantos pedidos foram. |
+
+Logo abaixo ficam cinco abas: **Visão geral**, **Dia a dia**, **O que cada etapa fez**, **Histórico** e **Pedidos**.
+
+## Visão geral: quanto a automação vendeu
+
+A aba **Visão geral** mostra as **Vendas** da automação no período: **Receita** (o total vendido), **Pedidos** e **Ticket médio**, cada um comparado com o período anterior.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/visao-geral-da-automacao.png" alt="Tela da automação Carrinho abandonado com Entraram 412, No fluxo agora 38, Conversão 23,3% e as vendas da aba Visão geral" />
+
+A Mizui conta como venda da automação o pedido pago de quem chegou à loja por um link da automação ou usou um cupom gerado por ela. Cada pedido conta uma vez.
+
+Em **De onde vieram**, você vê como as vendas chegaram:
+
+- **Por link (UTM)**: a pessoa clicou num link da mensagem e comprou.
+- **Por cupom**: a pessoa usou o cupom que a automação criou.
+
+Um pedido com link e cupom da automação conta nos dois. O quadro **O que os números dizem** resume os destaques em frases simples, como "As vendas da automação subiram 16,6% contra o período anterior".
+
+### Os números de cada canal
+
+Mais abaixo, na mesma aba, cada canal tem um cartão:
+
+- **WhatsApp**: **Enviadas**, **Entrega** (quantas chegaram ao celular), **Leitura** (quantas foram abertas), **Respostas** (toques nos botões de resposta rápida) e **Falhas no envio**.
+- **E-mail**: **Enviados**, **Entrega**, **Abertura**, **Cliques** e os **Problemas**: **Voltaram (bounce)** (o e-mail não existe ou recusou), **Marcaram como spam**, **Descadastros** e **Falhas no envio**.
+- **Cupons**: **Gerados** (quantos cupons a automação criou), **Usados** e **Vendas com cupom**.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/numeros-por-canal.png" alt="Cartões WhatsApp, E-mail e Cupons da automação Carrinho abandonado com mensagens enviadas, entrega, leitura, cupons gerados e usados" />
+
+## Dia a dia: o resultado de cada dia
+
+A aba **Dia a dia** mostra, em um gráfico, quantas pessoas entraram (as barras roxas) e quanto a automação vendeu (a linha verde) em cada dia do período.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/dia-a-dia.png" alt="Aba Dia a dia da automação Carrinho abandonado com barras de quem entrou e a linha de vendas de cada dia" />
+
+Use o gráfico para achar dias fora do normal. Um dia com muita gente entrando e pouca venda pode indicar um problema na loja (site lento, produto esgotado) ou uma mensagem que não chegou.
+
+## O que cada etapa fez: onde as pessoas param
+
+A aba **O que cada etapa fez** mostra o fluxo com os números de cada etapa: quantas mensagens foram enviadas, entregues e lidas, quantas falharam, quantas foram puladas e quantas pessoas estão esperando ali agora. Nas verificações (**Se**), aparece quantas pessoas foram para **Sim** e para **Não**.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/o-que-cada-etapa-fez.png" alt="Aba O que cada etapa fez com 405 mensagens enviadas no lembrete, 38 pessoas esperando e a divisão Sim 214 e Não 153 na verificação" />
+
+Uma mensagem **pulada** não saiu, mas o fluxo seguiu. Isso acontece, por exemplo, quando falta um dado da mensagem ou o cliente se descadastrou. O motivo de cada pessoa aparece no **Histórico**.
+
+## Histórico: cada pessoa que entrou
+
+A aba **Histórico** lista cada pessoa que entrou e onde ela está agora:
+
+- **No fluxo**: ainda está passando pelas etapas.
+- **Concluiu**: chegou ao fim.
+- **Cancelada**: saiu antes do fim, por exemplo porque comprou.
+- **Com falha**: algo deu errado, como um número de WhatsApp inválido.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/historico-de-quem-entrou.png" alt="Aba Histórico com a lista de clientes, a situação de cada um e onde está no fluxo" />
+
+Clique no nome de uma pessoa para ver tudo o que aconteceu com ela, na ordem: quando entrou, cada mensagem (enviada, entregue e lida), cada espera, o cupom que ganhou e quando terminou.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/linha-do-tempo-do-cliente.png" alt="Janela O que aconteceu com a linha do tempo da cliente Juliana Moreira: entrou pelo carrinho abandonado, recebeu o lembrete, esperou 1 dia, ganhou o cupom e concluiu o fluxo" />
+
+## Pedidos: as vendas da automação
+
+A aba **Pedidos** lista os pedidos pagos que vieram da automação, com o código do pedido, o cliente, a situação, a data e o valor. Use a busca e os filtros **Todos**, **Pago**, **Esperando pagamento** e **Expirado** para separar.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/pedidos-da-automacao.png" alt="Aba Pedidos da automação Carrinho abandonado com a lista de pedidos pagos, o cliente, a data e o valor de cada um" />
+
+## Métricas de todas as automações juntas
+
+A tela **Métricas › Pós-venda › Automações** soma todas as automações da loja. Para abrir, clique no ícone de gráfico (**Ver métricas**) no topo de **Pós-venda › Automações**.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/botao-ver-metricas.png" alt="Lista de automações com o botão Ver métricas, o ícone de gráfico ao lado de Cadastrar, destacado" />
+
+No topo ficam quatro números do período:
+
+- **Vendas**: o total dos pedidos pagos que vieram das automações.
+- **Pedidos**: quantos pedidos foram.
+- **Mensagens enviadas**: quantas mensagens todas as automações mandaram.
+- **Mensagens que viraram pedido**: a parte das mensagens que terminou em compra. Com 1.000 mensagens e 35 pedidos, são 3,5%.
+
+Logo abaixo, o gráfico **Dia a dia** mostra as vendas e as mensagens de cada dia, e o quadro **O que deu certo** resume o que mudou no período.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/metricas-de-todas-as-automacoes.png" alt="Métricas das automações com vendas de R$ 41.230,80, 236 pedidos, 6.840 mensagens enviadas, 3,5% de mensagens que viraram pedido, o gráfico Dia a dia e o quadro O que deu certo" />
+
+Mais abaixo ficam:
+
+- **Do interesse à compra**: o caminho das mensagens, de **Enviadas** a **Entregues**, **Lidas**, **Clicadas** e **Compraram**, com a porcentagem que seguiu de uma etapa para a outra.
+- **Mensagens por canal**: quantas mensagens saíram pelo WhatsApp e quantas pelo e-mail.
+- **Automações que mais venderam**: cada automação com as mensagens enviadas, os pedidos, as mensagens que viraram pedido e as vendas.
+- **Como as vendas vieram**: o motivo de cada venda contar para as automações.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/caminho-e-ranking-das-automacoes.png" alt="Cartões Do interesse à compra, Mensagens por canal, Automações que mais venderam com Carrinho abandonado em primeiro e Como as vendas vieram" />
+
+### O que significa cada linha de Como as vendas vieram?
+
+Cada linha diz por que um pedido conta como venda das automações:
+
+| Linha | O que aconteceu |
+| --- | --- |
+| **Clicou no link** | O cliente clicou num link da mensagem e comprou. |
+| **Mensagem do próprio pedido** | A mensagem falava daquele pedido (carrinho abandonado, Pix ou boleto pendente) e ele foi pago depois dela. |
+| **Cupom gerado** | O cliente usou um cupom criado pela automação. |
+| **Recebeu e comprou em até 3 dias** | O cliente recebeu a mensagem e comprou em até 3 dias, sem clicar e sem ser o mesmo pedido. Só a última mensagem antes da compra conta. |
+
+Quando o mesmo pedido se encaixa em mais de uma linha, conta só na mais certa, nesta ordem: link, mensagem do próprio pedido, recebeu e comprou.
+
+## Como usar as métricas para melhorar as automações
+
+- **Muita gente entra e pouca compra?** Olhe a aba **O que cada etapa fez**. Se a mensagem é lida e ninguém clica, mude o texto ou o botão. Se poucos leem, teste outro horário em **Configurações**.
+- **A entrega do WhatsApp está baixa?** Números inválidos e bloqueios da Meta costumam ser a causa. Veja os motivos no **Histórico**.
+- **Muitos e-mails voltam (bounce)?** Acima de 5%, os provedores passam a mandar seus e-mails para o spam. Revise os endereços da base.
+- **Os cupons são gerados e pouco usados?** Teste um desconto maior, um prazo mais longo ou um lembrete antes de vencer.
+- **Qual automação merece mais atenção?** Em **Automações que mais venderam**, compare as **Mensagens que viraram pedido**. A que vende pouco para muitas mensagens é a primeira a revisar.
+
+## Por que um cliente não entrou na automação?
+
+Normalmente, o cliente não entrou porque fez o gatilho antes de a automação ser ligada, ou porque a automação estava desligada. Para descobrir o motivo exato, abra a automação, vá na aba **Histórico** e clique em **Por que alguém não entrou?**.
+
+<img src="/images/cashing/recursos/pos-venda/automacoes/metricas/por-que-alguem-nao-entrou.png" alt="Aba Histórico com o botão Por que alguém não entrou? destacado" />
+
+Escolha o cliente. A Mizui mostra o que aconteceu com ele nessa automação, pelas mesmas regras do envio. Alguns motivos possíveis: **Automação desligada**, **O gatilho não aconteceu**, **Ainda na fila** e **Pedido de antes da automação**.
+
+## Por que aparece Com falha no histórico?
+
+**Com falha** quer dizer que a Mizui não conseguiu completar uma etapa para aquela pessoa. O motivo mais comum é um número de WhatsApp inválido no cadastro do cliente. Clique na pessoa no **Histórico** para ver em qual etapa deu erro.
+
+## Por que as vendas da automação não batem com o faturamento da loja?
+
+Porque a automação só conta os pedidos pagos que vieram dela: por um link da mensagem, por um cupom que ela gerou ou, nas métricas de todas as automações, por uma mensagem recebida até 3 dias antes da compra. Pedidos de quem nunca recebeu a mensagem não entram. Pedidos cancelados também saem da conta.
+
+## Próximos passos
+
+- [Como funcionam as automações](/cashing/recursos/pos-venda/automacoes/como-funciona): crie, ajuste e ligue uma automação.
+- [Métricas do Giftback](/cashing/recursos/pos-venda/giftback/metricas): veja os cupons de presente gerados e usados.
+- [Métricas das campanhas](/cashing/recursos/pos-venda/campanhas/metricas): compare com os envios pontuais da loja.
+- [Visão geral das métricas](/cashing/recursos/metricas/visao-geral): veja o que todo o pós-venda trouxe para a loja.

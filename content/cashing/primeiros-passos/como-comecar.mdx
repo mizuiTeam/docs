@@ -8,7 +8,7 @@ Este guia leva você do primeiro acesso até a primeira ferramenta ligada no pai
 ## Antes de começar
 
 - Um e-mail e uma senha, uma conta Google ou a loja na Nuvemshop.
-- O acesso de administrador da sua plataforma de e-commerce (Nuvemshop, Tray, Bagy e outras), para conectar a loja. Veja as [plataformas compatíveis](/cashing/integracoes/compatibilidade).
+- O acesso de administrador da plataforma onde está a sua loja virtual (Nuvemshop, Tray, Bagy e outras), para conectar a loja. Veja as [plataformas compatíveis](/cashing/integracoes/compatibilidade).
 - Não precisa de cartão: toda conta nova começa com **5 dias de teste grátis**.
 
 ## Entrar no painel
@@ -110,22 +110,46 @@ Para ver mais detalhes, abra o menu **Métricas** e, em **Visão geral**, o bloc
 
 O menu fica na coluna da esquerda. Cada ícone é um produto do painel. Clique em um ícone para abrir, ao lado, as ferramentas daquele produto.
 
-<img src="/images/cashing/painel/menu.png" alt="Coluna do menu do painel destacada, com Início, Métricas, Clientes, Conversas, Conversão, Pós-venda, Creaty e Aplicativos" />
-
-| Item do menu | Para que serve |
-| --- | --- |
-| **Início** | Resumo da loja e o passo a passo dos primeiros dias. |
-| **Métricas** | Os números da loja e quanto cada ferramenta vendeu. |
-| **Clientes** | A lista de clientes da loja, com grupos (segmentações) e campos próprios. |
-| **Conversas** | As mensagens de WhatsApp, Instagram e e-mail dos clientes numa caixa só. |
-| **Conversão** | Ferramentas que ajudam a fechar a venda na loja: cupons, frete, brindes, avaliações e outras. |
-| **Pós-venda** | Ferramentas para o cliente comprar de novo: automações, cashback e campanhas. |
-| **Creaty** | O programa de creators: pessoas que divulgam a loja e ganham comissão por venda. |
-| **Aplicativos** | As conexões com a loja, o WhatsApp, o e-mail e outros sistemas. |
-
+<PanelMenu>
+  <PanelMenuItem icon="house" title="Início">
+    Resumo da loja e o passo a passo dos primeiros dias.
+  </PanelMenuItem>
+  <PanelMenuItem icon="chart-simple" title="Métricas">
+    Os números da loja e quanto cada ferramenta vendeu.
+  </PanelMenuItem>
+  <PanelMenuItem icon="users" title="Clientes">
+    A lista de clientes da loja, com grupos (segmentações) e campos próprios.
+  </PanelMenuItem>
+  <PanelMenuItem icon="comment-dots" title="Conversas">
+    As mensagens de WhatsApp, Instagram e e-mail dos clientes numa caixa só.
+  </PanelMenuItem>
+  <PanelMenuItem icon="shopping-bag" title="Conversão">
+    Ferramentas que ajudam a fechar a venda na loja: cupons, frete, brindes, avaliações e outras.
+  </PanelMenuItem>
+  <PanelMenuItem icon="filter" title="Pós-venda">
+    Ferramentas para o cliente comprar de novo: automações, cashback e campanhas.
+  </PanelMenuItem>
+  <PanelMenuItem icon="sparkles" title="Creaty">
+    O programa de creators: pessoas que divulgam a loja e ganham comissão por venda.
+  </PanelMenuItem>
+  <PanelMenuItem icon="layout-grid" title="Aplicativos">
+    As conexões com a loja, o WhatsApp, o e-mail e outros sistemas.
+  </PanelMenuItem>
+</PanelMenu>
 Por exemplo, ao clicar em **Conversão**, aparecem **Cupons**, **Frete +**, **Brindes**, **Compre junto** e as outras ferramentas de venda:
 
-<img src="/images/cashing/painel/menu-conversao.png" alt="Menu do painel com Conversão aberto, mostrando Cupons, Frete +, Brindes, Compre junto, Descontos, Avise-me, Avaliações, Captura de leads, Guia de medidas e Provador virtual" />
+<PanelMenu title="Conversão">
+  <PanelMenuItem icon="ticket" title="Cupons" />
+  <PanelMenuItem icon="truck" title="Frete +" />
+  <PanelMenuItem icon="gift" title="Brindes" />
+  <PanelMenuItem icon="shopping-cart" title="Compre junto" />
+  <PanelMenuItem icon="badge-percent" title="Descontos" />
+  <PanelMenuItem icon="bell-ring" title="Avise-me" />
+  <PanelMenuItem icon="star" title="Avaliações" />
+  <PanelMenuItem icon="magnet" title="Captura de leads" />
+  <PanelMenuItem icon="ruler" title="Guia de medidas" />
+  <PanelMenuItem icon="shirt" title="Provador virtual" />
+</PanelMenu>
 
 Se o menu mostrar só os ícones, clique no ícone de painel, no topo da coluna, para abrir os nomes das ferramentas.
 
@@ -137,7 +161,7 @@ Clique na sua foto (ou nas suas iniciais), no pé da coluna do menu. Abre a **Co
 
 - **Seu perfil** e **Marca**: os seus dados e a identidade da loja (nome, logo, cores, contatos). Veja [Perfil e marca da loja](/cashing/conta/marca-e-perfil).
 - **Equipe**: **Pessoas**, **Equipes** e **Atividade**. Veja [Equipe e permissões](/cashing/conta/equipe-e-permissoes).
-- **Desenvolvedores**: **Tokens de API** e **Webhooks**, para integrações técnicas. Veja [Tokens de API e webhooks](/cashing/conta/desenvolvedores).
+- **Desenvolvedores**: **Tokens de API** e **Webhooks**, para quem programa ligar outros sistemas à Mizui. Quem não programa não precisa mexer aqui. Veja [Tokens de API e webhooks](/cashing/conta/desenvolvedores).
 - **Pagamentos e Planos**: **Limites de uso** e **Cobranças**. Veja [Planos e cobrança](/cashing/planos-e-cobranca).
 - **Adicionar ferramentas**: volta à pergunta **O que você quer resolver?** para somar ferramentas ao menu.
 - **Sair da conta**: encerra o acesso neste navegador.
@@ -182,7 +206,7 @@ A ferramenta não está no menu porque não estava ligada ao que você marcou. A
 
 ### Pulei a conexão da loja. Como conecto depois?
 
-Conecte pelo menu **Aplicativos**, na categoria das plataformas de e-commerce, ou pelo passo **Conecte a sua loja** do Início. Depois da conexão, os produtos, pedidos e clientes chegam aos poucos. Sem a loja conectada, ferramentas como Cupons, Brindes e Compre junto não enxergam os seus produtos.
+Conecte pelo menu **Aplicativos**, na categoria das plataformas de loja virtual, ou pelo passo **Conecte a sua loja** do Início. Depois da conexão, os produtos, pedidos e clientes chegam aos poucos. Sem a loja conectada, ferramentas como Cupons, Brindes e Compre junto não enxergam os seus produtos.
 
 ### Minha plataforma não aparece em "Conecte a sua loja". E agora?
 

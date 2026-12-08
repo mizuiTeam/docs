@@ -1,0 +1,121 @@
+---
+title: "Assistentes de IA"
+sidebarTitle: "Visão geral"
+description: "Converse com a sua loja pelo Claude, ChatGPT, Cursor e outras IAs: o que dá para pedir, quem pode conectar, permissões e como desligar."
+---
+
+Ligando uma inteligência artificial (IA) à Mizui, você conversa com a sua loja em português, como conversaria com uma pessoa da equipe. A IA consulta os dados da Mizui e responde, sem planilha e sem código. A conexão leva uns 2 minutos.
+
+Exemplo: a dona da Loja Florescer pergunta ao Claude "quanto vendi esta semana, comparado com a semana passada?". O Claude busca as vendas na Mizui e responde com os números. Em seguida, ela pede "monte um segmento com quem não compra há 90 dias" e o segmento aparece pronto na Mizui.
+
+## Quais IAs funcionam com a Mizui?
+
+<CardGroup cols={2}>
+  <Card title="Claude" href="/cashing/integracoes/assistentes-de-ia/claude" icon="sparkles">
+    No site ou no app do Claude. Login com a conta da Mizui.
+  </Card>
+  <Card title="ChatGPT" href="/cashing/integracoes/assistentes-de-ia/chatgpt" icon="message-circle">
+    No site do ChatGPT. Login com a conta da Mizui.
+  </Card>
+  <Card title="Claude Code" href="/cashing/integracoes/assistentes-de-ia/claude-code" icon="square-terminal">
+    No terminal, para quem programa.
+  </Card>
+  <Card title="Codex" href="/cashing/integracoes/assistentes-de-ia/codex" icon="square-terminal">
+    O agente de código da OpenAI, no terminal.
+  </Card>
+  <Card title="Gemini CLI" href="/cashing/integracoes/assistentes-de-ia/gemini-cli" icon="square-terminal">
+    O Gemini do Google, no terminal.
+  </Card>
+  <Card title="Cursor" href="/cashing/integracoes/assistentes-de-ia/cursor" icon="code">
+    Editor de código com IA.
+  </Card>
+  <Card title="Visual Studio Code" href="/cashing/integracoes/assistentes-de-ia/vscode" icon="code">
+    Com o GitHub Copilot.
+  </Card>
+  <Card title="Grok" href="/cashing/integracoes/assistentes-de-ia/grok" icon="key">
+    A IA da xAI, pela API. Usa um token.
+  </Card>
+</CardGroup>
+
+Para quem não programa, o mais simples é o **Claude** ou o **ChatGPT**: tudo é feito no site, com cliques.
+
+## Onde ficam os assistentes de IA na Mizui
+
+No menu, abra **Aplicativos › Assistentes de IA**. Cada card tem o link **Ver como conectar**, que abre o passo a passo daquela IA, com o endereço e os comandos prontos para copiar.
+
+<img src="/images/cashing/integracoes/visao-geral/filtro-assistentes-de-ia.png" alt="Catálogo de Aplicativos filtrado por Assistentes de IA com os cards de Claude, ChatGPT, Codex, Gemini CLI, Cursor, Visual Studio Code e Grok" />
+
+O mesmo passo a passo está em **Conta pessoal › Desenvolvedores › Tokens de API**, no cartão **Converse com a sua loja pela IA**, botão **Adicionar IA**.
+
+Todas as IAs usam o mesmo endereço da Mizui, o servidor MCP. MCP (Model Context Protocol) é o padrão que as IAs usam para conversar com outros sistemas:
+
+```text
+https://api.cashing.com.br/mcp
+```
+
+## O que dá para pedir à IA conectada à Mizui?
+
+A IA usa as mesmas regras do painel. Com a sua autorização, ela consegue:
+
+- **Consultar**: vendas e indicadores, clientes e o histórico de cada um, pedidos, eventos, segmentos, campanhas, automações, modelos de mensagem, canais de envio, cupons e conversas.
+- **Preparar**: segmentos, rascunhos de campanhas e de automações, modelos de mensagem de e-mail e de WhatsApp (que vão para aprovação da Meta), cupons e propriedades de clientes.
+- **Simular**: mostrar a prévia de uma campanha e percorrer uma automação para um cliente, sem enviar nada.
+- **Publicar**, só se você der a permissão: disparar campanhas e ligar automações que enviam mensagens de verdade.
+
+Exemplos de pedidos:
+
+- "Quais foram os 10 clientes que mais compraram este mês?"
+- "Quanto vendi no Dia das Mães, comparado com o ano passado?"
+- "Crie um cupom de 10% chamado VOLTA10, válido até domingo."
+- "Prepare o rascunho de uma campanha de WhatsApp para quem abandonou o carrinho."
+
+Criar e editar não envia nada para os clientes. Os rascunhos ficam na Mizui para você revisar.
+
+## Quem pode conectar uma IA à Mizui?
+
+Conectam IAs o dono da conta, os administradores e quem tem a permissão **Apps de IA** na equipe. O plano da Mizui também precisa incluir as ferramentas de desenvolvedor. Sem isso, a tela da Mizui mostra "Você não pode conectar apps de IA".
+
+Cada pessoa conecta a própria IA, com a própria conta. A IA de uma pessoa nunca faz mais do que essa pessoa pode fazer no painel.
+
+## A IA conectada à Mizui é segura?
+
+Sim. Na hora de conectar, a Mizui mostra uma tela de autorização: qual IA está pedindo acesso, em qual loja e o que ela vai poder fazer. Você escolhe cada permissão.
+
+<img src="/images/cashing/integracoes/claude/autorizar-na-mizui.png" alt="Tela de autorização da Mizui com Claude quer acessar Loja Florescer, o selo Verificado, o resumo O que o Claude vai poder fazer e a lista de Permissões" />
+
+- **Ver** e **Criar e editar rascunhos** vêm marcados, para a IA consultar e preparar.
+- **Disparar campanhas**, **Ativar automações** e **Ler conversas** (as mensagens trocadas com os clientes) nunca vêm marcados. Eles aparecem em **Não vai poder** até você marcar um por um.
+- A IA nunca recebe a sua senha. Ela entra pela tela da Mizui e recebe só o acesso que você aprovou.
+
+No fim da tela, o quadro **Você mantém o controle** lembra que o administrador vê a IA em **Tokens de API** e a desconecta quando quiser. Clique em **Conectar** (com o nome da IA) para aprovar, ou em **Recusar**.
+
+<img src="/images/cashing/integracoes/claude/autorizar-na-mizui-confirmar.png" alt="Fim da tela de autorização com o quadro Você mantém o controle e os botões Recusar e Conectar Claude, este destacado" />
+
+### O que significa o aviso App no seu computador?
+
+As IAs que rodam no computador (Claude Code, Codex, Gemini CLI, Cursor e VS Code) aparecem com a etiqueta **App no seu computador** e o aviso **Confira se foi você que pediu**. Só conecte se foi você que começou a conexão naquele momento. As IAs que rodam num site conhecido, como o Claude e o ChatGPT, aparecem como **Verificado**.
+
+<img src="/images/cashing/integracoes/cursor/autorizar-na-mizui.png" alt="Tela de autorização da Mizui para o Cursor com a etiqueta App no seu computador e o aviso Confira se foi você que pediu" />
+
+## Ver e desligar as IAs conectadas
+
+Em **Conta pessoal › Desenvolvedores › Tokens de API**, cada IA conectada aparece na lista com o nome dela e quem conectou, como "Conectado por Carla Mendes". Nos três pontinhos:
+
+- **Ver atividade** mostra tudo o que a IA criou, alterou, enviou ou excluiu;
+- **Revogar** desliga a IA na hora.
+
+<img src="/images/cashing/conta/desenvolvedores/tokens-de-api.png" alt="Tela Tokens de API com a lista de tokens e o Claude conectado por Carla Mendes" />
+
+Cada pessoa desliga a própria IA, e o administrador vê e desliga as IAs de toda a equipe. No catálogo de **Aplicativos**, o card de uma IA conectada mostra as iniciais de quem a conectou.
+
+A conexão fica ativa enquanto a IA é usada e expira depois de 90 dias sem uso. Para voltar, basta entrar de novo.
+
+## Por que a IA não encontra dados da minha loja na Mizui?
+
+Confira três pontos:
+
+1. **A conexão está ativa?** Veja se a IA aparece em **Conta pessoal › Desenvolvedores › Tokens de API**. Se não, conecte de novo.
+2. **A permissão foi dada?** Se você não autorizou, por exemplo, a leitura de pedidos, a IA não vê pedidos. Desconecte e conecte de novo marcando o que falta.
+3. **O plano e a sua função incluem o recurso?** A IA segue o plano da Mizui e a sua função na equipe: sem acesso às campanhas no painel, ela também não consulta nem cria campanhas.
+
+Para quem desenvolve, os detalhes técnicos estão em [Conectar uma IA à Mizui](/desenvolvedores/conectar-ia) e no [servidor MCP](https://dev.mizui.com.br/api/mcp), no portal de desenvolvedores.

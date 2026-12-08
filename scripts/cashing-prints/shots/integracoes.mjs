@@ -26,9 +26,12 @@ const CATALOG = '/integrations';
 async function clean(page) {
   await page.evaluate(() => {
     const ARTICLES = { o: 'a', O: 'A', do: 'da', Do: 'Da', no: 'na', No: 'Na', pelo: 'pela', Pelo: 'Pela', ao: 'à', Ao: 'À' };
+    // O nome do servidor nos comandos dos apps de quem programa ("cashing") vira "mizui", o mesmo da central
     const swap = (text) => text
       .replace(/\b(o|O|do|Do|no|No|pelo|Pelo|ao|Ao) Cashing\b/g, (_, article) => `${ARTICLES[article]} Mizui`)
+      .replaceAll('a Mizui pronto', 'a Mizui pronta')
       .replaceAll('Cashing', 'Mizui')
+      .replace(/\bcashing\b(?!\.com)/g, 'mizui')
       .replaceAll('Lojaintegrada', 'Loja Integrada');
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) {

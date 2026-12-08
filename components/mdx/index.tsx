@@ -10,6 +10,7 @@ import { Icon } from './icon';
 import { ContentImage } from './image';
 import { Latex } from './latex';
 import { MdxLink } from './link';
+import { PanelMenu, PanelMenuItem } from './panel-menu';
 import { Step, Steps } from './steps';
 import { Table } from './table';
 import { Tab, Tabs } from './tabs';
@@ -44,6 +45,8 @@ export const mdxComponents: MDXComponents = {
   CardGroup,
   Columns: CardGroup,
   Frame,
+  PanelMenu,
+  PanelMenuItem,
   Steps,
   Step,
   Accordion,
