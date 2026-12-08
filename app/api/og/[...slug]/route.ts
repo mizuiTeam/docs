@@ -1,12 +1,12 @@
-import { getMarkdownParams, getPage, slugFromParams } from '@/lib/docs/pages';
+import { getPage, slugFromParams } from '@/lib/docs/pages';
 import { getPageContext } from '@/lib/docs/navigation';
 import { getMessages } from '@/lib/i18n/locale';
 import { renderOgImage } from '@/lib/seo/og-image';
 
-// Uma imagem de compartilhamento por página, gerada no build (/api/og/cashing/x e /api/og/es/cashing/x).
+// Uma imagem de compartilhamento por página (/api/og/cashing/x e /api/og/es/cashing/x), gerada no primeiro
+// acesso e guardada em cache: gerar todas no build estoura o limite de tamanho do deploy no Amplify.
 export const dynamic = 'force-static';
-export const dynamicParams = false;
-export const generateStaticParams = getMarkdownParams;
+export const generateStaticParams = () => [];
 
 export async function GET(_request: Request, { params }: { params: Promise<{ slug: string[] }> }) {
   const page = getPage(slugFromParams((await params).slug));

@@ -39,9 +39,17 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     minimumCacheTTL: 60 * 60 * 24,
   },
-  // O servidor MCP lê o content/ em tempo de execução.
+  // Lidos em tempo de execução: o content/ pelo servidor MCP e pelas imagens de compartilhamento, que também
+  // usam o logo e a fonte Inter (lib/seo/og-image.tsx).
   outputFileTracingIncludes: {
     '/mcp': ['./content/docs.json', './content/**/*.mdx', './content/**/*.md'],
+    '/api/og/**': [
+      './content/docs.json',
+      './content/**/*.mdx',
+      './content/logo/logo-mizui.png',
+      './node_modules/@fontsource/inter/files/inter-latin-400-normal.woff',
+      './node_modules/@fontsource/inter/files/inter-latin-700-normal.woff',
+    ],
   },
   async redirects() {
     return [

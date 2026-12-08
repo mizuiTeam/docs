@@ -80,6 +80,7 @@ O que depende de quem escreve:
 - Use o caminho absoluto sem `content/`: `<img src="/images/ishorts/painel/integracoes.png" alt="Tela de Integrações do iShorts" />`.
 - Logo de produto ou plataforma num card vai no `icon` do próprio card, não num `<img>` dentro dele: `<Card title="Nuvemshop" href="..." icon="/images/logos/plataformas/nuvemshop.jpeg">`. O logo aparece ao lado do título.
 - `alt` sempre preenchido e descritivo. O `docs:check` dá erro em imagem sem `alt`.
+- Vídeos entram comprimidos, no máximo 1280 px de largura: `ffmpeg -i original.mp4 -vf "scale='min(1280,iw)':-2" -c:v libx264 -preset slow -crf 27 -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 96k content/videos/<caminho>.mp4`. O deploy tem limite de tamanho.
 - Basta `<img src="..." alt="..." />`: o site lê as dimensões e entrega a imagem em AVIF/WebP no tamanho da tela, com carregamento sob demanda. Não defina `width`/`height` à mão. É o que IAs e leitores de tela "veem".
 - Antes de adicionar uma imagem, procure uma igual em `content/images/`. Apague a mídia que deixar de ser usada; o `docs:check` lista as sem uso.
 - Prints do painel do Cashing saem do `npm run prints:cashing` (veja `scripts/cashing-prints/README.md`), com uma loja fictícia, em português e em espanhol. A página em espanhol usa a versão com o painel em espanhol: `/images/es/<mesmo caminho>`. Nunca use print com dados reais de lojista ou cliente.

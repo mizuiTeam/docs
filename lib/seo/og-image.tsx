@@ -11,7 +11,7 @@ import { OG_SIZE } from './page';
 const FONT_DIR = path.join(process.cwd(), 'node_modules', '@fontsource', 'inter', 'files');
 let assets: Promise<{ logo: string; fonts: { name: string; data: Buffer; weight: 400 | 700 }[] }> | undefined;
 
-/** Logo e fontes lidos uma vez por processo (o build gera todas as imagens de uma vez). */
+/** Logo e fontes lidos uma vez por processo e reaproveitados nas imagens seguintes. */
 function loadAssets() {
   assets ??= (async () => {
     const logo = await sharp(resolveContentPath('logo/logo-mizui.png')).resize({ width: 240 }).png().toBuffer();

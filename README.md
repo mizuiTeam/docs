@@ -87,6 +87,13 @@ O `amplify.yml` já está pronto. Na criação do app no Amplify:
 
 O build roda o `docs:check` antes. Um link quebrado ou uma imagem inexistente impede a publicação, e a versão anterior continua no ar.
 
+O Amplify recusa um deploy com mais de 230 MB (páginas geradas, `public/` e dependências do servidor). Para ficar longe desse limite:
+
+- as imagens de compartilhamento (`/api/og/...`) são geradas no primeiro acesso e ficam em cache, em vez de saírem todas no build;
+- vídeos entram comprimidos (veja "Imagens e vídeos" no `AGENTS.md`). Um vídeo de tela de 30 s fica em cerca de 1 MB.
+
+Se o deploy falhar com "The size of the build output exceeds the max allowed size", procure primeiro a mídia mais pesada: `du -sh content/videos content/images`.
+
 ## Estrutura
 
 ```
