@@ -63,14 +63,20 @@ async function openMetrics(page, feature) {
  */
 /** As métricas até o fim do quadro do funil ("Do interesse à compra"): números, gráfico diário e funil */
 async function metricsArea(page, { locale }) {
+  // O recorte vai até o card mais baixo entre o funil e o "com e sem"; sem nenhum deles, até o fim do primeiro gráfico (o dia a dia)
   const funnel = page.getByText(t(locale, 'Do interesse à compra', 'Del interés a la compra'), { exact: true }).first();
-  // Sem funil, o recorte vai até o fim do primeiro gráfico (o dia a dia)
-  const title = (await funnel.count()) ? funnel : page.locator(`${MAIN} .apexcharts-canvas`).first();
-  const bottom = await title.evaluate((element) => {
-    let card = element;
-    while (card.parentElement && getComputedStyle(card).borderTopLeftRadius === '0px') card = card.parentElement;
-    return card.getBoundingClientRect().bottom;
-  });
+  const lift = page.getByText(new RegExp(t(locale, '^Pedidos com e sem ', '^Pedidos con y sin '))).first();
+  const titles = [];
+  for (const candidate of [funnel, lift]) if (await candidate.count()) titles.push(candidate);
+  if (!titles.length) titles.push(page.locator(`${MAIN} .apexcharts-canvas`).first());
+  let bottom = 0;
+  for (const title of titles) {
+    bottom = Math.max(bottom, await title.evaluate((element) => {
+      let card = element;
+      while (card.parentElement && getComputedStyle(card).borderTopLeftRadius === '0px') card = card.parentElement;
+      return card.getBoundingClientRect().bottom;
+    }));
+  }
   return contentArea(page, Math.ceil(bottom + 24));
 }
 
@@ -551,9 +557,12 @@ const provador = [
 /**
  * O aviso de erro do modo de desenvolvimento do painel ("Element not found" dos gráficos) às vezes
  * aparece no canto da tela: ele não existe para quem usa o painel e sai de todos os prints.
+ * O "Alterações não salvas" do rodapé dos formulários é passageiro e também sai (o espaço fica).
  */
 async function hideDevErrors(page) {
-  await page.addStyleTag({ content: 'nuxt-error-overlay, [data-nuxt-dev-error] { display: none !important; }' });
+  await page.addStyleTag({
+    content: 'nuxt-error-overlay, [data-nuxt-dev-error] { display: none !important; } p[role="status"]:has(> .bg-warning-400) { visibility: hidden !important; }',
+  });
 }
 
 const withCleanUp = (shot) => ({

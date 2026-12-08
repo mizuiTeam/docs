@@ -127,9 +127,9 @@ export const shots = [
       await buttonIn(page, '.CA_offers_product', 'Escolher a variação', 'Elegir la variante', locale).click();
       const dialog = page.locator('[class*="mi-max-w-[400px]"]');
       await dialog.waitFor();
-      await dialog.getByRole('button', { name: 'M', exact: true }).click();
+      await dialog.getByRole('radio', { name: 'M', exact: true }).click();
       await settle(page, 300);
-      await highlight(page, dialog.getByRole('button', { name: 'M', exact: true }), { step: 2 });
+      await highlight(page, dialog.getByRole('radio', { name: 'M', exact: true }), { step: 2 });
       await highlight(page, buttonIn(page, '[class*="mi-max-w-[400px]"]', 'Adicionar ao carrinho', 'Añadir al carrito', locale), { step: 3 });
     },
     clip: modal,

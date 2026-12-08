@@ -279,7 +279,7 @@ export const shots = [
   {
     id: 'creaty-vendas-detalhe',
     path: '/creators/sales',
-    viewport: TALL,
+    viewport: { width: 1366, height: 820 },
     out: `${IMG}/comissoes-e-vendas/detalhe-da-venda`,
     prepare: async (page) => {
       await ready(page);

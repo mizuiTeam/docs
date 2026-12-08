@@ -141,7 +141,7 @@ export const shots = [
       await page.waitForTimeout(800);
       await highlight(page, lateralPanel(page).locator('> div').first(), { step: 1, padding: 2 });
     },
-    clip: () => ({ x: 766, y: 110, width: 600, height: 620 }),
+    clip: () => ({ x: 700, y: 110, width: 666, height: 620 }),
   },
   {
     id: `${PAGE}-aba-lateral-aberta`,

@@ -444,11 +444,11 @@ function campaignMetrics({ query, locale }) {
       ? { template_name: template.name, sender: EMAIL_SENDER.name, subject: template.item.subject, reply_to: null, body: template.item.body }
       : { template_name: template.name, header: template.item.header, body: template.item.body, footer: template.item.footer, file: template.item.file },
     links: sent ? [
-      { id: 1, url: isEmail ? DEMO.storeUrl : `${DEMO.storeUrl}/black-friday`, label: template.actions[0]?.text ?? tr(locale, 'Ver na loja', 'Ver en la tienda'), kind: 'url', clicks: Math.round(clicks * 1.3), unique_clicks: clicks, click_rate: Math.round((clicks / sent) * 1000) / 10, click_share: 100, rank: 1, last_clicked_at: isoDaysAgo(days) },
+      { id: 1, url: isEmail ? DEMO.storeUrl : `${DEMO.storeUrl}/black-friday`, label: template.actions[0]?.text ?? tr(locale, 'Ver na loja', 'Ver en la tienda'), kind: 'url', clicks: Math.round(clicks * 1.4), unique_clicks: clicks, click_rate: Math.round((clicks / sent) * 1000) / 10, click_share: 100, rank: 1, last_clicked_at: isoDaysAgo(days) },
     ] : [],
     meta: isEmail || !sent ? null : {
       from: isoDaysAgo(days).slice(0, 10), to: isoDaysAgo(0).slice(0, 10), available: true, shared: false,
-      optimized: { sent, delivered: sent - 18, read: opens, url_clicks: Math.round(clicks * 1.3), unique_url_clicks: clicks, quick_reply_clicks: 0, amount_spent: Math.round(cost / 5.4 * 100) / 100, conversions: { purchase: orders } },
+      optimized: { sent, delivered: sent - 18, read: opens, url_clicks: Math.round(clicks * 1.4), unique_url_clicks: clicks, quick_reply_clicks: 0, amount_spent: Math.round(cost / 5.4 * 100) / 100, conversions: { purchase: orders } },
       standard: { sent: 0, delivered: 0, read: 0, url_clicks: 0, unique_url_clicks: 0, quick_reply_clicks: 0, amount_spent: 0, conversions: {} },
     },
   };

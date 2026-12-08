@@ -474,6 +474,9 @@ const pesquisas = [
     prepare: async (page) => {
       await tabOf(page, 'Link e QR Code', 'Enlace y código QR').click();
       await page.waitForTimeout(1000);
+      // O painel não dá tamanho ao QR desta tela (as outras telas usam a classe size-48) e ele some
+      // com largura zero: o print mostra o QR no tamanho das outras telas
+      await page.locator('main svg[role="img"]').last().evaluate((svg) => { svg.style.width = '12rem'; svg.style.height = '12rem'; });
       await clean(page);
     },
     clip: mainArea(900),

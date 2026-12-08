@@ -435,7 +435,8 @@ export const shots = [
     path: '/integrations/whatsapp/301/metrics',
     out: `${WA}/metricas-do-numero`,
     viewport: { width: 1366, height: 1300 },
-    prepare: async (page) => freeze(page),
+    // Sem freeze: sair da tela com os gráficos desenhando dispara "Element not found". As datas vêm do mock
+    prepare: async (page) => page.waitForTimeout(1500),
   },
   {
     id: 'ia-atendendo',

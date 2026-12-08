@@ -160,9 +160,9 @@ export const shots = [
     storage: RETURNING,
     api: {
       // A IA leva alguns segundos: o print sai no meio da espera
-      'POST /api/virtual_try_on/product/:id/generate': async ({ body }) => {
+      'POST /api/virtual_try_on/product/:id/generate': async ({ body, locale }) => {
         await new Promise((resolve) => setTimeout(resolve, 15000));
-        return completedGeneration(body);
+        return completedGeneration(body, locale);
       },
     },
     prepare: async (page, { locale }) => {
