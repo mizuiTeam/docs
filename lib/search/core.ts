@@ -6,7 +6,7 @@ export interface SearchRecord {
   pageTitle: string;
   /** Título da seção; vazio para o topo da página. */
   heading: string;
-  /** Grupos da navegação, ex.: ["Cashing", "Integrações"]. */
+  /** Grupos da navegação, ex.: ["Conversão", "Cupons"]. */
   breadcrumbs: string[];
   content: string;
 }

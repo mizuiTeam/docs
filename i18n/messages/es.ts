@@ -4,7 +4,7 @@ import type { Messages } from './pt-BR';
 export const es: Messages = {
   site: {
     description:
-      'Centro de ayuda de Mizui: guías, integraciones y respuestas para usar iShorts, Cashing y Me Favorita en tu tienda online.',
+      'Centro de ayuda de Mizui: guías, integraciones y respuestas para vender más y hacer que el cliente vuelva a tu tienda online.',
     helpCenter: 'Centro de Ayuda',
     updated: 'Actualizado el',
   },
@@ -65,6 +65,17 @@ export const es: Messages = {
     deprecated: 'obsoleto',
     defaultValue: 'predeterminado',
     zoomedImage: 'Imagen ampliada',
+  },
+  follow: {
+    title: 'Sigue a Mizui',
+    description: 'Consejos para vender más, novedades del panel e historias de tiendas todas las semanas.',
+    networks: {
+      instagram: 'Seguir en Instagram',
+      tiktok: 'Seguir en TikTok',
+      youtube: 'Ver en YouTube',
+      linkedin: 'Seguir en LinkedIn',
+      blog: 'Leer el blog',
+    } as Record<string, string>,
   },
   notFound: {
     title: 'Página no encontrada',

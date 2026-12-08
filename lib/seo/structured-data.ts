@@ -96,7 +96,6 @@ export function buildPageJsonLd(page: Page, breadcrumbs: string[]) {
     const organizationId = `${origin}/#organization`;
     const websiteId = `${origin}/#website`;
     const { questions, howTos } = extractAnswers(page);
-    const product = breadcrumbs[0];
     const image = absoluteUrl(ogImageHref(page));
 
     const graph: Record<string, unknown>[] = [
@@ -128,7 +127,7 @@ export function buildPageJsonLd(page: Page, breadcrumbs: string[]) {
         image,
         dateModified: pageLastModified(page),
         articleSection: breadcrumbs.join(' / ') || undefined,
-        about: product ? { '@type': 'SoftwareApplication', name: product, applicationCategory: 'BusinessApplication' } : undefined,
+        about: { '@type': 'SoftwareApplication', name: config.name, applicationCategory: 'BusinessApplication' },
         isPartOf: { '@id': websiteId },
         publisher: { '@id': organizationId },
         author: { '@id': organizationId },

@@ -72,7 +72,7 @@
   }
 
   .prose :where(img):not(:where(.not-prose, .not-prose *)) {
-    @apply my-5 max-w-full;
+    @apply my-5 max-w-full rounded-xl border border-gray-950/10 dark:border-white/10;
   }
 
   .prose :where(table):not(:where(.not-prose, .not-prose *)) {

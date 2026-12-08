@@ -31,7 +31,7 @@ const truncate = (text: string, max: number) => (text.length > max ? `${text.sli
 interface OgImageProps {
   title: string;
   description?: string;
-  /** Produto e seção, ex.: "Cashing · Integrações". */
+  /** Produto e seção, ex.: "Conversão". */
   eyebrow?: string;
   /** "Central de Ajuda" no idioma da página. */
   label: string;

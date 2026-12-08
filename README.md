@@ -1,6 +1,6 @@
 # Documentação Mizui
 
-Central de ajuda da Mizui (iShorts, Cashing, Me Favorita), em **português** e **espanhol**. Site em Next.js que lê os arquivos no formato do Mintlify (`docs.json` + `.mdx`, na pasta `content/`), hospedado no AWS Amplify.
+Central de ajuda da Mizui, em **português** e **espanhol**. Site em Next.js que lê os arquivos no formato do Mintlify (`docs.json` + `.mdx`, na pasta `content/`), hospedado no AWS Amplify.
 
 > **Vai escrever, traduzir ou revisar conteúdo?** Leia o [AGENTS.md](AGENTS.md). Ele tem as regras de escrita, imagens, snippets e tradução, para pessoas e para agentes de IA.
 

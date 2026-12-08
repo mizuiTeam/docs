@@ -22,7 +22,8 @@ export function TabsClient({ titles, panels, variant, actions }: TabsClientProps
         className={
           isCode
             ? 'flex items-center justify-between gap-2 border-b border-gray-950/5 pr-2.5 text-xs dark:border-white/5'
-            : 'not-prose mb-6 flex gap-x-6 overflow-x-auto border-b border-gray-200 text-sm dark:border-gray-200/10'
+            : // Seletor segmentado; rola na horizontal sem barra visível quando as abas não cabem
+              'not-prose mb-5 flex w-fit max-w-full gap-1 overflow-x-auto rounded-xl bg-gray-100 p-1 text-sm [scrollbar-width:none] dark:bg-white/5 [&::-webkit-scrollbar]:hidden'
         }
       >
         <div className={isCode ? 'flex overflow-x-auto px-2' : 'contents'}>
@@ -44,10 +45,10 @@ export function TabsClient({ titles, panels, variant, actions }: TabsClientProps
                           ? 'text-primary after:absolute after:inset-x-2 after:bottom-0 after:h-px after:bg-primary dark:text-primary-light dark:after:bg-primary-light'
                           : 'text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-200'
                       }`
-                    : `-mb-px border-b pt-3 pb-2.5 font-semibold whitespace-nowrap ${
+                    : `rounded-lg px-3.5 py-1.5 font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-primary ${
                         selected
-                          ? 'border-primary text-primary dark:border-primary-light dark:text-primary-light'
-                          : 'border-transparent text-gray-900 hover:border-gray-300 dark:text-gray-200 dark:hover:border-gray-700'
+                          ? 'bg-white text-primary shadow-sm ring-1 ring-gray-950/5 dark:bg-white/10 dark:text-primary-light dark:ring-white/10'
+                          : 'text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-200'
                       }`
                 }
               >

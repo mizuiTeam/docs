@@ -1,25 +1,25 @@
 ---
 title: "Bling"
-description: "Paso a paso para instalar la aplicación Cashing en la Central de Extensiones de Bling y llevar clientes, pedidos y métricas a Cashing."
+description: "Paso a paso para instalar la aplicación de Mizui en la Central de Extensiones de Bling y llevar clientes, pedidos y métricas a Mizui."
 ---
 
 ## Visión general
 
-Con Bling conectado, las ventas de tu empresa en Bling entran en Cashing: los clientes, los pedidos y las métricas pasan a alimentar las automatizaciones, las campañas y el cashback. Cashing usa la API v3 de Bling y solo lee los datos que autorices.
+Con Bling conectado, las ventas de tu empresa en Bling entran en Mizui: los clientes, los pedidos y las métricas pasan a alimentar las automatizaciones, las campañas y el cashback. Mizui usa la API v3 de Bling y solo lee los datos que autorices.
 
 ## Requisitos
 
-- **Cuenta en Cashing.** La instalación se completa dentro del panel de Cashing, así que necesitas una cuenta. Si todavía no tienes una, accede a [app.cashing.com.br/register](https://app.cashing.com.br/register), completa tus datos y haz clic en **Crear cuenta**. Toma menos de un minuto.
+- **Cuenta en Mizui.** La instalación se completa dentro del panel de Mizui, así que necesitas una cuenta. Si todavía no tienes una, accede a [app.cashing.com.br/register](https://app.cashing.com.br/register), completa tus datos y haz clic en **Crear cuenta**. Toma menos de un minuto.
 - **Acceso de administrador en Bling**, para instalar aplicaciones en la **Central de Extensões** (Central de Extensiones).
-- No necesitas preparar nada en tu cuenta de Cashing antes de autorizar.
+- No necesitas preparar nada en tu cuenta de Mizui antes de autorizar.
 
 ## Pasos en Bling
 
-Para instalar la aplicación Cashing (API v3), accede a tu cuenta de Bling y haz clic en el menú **Central de Extensões**.
+Para instalar la aplicación de Mizui (API v3), accede a tu cuenta de Bling y haz clic en el menú **Central de Extensões**.
 
 <Steps>
-  <Step title="Busca Cashing">
-    En la Central de Extensões, busca la aplicación **Cashing** en la barra de búsqueda.
+  <Step title="Busca la aplicación de Mizui">
+    En la Central de Extensões, escribe **Cashing** en la barra de búsqueda: es el nombre de la aplicación de Mizui en Bling.
   </Step>
   <Step title="Instala la aplicación">
     Cuando encuentres la aplicación, haz clic en **Instalar aplicativo** (Instalar aplicación).
@@ -29,18 +29,18 @@ Para instalar la aplicación Cashing (API v3), accede a tu cuenta de Bling y haz
   </Step>
 </Steps>
 
-Con esa autorización, Cashing obtiene los tokens y empieza a comunicarse con tu cuenta de Bling. Con eso, la configuración en Bling está terminada.
+Con esa autorización, Mizui obtiene los tokens y empieza a comunicarse con tu cuenta de Bling. Con eso, la configuración en Bling está terminada.
 
-## Pasos en Cashing
+## Pasos en Mizui
 
-Después de autorizar, Bling te lleva al panel de Cashing, a la pantalla **Aplicaciones**.
+Después de autorizar, Bling te lleva al panel de Mizui, a la pantalla **Aplicaciones**.
 
 <Steps>
   <Step title="Inicia sesión en tu cuenta">
-    Si Cashing te pide iniciar sesión, ingresa con el correo electrónico y la contraseña de tu cuenta. Vuelves directamente a la pantalla de Aplicaciones.
+    Si Mizui te pide iniciar sesión, ingresa con el correo electrónico y la contraseña de tu cuenta. Vuelves directamente a la pantalla de Aplicaciones.
   </Step>
   <Step title="Confirma la conexión">
-    Cashing abre Bling e inicia la conexión por sí solo. Si Bling vuelve a mostrar la pantalla de autorización, haz clic en **Autorizar**: así confirmas que la empresa de Bling pertenece a esta cuenta de Cashing.
+    Mizui abre Bling e inicia la conexión por sí sola. Si Bling vuelve a mostrar la pantalla de autorización, haz clic en **Autorizar**: así confirmas que la empresa de Bling pertenece a esta cuenta de Mizui.
   </Step>
   <Step title="Listo">
     Aparece el aviso **Bling conectado**. Los datos empiezan a llegar en unos minutos.
@@ -48,26 +48,26 @@ Después de autorizar, Bling te lleva al panel de Cashing, a la pantalla **Aplic
 </Steps>
 
 <Tip>
-  También puedes empezar desde Cashing: en **Aplicaciones › Todas las aplicaciones**, busca **Bling** en la búsqueda, haz clic en **Conectar** y autoriza en Bling. El resultado es el mismo.
+  También puedes empezar desde Mizui: en **Aplicaciones › Todas las aplicaciones**, busca **Bling** en la búsqueda, haz clic en **Conectar** y autoriza en Bling. El resultado es el mismo.
 </Tip>
 
 ### Después de conectar
 
-Para ajustar la integración, ve a **Aplicaciones › Todas las aplicaciones** y haz clic en **Gestionar** en la tarjeta de Bling. En **Ventas que entran en Cashing**, eliges qué canales de venta de Bling alimentan los clientes, las métricas y las automatizaciones (tienda online, marketplaces y **Mostrador y pedidos cargados en el ERP**). Si tu tienda online también está conectada a Cashing, deja su canal desactivado en Bling para que la misma venta no entre dos veces.
+Para ajustar la integración, ve a **Aplicaciones › Todas las aplicaciones** y haz clic en **Gestionar** en la tarjeta de Bling. En **Ventas que entran en Mizui**, eliges qué canales de venta de Bling alimentan los clientes, las métricas y las automatizaciones (tienda online, marketplaces y **Mostrador y pedidos cargados en el ERP**). Si tu tienda online también está conectada a Mizui, deja su canal desactivado en Bling para que la misma venta no entre dos veces.
 
 En **Ajustes avanzados** están las demás opciones: de dónde vienen los productos (**Catálogo de productos**), qué situaciones de Bling cuentan como venta (**Qué cuenta como venta pagada**, ya que Bling no informa el pago) y si el registro de clientes de Bling también entra (**Importar el registro de clientes**). Cuando un cambio vale también para el historial, el panel ofrece el botón **Reprocesar datos de Bling**.
 
-Las ventas nuevas llegan solas, porque el propio Bling le avisa a Cashing. No es necesario configurar webhooks.
+Las ventas nuevas llegan solas, porque el propio Bling le avisa a Mizui. No es necesario configurar webhooks.
 
 <Note>
-  Cada cuenta de Cashing conecta una empresa de Bling. Si la empresa ya está conectada a otra cuenta de Cashing, el panel te avisa y no la conecta.
+  Cada cuenta de Mizui conecta una empresa de Bling. Si la empresa ya está conectada a otra cuenta de Mizui, el panel te avisa y no la conecta.
 </Note>
 
 ## Desinstalar
 
-- **Desde Cashing:** en **Aplicaciones › Todas las aplicaciones**, haz clic en **Gestionar** en la tarjeta de Bling y luego en **Desconectar**.
-- **Desde Bling:** en la **Central de Extensões**, pestaña **Minhas instalações** (Mis instalaciones), desinstala Cashing.
+- **Desde Mizui:** en **Aplicaciones › Todas las aplicaciones**, haz clic en **Gestionar** en la tarjeta de Bling y luego en **Desconectar**.
+- **Desde Bling:** en la **Central de Extensões**, pestaña **Minhas instalações** (Mis instalaciones), desinstala la aplicación **Cashing** (la aplicación de Mizui).
 
 ## Contacto
 
-¿Tienes dudas o problemas con la instalación? Habla con el soporte de Cashing por [WhatsApp (73) 98103-6437](https://api.whatsapp.com/send/?phone=5573981036437&text&type=phone_number&app_absent=0), de lunes a viernes, de 9:00 a 17:30, y los sábados, de 9:00 a 11:30 (hora de Brasilia).
+¿Tienes dudas o problemas con la instalación? Habla con el soporte de Mizui por [WhatsApp (73) 98103-6437](https://api.whatsapp.com/send/?phone=5573981036437&text&type=phone_number&app_absent=0), de lunes a viernes, de 9:00 a 17:30, y los sábados, de 9:00 a 11:30 (hora de Brasilia).

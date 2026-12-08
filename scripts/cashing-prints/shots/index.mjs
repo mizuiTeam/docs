@@ -8,7 +8,14 @@ import { shots as posVendaAutomacoes } from './pos-venda-automacoes.mjs';
 import { shots as posVendaCampanhas } from './pos-venda-campanhas.mjs';
 import { shots as conversas } from './conversas.mjs';
 import { shots as clientesMetricas } from './clientes-metricas.mjs';
-import { shots as creaty } from './creaty.mjs';
+import { shots as creatyComecar } from './creaty-comecar.mjs';
+import { shots as creatyCreators } from './creaty-creators.mjs';
+import { shots as creatyVendas } from './creaty-vendas.mjs';
+import { shots as creatyPrograma } from './creaty-programa.mjs';
+import { shots as creatyPagamentos } from './creaty-pagamentos.mjs';
+import { shots as creatyEngajamento } from './creaty-engajamento.mjs';
+import { shots as creatyConteudo } from './creaty-conteudo.mjs';
 import { shots as contaIntegracoes } from './conta-integracoes.mjs';
+import { shots as integracoes } from './integracoes.mjs';
 
-export const shots = [...inicio, ...conversaoOfertas, ...conversaoLoja, ...posVendaAutomacoes, ...posVendaCampanhas, ...conversas, ...clientesMetricas, ...creaty, ...contaIntegracoes];
+export const shots = [...inicio, ...conversaoOfertas, ...conversaoLoja, ...posVendaAutomacoes, ...posVendaCampanhas, ...conversas, ...clientesMetricas, ...creatyComecar, ...creatyCreators, ...creatyVendas, ...creatyPrograma, ...creatyPagamentos, ...creatyEngajamento, ...creatyConteudo, ...contaIntegracoes, ...integracoes];

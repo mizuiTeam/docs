@@ -1,4 +1,5 @@
 import 'server-only';
+import { getConfig } from '@/lib/docs/config';
 import { getLastModified } from '@/lib/docs/dates';
 import { getNavigationPages } from '@/lib/docs/navigation';
 import type { Page } from '@/lib/docs/pages';
@@ -17,11 +18,14 @@ export function ogImageHref(page: Page): string {
   return `/api/og${page.href}`;
 }
 
-/** Título para buscadores: inclui o produto quando o título sozinho não o cita ("Bling | Cashing"). */
+/**
+ * Título para buscadores: inclui a área da página ("Cupons | Conversão"). O nome do site o template do layout
+ * já acrescenta ("… - Mizui"), então um grupo com esse nome não se repete.
+ */
 export function seoTitle(page: Page, breadcrumbs: string[]): string {
-  const product = breadcrumbs[0];
-  if (!product || page.title.toLowerCase().includes(product.toLowerCase())) return page.title;
-  return `${page.title} | ${product}`;
+  const area = breadcrumbs[0];
+  if (!area || area === getConfig().name || page.title.toLowerCase().includes(area.toLowerCase())) return page.title;
+  return `${page.title} | ${area}`;
 }
 
 export function pageLastModified(page: Page): string | undefined {

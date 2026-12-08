@@ -2,7 +2,7 @@
 export const ptBR = {
   site: {
     description:
-      'Central de ajuda da Mizui: guias, integrações e respostas para usar iShorts, Cashing e Me Favorita na sua loja virtual.',
+      'Central de ajuda da Mizui: guias, integrações e respostas para vender mais e fazer o cliente voltar à sua loja virtual.',
     helpCenter: 'Central de Ajuda',
     updated: 'Atualizado em',
   },
@@ -63,6 +63,17 @@ export const ptBR = {
     deprecated: 'obsoleto',
     defaultValue: 'padrão',
     zoomedImage: 'Imagem ampliada',
+  },
+  follow: {
+    title: 'Acompanhe a Mizui',
+    description: 'Dicas para vender mais, novidades do painel e histórias de lojistas toda semana.',
+    networks: {
+      instagram: 'Seguir no Instagram',
+      tiktok: 'Seguir no TikTok',
+      youtube: 'Ver no YouTube',
+      linkedin: 'Seguir no LinkedIn',
+      blog: 'Ler o blog',
+    } as Record<string, string>,
   },
   notFound: {
     title: 'Página não encontrada',

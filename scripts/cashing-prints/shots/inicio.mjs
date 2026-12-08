@@ -4,6 +4,7 @@
 // /home/results (`reopen`).
 import { highlight, t } from '../helpers.mjs';
 import { userMe } from '../mock/session.mjs';
+import { DEMO } from '../mock/data.mjs';
 import { onboardingData } from '../mock/routes/primeiros-passos.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -107,6 +108,65 @@ async function openSection(page, label) {
 
 /** O botão de uma escolha pelo nome (os textos mudam com o idioma) */
 const button = (page, name) => page.getByRole('button', { name }).first();
+
+// O fluxo de assinatura é documentado como o real. A loja fictícia assina só a Conversão (o painel
+// guarda no navegador o estado dos produtos), para o checkout mostrar a diferença paga hoje.
+// Os avisos de Prévia e de alterações não salvas não entram nos prints, o nome antigo que ainda
+// aparece no texto da tela vira Mizui e o Pix copia e cola é um código fictício.
+const CHECKOUT_MODULES = 'video';
+const DEMO_ID = DEMO.ownerId;
+const PIX_CODE = '00020126580014br.gov.bcb.pix0136e3f1c2a4-7b9d-4c1e-9a6f-2d8b5e0c71a35204000053039865802BR5915LOJA DEMO MIZUI6009SAO PAULO62070503***63041D3F';
+
+async function ownOnlyConversion(page) {
+  await page.evaluate((key) => {
+    const available = { state: 'available', renews_at: null, trial_ends_at: null, can_trial: false };
+    localStorage.setItem(key, JSON.stringify({ crm: available, creators: available, video: available }));
+  }, `cashing:plan-modules:${DEMO_ID}:${DEMO_ID}`);
+  await page.reload();
+  await page.locator('form button[type="submit"]').first().waitFor();
+}
+
+async function hidePreview(page, locale) {
+  await page.addStyleTag({ content: '[data-print-hidden] { display: none !important; }' });
+  await page.evaluate(({ callouts, notes, badges, pix }) => {
+    const ownText = (element) =>
+      [...element.childNodes].filter((node) => node.nodeType === Node.TEXT_NODE).map((node) => node.nodeValue).join('').trim();
+    for (const element of document.querySelectorAll('main *')) {
+      const text = ownText(element);
+      if (!text) continue;
+      if (callouts.some((needle) => text.includes(needle))) {
+        (element.closest('[class*="rounded"]') ?? element).setAttribute('data-print-hidden', '');
+      } else if (notes.some((needle) => text.includes(needle))) {
+        element.setAttribute('data-print-hidden', '');
+      } else if (badges.includes(text)) {
+        (element.closest('[class*="rounded-full"]') ?? element).setAttribute('data-print-hidden', '');
+      }
+    }
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()) {
+      const node = walker.currentNode;
+      if (node.nodeValue.includes('pix0136')) node.nodeValue = pix;
+      else if (node.nodeValue.includes('Cashing')) node.nodeValue = node.nodeValue.replaceAll('Cashing', 'Mizui');
+    }
+    for (const input of document.querySelectorAll('input, textarea')) {
+      if (input.value.includes('pix0136')) input.value = pix;
+    }
+  }, {
+    callouts: t(locale, ['ainda está chegando'], ['todavía está llegando']),
+    notes: t(locale, ['Na Prévia nenhum Pix', 'Alterações não salvas'], ['En la Vista previa', 'Cambios sin guardar']),
+    badges: t(locale, ['Prévia'], ['Vista previa']),
+    pix: PIX_CODE,
+  });
+}
+
+// Recorte da área de conteúdo, à direita do menu, até o fim do elemento indicado
+async function contentUntil(page, locator) {
+  const menu = await page.locator(MENU).first().boundingBox();
+  const box = await locator.boundingBox();
+  const x = menu.x + menu.width;
+  return { x, y: 0, width: page.viewportSize().width - x, height: box.y + box.height + 84 };
+}
+
 
 const sectionShot = (id, out, pt, es) => ({
   id,
@@ -289,6 +349,115 @@ export const shots = [
       await highlight(page, button(page, t(locale, 'Assinar agora', 'Suscribirme ahora')), { padding: 3 });
     },
     clip: async (page) => ({ x: 0, y: 0, width: page.viewportSize().width, height: 360 }),
+  },
+
+  // Tela de planos: os 4 produtos na ordem da jornada e a jornada completa. O aviso de Prévia (beta da
+  // assinatura por produto) e o subtítulo da tela, que ainda cita o nome antigo do painel, não entram no print
+  {
+    id: 'planos-catalogo',
+    path: '/plans',
+    out: 'cashing/planos-e-cobranca/planos-por-produto',
+    viewport: { width: 1366, height: 1050 },
+    prepare: async (page, { locale }) => {
+      await page.getByText(t(locale, 'A assinatura por produto ainda está chegando', 'La suscripción por producto')).first()
+        .evaluate((element) => { element.closest('[class*="rounded"]').style.display = 'none'; });
+      await page.waitForTimeout(300);
+    },
+    clip: async (page, { locale }) => {
+      const coverage = await page.getByText(t(locale, /^Você cobre/, /^Cubres/)).first().boundingBox();
+      const faq = await page.getByRole('heading', { name: t(locale, 'Perguntas frequentes', 'Preguntas frecuentes') }).first().boundingBox();
+      const menu = await page.locator(MENU).first().boundingBox();
+      const x = menu.x + menu.width;
+      const y = Math.max(0, coverage.y - 20);
+      return { x, y, width: page.viewportSize().width - x, height: faq.y - 16 - y };
+    },
+  },
+  {
+    id: 'planos-produto',
+    path: '/plans',
+    out: 'cashing/planos-e-cobranca/detalhe-do-produto',
+    prepare: async (page, { locale }) => {
+      await page.locator('button').filter({ hasText: t(locale, 'Transforme visitas em pedidos', 'Convierte visitas en pedidos') }).first().click();
+      await page.getByRole('dialog').first().waitFor();
+      await page.waitForTimeout(500);
+    },
+    clip: async (page) => {
+      const box = await page.getByRole('dialog').first().boundingBox();
+      return { x: box.x - 24, y: Math.max(0, box.y - 24), width: box.width + 48, height: box.height + 48 };
+    },
+  },
+
+  {
+    id: 'planos-produto-novo',
+    path: '/plans',
+    out: 'cashing/planos-e-cobranca/produto-para-adicionar',
+    prepare: async (page, { locale }) => {
+      await hidePreview(page, locale);
+      await page.locator('button').filter({ hasText: t(locale, 'Do play direto para o carrinho', 'Del play directo al carrito') }).first().click();
+      const dialog = page.getByRole('dialog').first();
+      await dialog.waitFor();
+      await page.waitForTimeout(500);
+      await highlight(page, dialog.getByRole('button', { name: t(locale, 'Falar com o comercial', 'Hablar con ventas') }), { padding: 3 });
+    },
+    clip: async (page) => {
+      const box = await page.getByRole('dialog').first().boundingBox();
+      return { x: box.x - 24, y: Math.max(0, box.y - 24), width: box.width + 48, height: box.height + 48 };
+    },
+  },
+  {
+    id: 'planos-assinar',
+    path: `/plans/checkout?modules=${CHECKOUT_MODULES}`,
+    out: 'cashing/planos-e-cobranca/assinar-produtos',
+    viewport: { width: 1366, height: 1500 },
+    prepare: async (page, { locale }) => {
+      await ownOnlyConversion(page);
+      await hidePreview(page, locale);
+      await page.getByText('Pix', { exact: true }).first().click();
+      await page.waitForTimeout(400);
+      await highlight(page, page.getByText(t(locale, 'Produtos', 'Productos'), { exact: true }).first().locator('xpath=ancestor::*[contains(@class,"rounded")][1]'), { step: 1, padding: 6 });
+      await highlight(page, page.getByText(t(locale, 'Pagamento', 'Pago'), { exact: true }).first().locator('xpath=ancestor::*[contains(@class,"rounded")][1]'), { step: 2, padding: 6 });
+      await highlight(page, page.locator('form button[type="submit"]').first(), { step: 3, padding: 4 });
+    },
+    clip: async (page, { locale }) => {
+      const title = await page.getByRole('heading', { name: t(locale, 'Assinar', 'Suscribirse') }).first().boundingBox();
+      const submit = await page.locator('form button[type="submit"]').first().boundingBox();
+      const menu = await page.locator(MENU).first().boundingBox();
+      const x = menu.x + menu.width;
+      const y = Math.max(0, title.y - 24);
+      return { x, y, width: page.viewportSize().width - x, height: submit.y + submit.height + 32 - y };
+    },
+  },
+  {
+    id: 'planos-pix',
+    path: `/plans/checkout?modules=${CHECKOUT_MODULES}`,
+    out: 'cashing/planos-e-cobranca/pagar-com-pix',
+    viewport: { width: 1366, height: 1100 },
+    prepare: async (page, { locale }) => {
+      await ownOnlyConversion(page);
+      await hidePreview(page, locale);
+      await page.getByText('Pix', { exact: true }).first().click();
+      await page.locator('form button[type="submit"]').first().click();
+      await page.getByText(t(locale, 'Pague com Pix para concluir', 'Paga con Pix para terminar')).first().waitFor();
+      await hidePreview(page, locale);
+      await page.waitForTimeout(500);
+    },
+    clip: (page, { locale }) => contentUntil(page, button(page, t(locale, 'Trocar forma de pagamento', /forma de pago|método de pago/))),
+  },
+  {
+    id: 'planos-concluido',
+    path: `/plans/checkout?modules=${CHECKOUT_MODULES}`,
+    out: 'cashing/planos-e-cobranca/assinatura-concluida',
+    viewport: { width: 1366, height: 900 },
+    prepare: async (page, { locale }) => {
+      await ownOnlyConversion(page);
+      await hidePreview(page, locale);
+      await page.getByText('Pix', { exact: true }).first().click();
+      await page.locator('form button[type="submit"]').first().click();
+      await button(page, t(locale, 'Já paguei', 'Ya pagué')).click();
+      await page.getByRole('button', { name: t(locale, 'Começar a usar', 'Empezar a usar') }).or(page.getByRole('link', { name: t(locale, 'Começar a usar', 'Empezar a usar') })).first().waitFor();
+      await page.waitForTimeout(800);
+    },
+    clip: (page, { locale }) => contentUntil(page, page.getByText(t(locale, 'Ver meus planos', /Ver mis planes/)).first()),
   },
 
   // Conta pessoal › Pagamentos e Planos

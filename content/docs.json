@@ -52,95 +52,144 @@
             ]
           },
           {
-            "group": "Cashing",
+            "group": "Primeiros Passos",
             "pages": [
               "cashing/sobre/o-que-e",
               "cashing/sobre/funcionalidades",
+              "cashing/primeiros-passos/como-comecar"
+            ]
+          },
+          {
+            "group": "Conversão",
+            "pages": [
+              "cashing/recursos/vendas/cupons",
+              "cashing/recursos/vendas/frete",
+              "cashing/recursos/vendas/brindes",
+              "cashing/recursos/vendas/compre-junto",
+              "cashing/recursos/vendas/descontos",
+              "cashing/recursos/vendas/avise-me",
+              "cashing/recursos/vendas/avaliacoes",
+              "cashing/recursos/vendas/captura-de-leads",
+              "cashing/recursos/vendas/guia-de-medidas",
+              "cashing/recursos/vendas/provador-virtual"
+            ]
+          },
+          {
+            "group": "Pós-venda",
+            "pages": [
+              "cashing/recursos/pos-venda/automacoes",
+              "cashing/recursos/pos-venda/cashback",
+              "cashing/recursos/pos-venda/giftback",
+              "cashing/recursos/pos-venda/campanhas",
+              "cashing/recursos/pos-venda/modelos-de-mensagem",
+              "cashing/recursos/pos-venda/pesquisas",
+              "cashing/recursos/pos-venda/descadastramentos"
+            ]
+          },
+          {
+            "group": "Conversas",
+            "pages": [
+              "cashing/recursos/conversas/caixa-de-entrada",
+              "cashing/recursos/conversas/agente-de-ia",
+              "cashing/recursos/pos-venda/whatsapp-api"
+            ]
+          },
+          {
+            "group": "Clientes e métricas",
+            "pages": [
+              "cashing/recursos/clientes/base-de-clientes",
+              "cashing/recursos/clientes/segmentacoes",
+              "cashing/recursos/metricas/visao-geral"
+            ]
+          },
+          {
+            "group": "Creaty",
+            "pages": [
               {
-                "group": "Primeiros Passos",
+                "group": "Começar",
                 "pages": [
-                  "cashing/primeiros-passos/como-comecar"
+                  "cashing/recursos/creaty/comecar/o-que-e-o-creaty",
+                  "cashing/recursos/creaty/comecar/criar-o-programa",
+                  "cashing/recursos/creaty/comecar/divulgar-o-programa",
+                  "cashing/recursos/creaty/comecar/app-da-creator",
+                  "cashing/recursos/creaty/comecar/configuracoes"
                 ]
               },
               {
-                "group": "Conversão",
+                "group": "Creators",
                 "pages": [
-                  "cashing/recursos/vendas/cupons",
-                  "cashing/recursos/vendas/frete",
-                  "cashing/recursos/vendas/brindes",
-                  "cashing/recursos/vendas/compre-junto",
-                  "cashing/recursos/vendas/descontos",
-                  "cashing/recursos/vendas/avise-me",
-                  "cashing/recursos/vendas/avaliacoes",
-                  "cashing/recursos/vendas/captura-de-leads",
-                  "cashing/recursos/vendas/guia-de-medidas",
-                  "cashing/recursos/vendas/provador-virtual"
+                  "cashing/recursos/creaty/creators/convidar-creators",
+                  "cashing/recursos/creaty/creators/aprovar-pedidos",
+                  "cashing/recursos/creaty/creators/lista-e-ficha",
+                  "cashing/recursos/creaty/creators/segmentacoes"
                 ]
               },
               {
-                "group": "Pós-venda",
+                "group": "Vendas",
                 "pages": [
-                  "cashing/recursos/pos-venda/automacoes",
-                  "cashing/recursos/pos-venda/cashback",
-                  "cashing/recursos/pos-venda/giftback",
-                  "cashing/recursos/pos-venda/campanhas",
-                  "cashing/recursos/pos-venda/modelos-de-mensagem",
-                  "cashing/recursos/pos-venda/pesquisas",
-                  "cashing/recursos/pos-venda/descadastramentos"
+                  "cashing/recursos/creaty/vendas/vendas-e-comissoes",
+                  "cashing/recursos/creaty/vendas/desempenho",
+                  "cashing/recursos/creaty/vendas/ranking"
                 ]
               },
               {
-                "group": "Conversas",
+                "group": "Pagamentos",
                 "pages": [
-                  "cashing/recursos/conversas/caixa-de-entrada",
-                  "cashing/recursos/conversas/agente-de-ia",
-                  "cashing/recursos/pos-venda/whatsapp-api"
+                  "cashing/recursos/creaty/pagamentos/saldo-e-ciclo",
+                  "cashing/recursos/creaty/pagamentos/pagar-por-pix",
+                  "cashing/recursos/creaty/pagamentos/pagar-por-fora",
+                  "cashing/recursos/creaty/pagamentos/historico-de-pagamentos"
                 ]
               },
               {
-                "group": "Clientes e métricas",
+                "group": "Programa",
                 "pages": [
-                  "cashing/recursos/clientes/base-de-clientes",
-                  "cashing/recursos/clientes/segmentacoes",
-                  "cashing/recursos/metricas/visao-geral"
+                  "cashing/recursos/creaty/programa/niveis-e-comissoes",
+                  "cashing/recursos/creaty/programa/cupons-e-links",
+                  "cashing/recursos/creaty/programa/pontos-e-temporada",
+                  "cashing/recursos/creaty/programa/comunidades"
                 ]
               },
               {
-                "group": "Creaty",
+                "group": "Engajamento",
                 "pages": [
-                  "cashing/recursos/creaty/visao-geral",
-                  "cashing/recursos/creaty/criar-programa",
-                  "cashing/recursos/creaty/creators",
-                  "cashing/recursos/creaty/comissoes-e-vendas",
-                  "cashing/recursos/creaty/pagamentos",
-                  "cashing/recursos/creaty/campanhas-e-desafios"
+                  "cashing/recursos/creaty/engajamento/campanhas",
+                  "cashing/recursos/creaty/engajamento/desafios",
+                  "cashing/recursos/creaty/engajamento/amostras"
                 ]
               },
               {
-                "group": "Creators (programa anterior)",
+                "group": "Conteúdo",
                 "pages": [
-                  "cashing/recursos/creators/primeiro-acesso",
-                  "cashing/recursos/creators/gestao-de-creators"
+                  "cashing/recursos/creaty/conteudo/mencoes-e-hashtags",
+                  "cashing/recursos/creaty/conteudo/direitos-de-uso-e-parcerias",
+                  "cashing/recursos/creaty/conteudo/publicacoes"
                 ]
-              },
-              {
-                "group": "Integrações",
-                "pages": [
-                  "cashing/integracoes/compatibilidade",
-                  "cashing/integracoes/bling"
-                ]
-              },
-              {
-                "group": "Conta e planos",
-                "pages": [
-                  "cashing/planos-e-cobranca",
-                  "cashing/conta/equipe-e-permissoes",
-                  "cashing/conta/marca-e-perfil",
-                  "cashing/conta/desenvolvedores"
-                ]
-              },
+              }
+            ]
+          },
+          {
+            "group": "Integrações",
+            "pages": [
+              "cashing/integracoes/compatibilidade",
+              "cashing/integracoes/bling"
+            ]
+          },
+          {
+            "group": "Conta e planos",
+            "pages": [
+              "cashing/planos-e-cobranca",
+              "cashing/conta/equipe-e-permissoes",
+              "cashing/conta/marca-e-perfil",
+              "cashing/conta/desenvolvedores"
+            ]
+          },
+          {
+            "group": "Mais ajuda",
+            "pages": [
               {
                 "group": "Perguntas frequentes",
+                "icon": "circle-question",
                 "pages": [
                   "cashing/faq/conta-equipe-e-planos",
                   "cashing/faq/cupons-frete-e-ofertas",
@@ -152,17 +201,18 @@
                   "cashing/faq/creaty-e-creators",
                   "cashing/faq/integracoes-e-aplicativos"
                 ]
+              },
+              {
+                "group": "API e desenvolvedores",
+                "icon": "code",
+                "pages": [
+                  "desenvolvedores/visao-geral",
+                  "desenvolvedores/primeira-chamada",
+                  "desenvolvedores/tokens-e-permissoes",
+                  "desenvolvedores/webhooks",
+                  "desenvolvedores/conectar-ia"
+                ]
               }
-            ]
-          },
-          {
-            "group": "API e desenvolvedores",
-            "pages": [
-              "desenvolvedores/visao-geral",
-              "desenvolvedores/primeira-chamada",
-              "desenvolvedores/tokens-e-permissoes",
-              "desenvolvedores/webhooks",
-              "desenvolvedores/conectar-ia"
             ]
           }
         ]
@@ -201,95 +251,144 @@
             ]
           },
           {
-            "group": "Cashing",
+            "group": "Primeros Pasos",
             "pages": [
               "es/cashing/sobre/o-que-e",
               "es/cashing/sobre/funcionalidades",
+              "es/cashing/primeiros-passos/como-comecar"
+            ]
+          },
+          {
+            "group": "Conversión",
+            "pages": [
+              "es/cashing/recursos/vendas/cupons",
+              "es/cashing/recursos/vendas/frete",
+              "es/cashing/recursos/vendas/brindes",
+              "es/cashing/recursos/vendas/compre-junto",
+              "es/cashing/recursos/vendas/descontos",
+              "es/cashing/recursos/vendas/avise-me",
+              "es/cashing/recursos/vendas/avaliacoes",
+              "es/cashing/recursos/vendas/captura-de-leads",
+              "es/cashing/recursos/vendas/guia-de-medidas",
+              "es/cashing/recursos/vendas/provador-virtual"
+            ]
+          },
+          {
+            "group": "Postventa",
+            "pages": [
+              "es/cashing/recursos/pos-venda/automacoes",
+              "es/cashing/recursos/pos-venda/cashback",
+              "es/cashing/recursos/pos-venda/giftback",
+              "es/cashing/recursos/pos-venda/campanhas",
+              "es/cashing/recursos/pos-venda/modelos-de-mensagem",
+              "es/cashing/recursos/pos-venda/pesquisas",
+              "es/cashing/recursos/pos-venda/descadastramentos"
+            ]
+          },
+          {
+            "group": "Conversaciones",
+            "pages": [
+              "es/cashing/recursos/conversas/caixa-de-entrada",
+              "es/cashing/recursos/conversas/agente-de-ia",
+              "es/cashing/recursos/pos-venda/whatsapp-api"
+            ]
+          },
+          {
+            "group": "Clientes y métricas",
+            "pages": [
+              "es/cashing/recursos/clientes/base-de-clientes",
+              "es/cashing/recursos/clientes/segmentacoes",
+              "es/cashing/recursos/metricas/visao-geral"
+            ]
+          },
+          {
+            "group": "Creaty",
+            "pages": [
               {
-                "group": "Primeros Pasos",
+                "group": "Empezar",
                 "pages": [
-                  "es/cashing/primeiros-passos/como-comecar"
+                  "es/cashing/recursos/creaty/comecar/o-que-e-o-creaty",
+                  "es/cashing/recursos/creaty/comecar/criar-o-programa",
+                  "es/cashing/recursos/creaty/comecar/divulgar-o-programa",
+                  "es/cashing/recursos/creaty/comecar/app-da-creator",
+                  "es/cashing/recursos/creaty/comecar/configuracoes"
                 ]
               },
               {
-                "group": "Conversión",
+                "group": "Creators",
                 "pages": [
-                  "es/cashing/recursos/vendas/cupons",
-                  "es/cashing/recursos/vendas/frete",
-                  "es/cashing/recursos/vendas/brindes",
-                  "es/cashing/recursos/vendas/compre-junto",
-                  "es/cashing/recursos/vendas/descontos",
-                  "es/cashing/recursos/vendas/avise-me",
-                  "es/cashing/recursos/vendas/avaliacoes",
-                  "es/cashing/recursos/vendas/captura-de-leads",
-                  "es/cashing/recursos/vendas/guia-de-medidas",
-                  "es/cashing/recursos/vendas/provador-virtual"
+                  "es/cashing/recursos/creaty/creators/convidar-creators",
+                  "es/cashing/recursos/creaty/creators/aprovar-pedidos",
+                  "es/cashing/recursos/creaty/creators/lista-e-ficha",
+                  "es/cashing/recursos/creaty/creators/segmentacoes"
                 ]
               },
               {
-                "group": "Postventa",
+                "group": "Ventas",
                 "pages": [
-                  "es/cashing/recursos/pos-venda/automacoes",
-                  "es/cashing/recursos/pos-venda/cashback",
-                  "es/cashing/recursos/pos-venda/giftback",
-                  "es/cashing/recursos/pos-venda/campanhas",
-                  "es/cashing/recursos/pos-venda/modelos-de-mensagem",
-                  "es/cashing/recursos/pos-venda/pesquisas",
-                  "es/cashing/recursos/pos-venda/descadastramentos"
+                  "es/cashing/recursos/creaty/vendas/vendas-e-comissoes",
+                  "es/cashing/recursos/creaty/vendas/desempenho",
+                  "es/cashing/recursos/creaty/vendas/ranking"
                 ]
               },
               {
-                "group": "Conversaciones",
+                "group": "Pagos",
                 "pages": [
-                  "es/cashing/recursos/conversas/caixa-de-entrada",
-                  "es/cashing/recursos/conversas/agente-de-ia",
-                  "es/cashing/recursos/pos-venda/whatsapp-api"
+                  "es/cashing/recursos/creaty/pagamentos/saldo-e-ciclo",
+                  "es/cashing/recursos/creaty/pagamentos/pagar-por-pix",
+                  "es/cashing/recursos/creaty/pagamentos/pagar-por-fora",
+                  "es/cashing/recursos/creaty/pagamentos/historico-de-pagamentos"
                 ]
               },
               {
-                "group": "Clientes y métricas",
+                "group": "Programa",
                 "pages": [
-                  "es/cashing/recursos/clientes/base-de-clientes",
-                  "es/cashing/recursos/clientes/segmentacoes",
-                  "es/cashing/recursos/metricas/visao-geral"
+                  "es/cashing/recursos/creaty/programa/niveis-e-comissoes",
+                  "es/cashing/recursos/creaty/programa/cupons-e-links",
+                  "es/cashing/recursos/creaty/programa/pontos-e-temporada",
+                  "es/cashing/recursos/creaty/programa/comunidades"
                 ]
               },
               {
-                "group": "Creaty",
+                "group": "Interacción",
                 "pages": [
-                  "es/cashing/recursos/creaty/visao-geral",
-                  "es/cashing/recursos/creaty/criar-programa",
-                  "es/cashing/recursos/creaty/creators",
-                  "es/cashing/recursos/creaty/comissoes-e-vendas",
-                  "es/cashing/recursos/creaty/pagamentos",
-                  "es/cashing/recursos/creaty/campanhas-e-desafios"
+                  "es/cashing/recursos/creaty/engajamento/campanhas",
+                  "es/cashing/recursos/creaty/engajamento/desafios",
+                  "es/cashing/recursos/creaty/engajamento/amostras"
                 ]
               },
               {
-                "group": "Creators (programa anterior)",
+                "group": "Contenido",
                 "pages": [
-                  "es/cashing/recursos/creators/primeiro-acesso",
-                  "es/cashing/recursos/creators/gestao-de-creators"
+                  "es/cashing/recursos/creaty/conteudo/mencoes-e-hashtags",
+                  "es/cashing/recursos/creaty/conteudo/direitos-de-uso-e-parcerias",
+                  "es/cashing/recursos/creaty/conteudo/publicacoes"
                 ]
-              },
-              {
-                "group": "Integraciones",
-                "pages": [
-                  "es/cashing/integracoes/compatibilidade",
-                  "es/cashing/integracoes/bling"
-                ]
-              },
-              {
-                "group": "Cuenta y planes",
-                "pages": [
-                  "es/cashing/planos-e-cobranca",
-                  "es/cashing/conta/equipe-e-permissoes",
-                  "es/cashing/conta/marca-e-perfil",
-                  "es/cashing/conta/desenvolvedores"
-                ]
-              },
+              }
+            ]
+          },
+          {
+            "group": "Integraciones",
+            "pages": [
+              "es/cashing/integracoes/compatibilidade",
+              "es/cashing/integracoes/bling"
+            ]
+          },
+          {
+            "group": "Cuenta y planes",
+            "pages": [
+              "es/cashing/planos-e-cobranca",
+              "es/cashing/conta/equipe-e-permissoes",
+              "es/cashing/conta/marca-e-perfil",
+              "es/cashing/conta/desenvolvedores"
+            ]
+          },
+          {
+            "group": "Más ayuda",
+            "pages": [
               {
                 "group": "Preguntas frecuentes",
+                "icon": "circle-question",
                 "pages": [
                   "es/cashing/faq/conta-equipe-e-planos",
                   "es/cashing/faq/cupons-frete-e-ofertas",
@@ -301,17 +400,18 @@
                   "es/cashing/faq/creaty-e-creators",
                   "es/cashing/faq/integracoes-e-aplicativos"
                 ]
+              },
+              {
+                "group": "API y desarrolladores",
+                "icon": "code",
+                "pages": [
+                  "es/desenvolvedores/visao-geral",
+                  "es/desenvolvedores/primeira-chamada",
+                  "es/desenvolvedores/tokens-e-permissoes",
+                  "es/desenvolvedores/webhooks",
+                  "es/desenvolvedores/conectar-ia"
+                ]
               }
-            ]
-          },
-          {
-            "group": "API y desarrolladores",
-            "pages": [
-              "es/desenvolvedores/visao-geral",
-              "es/desenvolvedores/primeira-chamada",
-              "es/desenvolvedores/tokens-e-permissoes",
-              "es/desenvolvedores/webhooks",
-              "es/desenvolvedores/conectar-ia"
             ]
           }
         ]
@@ -333,14 +433,73 @@
   },
   "footer": {
     "socials": {
-      "instagram": "https://instagram.com/mizuioficial",
-      "linkedin": "https://www.linkedin.com/company/mizuioficial/"
+      "instagram": "https://www.instagram.com/mizuioficial",
+      "tiktok": "https://www.tiktok.com/@mizuioficial",
+      "youtube": "https://www.youtube.com/@mizuioficial",
+      "linkedin": "https://br.linkedin.com/company/mizuioficial",
+      "blog": "https://mizui.com.br/blog/"
     }
   },
   "redirects": [
     {
+      "source": "/cashing/recursos/creaty/visao-geral",
+      "destination": "/cashing/recursos/creaty/comecar/o-que-e-o-creaty"
+    },
+    {
+      "source": "/es/cashing/recursos/creaty/visao-geral",
+      "destination": "/es/cashing/recursos/creaty/comecar/o-que-e-o-creaty"
+    },
+    {
+      "source": "/cashing/recursos/creaty/criar-programa",
+      "destination": "/cashing/recursos/creaty/comecar/criar-o-programa"
+    },
+    {
+      "source": "/es/cashing/recursos/creaty/criar-programa",
+      "destination": "/es/cashing/recursos/creaty/comecar/criar-o-programa"
+    },
+    {
+      "source": "/cashing/recursos/creaty/creators",
+      "destination": "/cashing/recursos/creaty/creators/convidar-creators"
+    },
+    {
+      "source": "/es/cashing/recursos/creaty/creators",
+      "destination": "/es/cashing/recursos/creaty/creators/convidar-creators"
+    },
+    {
+      "source": "/cashing/recursos/creaty/comissoes-e-vendas",
+      "destination": "/cashing/recursos/creaty/vendas/vendas-e-comissoes"
+    },
+    {
+      "source": "/es/cashing/recursos/creaty/comissoes-e-vendas",
+      "destination": "/es/cashing/recursos/creaty/vendas/vendas-e-comissoes"
+    },
+    {
+      "source": "/cashing/recursos/creaty/pagamentos",
+      "destination": "/cashing/recursos/creaty/pagamentos/saldo-e-ciclo"
+    },
+    {
+      "source": "/es/cashing/recursos/creaty/pagamentos",
+      "destination": "/es/cashing/recursos/creaty/pagamentos/saldo-e-ciclo"
+    },
+    {
+      "source": "/cashing/recursos/creaty/campanhas-e-desafios",
+      "destination": "/cashing/recursos/creaty/engajamento/campanhas"
+    },
+    {
+      "source": "/es/cashing/recursos/creaty/campanhas-e-desafios",
+      "destination": "/es/cashing/recursos/creaty/engajamento/campanhas"
+    },
+    {
       "source": "/ishorts/:path*",
       "destination": "/"
+    },
+    {
+      "source": "/cashing/recursos/creators/:path*",
+      "destination": "/cashing/recursos/creaty/comecar/o-que-e-o-creaty"
+    },
+    {
+      "source": "/es/cashing/recursos/creators/:path*",
+      "destination": "/es/cashing/recursos/creaty/comecar/o-que-e-o-creaty"
     },
     {
       "source": "/mefavorita/:path*",

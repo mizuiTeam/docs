@@ -16,7 +16,7 @@ export interface SidebarSection {
 export interface NavPage {
   title: string;
   href: string;
-  /** Grupos da raiz até a página, ex.: ["Cashing", "Integrações"]. */
+  /** Grupos da raiz até a página, ex.: ["Conversão", "Cupons"]. */
   breadcrumbs: string[];
 }
 

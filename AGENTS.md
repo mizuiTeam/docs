@@ -1,6 +1,6 @@
 # Guia para agentes e editores
 
-Central de ajuda da Mizui (iShorts, Cashing, Me Favorita), publicada em português e espanhol. O conteúdo segue o formato do Mintlify (`docs.json` + `.mdx`). O site é Next.js e roda no AWS Amplify. Um push na `main` publica.
+Central de ajuda da Mizui, publicada em português e espanhol. O produto se chama só **Mizui**: nunca escreva "Cashing" no texto (o nome sobra apenas em URLs, domínios como `app.cashing.com.br` e cabeçalhos técnicos da API). Os apps antigos (iShorts, Me Favorita) ficam só na área oculta `/legacy`. O conteúdo segue o formato do Mintlify (`docs.json` + `.mdx`). O site é Next.js e roda no AWS Amplify. Um push na `main` publica.
 
 Esta documentação também é lida por IAs: busca, `/llms.txt`, `/llms-full.txt`, a versão `.md` de cada página e o servidor MCP (`/mcp`). Escreva para que cada página e cada seção se entendam sozinhas.
 
@@ -37,7 +37,7 @@ npm run build        # build de produção (roda o docs:check antes)
    ```mdx
    ---
    title: "Bling"
-   description: "Como conectar o Bling ao Cashing para emitir notas fiscais."
+   description: "Como conectar o Bling à Mizui para emitir notas fiscais dos pedidos da sua loja."
    ---
    ```
 
@@ -58,7 +58,7 @@ npm run build        # build de produção (roda o docs:check antes)
 ### SEO, buscadores e respostas de IA
 
 O site gera sozinho, a partir do conteúdo:
-- título para buscadores com o produto ("Bling | Cashing - Mizui");
+- título para buscadores com a área da página ("Cupons | Conversão - Mizui");
 - imagem de compartilhamento (`/api/og/<página>`);
 - dados estruturados (schema.org);
 - sitemap com idiomas e datas;
@@ -66,7 +66,7 @@ O site gera sozinho, a partir do conteúdo:
 
 O que depende de quem escreve:
 
-- **`description`** com 100 a 160 caracteres, começando pela resposta: o que a pessoa consegue fazer e com qual produto. "Passo a passo para integrar sua loja Tray ao iShorts: ..." e não "Integração Tray". O `docs:check` avisa fora dessa faixa e quando duas páginas do mesmo idioma têm a mesma descrição.
+- **`description`** com 100 a 160 caracteres, começando pela resposta: o que a pessoa consegue fazer e com qual produto. "Passo a passo para criar cupons na Mizui: ..." e não "Cupons". O `docs:check` avisa fora dessa faixa e quando duas páginas do mesmo idioma têm a mesma descrição.
 - **`title`** com até 60 caracteres. Não repita o produto no título: ele é acrescentado no título da página.
 - **Perguntas viram FAQ.** Uma seção `##`/`###` cujo título termina em `?` (e um `<Accordion title="...?">`) entra como pergunta e resposta no FAQ da página. Responda na primeira frase da seção, de forma direta, e detalhe depois.
 - **Passo a passo vira HowTo.** Cada `<Steps>` com dois ou mais `<Step title="...">` é publicado como passo a passo estruturado, com o título da seção anterior como nome. Dê a cada passo um título que diga a ação ("Copiar o token de acesso").
@@ -77,13 +77,13 @@ O que depende de quem escreve:
 - A mídia fica na pasta da página que a usa: `content/images/<caminho da página>/<descricao>.png`. Exemplo: `content/images/ishorts/integracoes/bagy/copiando-o-token-de-acesso.png`.
 - O nome descreve o que a imagem mostra, em minúsculas, sem acentos, com hífens. Nada de `print-1.png`.
 - Mídia usada por várias páginas: `images/<produto>/painel/` (telas do aplicativo), `images/logos/` (logos), ou uma pasta com o nome do fluxo (`images/ishorts/integracoes/gtm/`).
-- Use o caminho absoluto sem `content/`: `<img src="/images/ishorts/painel/integracoes.png" alt="Tela de Integrações do iShorts" />`.
+- Use o caminho absoluto sem `content/`: `<img src="/images/cashing/recursos/vendas/cupons/lista-de-cupons.png" alt="Lista de cupons no painel da Mizui" />`.
 - Logo de produto ou plataforma num card vai no `icon` do próprio card, não num `<img>` dentro dele: `<Card title="Nuvemshop" href="..." icon="/images/logos/plataformas/nuvemshop.jpeg">`. O logo aparece ao lado do título.
 - `alt` sempre preenchido e descritivo. O `docs:check` dá erro em imagem sem `alt`.
 - Vídeos entram comprimidos, no máximo 1280 px de largura: `ffmpeg -i original.mp4 -vf "scale='min(1280,iw)':-2" -c:v libx264 -preset slow -crf 27 -pix_fmt yuv420p -movflags +faststart -c:a aac -b:a 96k content/videos/<caminho>.mp4`. O deploy tem limite de tamanho.
 - Basta `<img src="..." alt="..." />`: o site lê as dimensões e entrega a imagem em AVIF/WebP no tamanho da tela, com carregamento sob demanda. Não defina `width`/`height` à mão. É o que IAs e leitores de tela "veem".
 - Antes de adicionar uma imagem, procure uma igual em `content/images/`. Apague a mídia que deixar de ser usada; o `docs:check` lista as sem uso.
-- Prints do painel do Cashing saem do `npm run prints:cashing` (veja `scripts/cashing-prints/README.md`), com uma loja fictícia, em português e em espanhol. A página em espanhol usa a versão com o painel em espanhol: `/images/es/<mesmo caminho>`. Nunca use print com dados reais de lojista ou cliente.
+- Prints do painel saem do `npm run prints:cashing` (veja `scripts/cashing-prints/README.md`), com uma loja fictícia, em português e em espanhol. A página em espanhol usa a versão com o painel em espanhol: `/images/es/<mesmo caminho>`. Nunca use print com dados reais de lojista ou cliente.
 
 ### Fluxos repetidos (snippets)
 
@@ -113,7 +113,7 @@ O espanhol espelha o português: mesmo caminho dentro de `content/es/`, mesma es
 
 1. Leia `i18n/glossario.md` antes de começar.
 2. Traduza: `title`, `description`, `sidebarTitle`, texto corrido, títulos de seção, `title` de `<Step>`/`<Card>`/`<Accordion>`/`<Tab>`, `alt` de imagens e texto de links.
-3. Não altere: nomes de componentes, outros atributos, caminhos de `/images` e `/videos` (exceto os prints do painel do Cashing, que têm versão em espanhol em `/images/es/`), URLs externas, blocos de código, valores e preços.
+3. Não altere: nomes de componentes, outros atributos, caminhos de `/images` e `/videos` (exceto os prints do painel, que têm versão em espanhol em `/images/es/`), URLs externas, blocos de código, valores e preços.
 4. Caminhos internos ganham o prefixo `/es`:
    - links: `(/cashing/recursos/vendas/cupons)` → `(/es/cashing/recursos/vendas/cupons)`
    - snippets: `'/snippets/ishorts/abrir-integracoes.mdx'` → `'/es/snippets/ishorts/abrir-integracoes.mdx'`
