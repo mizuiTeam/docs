@@ -1,34 +1,126 @@
 ---
 title: "Mensagens prontas"
-description: "Como usar os modelos de mensagem do Cashing: templates de WhatsApp e e-mail com variáveis dinâmicas, prontos para automações e campanhas."
+description: "Passo a passo para criar mensagens prontas de WhatsApp e e-mail na Mizui, usar os dados do cliente, enviar para a aprovação da Meta e montar e-mails no editor."
 ---
 
-As **Mensagens prontas** (modelos de mensagem) são textos de WhatsApp e e-mails reutilizáveis que você usa nas [Automações](/cashing/recursos/pos-venda/automacoes) e nas [Campanhas](/cashing/recursos/pos-venda/campanhas). Em vez de escrever a mesma mensagem do zero toda vez, você monta uma vez em **Pós-venda › Mensagens prontas**, salva e reaproveita sempre que precisar.
+As **Mensagens prontas** são textos de WhatsApp e e-mails que você escreve uma vez e usa sempre, nas [Campanhas](/cashing/recursos/pos-venda/campanhas) e nas [Automações](/cashing/recursos/pos-venda/automacoes) da Mizui. Por exemplo: você escreve "Oi, [nome]! Você esqueceu itens no carrinho" uma única vez, e cada cliente recebe a mensagem com o próprio nome e o valor do próprio carrinho.
 
-## Variáveis dinâmicas
+## Antes de começar
 
-Os **Dados do cliente** que você coloca no texto são trocados pelos dados de cada cliente e pedido na hora do envio. Para inserir um dado, toque nele acima do texto ou digite `@` no texto para buscá-lo. Alguns dos dados disponíveis:
+- Seu plano precisa ter o **Pós-venda** da Mizui. Veja em [Planos e cobrança](/cashing/planos-e-cobranca).
+- Para WhatsApp, conecte um número da loja pela [API Oficial da Meta](/cashing/recursos/pos-venda/whatsapp-api). A Meta (dona do WhatsApp) aprova cada mensagem nesse número.
+- Para e-mail, não precisa de nada: o e-mail sai pelo remetente padrão do painel. Para enviar com o e-mail da sua loja, clique no **…** da tela **Mensagens prontas** e em **Remetentes de e-mail**.
 
-- **Primeiro nome do cliente** e **Nome completo do cliente**.
-- **Número do pedido**, **Total do pedido**, **Status do pedido** e **Forma de pagamento**.
-- **Link do carrinho** e **Subtotal do carrinho**.
-- **Código do cupom** e **Valor/percentual do cupom**.
-- **Transportadora**, **Código de rastreio** e **Link de rastreio**.
-- **Link de avaliação do pedido**.
-- **Saldo de cashback liberado em dinheiro**, **Cashback do pedido em dinheiro** e **Validade do cashback do pedido**.
+## Onde ficam as mensagens prontas
 
-Veja como fica o modelo pronto **Carrinho abandonado**:
+No menu da esquerda, clique em **Pós-venda** e depois em **Mensagens prontas**. A tela tem uma aba para cada canal: **WhatsApp**, **E-mail**, **SMS** e **RCS**. SMS e RCS aparecem com o selo **Em breve**: ainda não dá para criar mensagens neles.
+
+<img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/lista-de-mensagens-prontas.png" alt="Tela Mensagens prontas da Mizui na aba WhatsApp, com a lista de mensagens, a situação de cada uma na Meta e o botão Cadastrar destacado" />
+
+Na aba **WhatsApp**, cada linha mostra:
+
+- **Mensagem**: o nome e o começo do texto. Os dados do cliente aparecem entre colchetes, como [Primeiro nome do cliente].
+- **Situação**: como está a aprovação na Meta (veja [O que significa cada situação da mensagem na Meta?](#o-que-significa-cada-situação-da-mensagem-na-meta)).
+- **Números**: os números de WhatsApp da loja em que a mensagem foi enviada para aprovação.
+- **Tipo**: **Marketing** ou **Utilidade**, o tipo que a Meta aprovou.
+- **Campanhas e automações**: onde a mensagem está sendo usada.
+
+Use **Buscar mensagem** para achar pelo nome e **Filtros** para ver só uma situação (por exemplo, só as recusadas) ou só um tipo.
+
+## Criar uma mensagem de WhatsApp
+
+<Steps>
+  <Step title="Clicar em Cadastrar">
+    Em **Pós-venda** › **Mensagens prontas**, clique em **Cadastrar**, no canto de cima à direita.
+  </Step>
+  <Step title="Escolher WhatsApp">
+    Na janela **Criar mensagem**, clique em **WhatsApp**.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/escolher-o-canal.png" alt="Janela Criar mensagem com as opções WhatsApp, E-mail, SMS e RCS, e a opção WhatsApp destacada" />
+  </Step>
+  <Step title="Escolher uma mensagem pronta ou começar do zero">
+    A Mizui mostra mensagens já escritas para os casos mais comuns de uma loja virtual. Clique na que mais combina com o que você quer (2), como **Carrinho abandonado**. Se preferir escrever tudo, clique em **Começar do zero** (1).
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/escolher-mensagem-pronta.png" alt="Tela Nova mensagem de WhatsApp com a opção Começar do zero marcada com o número 1 e a mensagem pronta Carrinho abandonado marcada com o número 2" />
+  </Step>
+  <Step title="Dar um nome e escolher o tipo">
+    Em **Nome da mensagem**, escreva um nome fácil de achar, como "Carrinho abandonado" (1). Só você vê esse nome.
+
+    Em **Que tipo de mensagem é esta?** (2), escolha:
+
+    - **Promoções e novidades** (Marketing): ofertas, cupons, lançamentos e convites para comprar.
+    - **Avisos de pedido** (Utilidade): confirmação, envio, entrega e outros avisos de uma compra.
+
+    Na **Prévia**, à direita, você vê como o cliente vai receber a mensagem no celular.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/nome-e-tipo-da-mensagem.png" alt="Cartão Sobre a mensagem com o campo Nome da mensagem marcado com o número 1, as opções Promoções e novidades e Avisos de pedido marcadas com o número 2 e a prévia da mensagem no WhatsApp ao lado" />
+  </Step>
+  <Step title="Escrever o texto e colocar os dados do cliente">
+    Em **Texto**, escreva a mensagem (1). Para colocar o nome do cliente, o número do pedido ou outro dado, clique no dado em **Dados do cliente** (2), logo abaixo do texto. Você também pode digitar `@` no texto para buscar um dado.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/texto-e-dados-do-cliente.png" alt="Cartão Mensagem com o campo Texto marcado com o número 1 e os botões de Dados do cliente, como Primeiro nome do cliente e Código do cupom, marcados com o número 2" />
+
+    Se quiser, escolha um **Cabeçalho** (um título, uma imagem, um vídeo ou um PDF no topo da mensagem) e escreva um **Rodapé** (um texto curto e cinza no fim).
+  </Step>
+  <Step title="Conferir os botões, os números e a saída do marketing">
+    Abra **Botões** para ver ou adicionar botões. A mensagem pronta de carrinho abandonado já vem com o botão **Finalizar compra**, que leva cada cliente ao próprio carrinho.
+
+    Abra **Mais opções** e confira:
+
+    - **Números de WhatsApp** (1): em quais números da loja a mensagem vai valer. O padrão é **Todos os números**.
+    - **Como o cliente sai do marketing?** (2): escolha como o cliente pode pedir para não receber mais. Em mensagens de promoção, escolha **Texto no rodapé** ou o botão **Parar de receber**.
+    - **Idioma**: o idioma em que a mensagem está escrita.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/botoes-numeros-e-descadastro.png" alt="Seções Botões e Mais opções abertas, com Números de WhatsApp marcado com o número 1, as opções de Como o cliente sai do marketing marcadas com o número 2 e o botão Enviar para aprovação marcado com o número 3" />
+  </Step>
+  <Step title="Clicar em Enviar para aprovação">
+    Clique em **Enviar para aprovação** (3). A mensagem vai para a Meta conferir em cada número escolhido.
+  </Step>
+</Steps>
+
+<Tip>
+  Enquanto você escreve, a Mizui guarda um rascunho sozinha ("Rascunho salvo às..."). Se fechar a tela sem querer, o texto continua lá quando você voltar.
+</Tip>
+
+## Como saber se a mensagem foi aprovada
+
+A análise da Meta leva de alguns minutos a 24 horas. Na lista de **Mensagens prontas**, a coluna **Situação** muda sozinha:
+
+- **Em análise**: a Meta ainda está conferindo. É só esperar.
+- **Aprovada**: pronto. A mensagem já aparece para escolher nas campanhas e nas automações.
+- **Recusada**: a Meta não aceitou. Clique na mensagem para ver o motivo e corrigir (veja [O que fazer quando a Meta recusa a mensagem?](#o-que-fazer-quando-a-meta-recusa-a-mensagem)).
+
+Clique numa mensagem aprovada para ver, em **Números e tipo aprovado**, o tipo que a Meta aprovou em cada número e a qualidade da mensagem (**Qualidade alta**, **Qualidade média** ou **Qualidade baixa**). Em **Campanhas e automações**, você vê onde ela está sendo usada.
+
+## O que são os dados do cliente?
+
+Os dados do cliente são espaços na mensagem que a Mizui preenche com as informações de cada cliente na hora do envio. Você escreve "Oi, [Primeiro nome do cliente]!" e a Mariana recebe "Oi, Mariana!".
+
+Alguns dos dados disponíveis:
+
+- **Cliente**: **Primeiro nome do cliente**, **Nome completo do cliente** e **Cidade do cliente**.
+- **Pedido**: **Número do pedido**, **Total do pedido**, **Status do pedido**, **Forma de pagamento**, **Transportadora**, **Código de rastreio**, **Link de rastreio** e **Link de avaliação do pedido**.
+- **Carrinho**: **Link do carrinho** e **Subtotal do carrinho**.
+- **Cupom**: **Código do cupom** e **Valor/percentual do cupom**.
+- **Cashback**: **Saldo de cashback liberado em dinheiro**, **Cashback do pedido em dinheiro** e **Validade do cashback do pedido**.
+- **Produto**: **Nome do produto** e **Link do produto**.
+
+Clique em **Mais**, no fim da lista de dados, para ver todos. Ali também dá para criar um **Dado manual**: um dado que quem envia preenche na hora (na conversa, na campanha ou na automação), como um horário de retirada.
+
+Veja como fica a mensagem pronta **Carrinho abandonado** para uma cliente:
 
 > Oi, Maria! Vimos que você deixou alguns itens no carrinho 🛒
 >
 > O total ficou em R$ 149,90 e seus produtos ainda estão separados. Que tal
 > finalizar agora, antes que acabem?
 
-Você também pode criar um **Dado manual**, que é preenchido por quem envia a mensagem (na conversa, na campanha ou na automação), como um horário de retirada.
+<Note>
+  A Meta tem regras para os dados no texto: comece e termine a mensagem com texto (não com um dado), deixe texto entre dois dados e escreva cerca de 20 letras para cada dado. A tela avisa quando alguma regra não foi seguida.
+</Note>
 
-## Templates já prontos
+## Quais mensagens prontas a Mizui oferece?
 
-Ao criar uma mensagem, você pode partir de um texto pronto e ajustar o que quiser:
+Ao criar uma mensagem, você pode partir de um texto já escrito e mudar o que quiser:
 
 <CardGroup cols={2}>
   <Card title="Carrinho abandonado" icon="cart-shopping">
@@ -52,32 +144,142 @@ Ao criar uma mensagem, você pode partir de um texto pronto e ajustar o que quis
   <Card title="Cashback disponível" icon="coins">
     Lembra o cliente do saldo de cashback que ele tem para usar.
   </Card>
-  <Card title="Cupom e Voltou ao estoque" icon="ticket">
+  <Card title="Cupom de desconto e Voltou ao estoque" icon="ticket">
     Envia um cupom ou avisa quem pediu o avise-me. Para e-mail, há também o
     Novidades da semana.
   </Card>
 </CardGroup>
 
-## Aprovação de templates (WhatsApp)
+## Quais formatos de mensagem de WhatsApp existem?
 
-Toda mensagem de WhatsApp precisa ser **aprovada pela Meta** antes de ser usada em campanhas e automações, inclusive as que partem de um texto pronto. Ao tocar em **Enviar para aprovação**, a mensagem vai para a Meta em cada número de WhatsApp escolhido ([API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api)). A análise leva de alguns minutos a 24 horas, e a situação na lista muda sozinha para **Em análise**, **Aprovada** ou **Recusada**.
+O formato muda como a mensagem aparece no WhatsApp. Ele fica em **Formato**, no cartão **Sobre a mensagem**. Clique em **Trocar** para escolher outro:
 
-- **Recusada**: ajuste o texto e use **Corrigir e reenviar**.
-- **Aprovada**: a Meta não permite mudar o texto. Para alterar, duplique a mensagem e envie a nova versão.
-- **Tipo**: você escolhe **Promoções e novidades** (Marketing) ou **Avisos de pedido** (Utilidade). A Meta confere e pode aprovar com outro tipo, e é o tipo aprovado que define o preço de cada envio.
+| Formato | Para que serve |
+| --- | --- |
+| **Texto e mídia** | Texto com imagem, vídeo ou PDF e botões. Serve para tudo. |
+| **Cupom** | Um botão copia o código do cupom com um toque. |
+| **Localização** | Um mapa com o endereço da loja no topo da mensagem. |
+| **Oferta relâmpago** | Selo de oferta com contagem regressiva até o fim. |
+| **Carrossel** | De 2 a 10 cartões deslizáveis, cada um com foto, texto e botão. |
+| **Pedido de ligação** | Pergunta se a loja pode ligar para o cliente pelo WhatsApp. |
 
-<Note>
-  E-mails não passam por aprovação: depois de salvo, o e-mail já pode ser usado
-  em campanhas e automações. Nas **Conversas**, você só pode enviar texto livre
-  no WhatsApp até 24 horas depois da última mensagem do cliente; fora dessa
-  janela, é preciso usar uma mensagem aprovada.
-</Note>
+Cupom, Oferta relâmpago e Carrossel só são aceitos pela Meta como **Promoções e novidades** (Marketing).
 
-## Boas práticas de copy
+## Quais botões a mensagem de WhatsApp pode ter?
+
+Os botões deixam o cliente agir sem digitar nada. Em **Botões**, clique em **Adicionar botão** e escolha:
+
+- **Resposta rápida**: o cliente toca e a resposta chega no seu WhatsApp.
+- **Link do carrinho**: leva o cliente direto ao carrinho dele.
+- **Link do pedido**: abre a página do pedido do cliente.
+- **Link do site**: abre uma página da loja.
+- **Ligar**: liga para o telefone da loja.
+- **Copiar código**: copia um cupom com um toque (só em promoções).
+
+A mensagem aceita até 3 respostas rápidas. Quando ela já tem todos os botões que a Meta permite, a tela avisa.
+
+## O que significa cada situação da mensagem na Meta?
+
+A situação diz se a mensagem de WhatsApp já pode ser enviada:
+
+| Situação | O que quer dizer |
+| --- | --- |
+| **Rascunho** | Ainda não foi enviada para a Meta. |
+| **Em análise** | A Meta está conferindo. Leva de alguns minutos a 24 horas. |
+| **Em recurso** | Você pediu para a Meta rever uma recusa. |
+| **Aprovada** | Pronta para usar em campanhas e automações. |
+| **Recusada** | A Meta não aceitou. O motivo aparece ao abrir a mensagem. |
+| **Pausada** | Muitos clientes bloquearam ou denunciaram a mensagem. Ela volta sozinha. |
+| **Desativada** | Não pode mais ser enviada. Duplique e reescreva para usar de novo. |
+| **Excluindo** | A mensagem está sendo apagada na Meta. |
+
+A aprovação vale por número: a mesma mensagem pode estar aprovada num número e recusada em outro. Ela só sai pelos números em que foi aprovada.
+
+## O que fazer quando a Meta recusa a mensagem?
+
+Abra a mensagem, leia o motivo, corrija o texto e clique em **Corrigir e reenviar**. O motivo aparece no aviso amarelo **A Meta recusou esta mensagem**, no topo da tela.
+
+<img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/mensagem-recusada.png" alt="Mensagem recusada aberta, com o aviso amarelo A Meta recusou esta mensagem destacado, o motivo informado pela Meta e o formulário para corrigir o texto" />
+
+Os motivos mais comuns são texto curto ou genérico demais, oferta escrita como se fosse aviso de pedido e links que não são da loja.
+
+## Por que não consigo mudar uma mensagem aprovada?
+
+A Meta não deixa mudar o texto de uma mensagem depois de aprovada. Para alterar, abra a mensagem, clique em **Duplicar para editar**, ajuste a cópia e envie a nova versão para aprovação.
+
+Os números da mensagem também ficam fixos depois de criada. Para usar a mensagem em outro número, use **Duplicar para outro número**.
+
+## A Meta pode mudar o tipo da minha mensagem?
+
+Sim. A Meta confere o tipo e pode aprovar a mensagem como **Marketing** mesmo que você tenha pedido **Avisos de pedido** (Utilidade). Quando isso acontece, a mensagem mostra o aviso **Meta mudou para Marketing**.
+
+É o tipo aprovado que define o preço de cada envio, e marketing custa mais que utilidade. Para pagar como utilidade, crie uma nova mensagem só com o aviso do pedido, sem oferta, cupom ou convite para comprar.
+
+## Criar um e-mail
+
+E-mails não passam pela aprovação da Meta: depois de salvo, o e-mail já pode ser usado em campanhas e automações.
+
+<Steps>
+  <Step title="Escolher E-mail">
+    Em **Pós-venda** › **Mensagens prontas**, clique em **Cadastrar** e depois em **E-mail**.
+  </Step>
+  <Step title="Escolher um modelo pronto">
+    Em **Modelos prontos**, escolha um modelo. Use os filtros (**Qualquer loja**, **Pet shop**, **Moda e calçados**, **Beleza** e outros) para ver os que combinam com a sua loja. Para começar do zero, clique em **Em branco**. Em **Seus e-mails** ficam os e-mails que você já criou.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/escolher-modelo-de-email.png" alt="Tela Novo e-mail com a aba Modelos prontos, os filtros por tipo de loja e a galeria de modelos, como Pedido confirmado, Carrinho abandonado e Black Friday" />
+  </Step>
+  <Step title="Ajustar o e-mail no editor">
+    O editor abre com o modelo escolhido. À esquerda ficam os **Blocos** do e-mail (cabeçalho, texto, botão, imagem, produtos, redes sociais, rodapé). Clique num bloco para mudar o texto, a imagem ou o link. Clique em **Estilo do e-mail** para trocar o logo, a cor da marca, a fonte e os cantos.
+
+    Para pôr um bloco novo, clique em **Adicionar bloco** (1). Para ver como fica no computador e no celular, use os ícones no topo ou **Pré-visualizar**. Quando terminar, clique em **Concluir** (2).
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/editor-de-email.png" alt="Editor de e-mail com a lista de blocos à esquerda, o botão Adicionar bloco marcado com o número 1, o e-mail de Black Friday no centro e o botão Concluir marcado com o número 2" />
+  </Step>
+  <Step title="Preencher o assunto e o remetente">
+    Em **Sobre o e-mail**, dê um **Nome da mensagem** (só você vê). Em **Na caixa de entrada** (1), escolha o **Remetente** e escreva o **Assunto** e o **Texto de prévia** (o texto que aparece ao lado do assunto na caixa de entrada). Você pode colocar dados do cliente no assunto com **Dado do cliente**.
+
+    <img src="/images/cashing/recursos/pos-venda/modelos-de-mensagem/assunto-e-remetente-do-email.png" alt="Cartões Sobre o e-mail e Na caixa de entrada, com os campos Remetente, Assunto e Texto de prévia marcados com o número 1 e o botão Salvar e-mail marcado com o número 2" />
+  </Step>
+  <Step title="Testar e salvar">
+    Para receber o e-mail antes de usar, clique em **Enviar teste para mim**, abaixo da prévia. Depois clique em **Salvar e-mail** (2).
+  </Step>
+</Steps>
+
+<Tip>
+  Assuntos curtos (até uns 40 caracteres) aparecem inteiros no celular. No texto de prévia, até uns 90 caracteres cabem na maioria das caixas de entrada. O e-mail inteiro pode ter até 100 KB: use menos imagens se a tela avisar que ficou grande demais.
+</Tip>
+
+Em **Configurações avançadas**, o campo **Responder para** define para qual e-mail vão as respostas dos clientes. Vazio, elas voltam para o remetente.
+
+## Duplicar ou excluir uma mensagem pronta
+
+Na lista, clique no **…** da mensagem:
+
+- **Duplicar**: cria uma cópia ("Cópia de ...") para você ajustar e, no WhatsApp, enviar de novo para aprovação.
+- **Excluir**: a mensagem sai da lista e não pode ser recuperada. Se ela estiver numa campanha ou automação de WhatsApp, a tela avisa, porque elas deixam de enviar essa mensagem. Campanhas e automações que já usam um e-mail guardam uma cópia e continuam funcionando.
+
+## Dicas para escrever mensagens que vendem
 
 - **Comece pelo nome** do cliente. A mensagem soa pessoal e a abertura aumenta.
-- **Uma mensagem, uma ação**. Não tente vender 3 coisas no mesmo template.
+- **Uma mensagem, uma ação**. Não tente vender 3 coisas na mesma mensagem.
 - **Urgência real**, não inventada. A validade verdadeira do cupom funciona melhor que uma pressão falsa.
 - **Texto curto no WhatsApp**. Se passou de 5 linhas no celular, encurte.
 - **Imagem só quando agrega**. Uma boa foto do produto ajuda; um banner genérico atrapalha.
-- **Sempre dê a opção de sair** (descadastro fácil). Em **Como o cliente sai do marketing?**, use o botão **Parar de receber** ou o rodapé "Responda SAIR para não receber mais.". Isso reduz reclamações e protege o número.
+- **Sempre dê a opção de sair**. Em **Como o cliente sai do marketing?**, use o botão **Parar de receber** ou o rodapé "Responda SAIR para não receber mais.". Isso reduz denúncias e protege a qualidade do seu número.
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Campanhas" icon="bullhorn" href="/cashing/recursos/pos-venda/campanhas">
+    Envie a mensagem aprovada para uma segmentação de clientes.
+  </Card>
+  <Card title="Automações" icon="bolt" href="/cashing/recursos/pos-venda/automacoes">
+    Use a mensagem em envios automáticos, como carrinho abandonado.
+  </Card>
+  <Card title="WhatsApp API Oficial" icon="whatsapp" href="/cashing/recursos/pos-venda/whatsapp-api">
+    Conecte o número da loja para a Meta aprovar as mensagens.
+  </Card>
+  <Card title="Descadastramentos" icon="user-minus" href="/cashing/recursos/pos-venda/descadastramentos">
+    Veja quem pediu para não receber mais marketing.
+  </Card>
+</CardGroup>

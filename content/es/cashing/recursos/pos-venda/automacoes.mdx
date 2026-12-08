@@ -1,78 +1,242 @@
 ---
 title: "Automatizaciones"
-description: "Cómo crear automatizaciones en Cashing: flujos de WhatsApp y correo activados por disparadores como carrito abandonado, poscompra y cumpleaños."
+description: "Paso a paso para crear automatizaciones en Mizui: elegir un modelo listo, ajustar el flujo de WhatsApp y correo, activarlo y seguir los resultados."
 ---
 
-Las **Automatizaciones** de Cashing son flujos que envían mensajes solos cada vez que algo pasa en la tienda: un pedido pagado, un carrito abandonado, un Pix que no se pagó o el cumpleaños del cliente. Tú eliges lo que inicia el flujo (el disparador) y lo que pasa después: esperar, enviar un mensaje, dar un cupón o verificar algo. Las automatizaciones están en **Postventa › Automatizaciones**.
+Las **Automatizaciones** de Mizui envían mensajes solas cada vez que algo pasa en la tienda. Armas el camino una vez y Mizui lo repite para cada cliente. Ejemplo: la clienta deja un vestido en el carrito, recibe en el momento un recordatorio por WhatsApp y, si no compra hasta el día siguiente, gana un cupón del 10%.
+
+Las automatizaciones están en el menú **Postventa › Automatizaciones** del panel de Mizui.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/lista-de-automacoes.png" alt="Lista de automatizaciones de Mizui con Carrito abandonado, Giftback y otras, y el botón Registrar destacado" />
+
+## Palabras que aparecen en esta página
+
+- **Automatización** (o **flujo**): el camino completo, de principio a fin.
+- **Disparador**: lo que hace que la persona entre en la automatización. Aparece en el editor como **Cuando**. Ejemplo: "pedido pagado".
+- **Paso**: cada cosa que pasa después del disparador, como esperar 1 día o enviar un mensaje.
+- **Modelo listo**: una automatización ya armada por Mizui, con pasos y textos. Solo la revisas y la activas.
+
+## Antes de empezar
+
+- **Plan con Postventa**, desde el nivel Essencial. Consulta [Planes y cobro](/es/cashing/planos-e-cobranca).
+- **Un canal para enviar los mensajes**:
+  - **WhatsApp**: un número conectado por la [API oficial de Meta](/es/cashing/recursos/pos-venda/whatsapp-api).
+  - **Correo**: un remitente de correo de la tienda.
+- **La tienda integrada a Mizui**, para que los pedidos y carritos lleguen al panel.
+
+## Crear una automatización con un modelo listo
+
+La forma más fácil de empezar es usar un modelo listo. El ejemplo de abajo usa el modelo **Carrito abandonado**, pero los pasos son los mismos para cualquier modelo.
+
+<Steps>
+  <Step title="Abrir las automatizaciones">
+    En el menú de la izquierda, haz clic en **Postventa** y después en **Automatizaciones**.
+  </Step>
+  <Step title="Hacer clic en Registrar">
+    En la esquina superior de la pantalla, haz clic en **Registrar**. Se abre una ventana llamada **Nueva automatización**.
+  </Step>
+  <Step title="Elegir el modelo">
+    En **O empieza con un modelo listo**, haz clic en el modelo que quieres. Para encontrarlo más rápido, escribe el nombre en el campo de búsqueda, por ejemplo "carrito".
+
+    <img src="/images/es/cashing/recursos/pos-venda/automacoes/escolher-modelo-pronto.png" alt="Ventana Nueva automatización con las opciones Empezar de cero y Armar con IA y la lista de modelos listos, con Carrito abandonado destacado" />
+
+    Los modelos están separados en grupos: **Recuperar ventas**, **Pedido y entrega**, **Fidelizar clientes**, **Fechas y momentos**, **Nuevos contactos**, **Instagram** y **Creators**.
+  </Step>
+  <Step title="Revisar el flujo">
+    Mizui abre el editor con todo ya armado. Léelo de arriba abajo: primero el **Cuando** (el disparador), después cada paso.
+
+    <img src="/images/es/cashing/recursos/pos-venda/automacoes/editor-com-modelo-pronto.png" alt="Editor de Mizui con el modelo Carrito abandonado: nombre, aviso Antes de activar, falta y el flujo con disparador, mensaje de WhatsApp y espera" />
+
+    El cuadro amarillo **Antes de activar, falta:** muestra lo que todavía hay que hacer. Normalmente solo falta elegir el número de WhatsApp.
+  </Step>
+  <Step title="Elegir el número de WhatsApp">
+    Haz clic en un paso **Enviar WhatsApp**. En **Número de WhatsApp**, elige el número de la tienda que va a enviar el mensaje. Haz clic en **Guardar**.
+
+    <img src="/images/es/cashing/recursos/pos-venda/automacoes/escolher-numero-do-whatsapp.png" alt="Ventana Enviar un mensaje con el canal WhatsApp marcado y el campo Número de WhatsApp destacado con el número Loja Florescer" />
+
+    Haz lo mismo en cada paso **Enviar WhatsApp** del flujo. Para cambiar el texto, haz clic en **Editar mensaje**. Para usar otro mensaje que ya tienes, haz clic en **Elegir uno listo**.
+  </Step>
+  <Step title="Activar y guardar">
+    Revisa que el interruptor **Activar al guardar** esté activado (morado). Después haz clic en **Guardar automatización**.
+
+    <img src="/images/es/cashing/recursos/pos-venda/automacoes/ligar-e-salvar.png" alt="Editor con el interruptor Activar al guardar activado, marcado con el número 1, y el botón Guardar automatización, marcado con el número 2" />
+  </Step>
+</Steps>
+
+<Note>
+  Los mensajes nuevos de WhatsApp tienen que ser aprobados por Meta (la dueña de WhatsApp). Suele tardar minutos. Mientras tanto, la automatización aparece como **Esperando a Meta** y se activa sola en cuanto Meta la apruebe. Consulta más en [Mensajes listos](/es/cashing/recursos/pos-venda/modelos-de-mensagem).
+</Note>
+
+Si falta algo, el botón aparece como **Guardar desactivada**. La automatización queda guardada, pero solo empieza a funcionar cuando completes lo que falta y la actives.
+
+<Tip>
+  Para empezar, usa los modelos listos de recuperación y recompra: **Carrito abandonado**, **Pago pendiente**, **Hora de volver a comprar** y **Reactivación de clientes** (cupón para quien no compra hace 60 días).
+</Tip>
+
+## Crear una automatización desde cero
+
+Si ningún modelo sirve, haz clic en **Registrar** y elige **Empezar de cero**. Primero eliges el disparador. Después agregas los pasos, uno debajo del otro. La opción **Armar con IA** aparece como **Próximamente**: todavía no está disponible.
 
 ## Disparadores disponibles
 
-El disparador es el **Cuando** del flujo. Solo entra en la automatización quien cumpla el disparador mientras ella está activada, así que los pedidos hechos antes de activarla no entran. Estos son los disparadores más usados en Cashing:
+El disparador es el **Cuando** del flujo. Solo entra en la automatización quien cumpla el disparador mientras ella está activada. Los pedidos hechos antes de activarla no entran. Estos son los disparadores más usados:
 
-- **Estado del pedido**: se activa cuando el pedido cambia al estado elegido: **Pagado**, **Esperando pago** (Pix o boleto generado), **En preparación**, **Embalado**, **Enviado**, **Entregado**, **Retirado** (pedido de retiro que el cliente fue a buscar a la tienda), **Cancelado** o **Carrito abandonado**.
-- **Valor, artículos y forma de pago del pedido**: se activa cuando un pedido se crea o se paga con el valor, la cantidad de artículos o la forma de pago que elegiste.
-- **Mes de cumpleaños**: se activa en el cumpleaños del cliente.
-- **Cliente creado**: se activa cuando se registra un cliente nuevo, ya sea por el panel, por la API, por la captura de prospectos o por una conversación.
-- **Origen del lead** y **Se suscribió por el formulario**: se activan cuando alguien se convierte en lead, por ejemplo por la captura de prospectos o por el formulario de una segmentación.
-- **Producto de vuelta en stock (avísame)**: se activa cuando el producto que el cliente pidió en [Avísame](/es/cashing/recursos/vendas/avise-me) vuelve al stock.
+- **Estado del pedido**: empieza cuando el pedido cambia al estado elegido: **Pagado**, **Esperando pago** (Pix o boleto generado), **En preparación**, **Embalado**, **Enviado**, **Entregado**, **Retirado** (pedido de retiro que el cliente fue a buscar a la tienda), **Cancelado** o **Carrito abandonado**.
+- **Valor, artículos y forma de pago del pedido**: empieza cuando un pedido se crea o se paga con el valor, la cantidad de artículos o la forma de pago que elegiste.
+- **Mes de cumpleaños**: empieza en el cumpleaños del cliente.
+- **Cliente creado**: empieza cuando se registra un cliente nuevo, ya sea por el panel, por la API, por la captura de prospectos o por una conversación.
+- **Origen del lead** y **Se suscribió por el formulario**: empiezan cuando alguien se convierte en lead, por ejemplo por la captura de prospectos o por el formulario de una segmentación.
+- **Producto de vuelta en stock (avísame)**: empieza cuando el producto que el cliente pidió en [Avísame](/es/cashing/recursos/vendas/avise-me) vuelve al stock.
 - **Instagram** (con el Instagram de la tienda conectado): **Comentó en una publicación**, **Comentó en el en vivo**, **Envió una palabra clave por DM**, **Respondió a una historia** y **Mencionó a la tienda en una historia**.
 - **Creators**, para el programa de creators de la tienda: entró al programa, subió de nivel, hizo una venta, quedó sin vender, entre otros.
 
 <Note>
-  El estado **Rechazado** (pago rechazado) no inicia una automatización en Cashing, porque la tienda no informa ese estado. Aun así, puedes usarlo en una verificación (**Si**) en medio del flujo.
+  El estado **Rechazado** (pago rechazado) no inicia una automatización, porque la tienda no le informa ese estado a Mizui. Aun así, puedes usarlo en una verificación (**Si**) en medio del flujo.
 </Note>
 
-## Canales de envío
+## Agregar o cambiar un paso
 
-Cada paso **Enviar un mensaje** de Cashing sale por uno de estos canales:
+En el editor, cada paso es una tarjeta. Para cambiar un paso, haz clic en él. Para poner un paso nuevo, haz clic en el **+** entre dos tarjetas y elige qué pasa después.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/adicionar-etapa.png" alt="Ventana ¿Qué pasa después? con los pasos Esperar un tiempo, Enviar un mensaje, Enviar DM en Instagram, Dar un cupón y Verificar algo (Si)" />
+
+Los pasos son:
+
+- **Esperar un tiempo**: pausa el flujo por minutos, horas, días o semanas.
+- **Enviar un mensaje**: envía un WhatsApp o un correo.
+- **Enviar DM en Instagram**: envía un mensaje directo. Solo aparece disponible con Instagram conectado.
+- **Dar un cupón**: crea un código de descuento solo de esa persona, para usar en los mensajes siguientes. Puede ser **Porcentaje**, **Valor fijo**, **Envío gratis** o **Giftback**.
+- **Verificar algo (Si)**: divide el camino en **Si sí** y **Si no**. Ejemplo: "¿el carrito sigue abandonado?".
+
+Para quitar un paso, haz clic en los tres puntitos de la tarjeta.
+
+## Canales de envío de los mensajes
+
+Cada paso **Enviar un mensaje** sale por uno de estos canales:
 
 - **WhatsApp**, por la [API oficial de Meta](/es/cashing/recursos/pos-venda/whatsapp-api), con una plantilla de mensaje aprobada por Meta en el número que envía.
-- **E-mail**, armado en el editor de correo a partir de un modelo listo o en blanco.
+- **Correo**, armado en el editor de correo a partir de un modelo listo o en blanco.
 
-Un mismo flujo puede combinar pasos de WhatsApp y de correo electrónico. Con Instagram conectado, también tienes los pasos **Enviar DM en Instagram** y **Responder el comentario**. Si el cliente no tiene teléfono o correo electrónico en su registro, omite el paso de ese canal y sigue en el flujo.
+Un mismo flujo puede combinar WhatsApp y correo. Con Instagram conectado, también tienes los pasos **Enviar DM en Instagram** y **Responder el comentario**. Si el cliente no tiene teléfono o correo en su registro, omite el paso de ese canal y sigue en el flujo.
 
-## Cómo funciona un flujo
+## Ejemplo: cómo funciona el modelo Carrito abandonado
 
-Un flujo de Cashing se lee de arriba abajo: primero viene el disparador, después los pasos. Los pasos disponibles son **Esperar un tiempo** (minutos, horas, días o semanas), **Enviar un mensaje**, **Dar un cupón** y **Verificar algo (Si)**, que divide el camino en **Sí** y **No**. Así funciona el modelo listo **Carrito abandonado**:
+Un flujo de Mizui se lee de arriba abajo. Así es el camino del modelo listo **Carrito abandonado**:
 
 <Steps>
   <Step title="Disparador: carrito abandonado">
     El flujo empieza cuando el pedido queda con el estado **Carrito abandonado**.
   </Step>
   <Step title="Enviar el recordatorio por WhatsApp">
-    En ese mismo momento, el cliente recibe un recordatorio con el botón **Terminar compra**, que lo lleva de vuelta al carrito.
+    En el momento, el cliente recibe un recordatorio con el botón **Finalizar compra**, que lo lleva de vuelta al carrito.
   </Step>
-  <Step title="Esperar 1 día">El flujo espera 1 día antes del siguiente paso.</Step>
+  <Step title="Esperar 1 día">El flujo espera 1 día antes del próximo paso.</Step>
   <Step title="Verificar si el carrito sigue abandonado">
-    Si el cliente ya compró, el flujo termina. Si todavía no, el flujo continúa.
+    Si el cliente ya compró, el flujo termina. Si todavía no, el flujo sigue.
   </Step>
   <Step title="Dar un cupón y enviar la oferta">
-    Cashing genera un cupón del 10% exclusivo para ese cliente, válido por 2 días, y envía la oferta por
-    WhatsApp con cuenta regresiva.
+    Mizui genera un cupón del 10% solo para ese cliente, válido por 2 días, y envía la oferta por WhatsApp con cuenta regresiva.
   </Step>
 </Steps>
 
-En el editor, en **Configuración**, ajustas cómo se comporta el flujo: en qué días y horarios pueden salir los mensajes (horario de Brasilia), quién puede entrar de nuevo y si el cliente sale del flujo cuando compra. Ahí también están el plazo de aprobación de los mensajes, con **Revisar antes de enviar**, y la marca de los enlaces con UTM.
+## Ajustar la configuración de la automatización
 
-## Plantillas listas
+En el editor, haz clic en **Configuración** (en el lado izquierdo) para ajustar cómo se comporta el flujo.
 
-Al tocar **Registrar** en **Postventa › Automatizaciones**, puedes elegir entre **Empezar de cero** y **O empieza con un modelo listo**. Los modelos vienen agrupados en **Recuperar ventas**, **Pedido y entrega**, **Fidelizar clientes**, **Fechas y momentos**, **Nuevos contactos**, **Instagram** y **Creators**, y ya traen los pasos y el texto de los mensajes de WhatsApp. Solo tienes que revisar los mensajes, elegir el número de WhatsApp y guardar.
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/configuracoes-da-automacao.png" alt="Editor de la automatización Carrito abandonado con Configuración abierta y la opción Enviar solo en ciertos días y horarios activada" />
 
-Cuando guardas la automatización, los mensajes nuevos de WhatsApp van a Meta para su aprobación. Mientras tanto, la automatización queda en **Esperando a Meta** y se activa sola en cuanto Meta los aprueba. Consulta también [Mensajes listos](/es/cashing/recursos/pos-venda/modelos-de-mensagem).
+- **Enviar solo en ciertos días y horarios**: elige los días y el horario (horario de Brasilia). Así ningún mensaje sale de madrugada. Los mensajes fuera del horario esperan el próximo horario permitido.
+- **Quién puede entrar de nuevo**: **Como lo define el disparador**, **Una sola vez** o **De nuevo después de un tiempo** (tú eliges cuántos días).
+- **Salir del flujo al comprar**: quien haga un pedido pagado sale en el momento y no recibe los próximos mensajes.
+- **Aprobación**: vale para los mensajes con **Revisar antes de enviar** activado. Defines el plazo para aprobar (de 1 a 168 horas) y qué pasa si nadie aprueba: **Omitir el mensaje** o **Sacar del flujo**. Los mensajes en espera quedan en **Aprobaciones**.
+- **Marcar los enlaces con UTM**: marca los enlaces de los mensajes para que las ventas de quien hizo clic aparezcan en los resultados de la automatización. Déjalo activado.
 
-## Métricas de cada flujo
+<Warning>
+  Si editas una automatización con personas en medio del flujo, Mizui avisa cuántas son. Quien está en un paso que elimines sale del flujo. Cambiar una espera no cambia a quien ya está esperando.
+</Warning>
 
-Al abrir una automatización de Cashing, encuentras:
+## Cómo saber si funcionó
 
-- **Resumen**: las ventas (ingresos, pedidos y ticket promedio de los pedidos pagados que vinieron de la automatización, por el enlace con UTM o por su cupón) y los números de WhatsApp (enviados, entrega, lectura, respuestas), del correo electrónico (enviados, entrega, apertura, clics, bajas, fallas) y de los cupones (generados, usados, ventas con cupón).
-- **Día a día**: quién entró y cuánto vendió la automatización cada día.
-- **Lo que hizo cada paso**: cuántas personas pasaron, están esperando, recibieron o fallaron en cada paso.
-- **Historial**: cada persona que entró y dónde está ahora (**En el flujo**, **Terminó**, **Cancelada** o **Con falla**).
+Después de activarla, la automatización aparece en la lista con el estado **Activa**. Para ver los resultados, haz clic en su nombre. La pantalla de la automatización muestra arriba cuántas personas **Entraron**, cuántas están **En el flujo ahora**, los **Mensajes enviados** y la **Conversión** (cuántas compraron). Usa el filtro de período, como **Últimos 30 días**, para cambiar las fechas.
 
-Con estos números, descubres qué flujos venden más y dónde conviene ajustar el mensaje o el tiempo de espera.
+Justo debajo hay cinco pestañas: **Resumen**, **Día a día**, **Lo que hizo cada paso**, **Historial** y **Pedidos**.
+
+### Resumen: cuánto vendió la automatización
+
+La pestaña **Resumen** muestra las ventas que vinieron de la automatización: **Ingresos**, **Pedidos** y **Ticket promedio** (el valor medio de cada pedido), comparados con el período anterior.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/visao-geral-da-automacao.png" alt="Pantalla de la automatización Carrito abandonado con Entraron 412, En el flujo ahora 38, Conversión 23.3% y las ventas de la pestaña Resumen" />
+
+En **De dónde vinieron**, ves si la venta vino **Por enlace (UTM)** (la persona hizo clic en un enlace del mensaje) o **Por cupón** (usó el cupón de la automatización). Un pedido con enlace y cupón cuenta en los dos. El cuadro **Lo que dicen los números** resume lo más importante en frases simples.
+
+Más abajo están los números de cada canal:
+
+- **WhatsApp**: enviados, entrega, lectura, respuestas y fallas en el envío.
+- **Correo**: enviados, entrega, apertura, clics, bajas y fallas.
+- **Cupones**: generados, usados y ventas con cupón.
+
+### Día a día: el resultado de cada día
+
+La pestaña **Día a día** muestra cuántas personas entraron y cuánto vendió la automatización cada día del período.
+
+### Lo que hizo cada paso: dónde se detienen las personas
+
+La pestaña **Lo que hizo cada paso** muestra el flujo con los números de cada paso: cuántos mensajes se enviaron, entregaron y leyeron, cuántos fallaron y cuántas personas están esperando ahora.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/o-que-cada-etapa-fez.png" alt="Pestaña Lo que hizo cada paso con 405 mensajes enviados en el recordatorio, 38 personas esperando y la división Sí 214 y No 153 en la verificación" />
+
+Con estos números, descubres dónde vale la pena ajustar el texto del mensaje o el tiempo de espera.
+
+### Historial: cada persona que entró
+
+La pestaña **Historial** lista cada persona que entró y dónde está ahora:
+
+- **En el flujo**: todavía está pasando por los pasos.
+- **Terminó**: llegó al final.
+- **Cancelada**: salió antes del final, por ejemplo porque compró.
+- **Con falla**: algo salió mal, como un número de WhatsApp inválido.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/historico-de-quem-entrou.png" alt="Pestaña Historial con la lista de clientes, el estado de cada uno y dónde está en el flujo" />
+
+Haz clic en el nombre de una persona para ver todo lo que le pasó, en orden: cuándo entró, cada mensaje (enviado, entregado y leído), cada espera, el cupón que ganó y cuándo terminó.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/linha-do-tempo-do-cliente.png" alt="Ventana Qué pasó con la línea de tiempo de la clienta Juliana Moreira: entró por el carrito abandonado, recibió el recordatorio, esperó 1 día, recibió el cupón y terminó el flujo" />
+
+### Pedidos: las ventas de la automatización
+
+La pestaña **Pedidos** lista los pedidos pagados que vinieron de la automatización, con el cliente y el valor.
+
+## Probar una automatización
+
+El panel de Mizui no tiene un botón de prueba. Para comprobar que la automatización funciona, actívala y sigue a las primeras personas:
+
+1. Abre la automatización y ve a la pestaña **Historial**.
+2. Haz clic en una persona y mira su línea de tiempo. Revisa si los mensajes se entregaron y se leyeron.
+3. Si alguien debería haber entrado y no entró, usa **¿Por qué alguien no entró?** (mira abajo).
 
 <Tip>
-  Para empezar, usa los modelos listos de recuperación y recompra: **Carrito abandonado**, **Pago
-  pendiente**, **Hora de volver a comprar** y **Reactivación de clientes** (cupón para quien no compra
-  hace 60 días).
+  Para ver el mensaje llegando a tu propio celular, haz una compra de prueba en la tienda con tu número de WhatsApp mientras la automatización está activada.
 </Tip>
+
+## ¿Por qué un cliente no entró en la automatización?
+
+Normalmente, el cliente no entró porque cumplió el disparador antes de que se activara la automatización, o porque la automatización estaba apagada. Para descubrir el motivo exacto, abre la automatización, ve a la pestaña **Historial** y haz clic en **¿Por qué alguien no entró?**.
+
+<img src="/images/es/cashing/recursos/pos-venda/automacoes/por-que-alguem-nao-entrou.png" alt="Pestaña Historial con el botón ¿Por qué alguien no entró? destacado" />
+
+Elige el cliente. Mizui muestra qué le pasó en esa automatización, con las mismas reglas del envío. Algunos motivos posibles: **Automatización apagada**, **El disparador no ocurrió**, **Todavía en la cola** y **Pedido anterior a la automatización**.
+
+## ¿Por qué la automatización está Esperando a Meta?
+
+La automatización está **Esperando a Meta** porque tiene un mensaje nuevo de WhatsApp esperando la aprobación de Meta. No tienes que hacer nada: suele tardar minutos, y la automatización se activa sola cuando Meta la aprueba. Si Meta la rechaza, ajusta el texto en [Mensajes listos](/es/cashing/recursos/pos-venda/modelos-de-mensagem).
+
+## ¿Por qué aparece Con falla en el historial?
+
+**Con falla** quiere decir que Mizui no pudo completar un paso para esa persona. El motivo más común es un número de WhatsApp inválido en el registro del cliente. Haz clic en la persona en el **Historial** para ver en qué paso hubo un error.
+
+## Próximos pasos
+
+- [Giftback](/es/cashing/recursos/pos-venda/giftback): devuelve parte de la compra en un cupón con el modelo listo **Giftback**.
+- [Cashback](/es/cashing/recursos/pos-venda/cashback): crea un programa de puntos y avisa al cliente con el modelo **Cashback ganado**.
+- [Mensajes listos](/es/cashing/recursos/pos-venda/modelos-de-mensagem): crea y edita los mensajes de WhatsApp y correo.
+- [API oficial de WhatsApp de Meta](/es/cashing/recursos/pos-venda/whatsapp-api): conecta el número de WhatsApp de la tienda.

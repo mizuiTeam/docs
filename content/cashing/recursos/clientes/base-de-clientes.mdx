@@ -1,156 +1,264 @@
 ---
 title: "Base de clientes"
-description: "Veja e filtre todos os clientes da loja no Cashing, abra a ficha com pedidos e cashback, importe e exporte a base e crie campos personalizados."
+description: "Veja todos os clientes da loja no painel da Mizui: busque, filtre, abra a ficha com pedidos e cashback, cadastre, importe, exporte e crie campos personalizados."
 ---
 
-A base de clientes do Cashing reúne, num lugar só, todos os clientes da loja: os que vêm da plataforma de e-commerce integrada, das ferramentas do Cashing, dos canais de atendimento e das importações. Ela fica em **Clientes › Todos clientes**, e cada cliente tem uma ficha com pedidos, cashback, perfil RFM e dados de contato.
+A base de clientes é a lista de todas as pessoas que já se cadastraram ou compraram na sua loja. Ela junta, num lugar só, quem veio da loja virtual, do WhatsApp, dos formulários e das planilhas que você importou.
 
-## De onde vêm os clientes da base?
+Por exemplo: a Larissa comprou 6 vezes na loja. Na base de clientes da Mizui você vê quanto ela já gastou, quantos pontos de cashback tem e quando comprou pela última vez.
 
-Os clientes chegam ao Cashing sozinhos, pela loja integrada e pelas ferramentas que coletam contatos, ou entram por importação e cadastro manual. A coluna **Origem** mostra por onde cada cadastro chegou:
+## Antes de começar
+
+- Tenha acesso ao painel da Mizui com permissão para ver clientes.
+- Conecte a sua loja virtual: os clientes dela entram sozinhos na base.
+- Para importar, deixe a planilha pronta em **.xlsx**, **.xls** ou **.csv**.
+
+## Abrir a lista de clientes
+
+A lista fica em **Clientes › Todos clientes**. Cada linha é um cliente.
+
+<img src="/images/cashing/recursos/clientes/base-de-clientes/lista-de-clientes.png" alt="Lista de clientes do painel com 8.412 clientes, as colunas Cliente, Origem, Perfil, Cadastro, Pedidos, Pontos e Total gasto, e o botão Cadastrar em destaque" />
+
+O que cada coluna mostra:
+
+| Coluna | O que é |
+| --- | --- |
+| **Cliente** | Nome e e-mail. Sem e-mail, aparece o telefone. |
+| **Origem** | Por onde o cliente chegou (veja abaixo). |
+| **Perfil** | O perfil RFM: um selo que diz se o cliente compra muito, sumiu ou é novo. Veja a [Matriz RFM](/cashing/recursos/metricas/visao-geral#analisar-os-clientes-na-matriz-rfm). |
+| **Cadastro** | Quando o cliente entrou na base. |
+| **Pedidos** | Quantos pedidos ele fez. |
+| **Pontos** | O saldo de pontos de cashback. |
+| **Total gasto** | Quanto ele já gastou na loja. |
+
+O total de clientes aparece acima da lista.
+
+### De onde vêm os clientes da base?
+
+Os clientes chegam sozinhos, pela loja integrada e pelas ferramentas que coletam contatos, ou entram por importação e cadastro manual. A coluna **Origem** mostra por onde cada cadastro chegou:
 
 - **Loja**: veio da plataforma de e-commerce integrada.
-- **Cashback**, **Avaliações**, **Captura de leads**, **Avise-me**, **Provador virtual** e **Formulário de inscrição**: veio de uma ferramenta do Cashing.
+- **Cashback**, **Avaliações**, **Captura de leads**, **Avise-me**, **Provador virtual** e **Formulário de inscrição**: veio de uma ferramenta da Mizui. A lista pode mostrar o nome do item, como o pop-up ou o produto de onde o cliente veio.
 - **Creaty**, **WhatsApp** e **Instagram**: veio desses canais.
 - **Importação**: entrou por planilha.
 - **Cadastro manual**: alguém da equipe cadastrou no painel.
 
-## A lista de clientes
+## Buscar e filtrar clientes
 
-Em **Clientes › Todos clientes**, a lista mostra o **Cliente** (nome e e-mail, ou o telefone quando não há e-mail), a **Origem**, o **Perfil** RFM, a data de **Cadastro**, os **Pedidos**, os **Pontos** de cashback e o **Total gasto**. O total de clientes aparece acima da lista.
+<Steps>
+  <Step title="Buscar pelo nome, e-mail ou telefone">
+    Escreva no campo **Buscar por cliente**. A lista mostra só quem combina com o que você escreveu.
+  </Step>
+  <Step title="Abrir os filtros">
+    Toque em **Filtros**. Abre um painel do lado direito.
+  </Step>
+  <Step title="Escolher os filtros">
+    Use **De onde veio o cliente?** para separar pela origem e **Data de cadastro** para escolher um período. Em **Mais filtros**, toque em **Adicionar filtro** para filtrar por total gasto, perfil RFM, formulário de inscrição, campos personalizados e os outros critérios das [segmentações](/cashing/recursos/clientes/segmentacoes).
+  </Step>
+  <Step title="Ver o resultado">
+    Toque em **Ver resultados**. O botão mostra quantos clientes vão aparecer. Para recomeçar, toque em **Limpar filtros**.
+  </Step>
+</Steps>
 
-### Buscar, filtrar e ordenar os clientes
+<img src="/images/cashing/recursos/clientes/base-de-clientes/filtros-da-lista.png" alt="Painel Filtros aberto ao lado da lista de clientes, com De onde veio o cliente?, Data de cadastro, Mais filtros com o botão Adicionar filtro e os botões Limpar filtros e Ver 8412 resultados" />
 
-- **Buscar por cliente**: procura por nome, e-mail ou telefone.
-- **De onde veio o cliente?**: separa a lista pela origem do cadastro.
-- **Data de cadastro**: períodos prontos ou datas escolhidas.
-- **Mais filtros**: total gasto, perfil RFM, formulário de inscrição, campos personalizados e os demais critérios das [segmentações](/cashing/recursos/clientes/segmentacoes). O cliente precisa atender a todos os filtros escolhidos.
-
-A lista pode ser ordenada por **Mais recentes**, **Mais antigos**, **Maior total gasto**, **Menor total gasto**, **Mais pedidos**, **Compra mais recente**, **Nome (A–Z)** e **Nome (Z–A)**. A busca, os filtros e a ordem ficam no endereço da página: um link copiado abre a lista do mesmo jeito.
+O cliente precisa atender a todos os filtros escolhidos para aparecer.
 
 <Note>
   **Mais filtros** está disponível nos planos com Pós-venda.
 </Note>
 
+### Ordenar a lista de clientes
+
+A lista pode ser ordenada por **Mais recentes**, **Mais antigos**, **Maior total gasto**, **Menor total gasto**, **Mais pedidos**, **Compra mais recente**, **Nome (A–Z)** e **Nome (Z–A)**.
+
+<Tip>
+  A busca, os filtros e a ordem ficam no endereço da página. Copie o link e mande para alguém da equipe: a lista abre do mesmo jeito para ela.
+</Tip>
+
 ### Ações de cada cliente na lista
 
-O menu de cada linha tem **Ver detalhes** (abre a ficha), **Editar**, **Enviar mensagem** (abre a conversa no WhatsApp numa nova aba, quando o cliente tem telefone) e **Excluir cliente**. A exclusão é irreversível e só aparece para quem tem permissão de excluir clientes.
+O menu **…** no fim de cada linha tem:
 
-## Como cadastrar um cliente manualmente
+- **Ver detalhes**: abre a ficha do cliente.
+- **Editar**: abre o cadastro.
+- **Enviar mensagem**: abre a conversa no WhatsApp numa nova aba, quando o cliente tem telefone.
+- **Excluir cliente**: apaga o cliente. Não pode ser desfeito e só aparece para quem tem permissão de excluir clientes.
+
+## Cadastrar um cliente à mão
+
+Use o cadastro manual para quem comprou fora da loja virtual, por exemplo numa feira ou pelo telefone.
 
 <Steps>
-  <Step title="Abrir o cadastro">
-    Em **Clientes › Todos clientes**, toque em **Cadastrar**.
+  <Step title="Tocar em Cadastrar">
+    Em **Clientes › Todos clientes**, toque em **Cadastrar**, no topo da tela.
   </Step>
   <Step title="Preencher quem é e o contato">
-    Em **Quem é**, preencha o **Nome** (pelo menos 3 letras) e o **E-mail**. Em **Contato**,
-    preencha o **Telefone / WhatsApp**; para número de outro país, comece com + e o código (ex.:
-    +351). É obrigatório informar o telefone ou o e-mail.
+    Em **Quem é**, preencha o **Nome** (pelo menos 3 letras) e o **E-mail**. Em **Contato**, preencha o **Telefone / WhatsApp**. Para número de outro país, comece com + e o código do país (ex.: +351). É obrigatório informar o telefone ou o e-mail.
   </Step>
   <Step title="Completar as informações opcionais">
-    Em **Mais informações**, preencha, se quiser, **CPF ou CNPJ**, **Data de nascimento** e
-    **Gênero** (sem escolher, o Cashing deduz pelo primeiro nome). Preencha também os **Campos
-    personalizados** da loja.
+    Em **Mais informações**, preencha, se quiser, **CPF ou CNPJ**, **Data de nascimento** e **Gênero**. Sem gênero escolhido, a Mizui deduz pelo primeiro nome. Preencha também os **Campos personalizados** da loja.
   </Step>
   <Step title="Salvar o cliente">
-    Toque em **Cadastrar cliente**. O cliente entra na lista com a origem **Cadastro manual**.
+    Toque em **Cadastrar cliente**.
   </Step>
 </Steps>
 
+<img src="/images/cashing/recursos/clientes/base-de-clientes/formulario-de-cadastro.png" alt="Tela Novo cliente com as seções Quem é, Contato, Mais informações e Campos personalizados preenchidas e o botão Cadastrar cliente em destaque" />
+
 <Warning>
-  O e-mail identifica o cliente no Cashing e não pode ser alterado depois do cadastro. Na edição,
-  os outros dados continuam editáveis.
+  O e-mail identifica o cliente na Mizui e não pode ser alterado depois do cadastro. Os outros dados continuam editáveis.
 </Warning>
 
-## A ficha do cliente
+### Como saber se o cadastro deu certo
 
-Para abrir a ficha, toque no cliente em **Clientes › Todos clientes**. No topo ficam o nome, o e-mail (com botão para copiar), o selo do perfil RFM com uma dica do que fazer com aquele cliente e a data em que ele se tornou cliente. O botão **Editar** abre o cadastro, e o menu "…" tem **Enviar mensagem**, **Adicionar Pontos** e **Excluir cliente**.
+O cliente aparece no topo da lista, com a origem **Cadastro manual**. Busque pelo nome dele para conferir.
+
+## Ver a ficha do cliente
+
+A ficha reúne tudo sobre um cliente: quanto gastou, o que comprou, os pontos e os dados de contato.
+
+<Steps>
+  <Step title="Encontrar o cliente">
+    Em **Clientes › Todos clientes**, busque o cliente pelo nome, e-mail ou telefone.
+  </Step>
+  <Step title="Abrir a ficha">
+    Toque no nome do cliente.
+  </Step>
+</Steps>
+
+<img src="/images/cashing/recursos/clientes/base-de-clientes/ficha-do-cliente.png" alt="Ficha da cliente Larissa Almeida com o selo Campeão, os números Total gasto, Pedidos, Ticket médio, Pontos disponíveis e Última compra, o gráfico Comportamento de compra e o Perfil RFM" />
+
+No topo ficam o nome, o e-mail (com botão para copiar), o selo do perfil RFM com uma dica do que fazer com aquele cliente e a data em que ele se tornou cliente. Logo abaixo aparecem **Total gasto**, **Pedidos**, **Ticket médio** (quanto ele gasta, em média, por pedido), **Pontos disponíveis** e **Última compra**. O botão **Editar** abre o cadastro, e o menu **…** tem **Enviar mensagem**, **Adicionar Pontos** e **Excluir cliente**.
 
 A ficha tem quatro abas:
 
 | Aba | O que mostra |
 | --- | --- |
-| **Visão geral** | **Última compra**, **Pedidos** e **Total gasto** (só pedidos pagos), **Ticket médio**, **Pontos disponíveis**, o gráfico **Comportamento de compra**, o **Perfil RFM**, as **Previsões**, as **Preferências** e os **Campos personalizados**. |
+| **Visão geral** | O gráfico **Comportamento de compra**, o **Perfil RFM**, as **Preferências**, as **Previsões** e os **Campos personalizados**. Total gasto e pedidos contam só pedidos pagos. |
 | **Pedidos** | Os pedidos do cliente, com status e valor, e busca por produto. Ao tocar num pedido, o **Histórico do pedido** mostra onde ele está, quanto tempo levou cada etapa e a linha do tempo. |
 | **Cashback** | **Pontos disponíveis**, **Pontos futuros** e o **Extrato de cashback**, com o botão **Adicionar Pontos**. |
 | **Dados** | Os dados de cadastro e de contato. |
 
+### Ver os pontos de cashback do cliente
+
+Na ficha, toque na aba **Cashback**. O extrato mostra cada ponto que entrou e saiu: compras, avaliações, resgates e pontos dados à mão. Use os filtros **Todos**, **Disponíveis**, **Futuro**, **Utilizado** e **Expirados** para ver só uma parte.
+
+<img src="/images/cashing/recursos/clientes/base-de-clientes/ficha-aba-cashback.png" alt="Aba Cashback da ficha do cliente com Pontos disponíveis, Pontos futuros, os filtros do extrato e o botão Adicionar Pontos" />
+
+Para dar pontos de presente, toque em **Adicionar Pontos**. Os pontos funcionam como o [Cashback](/cashing/recursos/pos-venda/cashback) da loja.
+
 ### O que são as Previsões e as Preferências do cliente?
 
-As **Previsões** mostram o que esperar do cliente pelo histórico de compras: quanto ele ainda deve gastar (LTV previsto), o risco de parar de comprar (baixo, médio ou alto), de quanto em quanto tempo costuma comprar e a data esperada da próxima compra. Elas aparecem quando a loja tem o histórico de pedidos sincronizado e calculado.
+As **Previsões** mostram o que esperar do cliente pelo histórico de compras: quanto ele ainda deve gastar (LTV previsto, ou seja, o valor que ele deve deixar na loja daqui em diante), o risco de parar de comprar (baixo, médio ou alto), de quanto em quanto tempo costuma comprar e a data esperada da próxima compra. Elas aparecem quando a loja tem o histórico de pedidos sincronizado e calculado.
 
 As **Preferências** mostram as categorias e os produtos que o cliente mais compra, considerando só compras pagas.
 
 <Note>
-  O **Perfil RFM** e as **Preferências** estão no plano Escala e nos planos com Pós-venda. Fora
-  deles, a ficha mostra o aviso **Disponível nos planos com inteligência de clientes**. A aba
-  **Cashback** depende do [Cashback](/cashing/recursos/pos-venda/cashback), que faz parte dos
-  planos com Pós-venda.
+  O **Perfil RFM** e as **Preferências** estão no plano Escala e nos planos com Pós-venda. Fora deles, a ficha mostra o aviso **Disponível nos planos com inteligência de clientes**. A aba **Cashback** depende do [Cashback](/cashing/recursos/pos-venda/cashback), que faz parte dos planos com Pós-venda.
 </Note>
 
-## Como importar a base de clientes para o Cashing?
+## Como importar a base de clientes para a Mizui?
 
-Você importa clientes enviando uma planilha **.xlsx**, **.xls** ou **.csv** pelo menu "…" da lista de clientes.
+Você importa clientes enviando uma planilha **.xlsx**, **.xls** ou **.csv** pelo menu **…** da lista de clientes. É o jeito mais rápido de trazer os clientes que você já tinha em outro sistema.
 
 <Steps>
-  <Step title="Abrir a importação">
-    Em **Clientes › Todos clientes**, abra o menu "…" no topo da tela e toque em **Importar**. Se
-    precisar, use **Baixar planilha modelo**.
+  <Step title="Abrir o menu Mais ações">
+    Em **Clientes › Todos clientes**, toque no botão **…** no topo da tela e escolha **Importar**.
+  </Step>
+  <Step title="Baixar a planilha modelo, se precisar">
+    Na janela **Importar clientes**, toque em **Baixar planilha modelo** para ver como montar o arquivo.
   </Step>
   <Step title="Enviar a planilha">
     Toque em **Escolha a planilha** ou arraste o arquivo para a janela.
   </Step>
   <Step title="Conferir as colunas">
-    O Cashing reconhece sozinho as colunas com nomes comuns. Em **Ajustar colunas**, indique qual
-    coluna corresponde a cada campo ou marque **Não importar**. Para conferir os dados, use **Ver as
-    primeiras linhas**.
+    A Mizui reconhece sozinha as colunas com nomes comuns. Em **Ajustar colunas**, indique qual coluna corresponde a cada campo ou marque **Não importar**. Para conferir os dados, use **Ver as primeiras linhas**.
   </Step>
   <Step title="Importar os clientes">
-    Toque em **Importar** (o botão mostra quantas linhas vão entrar). A importação continua em segundo
-    plano: você pode fechar a janela com **Fechar e continuar depois**.
+    Toque em **Importar**. O botão mostra quantas linhas vão entrar. A importação continua em segundo plano: você pode fechar a janela com **Fechar e continuar depois**.
   </Step>
 </Steps>
 
-A planilha aceita **Nome do cliente**, **E-mail**, **Telefone**, **CPF / CNPJ**, **Gênero**, **Aniversário**, **Saldo de pontos** e **Expiração dos pontos**. Cada linha precisa ter pelo menos um e-mail válido ou um telefone válido. Um cliente que já está na base não é duplicado: os pontos da planilha são somados ao saldo dele, e um campo vazio na planilha não apaga o dado já salvo.
+<img src="/images/cashing/recursos/clientes/base-de-clientes/menu-mais-acoes.png" alt="Menu do botão de mais ações aberto na lista de clientes, com as opções Importar, Exportar e Customização e Importar em destaque" />
 
-Quando a importação termina como **Concluída com erros**, toque em **Ver erros** para ver a linha e o motivo de cada erro.
+<img src="/images/cashing/recursos/clientes/base-de-clientes/importar-planilha.png" alt="Janela Importar clientes com a área Escolha a planilha, os formatos aceitos e o link Baixar planilha modelo" />
+
+A planilha aceita **Nome do cliente**, **E-mail**, **Telefone**, **CPF / CNPJ**, **Gênero**, **Aniversário**, **Saldo de pontos** e **Expiração dos pontos**. Cada linha precisa ter pelo menos um e-mail válido ou um telefone válido.
+
+Um cliente que já está na base não é duplicado: os pontos da planilha são somados ao saldo dele, e um campo vazio na planilha não apaga o dado já salvo.
+
+### Como saber se a importação deu certo
+
+Quando termina, a importação aparece como concluída e os clientes entram na lista com a origem **Importação**. Se ela terminar como **Concluída com erros**, toque no botão que mostra os erros (por exemplo, **Ver 3 erros**) para ver a linha e o motivo de cada um. Corrija essas linhas na planilha e importe de novo: quem já entrou não é duplicado.
 
 ## Como exportar a lista de clientes?
 
-Em **Clientes › Todos clientes**, aplique os filtros que quiser, abra o menu "…" e toque em **Exportar**. A planilha sai com os filtros da tela; sem filtros, traz todos os clientes. Em **Escolher colunas**, marque as que quiser entre **Cliente**, **Email**, **Telefone**, **Origem**, **Total gasto** e **Data de nascimento**. Em alguns minutos, o arquivo .xlsx chega no e-mail de quem pediu.
+Você exporta pelo menu **…** da lista, e a planilha chega por e-mail em alguns minutos.
+
+<Steps>
+  <Step title="Filtrar a lista, se quiser">
+    Em **Clientes › Todos clientes**, aplique os filtros que quiser. A planilha sai com os filtros da tela; sem filtros, traz todos os clientes.
+  </Step>
+  <Step title="Abrir a exportação">
+    Toque no botão **…** no topo da tela e escolha **Exportar**.
+  </Step>
+  <Step title="Escolher as colunas">
+    Na janela **Exportar clientes**, toque em **Escolher colunas** e marque as que quiser entre **Cliente**, **Email**, **Telefone**, **Origem**, **Total gasto** e **Data de nascimento**. Para mudar os filtros, use **Editar filtros**.
+  </Step>
+  <Step title="Exportar">
+    Toque em **Exportar**. O arquivo .xlsx chega no e-mail de quem pediu.
+  </Step>
+</Steps>
+
+<img src="/images/cashing/recursos/clientes/base-de-clientes/exportar-clientes.png" alt="Janela Exportar clientes com os filtros aplicados, as opções Editar filtros e Escolher colunas e o botão Exportar" />
 
 <Note>
-  Exportar clientes está disponível a partir do plano Elite e exige a permissão de exportar
-  clientes na equipe.
+  Exportar clientes está disponível a partir do plano Elite e exige a permissão de exportar clientes na equipe.
 </Note>
 
 ## Pedir a data de aniversário no checkout
 
-Em **Clientes › Todos clientes**, abra o menu "…" e toque em **Customização**. Ligue **Coletar data de aniversário no Checkout** e, em **Nome do campo personalizado**, escreva como o campo aparece para o cliente (até 50 caracteres). A data de nascimento alimenta, por exemplo, a segmentação **Aniversariantes do mês**.
+Com essa opção, o checkout da loja pergunta a data de nascimento do cliente. Ela alimenta, por exemplo, a segmentação **Aniversariantes do mês**.
+
+<Steps>
+  <Step title="Abrir a Customização">
+    Em **Clientes › Todos clientes**, toque no botão **…** e escolha **Customização**.
+  </Step>
+  <Step title="Ligar a coleta">
+    Ligue **Coletar data de aniversário no Checkout**.
+  </Step>
+  <Step title="Dar nome ao campo">
+    Em **Nome do campo personalizado**, escreva como o campo aparece para o cliente (até 50 caracteres) e toque em **Salvar**.
+  </Step>
+</Steps>
 
 ## Campos personalizados
 
-Os campos personalizados guardam em cada cliente dados que o cadastro padrão não tem, como tamanho, estilo preferido ou data da assinatura. Eles aparecem na ficha do cliente e podem ser usados como filtro da lista, critério de segmentação e pergunta do formulário de inscrição, além de poderem ser lidos pela API. Ficam em **Clientes › Campos personalizados** e estão disponíveis nos planos com Pós-venda.
+Os campos personalizados guardam em cada cliente dados que o cadastro padrão não tem, como tamanho, estilo preferido ou data da assinatura.
+
+Eles aparecem na ficha do cliente e podem ser usados como filtro da lista, critério de segmentação e pergunta do formulário de inscrição. Também podem ser lidos pela API. Ficam em **Clientes › Campos personalizados** e estão disponíveis nos planos com Pós-venda.
+
+<img src="/images/cashing/recursos/clientes/base-de-clientes/campos-personalizados.png" alt="Tela Campos personalizados com seis campos, como Tamanho, Estilo preferido e Aceita novidades por WhatsApp, o contador 6 de 200 campos e o botão Cadastrar em destaque" />
 
 ### Como criar um campo personalizado
 
 <Steps>
-  <Step title="Abrir um campo novo">
-    Em **Clientes › Campos personalizados**, toque em **Novo campo**.
+  <Step title="Tocar em Cadastrar">
+    Em **Clientes › Campos personalizados**, toque em **Cadastrar**. Abre a tela **Novo campo**.
   </Step>
   <Step title="Dar o nome e escolher o tipo">
-    Preencha o **Nome** (como o campo aparece no cliente e na segmentação) e escolha **O que o campo
-    guarda?**.
+    Preencha o **Nome**, que é como o campo aparece no cliente e na segmentação. Depois escolha **O que o campo guarda?** (veja os tipos na tabela abaixo).
   </Step>
   <Step title="Completar as opções e a descrição">
-    Nos tipos **Lista** e **Várias opções**, adicione as **Opções**. Se quiser, escreva uma
-    **Descrição**, que aparece como dica no cadastro do cliente. O **Identificador**, usado pela API,
-    é gerado a partir do nome.
+    Nos tipos **Lista** e **Várias opções**, adicione as **Opções**. Se quiser, escreva uma **Descrição**, que aparece como dica no cadastro do cliente. O **Identificador**, usado pela API, é gerado a partir do nome.
   </Step>
   <Step title="Criar o campo">
-    Toque em **Criar campo**. O campo passa a aparecer na ficha e no cadastro de todos os clientes.
+    Toque em **Criar campo**.
   </Step>
 </Steps>
+
+<img src="/images/cashing/recursos/clientes/base-de-clientes/novo-campo-personalizado.png" alt="Tela Novo campo com Nome, os tipos de O que o campo guarda?, Descrição, Identificador e o botão Criar campo em destaque" />
 
 | Tipo | Para que serve |
 | --- | --- |
@@ -163,9 +271,31 @@ Os campos personalizados guardam em cada cliente dados que o cadastro padrão n�
 
 Cada loja pode criar até 200 campos personalizados, e cada campo de lista aceita até 100 opções. O nome tem até 120 caracteres e a descrição, até 500.
 
+**Como saber se deu certo:** o campo entra na lista de **Campos personalizados** e passa a aparecer na ficha e no cadastro de todos os clientes.
+
 ### Posso mudar ou excluir um campo personalizado?
 
-Você pode mudar o nome, a descrição e as opções, mas não o tipo nem o identificador, porque os valores já salvos e as segmentações dependem deles. Para trocar o tipo, crie um campo novo. Ao excluir um campo, o valor dele sai de todos os clientes e a exclusão não pode ser desfeita. Antes de confirmar, o Cashing mostra **Onde este campo está em uso**: quantos clientes têm o campo preenchido e quais segmentações filtram por ele.
+Você pode mudar o nome, a descrição e as opções, mas não o tipo nem o identificador, porque os valores já salvos e as segmentações dependem deles. Para trocar o tipo, crie um campo novo.
+
+Ao excluir um campo, o valor dele sai de todos os clientes e a exclusão não pode ser desfeita. Antes de confirmar, a Mizui mostra **Onde este campo está em uso**: quantos clientes têm o campo preenchido e quais segmentações filtram por ele.
+
+## Problemas comuns
+
+### Por que não consigo mudar o e-mail do cliente?
+
+O e-mail não muda porque é ele que identifica o cliente na Mizui: pedidos, pontos e mensagens ficam ligados a ele. Os outros dados, como nome, telefone e data de nascimento, você muda em **Editar**.
+
+### Por que não aparece a opção Exportar?
+
+A opção **Exportar** só aparece para quem tem a permissão de exportar clientes. Peça a quem administra a conta para liberar essa permissão na equipe. Se a opção aparece, mas abre um convite para mudar de plano, é porque exportar clientes está disponível a partir do plano Elite.
+
+### Por que não consigo usar Mais filtros?
+
+**Mais filtros** faz parte dos planos com Pós-venda. Nos outros planos, ao tocar em **Adicionar filtro**, a Mizui mostra os planos que liberam esse recurso. Você ainda pode buscar e filtrar pela origem e pela data de cadastro.
+
+### Por que um cliente aparece sem perfil?
+
+O perfil RFM só é calculado para quem tem pelo menos uma compra paga. Clientes que só se cadastraram, sem comprar, ficam sem o selo na coluna **Perfil**.
 
 ## Próximos passos
 
@@ -174,7 +304,7 @@ Você pode mudar o nome, a descrição e as opções, mas não o tipo nem o iden
     Agrupe clientes por regras e use o grupo nas campanhas.
   </Card>
   <Card title="Métricas" icon="chart-line" href="/cashing/recursos/metricas/visao-geral">
-    Acompanhe faturamento, recompra e quanto o Cashing trouxe.
+    Acompanhe faturamento, recompra e o que a Mizui trouxe para a loja.
   </Card>
   <Card title="Cashback" icon="wallet" href="/cashing/recursos/pos-venda/cashback">
     Configure os pontos que aparecem na ficha do cliente.

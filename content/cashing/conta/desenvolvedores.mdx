@@ -1,58 +1,73 @@
 ---
 title: "Tokens de API e webhooks"
-description: "Crie tokens de API com permissões sob medida e webhooks que avisam seu ERP ou CRM quando um pedido ou cliente muda no Cashing, com assinatura e reenvio."
+description: "Crie tokens de API com permissões sob medida e webhooks que avisam seu ERP ou CRM quando um pedido ou cliente muda na Mizui, com assinatura e reenvio."
 ---
 
-A área **Desenvolvedores** do Cashing conecta sistemas próprios, ERPs, PDVs e agentes de IA aos dados da loja. Ela fica em **Conta pessoal › Desenvolvedores**, com duas telas:
+A área **Desenvolvedores** liga outros sistemas da sua loja aos dados da Mizui: um ERP (o sistema de gestão), um PDV (o caixa da loja física), uma planilha ou um assistente de IA. Por exemplo: o seu ERP pode receber um aviso na hora em que um pedido é pago, sem ninguém digitar nada.
 
-- **Tokens de API**: as chaves que dão acesso à API do Cashing, com as permissões que você escolher.
-- **Webhooks**: avisos automáticos que o Cashing envia ao seu sistema quando um pedido, um cliente ou um cupom muda.
+Ela fica em **Conta pessoal**, no grupo **Desenvolvedores**, com duas telas:
+
+- **Tokens de API**: as chaves que um sistema usa para ler e gravar dados da loja na Mizui. Funcionam como uma senha de sistema, com as permissões que você escolher.
+- **Webhooks**: avisos automáticos que a Mizui envia ao seu sistema quando um pedido, um cliente ou um cupom muda.
 
 As duas telas têm o botão **Documentação**, que abre a documentação para desenvolvedores em [dev.mizui.com.br](https://dev.mizui.com.br), com guias, exemplos e a referência da API e dos webhooks.
 
+<Tip>
+  Quase sempre quem usa o token ou o webhook é a pessoa ou a empresa que cuida
+  do seu sistema. O seu papel é criar o token ou o webhook no painel e entregar
+  o que a tela mostra para ela, de forma segura.
+</Tip>
+
+## Antes de começar
+
+- **Ser dono ou administrador.** A área **Desenvolvedores** é só para o dono e os administradores (veja a próxima seção).
+- **Plano com Pós-venda.** A área faz parte dos planos com o **Pós-venda**.
+- **Para um webhook**: o endereço do sistema que vai receber os avisos, que quem cuida do sistema informa.
+
 ## Quem tem acesso à área Desenvolvedores?
 
-A área **Desenvolvedores** do Cashing é só para o dono e os administradores da conta e faz parte dos planos com o **Pós-venda**. Membros da equipe não a veem no menu, mesmo com todas as áreas liberadas, porque quem cria tokens e webhooks consegue dar a si mesmo mais acesso do que tem. Veja os papéis em [Equipe e permissões](/cashing/conta/equipe-e-permissoes).
+Só o dono e os administradores da conta, nos planos com o **Pós-venda**. Membros da equipe não veem a área no menu, mesmo com todas as áreas liberadas, porque quem cria tokens e webhooks consegue dar a si mesmo mais acesso do que tem. Veja os papéis em [Equipe e permissões](/cashing/conta/equipe-e-permissoes).
 
 ## Criar um token de API
 
-O token de API é a chave que um sistema externo usa para ler e gravar dados da sua loja no Cashing.
-
 <Steps>
-  <Step title="Abrir os tokens de API">
-    Vá em **Conta pessoal › Desenvolvedores › Tokens de API** e clique em
-    **Criar token**.
+  <Step title="Clicar em Criar token">
+    Clique na sua foto, no pé do menu, e depois em **Tokens de API**, no grupo **Desenvolvedores**. Na tela, clique em **Criar token**.
+
+    <img src="/images/cashing/conta/desenvolvedores/tokens-de-api.png" alt="Tela Tokens de API com a lista de tokens da loja e o botão Criar token destacado no canto superior direito" />
   </Step>
-  <Step title="Dar um nome ao token">
-    Em **Nome**, escreva algo que mostre onde o token é usado, como o nome do
-    ERP (de 2 a 80 caracteres).
+  <Step title="Dar um nome e escolher o que a integração pode fazer">
+    Em **Nome**, escreva algo que mostre onde o token é usado, como o nome do ERP (de 2 a 80 caracteres). Em **O que a integração pode fazer?**, clique em **Só ler**, **Ler e gravar** ou **Escolher** (veja as diferenças abaixo).
+
+    <img src="/images/cashing/conta/desenvolvedores/novo-token.png" alt="Tela Novo token de API com o nome ERP da loja no campo Nome, marcado como 1, e a opção Ler e gravar marcada como 2" />
   </Step>
-  <Step title="Escolher o que a integração pode fazer">
-    Em **O que a integração pode fazer?**, escolha **Só ler**, **Ler e gravar**
-    ou **Escolher** (veja as diferenças abaixo).
+  <Step title="Escolher a validade e clicar em Criar token">
+    Clique em **Validade** para abrir as opções. Em **Por quanto tempo o token vale?**, escolha 30, 90 (já vem marcado) ou 365 dias, **Escolher data** (entre amanhã e daqui a 2 anos; o token para no fim desse dia) ou **Sem validade**. Depois, clique em **Criar token**.
+
+    <img src="/images/cashing/conta/desenvolvedores/validade-do-token.png" alt="Bloco Validade aberto com a opção 90 dias marcada como 3 e o botão Criar token marcado como 4" />
   </Step>
-  <Step title="Definir a validade">
-    Em **Por quanto tempo o token vale?**, escolha 30, 90 ou 365 dias,
-    **Escolher data** (entre amanhã e daqui a 2 anos; o token para no fim
-    desse dia) ou **Sem validade**.
-  </Step>
-  <Step title="Criar e copiar o token">
-    Clique em **Criar token** e copie o token na hora. Ele aparece uma única
-    vez, com um exemplo pronto da primeira chamada à API.
+  <Step title="Copiar o token">
+    Clique em **Copiar** e cole o token no sistema que vai usá-lo, ou guarde-o num cofre de senhas. Ele aparece uma única vez. Em **Primeiros passos**, a tela mostra um exemplo pronto da primeira chamada à API. Clique em **Concluir** para voltar.
+
+    <img src="/images/cashing/conta/desenvolvedores/token-criado.png" alt="Tela Token criado com um token fictício de exemplo, o botão Copiar destacado e o aviso Ele não vai aparecer de novo" />
   </Step>
 </Steps>
 
-O token vai no cabeçalho `Authorization: Bearer` de cada chamada. O endereço da API e a especificação OpenAPI aparecem no cartão **Integrar pela API**, na tela **Tokens de API**.
+### Como saber se o token foi criado
+
+O token aparece na lista de **Tokens de API** com a situação **Ativo**. Quando o sistema começar a usá-lo, a coluna **Último uso** mostra a data.
+
+Para quem vai programar: o token vai no cabeçalho `Authorization: Bearer` de cada chamada. O endereço da API e a especificação OpenAPI aparecem no cartão **Integrar pela API**, no fim da tela **Tokens de API**.
 
 <Warning>
-  Trate o token como uma senha. Guarde-o num cofre de segredos ou nas variáveis
+  Trate o token como uma senha. Guarde-o num cofre de senhas ou nas variáveis
   de ambiente da integração, nunca em código público, planilhas ou mensagens.
   Prefira um prazo de validade: um token esquecido continua abrindo a conta.
 </Warning>
 
 ## Quais permissões um token de API pode ter?
 
-O token do Cashing pode ter três níveis de acesso, escolhidos em **O que a integração pode fazer?**:
+O token pode ter três níveis de acesso, escolhidos em **O que a integração pode fazer?**:
 
 | Opção | O que o token faz |
 | --- | --- |
@@ -72,11 +87,13 @@ Só se você marcar essas permissões uma a uma, na opção **Escolher**. **Só 
 - **Ativar automações**: liga e desliga automações, que passam a enviar mensagens reais.
 - **Ler conversas**: busca as mensagens trocadas com os clientes no WhatsApp e no Instagram.
 
-Com qualquer uma delas marcada, o Cashing mostra o aviso **Este token tem permissões sensíveis**, e cada uso fica registrado na auditoria da conta.
+Com qualquer uma delas marcada, o painel mostra o aviso **Este token tem permissões sensíveis**, e cada uso fica registrado na auditoria da conta.
 
 ## Acompanhar o que um token fez
 
-Na lista de **Conta pessoal › Desenvolvedores › Tokens de API**, cada token mostra a situação (**Ativo**, **Expirado** ou **Revogado**), as permissões, o último uso e a validade.
+Na lista de **Tokens de API**, cada token mostra a situação (**Ativo**, **Expirado** ou **Revogado**), as permissões, o último uso e a validade. Clique nos três pontinhos (**…**) do token para ver as ações:
+
+<img src="/images/cashing/conta/desenvolvedores/acoes-do-token.png" alt="Menu de três pontinhos do token ERP da loja aberto com as opções Ver permissões, Ver atividade e Revogar" />
 
 - **Ver permissões** abre o detalhe do token.
 - **Ver atividade** mostra tudo o que o token criou, alterou, enviou ou excluiu na conta, do mais recente ao mais antigo, com o resultado de cada ação. Consultas não aparecem nessa lista.
@@ -85,53 +102,59 @@ Tokens revogados e expirados continuam na lista, só para consulta.
 
 ## Revogar um token de API
 
-Revogue o token quando a integração deixar de ser usada, quando o token vazar ou quando ele se perder. Na lista de **Tokens de API**, abra o menu do token, use **Revogar** e confirme. O token para de funcionar na hora, e as integrações que o usavam perdem o acesso. Não dá para desfazer: para reconectar, crie um token novo.
+Revogue o token quando a integração deixar de ser usada, quando o token vazar ou quando ele se perder. Na lista de **Tokens de API**, clique nos três pontinhos do token, em **Revogar**, e confirme. O token para de funcionar na hora, e as integrações que o usavam perdem o acesso. Não dá para desfazer: para reconectar, crie um token novo.
 
 ## Perdi o token de API. Como recupero?
 
-O token de API do Cashing não pode ser recuperado: o Cashing guarda só uma impressão do token e não consegue mostrá-lo de novo. Revogue o token perdido em **Conta pessoal › Desenvolvedores › Tokens de API** e crie outro.
+O token não pode ser recuperado: a Mizui guarda só uma impressão dele e não consegue mostrá-lo de novo. Revogue o token perdido em **Conta pessoal › Tokens de API** e crie outro.
 
 ## Apps de IA conectados à conta
 
-O topo da tela **Tokens de API** tem o cartão **Converse com a sua loja pela IA**. Pelo botão **Adicionar IA**, você escolhe a IA que usa (Claude, ChatGPT, Claude Code, Codex, Gemini CLI, Cursor, VS Code ou Grok) e segue o passo a passo, que leva cerca de 2 minutos. O mesmo catálogo está em **Aplicativos › Assistentes de IA**.
+No fim da tela **Tokens de API**, o cartão **Converse com a sua loja pela IA** liga uma IA que você já usa aos dados da loja. Assim, você pergunta para a IA quanto vendeu, pede um segmento de clientes ou o rascunho de uma campanha.
 
-Cada pessoa conecta o próprio app e escolhe o que ele pode fazer, e o app nunca faz mais do que a equipe dessa pessoa faz no painel. Os apps conectados aparecem na lista de tokens como **Aplicativo conectado**, com quem conectou. O administrador acompanha a atividade de cada um e desliga o acesso com **Revogar**.
+<img src="/images/cashing/conta/desenvolvedores/apps-de-ia.png" alt="Cartão Converse com a sua loja pela IA com os logos das IAs compatíveis e o botão Adicionar IA destacado" />
+
+Clique em **Adicionar IA**, escolha a IA que você usa (Claude, ChatGPT, Claude Code, Codex, Gemini CLI, Cursor, VS Code ou Grok) e siga o passo a passo, que leva cerca de 2 minutos. O mesmo catálogo está em **Aplicativos › Assistentes de IA**.
+
+Cada pessoa conecta o próprio app e escolhe o que ele pode fazer, e o app nunca faz mais do que a equipe dessa pessoa faz no painel. Os apps conectados aparecem na lista de tokens como **Aplicativo conectado**, com quem conectou (por exemplo, "Conectado por Carla Mendes"). O administrador acompanha a atividade de cada um e desliga o acesso com **Revogar**.
 
 ## Criar um webhook
 
-O webhook avisa o seu sistema na hora em que algo muda na loja, sem que ele precise consultar a API o tempo todo.
+O webhook avisa o seu sistema na hora em que algo muda na loja, sem que ele precise perguntar à Mizui o tempo todo.
 
 <Steps>
-  <Step title="Abrir os webhooks">
-    Vá em **Conta pessoal › Desenvolvedores › Webhooks** e clique em **Criar
-    webhook**.
+  <Step title="Clicar em Criar webhook">
+    Em **Conta pessoal**, clique em **Webhooks**, no grupo **Desenvolvedores**. Na tela, clique em **Criar webhook**.
+
+    <img src="/images/cashing/conta/desenvolvedores/webhooks.png" alt="Tela Webhooks com três webhooks da loja, dois ativos e um pausado por falhas, e o botão Criar webhook destacado" />
   </Step>
-  <Step title="Escolher o evento">
-    Em **Quando avisar?**, escolha o evento que dispara o aviso (veja a lista
-    abaixo). Cada webhook tem um evento; para receber vários, crie um webhook
-    para cada um.
+  <Step title="Escolher o evento e informar o endereço">
+    Em **Quando avisar?**, escolha o evento que dispara o aviso (veja a lista abaixo). Cada webhook tem um evento: para receber vários, crie um webhook para cada um. Em **Endereço de destino**, cole o endereço do sistema que vai receber o aviso. Ele precisa começar com https://, ter no máximo 500 caracteres, ser público na internet e responder em até 10 segundos.
   </Step>
-  <Step title="Informar o endereço de destino">
-    Em **Endereço de destino**, informe o endereço do sistema que vai receber
-    o aviso. Ele precisa começar com https://, ter no máximo 500 caracteres,
-    ser público na internet e responder em até 10 segundos.
+  <Step title="Clicar em Criar webhook">
+    Clique em **Criar webhook**, no fim da tela.
+
+    <img src="/images/cashing/conta/desenvolvedores/novo-webhook.png" alt="Tela Novo webhook com o evento Pedido pago marcado como 1, o endereço de destino marcado como 2 e o botão Criar webhook marcado como 3" />
   </Step>
-  <Step title="Criar e copiar o segredo">
-    Clique em **Criar webhook** e copie o **Segredo de assinatura**. Ele
-    aparece uma única vez e serve para o seu sistema conferir que o aviso veio
-    do Cashing.
+  <Step title="Copiar o segredo de assinatura">
+    Clique em **Copiar** e entregue o **Segredo de assinatura** a quem cuida do sistema. Ele aparece uma única vez e serve para o sistema conferir que o aviso veio da Mizui. Clique em **Concluir** para voltar.
+
+    <img src="/images/cashing/conta/desenvolvedores/segredo-do-webhook.png" alt="Tela Webhook criado com um segredo de assinatura fictício, o botão Copiar destacado e o aviso Copie agora: ele não aparece de novo" />
   </Step>
-  <Step title="Testar o endereço">
-    Na lista de webhooks, use **Enviar teste** para conferir se o seu sistema
-    recebe o aviso. O Cashing mostra o código HTTP e o tempo da resposta.
+  <Step title="Enviar um teste">
+    Na lista de webhooks, clique nos três pontinhos do webhook e em **Enviar teste**. O painel mostra o código HTTP e o tempo da resposta do seu sistema.
   </Step>
 </Steps>
 
+### Como saber se o webhook está funcionando
+
+Na lista de **Webhooks**, o webhook aparece como **Ativo**, e a coluna **Último aviso** mostra **Entregue em** com a data. Se aparecer **Falhou em**, o seu sistema não respondeu: veja [Como funcionam as novas tentativas de um webhook?](#como-funcionam-as-novas-tentativas-de-um-webhook)
+
 A conta pode ter até 50 webhooks, e não dá para repetir o mesmo evento para o mesmo endereço.
 
-## Quais eventos de webhook o Cashing envia?
+## Quais eventos de webhook a Mizui envia?
 
-O Cashing envia webhooks de pedidos, clientes, cupons de creators e creators:
+A Mizui envia webhooks de pedidos, clientes, cupons de creators e creators:
 
 | Evento | Quando é enviado |
 | --- | --- |
@@ -153,36 +176,38 @@ Os eventos de marco (pedido criado, pago, enviado, entregue e cancelado, e clien
 
 ## Como o sistema confere a assinatura do webhook?
 
-Cada aviso do Cashing é um POST com o pedido, o cliente ou o recurso em JSON, no mesmo formato da API, e traz o cabeçalho `X-Cashing-Hmac-Sha256`. Esse cabeçalho é o HMAC-SHA256 do corpo da requisição, calculado com o **Segredo de assinatura** e codificado em base64.
+Esta parte é para quem programa o sistema que recebe os avisos. Cada aviso é um POST com o pedido, o cliente ou o recurso em JSON, no mesmo formato da API, e traz o cabeçalho `X-Cashing-Hmac-Sha256`. Esse cabeçalho é o HMAC-SHA256 do corpo da requisição, calculado com o **Segredo de assinatura** e codificado em base64.
 
-Para conferir, o seu sistema calcula o mesmo HMAC sobre o corpo recebido, sem alterá-lo, e compara com o cabeçalho. Se não bater, o aviso deve ser recusado. Na tela do segredo, logo depois de criar o webhook, o bloco **Conferir a assinatura** tem exemplos prontos em PHP e Node.js.
+Para conferir, o sistema calcula o mesmo HMAC sobre o corpo recebido, sem alterá-lo, e compara com o cabeçalho. Se não bater, o aviso deve ser recusado. Na tela do segredo, logo depois de criar o webhook, o bloco **Conferir a assinatura** tem exemplos prontos em PHP e Node.js.
 
-Os avisos também trazem o cabeçalho `X-Cashing-Webhook-Id`, um identificador único de cada aviso, que ajuda o seu sistema a ignorar um aviso repetido, e `X-Cashing-Topic`, com o evento.
+Os avisos também trazem o cabeçalho `X-Cashing-Webhook-Id`, um identificador único de cada aviso, que ajuda o sistema a ignorar um aviso repetido, e `X-Cashing-Topic`, com o evento.
 
 ## Perdi o segredo de assinatura do webhook. O que faço?
 
-Exclua o webhook e crie outro. Por segurança, o Cashing não mostra o segredo de novo depois da criação, e sem ele o seu sistema não consegue conferir os avisos.
+Exclua o webhook e crie outro. Por segurança, a Mizui não mostra o segredo de novo depois da criação, e sem ele o seu sistema não consegue conferir os avisos.
 
 ## Como funcionam as novas tentativas de um webhook?
 
-Quando o seu sistema não responde com um código 2xx em até 10 segundos, o Cashing tenta entregar o aviso de novo mais 7 vezes, com intervalos crescentes (de 1 minuto a 4 horas), ao longo de quase 8 horas. Os envios de teste não são repetidos.
+Quando o seu sistema não responde com um código 2xx em até 10 segundos, a Mizui tenta entregar o aviso de novo mais 7 vezes, com intervalos crescentes (de 1 minuto a 4 horas), ao longo de quase 8 horas. Os envios de teste não são repetidos.
 
 O webhook é pausado sozinho em dois casos:
 
 - **Pausado por falhas**: 10 avisos seguidos esgotaram as tentativas sem sucesso.
 - **Pausado: endpoint removido**: o endereço respondeu com o código 410, dizendo que não existe mais.
 
-Para voltar a receber, corrija o sistema de destino, confira com **Enviar teste** e clique em **Ativar**. Você também pode usar **Pausar** a qualquer momento; enquanto o webhook está pausado, nenhum aviso sai.
+Para voltar a receber, corrija o sistema de destino, confira com **Enviar teste** e clique em **Ativar**, nos três pontinhos do webhook. Você também pode usar **Pausar** a qualquer momento: enquanto o webhook está pausado, nenhum aviso sai.
 
 ## Ver o histórico e reenviar um aviso
 
-Em **Conta pessoal › Desenvolvedores › Webhooks**, clique em **Ver histórico** no webhook. O **Histórico de avisos** mostra os avisos dos últimos 30 dias, com a situação (**Aguardando**, **Enviando**, **Entregue** ou **Falhou**), o número de tentativas, a próxima tentativa e o conteúdo enviado.
+Na lista de **Webhooks**, clique nos três pontinhos do webhook e em **Ver histórico**.
 
-Filtre por **Com falha** para achar os problemas e use **Reenviar** no aviso: ele é enviado de novo, com o conteúdo original.
+<img src="/images/cashing/conta/desenvolvedores/acoes-do-webhook.png" alt="Menu de três pontinhos do webhook Pedido pago aberto com as opções Ver histórico, Enviar teste, Pausar e Excluir" />
+
+O **Histórico de avisos** mostra os avisos dos últimos 30 dias, com a situação (**Aguardando**, **Enviando**, **Entregue** ou **Falhou**), o número de tentativas, a próxima tentativa e o conteúdo enviado. Filtre por **Com falha** para achar os problemas e use **Reenviar** no aviso: ele é enviado de novo, com o conteúdo original.
 
 ## Excluir um webhook
 
-Na lista de **Webhooks**, abra o menu do webhook, use **Excluir** e confirme. Os avisos para aquele endereço param na hora e o histórico é apagado. A ação não pode ser desfeita.
+Na lista de **Webhooks**, clique nos três pontinhos do webhook, em **Excluir**, e confirme. Os avisos para aquele endereço param na hora e o histórico é apagado. A ação não pode ser desfeita.
 
 ## Próximos passos
 

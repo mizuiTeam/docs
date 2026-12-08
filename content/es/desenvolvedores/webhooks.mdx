@@ -1,0 +1,103 @@
+---
+title: "Webhooks"
+description: "Avisa a tu ERP o CRM al instante cuando un pedido, cliente o cupón cambia en Mizui: los 13 eventos, cómo crearlos en el panel, la firma y el reenvío."
+icon: "webhook"
+---
+
+Un webhook es un aviso que Mizui envía a la dirección de tu sistema (ERP, CRM, automatización) cuando algo pasa en la tienda. En lugar de que tu sistema le pregunte a la API cada cierto tiempo "¿cambió algo?", Mizui avisa al instante.
+
+## ¿Qué avisos envía Mizui por webhook?
+
+Son 13 eventos, en el formato `recurso/acción`:
+
+| Evento | Cuándo se envía |
+| --- | --- |
+| `orders/create` | Se creó un pedido nuevo |
+| `orders/paid` | Se aprobó el pago del pedido |
+| `orders/cancelled` | Se canceló el pedido |
+| `orders/fulfilled` | Se envió el pedido |
+| `orders/delivered` | Se entregó el pedido o el cliente lo retiró |
+| `orders/updated` | Cualquier cambio real en el pedido |
+| `customers/create` | Se registró un cliente nuevo |
+| `customers/update` | Cambió el registro de un cliente |
+| `coupons/create` | Se creó un cupón |
+| `coupons/update` | Se cambió un cupón |
+| `coupons/delete` | Se eliminó un cupón |
+| `partners/update` | Se cambió un creator de Creaty |
+| `partners/delete` | Se eliminó un creator de Creaty |
+
+Los eventos de creación y los hitos del pedido (pagado, cancelado, enviado, entregado) salen una vez por pedido, cliente o cupón. Los de cambio y eliminación salen en cada cambio. Una sincronización que no cambia nada no genera aviso, y los checkouts abandonados no generan webhooks.
+
+El cuerpo de cada aviso es el recurso en el mismo formato de la API: el pedido como en `GET /orders/{id}`, el cliente como en `GET /customers/{id}`.
+
+## Crear un webhook en el panel de Mizui
+
+No hace falta código para crear el webhook: solo el sistema que recibe los avisos tiene que estar listo.
+
+<Steps>
+  <Step title="Abrir Webhooks">
+    En el panel de Mizui, abre **Cuenta personal → Desarrolladores → Webhooks** y haz clic en **Crear webhook**. Solo quien es dueño o administrador de la cuenta ve esta pantalla.
+  </Step>
+  <Step title="Elegir el evento">
+    En **¿Cuándo avisar?**, elige el evento, por ejemplo `orders/paid` para avisar al ERP con cada pedido pagado.
+  </Step>
+  <Step title="Indicar la dirección de destino">
+    Pega la dirección del sistema que recibe el aviso. Debe empezar con `https://` y responder en hasta 10 segundos.
+  </Step>
+  <Step title="Copiar el secreto de firma">
+    Después de crearlo, Mizui muestra el **Secreto de firma** (empieza con `whsec_`). Aparece **una sola vez**: cópialo y guárdalo en el sistema de destino, que usa el secreto para verificar que el aviso vino de Mizui. Si lo pierdes, elimina el webhook y crea otro.
+  </Step>
+  <Step title="Enviar una prueba">
+    En la lista de webhooks, haz clic en **Enviar prueba**. Mizui muestra si el aviso se entregó, con el estado HTTP y el tiempo de respuesta.
+  </Step>
+</Steps>
+
+En la misma pantalla pausas y activas cada webhook, ves el **Historial de avisos** de los últimos 30 días (con el contenido enviado y los intentos) y reenvías un aviso que falló.
+
+## Crear un webhook por la API de Mizui
+
+Para crearlo por la API, usa un token con `webhooks:write` y el permiso de lectura del recurso del evento (`orders:read` para pedidos, `customers:read` para clientes, `coupons:read` para cupones, `creators:read` para creators):
+
+```bash
+curl -X POST https://api.cashing.com.br/2026-10/webhooks \
+  -H "Authorization: Bearer $MIZUI_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{ "topic": "orders/paid", "address": "https://seusistema.com.br/webhooks/mizui" }'
+```
+
+La respuesta trae el `secret`, que se muestra una sola vez. Para probar, llama a `POST /webhooks/{id}/test`: el aviso de prueba llega con el encabezado `X-Cashing-Test` y se envía una sola vez, sin nuevos intentos.
+
+Cada cuenta tiene hasta 50 suscripciones, una por par de evento y dirección.
+
+## ¿Cómo verificar que el webhook vino de Mizui?
+
+Cada aviso trae el encabezado `X-Cashing-Hmac-Sha256`: la firma HMAC-SHA256 del cuerpo, en base64, hecha con el `secret` de la suscripción. Para verificarla:
+
+1. Lee el cuerpo **crudo**, antes de convertirlo en JSON.
+2. Calcula el HMAC-SHA256 del cuerpo con el `secret` y codifícalo en base64.
+3. Compáralo con el encabezado usando una comparación de tiempo constante (`crypto.timingSafeEqual` en Node.js, `hash_equals` en PHP, `hmac.compare_digest` en Python).
+4. Si no coincide, responde `401` y descarta el aviso.
+
+Otros encabezados útiles: `X-Cashing-Topic` (el evento), `X-Cashing-Webhook-Id` (el mismo en todos los intentos del mismo aviso) y `X-Cashing-Triggered-At` (cuándo ocurrió el hecho). La pantalla del webhook en el panel trae ejemplos listos de verificación en PHP y Node.js.
+
+## ¿Qué pasa si mi sistema está caído?
+
+Mizui lo intenta de nuevo. Son hasta 8 intentos, con intervalos de 1 minuto, 5 minutos, 15 minutos, 30 minutos, 1 hora, 2 horas y 4 horas después del anterior. Si todos fallan, el aviso queda como **Falló** y se puede reenviar con el contenido original: en el panel, en **Ver historial → Reenviar**, o por la API, en `POST /webhooks/{id}/deliveries/{delivery_id}/redeliver`. El historial se guarda 30 días.
+
+Las redirecciones (`3xx`) cuentan como falla y no se siguen.
+
+## ¿Por qué se apagó mi webhook de Mizui?
+
+Mizui apaga la suscripción en tres casos:
+
+- tu dirección respondió `410 Gone` (se apaga al instante);
+- 10 avisos seguidos agotaron todos los intentos;
+- el token que creó la suscripción fue revocado o venció, o el plan dejó de incluir el recurso.
+
+En el panel, el webhook aparece como **Pausado por fallos** o **Pausado: endpoint eliminado**. Una vez corregido el problema, haz clic en **Activar** en la lista de webhooks (o, por la API, envía `"status": "active"` en `PATCH /webhooks/{id}`).
+
+## ¿El mismo aviso puede llegar dos veces?
+
+Sí. Mizui garantiza que el aviso llega al menos una vez, pero una falla de red puede hacer que el mismo aviso llegue repetido, y el orden de llegada no está garantizado. Guarda el `X-Cashing-Webhook-Id` de los avisos ya procesados e ignora los repetidos. Para saber qué versión del pedido es la más reciente, compara el `updated_at`.
+
+Detalles y ejemplos de código: [Webhooks](https://dev.mizui.com.br/api/webhooks) y [Recibiendo webhooks](https://dev.mizui.com.br/api/receiving-webhooks), en el portal de desarrolladores.

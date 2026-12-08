@@ -1,0 +1,110 @@
+---
+title: "Primera llamada a la API"
+description: "Prueba la API de Mizui en 5 minutos: verifica el token, registra un cliente y entiende versión, paginación, límites, errores e idempotencia."
+icon: "terminal"
+---
+
+Esta guía lleva del token recién creado hasta el primer registro en la API de Mizui. Necesitas un [token de API](/es/desenvolvedores/tokens-e-permissoes) con el permiso `customers:write` y una terminal con `curl` (o cualquier cliente HTTP, como Postman o Insomnia).
+
+## Dirección y autenticación de la API de Mizui
+
+- **Dirección base:** `https://api.cashing.com.br/2026-10`
+- **Autenticación:** el encabezado `Authorization: Bearer {tu token}`, en cada solicitud
+- **Formato:** JSON, solo por HTTPS
+
+El `2026-10` en la dirección es la versión de la API. Mira [Versiones de la API de Mizui](#versiones-de-la-api-de-mizui).
+
+## Probar el token y registrar el primer cliente
+
+<Steps>
+  <Step title="Guardar el token en una variable">
+    En la terminal, guarda el token para no repetirlo en cada comando:
+
+    ```bash
+    export MIZUI_TOKEN="1|csh_seu_token_aqui"
+    ```
+  </Step>
+  <Step title="Verificar el token con GET /me">
+    `GET /me` no pide ningún permiso y muestra la cuenta, la tienda y los permisos del token:
+
+    ```bash
+    curl https://api.cashing.com.br/2026-10/me \
+      -H "Authorization: Bearer $MIZUI_TOKEN"
+    ```
+
+    La respuesta trae `api_version`, `account`, `store` (vacío si la tienda online todavía no está integrada) y `api_token.abilities`, la lista de permisos del token. Si llega `401`, el token es incorrecto, venció o fue revocado.
+  </Step>
+  <Step title="Registrar un cliente">
+    Envía al menos el correo o el teléfono:
+
+    ```bash
+    curl -X POST https://api.cashing.com.br/2026-10/customers \
+      -H "Authorization: Bearer $MIZUI_TOKEN" \
+      -H "Content-Type: application/json" \
+      -d '{
+        "email": "cliente.teste@exemplo.com",
+        "first_name": "Cliente",
+        "last_name": "Teste",
+        "phone": "+55 11 99999-0000",
+        "birthday": "1990-05-20"
+      }'
+    ```
+
+    Enviar el mismo cliente de nuevo no crea una copia: Mizui reconoce al cliente por el `external_id`, el correo o el teléfono y actualiza el registro.
+  </Step>
+  <Step title="Ver el cliente en el panel">
+    Abre **Clientes** en el panel de Mizui y busca por el correo. El cliente ya puede entrar en segmentos, automatizaciones y campañas.
+  </Step>
+</Steps>
+
+## Campos aceptados en el registro de clientes por la API
+
+| Campo | Regla |
+| --- | --- |
+| `email` | Obligatorio si no hay `phone`; hasta 255 caracteres |
+| `phone` | Obligatorio si no hay `email`; de 8 a 30 dígitos, con o sin `+` |
+| `name`, `first_name`, `last_name` | Opcionales; nombre completo o separado |
+| `document` | CPF u otro documento; hasta 30 caracteres |
+| `birthday` | Fecha en el formato `AAAA-MM-DD`, anterior a hoy |
+| `gender` | `male` o `female` |
+| `external_id` | El código del cliente en tu sistema (solo números, hasta 19 dígitos) |
+| `properties` | Valores de las [propiedades personalizadas](https://dev.mizui.com.br/api/custom-data) |
+
+## Reglas que toda integración debe seguir
+
+### Versiones de la API de Mizui
+
+La versión es una fecha `AAAA-MM` al comienzo de la ruta y sale cada trimestre (meses 01, 04, 07 y 10). La actual es la **2026-10**, lanzada el 1 de octubre de 2026. Los cambios que rompen integraciones solo entran en una versión nueva, así que fija la versión en tu código. Cuando una versión tiene fecha para apagarse, las respuestas traen los encabezados `Deprecation: true` y `Sunset`. El encabezado `Cashing-Api-Version` de cada respuesta muestra la versión usada.
+
+### Paginación
+
+Las listas devuelven 50 ítems por página por defecto (`limit` de 1 a 250). Para recorrer todo, usa el `cursor`: haz la primera llamada sin cursor y repite con `cursor` igual al `next_cursor` de la respuesta hasta que venga vacío. La paginación por `page` llega como máximo a 10.000 ítems (`page × limit`). Usa `count=false` para omitir el conteo total y responder más rápido.
+
+### Límites de solicitudes
+
+Cada token hace hasta **300 solicitudes por minuto**. Las rutas pesadas (lotes de clientes y pedidos, estimación de segmento, indicadores y prueba de webhook) tienen un límite de **30 por minuto**, que también cuenta en el general. Al pasar el límite, la API responde `429` con el encabezado `Retry-After` (en segundos): espera y repite. La solicitud rechazada no se ejecutó, así que repetirla es seguro.
+
+### Errores
+
+Todo error viene en el campo `error`, con `type`, `code`, `message` y `request_id`. Decide por el `code`; el `message` está en portugués y puede cambiar. En errores de validación (`422`), `errors` lista cada campo con problemas.
+
+| Situación | Códigos | Qué hacer |
+| --- | --- | --- |
+| Se puede repetir después de esperar | `429`, `409 idempotency_in_progress`, `409 delivery_in_progress`, `5xx`, falla de red | Repite con espera creciente |
+| Corrige antes de repetir | `400`, `404`, `422` y los demás `409` | Ajusta la solicitud |
+| Requiere una acción en el panel | `401` (token), `402` (plan), `403` (permiso) | No repitas: ajusta el token o el plan |
+
+Al hablar con soporte, envía el `request_id` (también en el encabezado `X-Request-Id`).
+
+### Idempotencia: guardar sin duplicar
+
+En `POST`, `PUT`, `PATCH` y `DELETE`, envía el encabezado `Idempotency-Key` con un valor único por operación (por ejemplo, un UUID). Si la red se cae y repites con la misma clave, Mizui devuelve la respuesta original, con el encabezado `Idempotent-Replayed: true`, en lugar de guardar dos veces. La respuesta queda guardada 24 horas. La misma clave con otro contenido recibe `422 idempotency_key_reused`.
+
+Aun sin la clave, los clientes no se duplican (se reconocen por `external_id`, correo o teléfono), los pedidos tampoco (`external_id`) y los eventos repetidos con el mismo `event_id` vuelven con el estado `duplicate`.
+
+## Próximos pasos después de la primera llamada
+
+- Envía pedidos del ERP o del punto de venta: [Sincronizar un ERP o punto de venta](https://dev.mizui.com.br/api/sync-erp).
+- Trae el historial de ventas anterior: [Carga histórica](https://dev.mizui.com.br/api/historical-import).
+- Recibe avisos de pedidos: [Webhooks de Mizui](/es/desenvolvedores/webhooks).
+- Consulta cada endpoint: [Referencia de la API](https://dev.mizui.com.br/api).

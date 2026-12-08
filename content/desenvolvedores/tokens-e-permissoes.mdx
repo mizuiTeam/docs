@@ -1,0 +1,108 @@
+---
+title: "Tokens e permissões da API"
+description: "Crie, limite e revogue tokens da API da Mizui: as 25 permissões, a validade, o limite de 25 tokens ativos e o que cada plano libera."
+icon: "key"
+---
+
+Todo sistema que usa a API da Mizui se identifica com um **token de API**. O token é como uma chave da loja: quem tem o token faz o que as permissões dele deixam. Por isso, crie um token por integração, só com as permissões que ela precisa.
+
+## Criar um token de API na Mizui
+
+<Steps>
+  <Step title="Abrir Tokens de API">
+    No painel da Mizui, abra **Conta pessoal → Desenvolvedores → Tokens de API** e clique em **Criar token**. Só quem é dono ou administrador da conta vê essa tela.
+  </Step>
+  <Step title="Dar um nome ao token">
+    Use o nome do sistema que vai usar o token, por exemplo "Bling ERP" ou "PDV loja centro" (de 2 a 80 caracteres). O nome aparece na lista de tokens e no histórico de atividade.
+  </Step>
+  <Step title="Escolher as permissões">
+    Marque só o que a integração precisa (veja a tabela abaixo). As permissões sensíveis (enviar mensagens de verdade e ler as conversas com clientes) nunca vêm marcadas.
+  </Step>
+  <Step title="Escolher a validade">
+    30 dias, 90 dias (o padrão), 1 ano, sem expiração ou uma data específica (até 2 anos à frente). O token vale até o fim do dia escolhido.
+  </Step>
+  <Step title="Copiar e guardar o token">
+    O token aparece **uma única vez**, no formato `{id}|csh_...`. Copie e guarde num cofre de senhas ou nas variáveis de ambiente do seu servidor. A Mizui guarda só uma impressão digital do token e nem o suporte consegue recuperá-lo. Se perder, crie outro.
+  </Step>
+</Steps>
+
+<Warning>
+Nunca coloque o token em código que roda no navegador, num app distribuído ou num repositório. Quem lê o token age na sua loja.
+</Warning>
+
+## Quais são as permissões da API da Mizui?
+
+São 25 permissões. Cada rota da API pede uma ou duas delas; o portal de desenvolvedores mostra qual em cada endpoint.
+
+| Permissão | O que libera |
+| --- | --- |
+| `customers:read` | Buscar e detalhar clientes, métricas e linha do tempo de eventos |
+| `customers:write` | Criar e atualizar clientes, um a um ou em lote |
+| `orders:read` | Buscar e detalhar pedidos e itens |
+| `orders:write` | Importar e atualizar pedidos de sistemas externos (ERP, PDV) |
+| `events:write` | Registrar eventos de clientes |
+| `products:read` | Buscar e detalhar os produtos da conta |
+| `products:write` | Criar, alterar e excluir produtos a partir do seu sistema |
+| `coupons:read` | Buscar e detalhar os cupons da conta |
+| `coupons:write` | Criar, alterar e excluir cupons a partir do seu sistema |
+| `creators:read` | Ler as configurações do programa de creators do Creaty e os destinos dos links |
+| `creators:write` | Alterar as configurações do programa de creators e os destinos dos links |
+| `properties:read` | Consultar o catálogo de propriedades personalizadas |
+| `properties:write` | Criar propriedades e gravar valores nos clientes |
+| `segments:read` | Consultar segmentos e critérios e estimar públicos |
+| `segments:write` | Criar segmentos |
+| `campaigns:read` | Consultar campanhas, prévias, canais e modelos de mensagem |
+| `campaigns:write` | Criar campanhas como rascunho (nada é enviado) |
+| `campaigns:send` | **Sensível.** Publicar campanhas e enviar mensagens de verdade |
+| `automations:read` | Consultar automações |
+| `automations:write` | Criar automações desligadas (rascunho) |
+| `automations:activate` | **Sensível.** Ligar e desligar automações que enviam mensagens |
+| `analytics:read` | Ler indicadores: faturamento, pedidos, ticket médio e séries no tempo |
+| `conversations:read` | **Sensível.** Buscar as mensagens trocadas com clientes no WhatsApp e no Instagram, nos números que a pessoa pode ver |
+| `webhooks:read` | Listar webhooks e o histórico de entregas |
+| `webhooks:write` | Criar, alterar, testar e remover webhooks |
+
+Algumas rotas pedem duas permissões. Gravar propriedades num cliente pede `customers:write` e `properties:write`; ver os pedidos de um cliente pede `customers:read` e `orders:read`.
+
+<Tip>
+Para campanhas e automações, use dois tokens: um que só cria rascunhos (`campaigns:write`, `automations:write`) para o sistema ou a IA, e outro, guardado com mais cuidado, com `campaigns:send` ou `automations:activate` para quem publica.
+</Tip>
+
+## O que o plano da Mizui libera na API?
+
+A API respeita o seu plano, conferido a cada requisição:
+
+- **Clientes**: `customers:*`, `events:write` e `properties:*`
+- **Pedidos**: `orders:*`
+- **Produtos**: `products:*`
+- **Cupons**: `coupons:*`
+- **Segmentações**: `segments:*`
+- **Campanhas**: `campaigns:*`
+- **Automações**: `automations:*`
+- **Conversas**: `conversations:read`
+- **Creaty**: `creators:*`, para contas com o Creaty
+- **Em qualquer plano**: `analytics:read` e `webhooks:*`
+
+As telas de **Desenvolvedores** (tokens e webhooks) fazem parte dos planos com pós-venda.
+
+Se o plano não inclui o recurso, a API responde `402` com o código `plan_upgrade_required`. Ao mudar de plano, o token passa a valer para o que o plano novo libera, sem precisar criar outro.
+
+## Quantos tokens posso ter na Mizui?
+
+Até **25 tokens ativos** por conta. Tokens revogados ou vencidos não contam no limite.
+
+## Como saber o que um token fez na Mizui?
+
+Em **Conta pessoal → Desenvolvedores → Tokens de API**, clique em **Ver atividade** no token. Aparece tudo o que ele criou, alterou, enviou ou excluiu, do mais recente ao mais antigo, com o resultado de cada ação. Consultas (leituras) não entram no histórico.
+
+## Revogar um token de API da Mizui
+
+Na lista de **Tokens de API**, clique em **Revogar** no token e confirme. O token para de funcionar na hora: a próxima requisição recebe `401`. Não dá para desfazer; para reconectar a integração, crie um token novo.
+
+<Warning>
+Os webhooks criados pela API com um token param junto quando ele é revogado ou vence. Antes de trocar o token, recrie esses webhooks com o token novo (ou crie-os pelo painel, em **Desenvolvedores → Webhooks**).
+</Warning>
+
+## O que fazer se o token da Mizui vazou?
+
+Revogue o token na hora em **Conta pessoal → Desenvolvedores → Tokens de API**, crie um novo com as mesmas permissões e atualize o sistema que usava o antigo. Depois, abra **Ver atividade** do token revogado para conferir se alguém fez algo que você não reconhece.

@@ -1,89 +1,217 @@
 ---
 title: "Caixa de entrada Conversas"
 sidebarTitle: "Caixa de entrada"
-description: "Como atender WhatsApp, Instagram e e-mail na caixa de entrada Conversas do Cashing: assumir, transferir, encerrar, notas, respostas rápidas e métricas."
+description: "Passo a passo para atender clientes de WhatsApp, Instagram e e-mail na caixa de entrada Conversas da Mizui: responder, transferir, encerrar e organizar."
 ---
 
-A **Conversas** é a caixa de entrada do Cashing. Ela reúne num só lugar as mensagens de todos os números de WhatsApp da loja, do Direct do Instagram, do e-mail e as conversas com as creators do Creaty. A equipe inteira atende pelo painel: cada conversa tem um responsável, pode ser transferida com o histórico e recebe notas internas, e o tempo de resposta vira métrica.
+A **Conversas** é a caixa de entrada da Mizui: o lugar onde você lê e responde todas as mensagens dos clientes da loja. Ela junta numa tela só os números de WhatsApp da loja, o Direct do Instagram e o e-mail. Exemplo: a cliente pergunta no WhatsApp se ainda dá para trocar o tamanho do vestido, e qualquer pessoa da sua equipe responde pelo computador, vê o pedido dela e deixa um recado para a colega que vai cuidar da troca.
 
-<Note>
-  A caixa de entrada Conversas faz parte dos planos com o **Pós-venda**. Sem
-  ele, o menu **Conversas** mostra uma apresentação do atendimento em vez da
-  caixa de entrada. Veja os planos em [Planos e
-  cobrança](/cashing/planos-e-cobranca).
-</Note>
+<img src="/images/cashing/recursos/conversas/caixa-de-entrada/caixa-de-entrada.png" alt="Caixa de entrada Conversas com a lista de conversas à esquerda e a conversa com a cliente Mariana aberta à direita" />
 
-## Conectar os canais da caixa de entrada
+## Antes de começar
 
-Os canais da caixa de entrada Conversas são conectados em **Aplicativos › Canais de comunicação**, cada um no seu card:
+- **Plano com o Pós-venda.** Sem ele, o menu **Conversas** mostra uma apresentação do atendimento no lugar da caixa de entrada. Veja os planos em [Planos e cobrança](/cashing/planos-e-cobranca).
+- **Pelo menos um canal conectado** em **Aplicativos › Canais de comunicação**:
+  - **WhatsApp**: o número da loja, conectado pela API oficial da Meta. O passo a passo está em [WhatsApp API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api).
+  - **Instagram**: a conta precisa ser profissional (empresa ou criador de conteúdo) e estar ligada a uma página do Facebook. As mensagens do Direct chegam com o selo do Instagram.
+  - **E-mail**: os remetentes de e-mail da loja. Por e-mail não existe a regra das 24 horas do WhatsApp, e a resposta do cliente volta para a mesma conversa.
 
-- **WhatsApp**: o número da loja é conectado pela API oficial da Meta. A loja precisa de pelo menos um número de WhatsApp conectado para começar a atender. O passo a passo está em [WhatsApp API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api).
-- **Instagram**: a conta precisa ser profissional (empresa ou criador de conteúdo) e estar ligada a uma página do Facebook. Depois de conectada, as mensagens diretas chegam com o selo do Instagram.
-- **E-mail**: os remetentes de e-mail da loja. Com eles, a equipe responde por e-mail sem a regra da janela de 24 horas, e a resposta do cliente volta para a mesma conversa.
+<Tip>
+  Também dá para conectar um número de WhatsApp pela própria caixa de entrada:
+  em **Conversas**, clique em **Mais opções** (os três pontinhos no topo da
+  lista) e escolha **Conectar número**.
+</Tip>
 
-Você também pode conectar um número de WhatsApp pela própria caixa de entrada: em **Conversas**, abra **Mais opções** (os três pontos no topo da lista) e escolha **Conectar número**.
+## Conhecer a tela da caixa de entrada
 
-## Encontrar conversas na caixa de entrada
+A tela da caixa de entrada Conversas tem duas partes:
 
-A lista da caixa de entrada Conversas tem atalhos no topo: **Todas**, **Não lidas**, **Minhas** e **Encerradas**. No mesmo seletor ficam **Novos** (o cliente escreveu e ninguém respondeu ainda), **Atrasadas** (o cliente espera resposta além da primeira etiqueta de urgência) e **Favoritas**.
+- **À esquerda, a lista de conversas.** Cada linha mostra o nome do cliente, a última mensagem, por qual canal ele escreveu (o selinho verde é o WhatsApp, o rosa é o Instagram, o preto é o e-mail) e as etiquetas, como **VIP**. O número roxo diz quantas mensagens ainda não foram lidas.
+- **À direita, a conversa aberta.** As mensagens do cliente ficam em branco, as da loja em verde e as notas internas da equipe em amarelo. No pé da tela fica o campo para escrever.
 
-Para recortes mais finos, use **Filtrar e ordenar**:
+No topo da lista ficam os atalhos **Todas**, **Não lidas**, **Minhas** (as que estão com você ou com uma equipe sua) e **Encerradas**. Na setinha ao lado aparecem mais três: **Novos** (o cliente escreveu e ninguém respondeu ainda), **Atrasadas** (o cliente espera resposta há mais tempo do que a primeira etiqueta de urgência) e **Favoritas**.
 
-- **Canal**, **Número** e **Conta do Instagram**: separam as conversas por onde elas chegaram;
-- **Pessoa** (incluindo **Sem responsável**) e **Equipe**: mostram com quem a conversa está;
-- **Lista**: mostra só os clientes de uma lista da equipe;
-- **Ordenar por**: **Mais recentes**, **Não lidas primeiro**, **Mais antigas**, **Aguardando resposta** (quem espera há mais tempo primeiro) ou **Nome (A–Z)**.
+<img src="/images/cashing/recursos/conversas/caixa-de-entrada/atalhos-da-lista.png" alt="Lista de conversas com o atalho Não lidas destacado no topo" />
 
-A busca no topo procura em conversas, contatos e mensagens. Cada pessoa pode fixar até 3 conversas por número, pela opção **Fixar conversa**.
+A etiqueta laranja ou vermelha ao lado de uma conversa, como **Esperando · 22 min**, avisa que o cliente está esperando resposta há esse tempo.
 
 ## Atender uma conversa do início ao fim
 
-Um atendimento na caixa de entrada Conversas começa quando o cliente escreve e termina quando alguém da equipe o encerra.
+Um atendimento na caixa de entrada Conversas começa quando o cliente escreve e termina quando alguém da equipe o encerra. Siga os passos na ordem.
 
 <Steps>
-  <Step title="Assumir a conversa">
-    Clique em **Assumir** na conversa. Se ela estiver com outra pessoa, o
-    Cashing pede confirmação antes de passá-la para você. Para escolher quem
-    cuida da conversa, use **Atribuir** no topo. Com a opção **Quem responde
-    assume** ligada no número, basta responder uma conversa sem responsável
-    para virar o responsável.
+  <Step title="Abrir a conversa">
+    Em **Conversas**, clique na conversa na lista. Ela abre à direita, com
+    todo o histórico do cliente.
   </Step>
-  <Step title="Responder o cliente">
-    Escreva no campo de mensagem ou digite **/** para usar uma resposta rápida.
-    No WhatsApp, a loja manda mensagens livres até 24 horas depois da última
-    mensagem do cliente. Fora dessa janela, a conversa mostra **Fora da janela
-    de 24 horas** e aceita só uma mensagem pronta aprovada pela Meta, pelo
-    botão **Enviar template**.
+  <Step title="Assumir a conversa, se ela estiver com outra pessoa">
+    Quando a conversa está com outra pessoa da equipe, o campo de mensagem
+    mostra **Você acompanha esta conversa** e o botão **Assumir**. Clique em
+    **Assumir** e confirme. A partir daí, a conversa é sua.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/assumir-conversa.png" alt="Conversa que está com outra pessoa, com o botão Assumir destacado no pé da tela" />
+
+    Uma conversa sem ninguém responsável não precisa ser assumida: é só
+    responder. Com a opção **Quem responde assume** ligada no número, quem
+    responde vira o responsável.
+  </Step>
+  <Step title="Escrever a resposta">
+    Clique no campo **Digite uma mensagem**, escreva e aperte **Enter** para
+    enviar. Para usar um texto pronto, digite **/** e escolha uma das
+    respostas rápidas que aparecem.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/responder-com-resposta-rapida.png" alt="Campo de mensagem com a barra digitada e a lista de respostas rápidas aberta acima dele" />
   </Step>
   <Step title="Transferir, se outra pessoa deve continuar">
-    Abra **Opções da conversa** (os três pontos no topo) e escolha
-    **Transferir atendimento**. Escolha a pessoa ou a equipe e, se quiser, use
-    **Deixar um recado** para quem vai receber. A pessoa é avisada, e a conversa
-    registra a transferência.
+    Clique em **Opções da conversa** (os três pontinhos no topo da conversa) e
+    escolha **Transferir atendimento**.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/opcoes-da-conversa.png" alt="Menu Opções da conversa aberto, com o botão de três pontinhos e a opção Transferir atendimento destacados" />
+
+    Escolha a pessoa ou a equipe que vai continuar. Se quiser, use **Deixar
+    um recado** para explicar o caso. A pessoa recebe um aviso, e a conversa
+    mostra a transferência.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/transferir-atendimento.png" alt="Janela Transferir atendimento com as equipes e as pessoas da loja para escolher" />
   </Step>
   <Step title="Encerrar o atendimento">
-    Em **Opções da conversa › Encerrar atendimento**. A conversa sai da caixa
-    de entrada e volta quando o cliente escrever de novo. Os atendimentos
-    encerrados ficam no atalho **Encerradas**.
+    Quando o assunto estiver resolvido, clique em **Opções da conversa** e
+    escolha **Encerrar atendimento**. Se a loja usa motivos de atendimento,
+    escolha o **Motivo do atendimento**. Em **Enviar pesquisa**, você pode
+    mandar uma pesquisa de satisfação ao cliente, até 24 horas depois da última
+    mensagem dele. Clique em **Encerrar atendimento** de novo.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/encerrar-atendimento.png" alt="Janela Encerrar este atendimento com os campos Motivo do atendimento e Enviar pesquisa e o botão Encerrar atendimento" />
   </Step>
 </Steps>
 
+### Como saber se deu certo
+
+- Depois de enviar, a sua mensagem aparece em verde, com o horário. Dois tracinhos azuis querem dizer que o cliente leu.
+- Depois de transferir, a conversa mostra quem recebeu, e a etiqueta com o nome da pessoa ou da equipe aparece no topo.
+- Depois de encerrar, a conversa sai da lista e vai para o atalho **Encerradas**. Ela volta sozinha quando o cliente escrever de novo.
+
 <Tip>
   Para deixar uma conversa sem ninguém, use **Tirar responsável** na
-  transferência. Para continuar o atendimento por outro número de WhatsApp da
+  transferência. Para seguir o atendimento por outro número de WhatsApp da
   loja, use **Opções da conversa › Continuar em outro número**: o histórico vai
   junto.
 </Tip>
 
+## Por que não consigo escrever uma mensagem livre no WhatsApp?
+
+Porque passaram mais de 24 horas desde a última mensagem do cliente. É uma regra da Meta, a dona do WhatsApp: a loja manda mensagens livres só até 24 horas depois que o cliente escreveu. Depois disso, a conversa mostra **Fora da janela de 24 horas** e aceita só uma mensagem pronta aprovada pela Meta (o modelo, também chamado de template). Clique em **Enviar template**, escolha a mensagem e envie. Quando o cliente responder, a janela abre de novo por mais 24 horas.
+
+No e-mail essa regra não existe. Veja como criar as mensagens prontas em [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem).
+
 ## Começar uma conversa com um cliente
 
-Para falar com um cliente que ainda não escreveu, clique em **Nova conversa** no topo da lista da caixa de entrada Conversas. Busque o cliente pelo nome ou número ou, se ele não estiver cadastrado, crie o contato com o telefone, o e-mail ou os dois.
+Para falar com um cliente que ainda não escreveu para a loja, use o botão **Nova conversa** (o **+** preto no topo da lista).
 
-No WhatsApp, a primeira mensagem para um cliente é sempre uma mensagem pronta aprovada pela Meta: clique em **Escolher mensagem pronta** e complete os campos que faltarem. Se não houver nenhuma aprovada para o número, use **Criar mensagem pronta** e envie quando a Meta aprovar. Por e-mail, essa regra não existe. Veja como criar as mensagens em [Modelos de mensagem](/cashing/recursos/pos-venda/modelos-de-mensagem).
+<Steps>
+  <Step title="Clicar em Nova conversa">
+    Em **Conversas**, clique no **+** preto no topo da lista. Abre a lista de
+    contatos, com os atendidos por último em **Recentes**.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/nova-conversa.png" alt="Painel Nova conversa com a busca, o botão Novo contato e a lista de contatos recentes" />
+  </Step>
+  <Step title="Escolher o cliente">
+    Busque o cliente pelo nome ou pelo número e clique nele. Se ele ainda não
+    estiver cadastrado, clique em **Novo contato** e preencha o telefone, o
+    e-mail ou os dois.
+  </Step>
+  <Step title="Enviar a primeira mensagem">
+    No WhatsApp, a primeira mensagem para um cliente é sempre uma mensagem
+    pronta aprovada pela Meta. Clique em **Escolher mensagem pronta**, complete
+    os campos que faltarem e envie. Se o número não tiver nenhuma aprovada, use
+    **Criar mensagem pronta** e envie quando a Meta aprovar. Por e-mail, você
+    escreve à vontade.
+  </Step>
+</Steps>
+
+## Deixar notas internas para a equipe
+
+Uma nota interna é um recado para a equipe dentro da conversa. Só a equipe vê: ela nunca vai para o cliente. Exemplo: "Troca aprovada, já pedi a etiqueta de devolução".
+
+<Steps>
+  <Step title="Abrir o menu de anexos">
+    Na conversa, clique no **+** do campo de mensagem e escolha **Nota
+    interna**.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/nota-interna.png" alt="Menu de anexos aberto no campo de mensagem, com a opção Nota interna destacada" />
+  </Step>
+  <Step title="Escrever e salvar a nota">
+    O campo fica amarelo, com o aviso **Só a equipe vê, não vai para o
+    WhatsApp**. Escreva o recado e clique na seta para salvar. Para avisar uma
+    pessoa, digite **@** e o nome dela: ela recebe um aviso.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/escrever-nota-interna.png" alt="Campo de mensagem amarelo no modo Nota interna, com um recado escrito para a equipe" />
+  </Step>
+</Steps>
+
+Para guardar o que vale para todas as conversas com o cliente, como preferências e combinados, use as **Notas do contato**. Clique no nome do cliente no topo da conversa: abre o painel **Dados do contato**, com os pedidos, o total gasto, as notas, as pesquisas respondidas e o saldo de cashback.
+
+<img src="/images/cashing/recursos/conversas/caixa-de-entrada/painel-do-contato.png" alt="Painel Dados do contato aberto ao lado da conversa, com pedidos, total gasto, notas do contato e cashback" />
+
+## Criar respostas rápidas
+
+As respostas rápidas são textos prontos que qualquer pessoa da equipe usa digitando **/** no campo de mensagem. Elas poupam tempo nas perguntas que se repetem, como prazo de entrega e trocas.
+
+<Steps>
+  <Step title="Abrir as respostas rápidas">
+    Em **Conversas**, clique em **Mais opções** (os três pontinhos no topo da
+    lista) e escolha **Respostas rápidas**.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/mais-opcoes.png" alt="Menu Mais opções da caixa de entrada com Agente de IA, Preferências, Respostas rápidas, Listas e outras opções" />
+  </Step>
+  <Step title="Clicar em Nova">
+    A lista mostra as respostas que a loja já tem. Clique em **Nova**.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/respostas-rapidas.png" alt="Painel Respostas rápidas com as respostas da loja e o botão Nova destacado" />
+  </Step>
+  <Step title="Preencher o comando e a mensagem">
+    Em **Comando**, escreva a palavra que vai chamar a resposta, sem espaços e
+    com até 50 caracteres (por exemplo, `prazo`). Em **Mensagem**, escreva o
+    texto. Digite **@** para colocar um dado do atendimento, como o primeiro
+    nome do cliente, o nome de quem atende ou a saudação do horário ("bom dia",
+    "boa tarde"). Clique em **Salvar**.
+
+    <img src="/images/cashing/recursos/conversas/caixa-de-entrada/nova-resposta-rapida.png" alt="Formulário de nova resposta rápida com os campos Comando e Mensagem" />
+  </Step>
+  <Step title="Usar na conversa">
+    Na conversa, digite **/** no campo de mensagem e escolha a resposta pelo
+    comando ou por parte do texto. O dado do atendimento entra já preenchido.
+  </Step>
+</Steps>
+
+## Organizar com listas, etiquetas de urgência e motivos
+
+A Mizui tem três formas de marcar e separar as conversas da caixa de entrada:
+
+- **Listas**: agrupam clientes (VIP, atacado, troca) para filtrar a caixa de entrada. Crie em **Mais opções › Listas › Nova**, com nome (até 50 caracteres) e cor. Para colocar um cliente numa lista, use **Opções da conversa › Listas do contato**. A cor aparece na etiqueta da lista nas conversas. Nenhuma mensagem é enviada por uma lista.
+- **Etiquetas de urgência**: a conversa ganha a etiqueta quando o cliente espera resposta há um certo tempo. São até 3 etiquetas por número, cada uma com nome, tempo de espera e cor (**Amarelo**, **Laranja** ou **Vermelho**), configuradas na aba **Atendimento** do número. O atalho **Atrasadas** reúne essas conversas.
+- **Motivos de atendimento**: quem encerra escolhe por que o cliente chamou (Troca, Entrega, Pagamento). Cadastre até 100 motivos em **Mais opções › Motivos de atendimento**, com o botão **Novo motivo**. Ligue **Obrigatório ao encerrar** para que ninguém encerre pelo painel sem informar o motivo. As métricas mostram os motivos mais comuns.
+
+<img src="/images/cashing/recursos/conversas/caixa-de-entrada/listas.png" alt="Painel Listas com as listas Atacado, Troca e VIP e a quantidade de clientes de cada uma" />
+
+<img src="/images/cashing/recursos/conversas/caixa-de-entrada/motivos-de-atendimento.png" alt="Janela Motivos de atendimento com a opção Obrigatório ao encerrar ligada e os motivos da loja" />
+
+## Encontrar uma conversa
+
+A busca no topo da lista procura em conversas, contatos e mensagens. Para recortes mais finos, clique em **Filtrar e ordenar** (o funil no topo da lista):
+
+- **Canal**, **Número** e **Conta do Instagram**: separam as conversas por onde elas chegaram;
+- **Pessoa** (incluindo **Sem responsável**) e **Equipe**: mostram com quem a conversa está;
+- **Lista**: mostra só os clientes de uma lista;
+- **Ordenar por**: **Mais recentes**, **Não lidas primeiro**, **Mais antigas**, **Aguardando resposta** (quem espera há mais tempo primeiro) ou **Nome (A–Z)**.
+
+<img src="/images/cashing/recursos/conversas/caixa-de-entrada/filtrar-e-ordenar.png" alt="Menu Filtrar e ordenar aberto com Ordenar por, Canal, Número, Pessoa e Equipe" />
+
+Cada pessoa pode fixar até 3 conversas por número no topo da lista, pela opção **Fixar conversa** do menu da conversa.
 
 ## Organizar o atendimento em equipes
 
-As equipes do Cashing definem o que cada grupo de pessoas pode ver e fazer, e por quais canais atende. Elas ficam em **Conta pessoal › Equipe › Equipes**, só administradores da conta as gerenciam, e fazem parte dos planos com o Pós-venda.
+As equipes definem o que cada grupo de pessoas pode ver e fazer, e por quais canais atende. Elas ficam em **Conta pessoal › Equipe › Equipes**, só administradores da conta as gerenciam, e fazem parte dos planos com o Pós-venda.
 
 Em cada equipe, você escolhe as permissões e os **Canais**: todos os números de WhatsApp e contas do Instagram, inclusive os conectados depois, ou só alguns. Com só alguns, a equipe vê as conversas e envia apenas pelos canais escolhidos.
 
@@ -96,43 +224,9 @@ Na caixa de entrada Conversas, as equipes aparecem em vários pontos:
 
 Quem vê cada conversa também depende da opção **Quem vê as conversas**, no número: **Toda a equipe** (quem tem acesso ao número vê todas as conversas) ou **Só quem atende** (cada pessoa vê a fila e as conversas que estão com ela). Donos, administradores e quem supervisiona as conversas veem tudo. Veja como convidar pessoas e montar as equipes em [Equipe e permissões](/cashing/conta/equipe-e-permissoes).
 
-## Deixar notas internas para a equipe
-
-Uma nota interna fica na conversa, só a equipe vê e ela nunca vai para o cliente. Para escrever, escolha **Nota interna** no anexo do campo de mensagem. Você pode mencionar alguém da equipe na nota, e a pessoa recebe um aviso.
-
-Para informações que valem para todas as conversas com o cliente, como preferências e combinados, use **Notas do contato**, no painel que abre ao clicar no topo da conversa. Esse painel também mostra o cadastro, os últimos pedidos e o cashback do cliente.
-
-## Criar respostas rápidas
-
-As respostas rápidas são textos prontos que qualquer pessoa da equipe insere digitando **/** no campo de mensagem da caixa de entrada Conversas.
-
-<Steps>
-  <Step title="Abrir as respostas rápidas">
-    Em **Conversas**, abra **Mais opções** e escolha **Respostas rápidas**.
-  </Step>
-  <Step title="Criar a resposta">
-    Clique em **Nova resposta rápida** e preencha o **Comando** (sem espaços,
-    com até 50 caracteres) e a **Mensagem**. Na mensagem, digite **@** para
-    inserir um dado do atendimento, como o primeiro nome do cliente, o nome de
-    quem atende ou a saudação do horário.
-  </Step>
-  <Step title="Usar na conversa">
-    Digite **/** no campo de mensagem e escolha a resposta pelo comando ou por
-    parte do texto.
-  </Step>
-</Steps>
-
-## Organizar com listas, etiquetas de urgência e motivos
-
-O Cashing tem três formas de marcar e separar as conversas da caixa de entrada:
-
-- **Listas**: agrupam clientes (VIP, atacado, troca) para filtrar a caixa de entrada. Crie em **Mais opções › Listas › Nova lista**, com nome e cor, e coloque o cliente numa lista por **Opções da conversa › Listas do contato**. A cor aparece na etiqueta da lista nas conversas. Nenhuma mensagem é enviada por uma lista.
-- **Etiquetas de urgência**: a conversa ganha a etiqueta quando o cliente espera resposta há um certo tempo. São até 3 etiquetas por número, cada uma com nome, tempo de espera e cor (**Amarelo**, **Laranja** ou **Vermelho**), configuradas na aba **Atendimento** do número. O atalho **Atrasadas** reúne essas conversas.
-- **Motivos de atendimento**: quem encerra escolhe por que o cliente chamou (Troca, Entrega, Pagamento). Cadastre até 100 motivos em **Mais opções › Motivos de atendimento** e ligue **Obrigatório ao encerrar** para que ninguém encerre pelo painel sem informar o motivo. As métricas mostram os motivos mais comuns.
-
 ## Configurar o atendimento de cada número
 
-Cada número de WhatsApp tem as regras de atendimento próprias, na aba **Atendimento** da tela do número, em **Aplicativos › Canais de comunicação › WhatsApp**:
+Cada número de WhatsApp tem regras de atendimento próprias, na aba **Atendimento** da tela do número. Para chegar lá, vá em **Aplicativos › Canais de comunicação › WhatsApp**, clique no número e abra a aba **Atendimento**.
 
 - **Metas**: **Primeira resposta em até** (de 1 a 1.440 minutos) e **Encerrar em até** (de 1 a 720 horas). As métricas mostram quanto do atendimento fica dentro delas.
 - **Etiquetas de urgência**: os tempos de espera que marcam as conversas.
@@ -142,21 +236,25 @@ Cada número de WhatsApp tem as regras de atendimento próprias, na aba **Atendi
 - **Encerramento automático**: encerra sozinho o atendimento parado quando o **Cliente não voltou** ou o **Cliente ficou sem resposta**, depois das horas que você definir (de 0 a 2.160; 0 desliga aquele caso).
 - **Motivos de atendimento**: quais motivos aparecem naquele número.
 
+A tela completa, com uma imagem, está em [WhatsApp API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api#ajustar-o-atendimento-do-número).
+
 ## Definir o horário de atendimento
 
 O horário de atendimento padrão vale para todos os canais e fica em **Marca**, no menu da sua conta, em **Horário de atendimento**. Escolha **Sempre aberta** ou **Horário específico**, com até 3 faixas de horário por dia, e cadastre os **Feriados e datas especiais** (até 60 datas). O botão **Adicionar feriados nacionais** preenche os feriados do Brasil. Veja o resto da Marca em [Perfil, preferências e marca da loja](/cashing/conta/marca-e-perfil).
 
-Um número de WhatsApp que atende diferente pode ter um horário próprio: na aba **Atendimento** do número, em **Este número usa**, escolha **Horário próprio deste número**. O horário define o que conta para as metas e o que o [agente de IA](/cashing/recursos/conversas/agente-de-ia) informa aos clientes.
+Um número de WhatsApp que atende em outro horário pode ter um horário próprio: na aba **Atendimento** do número, em **Este número usa**, escolha **Horário próprio deste número**. O horário define o que conta para as metas e o que o [agente de IA](/cashing/recursos/conversas/agente-de-ia) informa aos clientes.
 
 ## Ajustar as suas preferências de atendimento
 
 Cada pessoa da equipe ajusta a própria caixa de entrada em **Conversas › Mais opções › Preferências**. As escolhas valem só para você, em qualquer computador:
 
 - **Som de mensagem nova** e **Som de transferência e menção**;
-- **Notificação no computador**, que avisa mesmo com o Cashing em outra aba;
+- **Notificação no computador**, que avisa mesmo com o painel aberto em outra aba;
 - **Avisar das conversas**: **Todas que eu vejo** ou **As minhas e as sem responsável**;
 - **Ordem ao abrir** e **Mostrar ao abrir**: como a lista aparece quando você entra;
 - **Enter envia a mensagem**: com a opção desligada, Enter quebra a linha.
+
+<img src="/images/cashing/recursos/conversas/caixa-de-entrada/preferencias.png" alt="Painel Preferências com as opções de som, notificação no computador e a ordem da lista ao abrir" />
 
 ## Acompanhar as métricas do atendimento
 
@@ -171,6 +269,24 @@ As métricas da caixa de entrada Conversas ficam em **Métricas › Conversas**,
 
 Os tempos contam só o horário de atendimento. Para ver essas telas, a pessoa precisa da permissão das métricas de Conversas. Os números de envio de cada número de WhatsApp (entregues, lidas, custo estimado na Meta e qualidade) ficam em **Ver métricas do número**, na lista de números.
 
+## Problemas comuns
+
+### Por que uma conversa sumiu da lista?
+
+Porque o atendimento foi encerrado. A conversa encerrada sai da lista principal e fica no atalho **Encerradas**. Ela volta para a lista assim que o cliente escrever de novo. Confira também se não há um filtro ligado em **Filtrar e ordenar**.
+
+### Por que não vejo as conversas de um número?
+
+Porque a sua equipe não atende por esse número ou porque o número está com **Quem vê as conversas** em **Só quem atende**. Peça a um administrador para conferir os **Canais** da sua equipe em **Conta pessoal › Equipe › Equipes** e a opção do número na aba **Atendimento**.
+
+### Por que o botão Assumir aparece no lugar do campo de mensagem?
+
+Porque a conversa está com outra pessoa da equipe e você só a acompanha. Clique em **Assumir** para responder. A conversa passa para você e a outra pessoa deixa de ser a responsável.
+
+### Por que a nota interna não chegou ao cliente?
+
+Porque a nota interna nunca vai para o cliente: ela é só para a equipe. Para falar com o cliente, saia do modo de nota pelo **X** do campo amarelo e escreva no campo de mensagem normal.
+
 ## Próximos passos
 
 <CardGroup cols={2}>
@@ -181,7 +297,7 @@ Os tempos contam só o horário de atendimento. Para ver essas telas, a pessoa p
     Conecte o número da loja e entenda como a Meta cobra.
   </Card>
   <Card title="Métricas" href="/cashing/recursos/metricas/visao-geral">
-    O que a loja vendeu e quanto veio do Cashing.
+    O que a loja vendeu e quanto veio da Mizui.
   </Card>
   <Card title="Perguntas frequentes" href="/cashing/faq/conversas-whatsapp-e-ia">
     Respostas rápidas sobre conversas, WhatsApp e IA.

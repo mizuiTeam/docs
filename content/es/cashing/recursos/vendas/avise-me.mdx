@@ -1,58 +1,172 @@
 ---
 title: "Avísame"
-description: "Cómo usar Avísame de Cashing para capturar el correo de clientes en productos agotados y avisarles automáticamente cuando vuelva el stock."
+description: "Avisa al cliente por correo cuando el producto agotado vuelva al stock: mira quién pidió y personaliza el botón, la ventana y el correo de Avísame en Mizui."
 ---
 
-**Avísame** de Cashing convierte cada producto agotado en una **lista de espera calificada**. En lugar de perder la venta, guardas el contacto del cliente interesado, y Cashing envía un correo electrónico automático en cuanto se repone el stock, con la identidad visual de tu tienda. Encuentras Avísame en **Conversión › Avísame**.
+**Avísame** pone un botón en los productos agotados de tu tienda. El cliente deja su nombre y su correo y, cuando el producto vuelve al stock, Mizui le envía un correo para avisarle, con la foto, el precio y el enlace del producto. Por ejemplo: el Vestido Midi Floral en talla M se agotó, 38 clientes pidieron aviso y todos reciben el correo el día en que llega la reposición.
 
-## Panel de productos agotados
+Encuentras Avísame en el panel de Mizui, en **Conversión › Avísame**.
 
-En **Conversión › Avísame**, ves los productos sin stock y **cuántos clientes están esperando** cada uno, separados en tres pestañas:
+## Antes de empezar
 
-- **Esperando aviso:** productos con clientes que pidieron aviso y todavía no fueron avisados.
-- **Ya avisados:** productos que volvieron a tener stock y cuyos clientes ya recibieron el aviso.
-- **Sin stock:** todos los productos agotados de la tienda, con o sin pedidos de aviso.
+- Tu tienda tiene que estar conectada a Mizui. Consulta [Cómo empezar](/es/cashing/primeiros-passos/como-comecar).
+- No tienes que crear nada: el botón de Avísame aparece solo cuando un producto se agota. Solo ajustas la apariencia y el correo, si quieres.
 
-Haz clic en un producto para ver **Quién pidió aviso**. El orden **Más solicitados** y la columna **Solicitudes** te ayudan a:
+## Ver qué productos esperan los clientes
 
-- Priorizar la reposición de los artículos con mayor demanda contenida.
-- Identificar tendencias antes de invertir en anuncios.
-- Decidir qué productos vale la pena reponer, incluso con margen ajustado.
+La pantalla de Avísame muestra los productos agotados y cuántos clientes pidieron aviso de cada uno.
 
-En el menú de cada producto, **Crear segmentación de quienes pidieron** genera una lista que se actualiza sola con quienes esperan ese producto. Puedes usar esa lista en campañas y automatizaciones.
+<Steps>
+  <Step title="Abrir Avísame">
+    En el menú de la izquierda, haz clic en **Conversión** y luego en **Avísame**.
+  </Step>
+  <Step title="Elegir la pestaña">
+    Usa las pestañas de arriba de la lista:
 
-## Cuándo se envía el aviso
+    - **Esperando aviso**: productos con clientes que pidieron aviso y todavía no fueron avisados.
+    - **Ya avisados**: productos que volvieron al stock y cuyos clientes ya recibieron el correo.
+    - **Sin stock**: todos los productos agotados de la tienda, con o sin pedido de aviso.
 
-Avísame envía el aviso cuando el stock de una variante pasa de cero a una cantidad mayor que cero en tu tienda. No hay stock mínimo: basta con que la variante vuelva a tener stock para que los clientes que pidieron esa variante reciban el correo, con la foto, el precio y el enlace del producto. Después del envío, el pedido pasa a la pestaña **Ya avisados**.
+    <img src="/images/es/cashing/recursos/vendas/avise-me/lista-de-produtos-esperando-aviso.png" alt="Pantalla de Avísame con las pestañas Esperando aviso, Ya avisados y Sin stock y la lista de productos con el número de solicitudes" />
+  </Step>
+  <Step title="Ordenar por los más pedidos">
+    Elige el orden **Más solicitados**. La columna **Solicitudes** muestra
+    cuántos clientes esperan cada producto. Así sabes qué conviene reponer
+    primero.
+  </Step>
+</Steps>
 
-Para avisar también por WhatsApp, activa el modelo **Volvió al stock** en [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes). El mensaje se envía junto con el correo de Avísame.
+## Ver quién pidió aviso de un producto
 
-## Personalización del botón
+<Steps>
+  <Step title="Abrir el menú del producto">
+    En la lista, haz clic en los tres puntos (**⋯**) al final de la fila del
+    producto.
+  </Step>
+  <Step title="Hacer clic en Ver quién pidió">
+    Haz clic en **Ver quién pidió**.
 
-El botón de Avísame aparece justo debajo del botón de comprar cuando el producto se agota, y también en las tarjetas del escaparate cuando todas las variantes están sin stock. En **Conversión › Avísame › Personalizar**, en la sección **Apariencia**, ajustas:
+    <img src="/images/es/cashing/recursos/vendas/avise-me/menu-do-produto.png" alt="Menú de un producto en Avísame con las opciones Ver quién pidió, Crear segmentación de quienes pidieron y Borrar pedidos" />
+  </Step>
+  <Step title="Revisar la lista de clientes">
+    La ventana muestra el nombre, el correo y el WhatsApp (cuando el cliente lo
+    informó) de cada persona que pidió aviso.
 
-- **Colores del botón** (los colores de tu marca o un tema listo).
-- **Texto del botón** (ej.: _"Avísame cuando llegue"_).
-- **Redondeo del botón:** **Redondeado**, **Medio** o **Ninguno**.
-- **Campanita en el botón** (mostrar o no el ícono antes del texto).
+    <img src="/images/es/cashing/recursos/vendas/avise-me/quem-pediu-aviso.png" alt="Ventana con la lista de clientes que pidieron aviso del Vestido Midi Floral" />
+  </Step>
+</Steps>
 
-## Personalización del formulario
+En el mismo menú, **Crear segmentación de quienes pidieron** crea una lista de clientes que se actualiza sola con quienes esperan ese producto. Una segmentación es un grupo de clientes que usas en campañas y automatizaciones. **Borrar pedidos** borra los pedidos de aviso de ese producto.
 
-En la sección **Ventana del pedido**, controlas los dos mensajes principales de la ventana:
+## ¿Cuándo se envía el correo de Avísame?
 
-- **Mensaje del formulario:** el texto que anima al cliente a dejar su contacto.
-- **Mensaje de confirmación:** lo que aparece después de que el cliente envía el pedido.
+El correo de Avísame sale cuando el stock de una variante pasa de cero a cualquier cantidad mayor que cero. No hay stock mínimo: si vuelve una unidad, los clientes que pidieron esa variante (por ejemplo, Rosa / M) reciben el correo.
 
-La ventana siempre pide **nombre y correo electrónico**. Activa **Solicitar WhatsApp** para pedir también el WhatsApp del cliente.
+Después del envío, el producto pasa a la pestaña **Ya avisados**.
 
-## Personalización del correo
+Para avisar también por WhatsApp, activa la plantilla **Volvió al stock** en [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes). El mensaje sale junto con el correo de Avísame.
 
-En la sección **Correo de aviso**, defines:
+## Personalizar el botón de Avísame
 
-- **¿Quién está enviando el correo electrónico?** (el nombre del remitente, de 3 a 40 caracteres, obligatorio con Avísame activado).
-- **Logo del correo** (imagen de hasta 2 MB).
-- **Título del correo electrónico** y **Color del título**.
-- **Texto central**.
-- **Texto del botón**.
+El botón de Avísame aparece justo debajo del botón de comprar cuando el producto se agota. También aparece en las tarjetas de la vitrina cuando todas las variantes del producto están sin stock.
 
-Así, el cliente reconoce el correo como enviado por tu tienda, y no por una herramienta genérica.
+<Steps>
+  <Step title="Abrir Personalizar">
+    En la pantalla de Avísame, haz clic en el botón **⋯** (Más acciones), en la
+    esquina superior derecha, y luego en **Personalizar**.
+
+    <img src="/images/es/cashing/recursos/vendas/avise-me/abrir-personalizar.png" alt="Menú Más acciones de Avísame con la opción Personalizar destacada" />
+  </Step>
+  <Step title="Ajustar la apariencia del botón">
+    En la sección **Apariencia**, ajusta:
+
+    - **Colores del botón**: los colores de tu marca o un tema listo.
+    - **Texto del botón**: por ejemplo, "Avísame cuando llegue".
+    - **Redondeo del botón**: **Redondeado**, **Medio** o **Ninguno**.
+    - **Campanita en el botón**: muestra u oculta la campanita antes del texto.
+
+    La **Vista previa en la tienda**, a la derecha, muestra el botón como lo va
+    a ver el cliente.
+
+    <img src="/images/es/cashing/recursos/vendas/avise-me/personalizar-botao.png" alt="Pantalla Personalizar de Avísame con los colores, el texto y el redondeo del botón y la vista previa en la tienda" />
+  </Step>
+  <Step title="Guardar">
+    Haz clic en **Guardar**. El cambio vale en la tienda al instante.
+  </Step>
+</Steps>
+
+## Personalizar la ventana del pedido de aviso
+
+La ventana del pedido es la que se abre cuando el cliente hace clic en el botón de Avísame. Siempre pide **nombre y correo**.
+
+<Steps>
+  <Step title="Abrir la sección Ventana del pedido">
+    En **Personalizar**, haz clic en **Ventana del pedido** para abrir la
+    sección.
+  </Step>
+  <Step title="Escribir los mensajes">
+    Completa el **Mensaje del formulario** (el texto que invita al cliente a
+    dejar su contacto) y el **Mensaje de confirmación** (lo que aparece después
+    de que envía el pedido).
+  </Step>
+  <Step title="Decidir si pides el WhatsApp">
+    Activa **Solicitar WhatsApp** para pedir también el WhatsApp del cliente.
+    La vista previa muestra la ventana y el mensaje de confirmación.
+
+    <img src="/images/es/cashing/recursos/vendas/avise-me/personalizar-janela-do-pedido.png" alt="Sección Ventana del pedido con el mensaje del formulario, la opción Solicitar WhatsApp y el mensaje de confirmación, junto a la vista previa" />
+  </Step>
+  <Step title="Guardar la ventana">
+    Haz clic en **Guardar**.
+  </Step>
+</Steps>
+
+## Personalizar el correo de aviso
+
+<Steps>
+  <Step title="Abrir la sección Correo de aviso">
+    En **Personalizar**, haz clic en **Correo de aviso**.
+  </Step>
+  <Step title="Completar los datos del correo">
+    Ajusta los campos:
+
+    - **¿Quién está enviando el correo electrónico?**: el nombre del remitente, de 3 a 40 caracteres. Es obligatorio con Avísame encendido.
+    - **Logo del correo**: imagen de hasta 2 MB.
+    - **Título del correo electrónico** y **Color del título**.
+    - **Texto central**.
+    - **Texto del botón**.
+
+    <img src="/images/es/cashing/recursos/vendas/avise-me/personalizar-email-de-aviso.png" alt="Sección Correo de aviso con el remitente, el logo, el título y los textos del correo, junto a la vista previa del correo" />
+  </Step>
+  <Step title="Guardar el correo">
+    Haz clic en **Guardar**. Con el nombre y el logo de tu tienda, el cliente
+    reconoce el correo al instante.
+  </Step>
+</Steps>
+
+## Ver los resultados de Avísame
+
+En la pantalla de Avísame, haz clic en el ícono de gráfico (**Ver métricas**), al lado del botón **⋯**. La página muestra los **Inscritos**, los **Avisados**, las **Ventas recuperadas**, los **Pedidos** y los **Avisados que compraron**, comparados con el período anterior. El embudo **Del interés a la compra** muestra el camino del pedido de aviso hasta la compra.
+
+<img src="/images/es/cashing/recursos/vendas/avise-me/metricas-do-avise-me.png" alt="Métricas de Avísame con inscritos, avisados, ventas recuperadas, el gráfico día a día y el embudo del pedido de aviso hasta la compra" />
+
+Usa el selector de período, en la esquina superior derecha, para cambiar las fechas.
+
+## Cómo saber si Avísame funciona
+
+- Abre en tu tienda un producto agotado: el botón de Avísame aparece debajo del botón de comprar.
+- Haz un pedido de aviso de prueba con tu correo. El producto aparece en la pestaña **Esperando aviso**.
+- Cuando vuelva el stock, el producto pasa a **Ya avisados** y el correo llega a tu bandeja de entrada.
+
+## ¿Por qué no aparece el botón de Avísame en el producto?
+
+El botón de Avísame solo aparece cuando la variante elegida está sin stock. Si el producto todavía tiene stock en alguna variante, el botón aparece solo al elegir la variante agotada. En las tarjetas de la vitrina, el botón aparece solo cuando todas las variantes están agotadas.
+
+## ¿Por qué el cliente no recibió el correo de Avísame?
+
+En la mayoría de los casos, el correo fue a la carpeta de spam o de promociones del cliente. Revisa también si el stock volvió en la misma variante que pidió el cliente: quien pidió Rosa / M no recibe aviso cuando vuelve Rosa / P.
+
+## Próximos pasos
+
+- [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes): avisa también por WhatsApp con la plantilla Volvió al stock.
+- [Campañas](/es/cashing/recursos/pos-venda/campanhas): habla con quienes pidieron aviso usando la segmentación creada.
+- [Evaluaciones](/es/cashing/recursos/vendas/avaliacoes): muestra la opinión de quienes ya compraron.

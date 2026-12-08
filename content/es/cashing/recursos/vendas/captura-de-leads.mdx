@@ -1,132 +1,173 @@
 ---
 title: "Captura de prospectos"
-description: "Crea en Cashing una ruleta, pop-up o baraja de cupones que cambia un descuento por el contacto del visitante y sigue cuántos leads se vuelven clientes."
+description: "Cambia un cupón por el contacto del visitante con ruleta, pop-up o baraja de cupones en Mizui y mira cuántos leads se volvieron clientes. Paso a paso."
 ---
 
-La **Captura de prospectos** de Cashing, en **Conversión › Captura de prospectos**, muestra en la tienda un widget que ofrece un cupón de descuento a cambio del contacto del visitante. El cliente deja su nombre y su correo electrónico, acepta recibir ofertas y recibe el cupón al instante, con un botón para copiar el código. El contacto entra en tu base de clientes, listo para campañas y automatizaciones.
+La **Captura de prospectos** muestra en tu tienda una ventana que ofrece un cupón de descuento a cambio del contacto del visitante. El cliente deja su nombre y su correo, acepta recibir ofertas y recibe el cupón al instante. Por ejemplo: 10 segundos después de entrar a la tienda, la visitante ve una ruleta, la gira, gana 10 % de descuento y se convierte en un contacto de tu base, listo para recibir campañas.
 
-La Captura de prospectos es parte del plan **Elite** en adelante. Si tu plan no la incluye, la pantalla de la Captura de prospectos muestra la oferta para liberarla. Consulta [Planes y cobro](/es/cashing/planos-e-cobranca).
+Un **lead** (prospecto) es ese contacto de alguien que todavía no compró. Encuentras la herramienta en el panel de Mizui, en **Conversión › Captura de prospectos**.
+
+## Antes de empezar
+
+- La Captura de prospectos es parte del plan **Elite** en adelante. Si tu plan no la incluye, la pantalla muestra la oferta para liberarla. Consulta [Planes y cobro](/es/cashing/planos-e-cobranca).
+- Crea antes los cupones que serán el premio, en [Cupones](/es/cashing/recursos/vendas/cupons). La captura usa cupones que ya existen.
 
 ## Formatos de la captura de prospectos
 
-En la pregunta **¿Cómo gana el cliente el cupón?**, eliges uno de cinco formatos. Cada formato usa una cantidad fija de cupones:
+Cada formato usa una cantidad fija de cupones:
 
 | Formato | Cómo funciona en la tienda | Cupones |
 | --- | --- | --- |
 | **Ruleta de cupones** | El cliente gira la ruleta y gana uno de los cupones. | De 2 a 10 |
-| **Pop-up de cupón** | Una ventana en el centro de la pantalla ofrece el cupón. | 1 |
+| **Pop-up de cupón** | Una ventana en el medio de la pantalla ofrece el cupón. | 1 |
 | **Cupón lateral** | Una pestaña fija en el borde de la pantalla, siempre a la vista, que abre el formulario. | 1 |
 | **Cupón sorpresa** | El cliente abre un regalo y descubre el descuento. | 1 |
 | **Baraja de cupones** | El cliente elige una de 3 cartas y gana su cupón. | Exactamente 3 |
 
-En la ruleta, cada cupón tiene una **Probabilidad** de salir, y uno de ellos es el **Premio principal**, destacado en el giro. Cashing sortea el cupón según la probabilidad que definiste; la animación de la ruleta solo muestra el resultado.
-
 ## Crear una captura de prospectos
 
-<Note>
-  Los cupones de recompensa vienen de [Cupones](/es/cashing/recursos/vendas/cupons).
-  Crea los cupones antes de armar la captura de prospectos.
-</Note>
-
 <Steps>
-  <Step title="Abrir el registro">
-    En **Conversión › Captura de prospectos**, haz clic en **Registrar**.
+  <Step title="Hacer clic en Registrar">
+    En el menú de la izquierda, haz clic en **Conversión** y luego en
+    **Captura de prospectos**. En la pantalla, haz clic en **Registrar**, en la
+    esquina superior derecha.
+
+    <img src="/images/es/cashing/recursos/vendas/captura-de-leads/lista-de-capturas.png" alt="Pantalla Captura de prospectos con la lista de capturas, el formato, cuándo aparece, el número de leads y el botón Registrar destacado" />
   </Step>
-  <Step title="Ponerle un nombre y elegir el formato">
-    Completa el **Nombre de la captura** (de 3 a 255 caracteres; solo tú lo
-    ves) y elige el formato en **¿Cómo gana el cliente el cupón?**.
+  <Step title="Darle un nombre y elegir el formato">
+    Completa el **Nombre de la captura**, de 3 a 255 caracteres. Solo tú ves
+    ese nombre. Después, elige el formato en **¿Cómo gana el cliente el
+    cupón?**. La **Vista previa en la tienda**, a la derecha, ya muestra cómo
+    queda.
+
+    <img src="/images/es/cashing/recursos/vendas/captura-de-leads/nova-captura-formato.png" alt="Pantalla de nueva captura con el nombre Ruleta de bienvenida y el formato Ruleta de cupones elegido, junto a la vista previa de la ruleta" />
   </Step>
-  <Step title="Elegir el cupón de recompensa">
-    En la sección **Cupón de recompensa**, haz clic en **Elegir cupón** (o
-    **Elegir cupones**, en la ruleta y en la baraja). En la ruleta, dale a cada
-    cupón una probabilidad del 1% al 100%, con un total que sume 100%, y marca el
-    **Premio principal**. El botón **Repartir igual** reparte las
-    probabilidades por igual.
+  <Step title="Elegir los cupones del premio">
+    En la sección **Cupón de recompensa**, haz clic en **Elegir cupones** (o
+    **Elegir cupón**, en los formatos de un solo cupón). En la ruleta, dale a
+    cada cupón una **Probabilidad**, de 1 % a 100 %, con un total de 100 %.
+    Marca uno como **Premio principal**: queda destacado en el giro. El botón
+    **Repartir igual** reparte las probabilidades por igual.
+
+    <img src="/images/es/cashing/recursos/vendas/captura-de-leads/cupom-de-recompensa.png" alt="Cupones de la ruleta BEMVINDA10, FLORESCER15, FRETEGRATIS y SORTE25 con la probabilidad de cada uno, total de 100 % y SORTE25 como premio principal" />
   </Step>
-  <Step title="Definir cuándo aparece el widget">
-    En la sección **Cuándo aparece**, elige el disparador: **Después de un
-    tiempo**, **En páginas elegidas**, **Al comprar** o **Al intentar salir**.
-    Los detalles de cada uno están en la sección de abajo.
+  <Step title="Elegir cuándo aparece la captura">
+    En la sección **Cuándo aparece**, elige **Después de un tiempo**, **En
+    páginas elegidas**, **Al comprar** o **Al intentar salir**. Mira qué hace
+    cada uno en la sección de abajo.
+
+    <img src="/images/es/cashing/recursos/vendas/captura-de-leads/quando-aparece.png" alt="Sección Cuándo aparece con las opciones Después de un tiempo, En páginas elegidas, Al comprar y Al intentar salir y el tiempo de 10 segundos" />
   </Step>
-  <Step title="Ajustar el texto y los datos que se piden">
-    En la sección **Texto y datos del cliente**, el nombre y el correo
-    electrónico siempre se piden. Activa **Pedir teléfono** para hablar con el
-    cliente por WhatsApp o SMS, y **Pedir fecha de nacimiento** para campañas
-    de cumpleaños. En el **Pop-up de cupón** y en el **Cupón lateral**, escribe
-    también el **Texto de la invitación** (hasta 255 caracteres); la parte
-    entre asteriscos, como `*gana 10% ahora*`, sale en el color principal.
+  <Step title="Elegir los datos que informa el cliente">
+    En la sección **Texto y datos del cliente**, el nombre y el correo se
+    piden siempre. Activa **Pedir teléfono** para hablar con el cliente por
+    WhatsApp o SMS, y **Pedir fecha de nacimiento** para campañas de
+    cumpleaños.
+
+    <img src="/images/es/cashing/recursos/vendas/captura-de-leads/texto-e-dados-do-cliente.png" alt="Sección Texto y datos del cliente con Pedir teléfono activado y Pedir fecha de nacimiento desactivado" />
+
+    En el **Pop-up de cupón** y en el **Cupón lateral**, escribe también el
+    **Texto de la invitación**, con hasta 255 caracteres. El fragmento entre
+    asteriscos, como `*gana 10% ahora*`, aparece en el color principal.
   </Step>
   <Step title="Definir la validez y los colores">
     En **Validez**, elige **Sin plazo** (vale hasta que la pauses o elimines) o
     **Con fechas**. En **Colores**, haz clic en **Cambiar colores** y elige uno
-    de los **Temas listos** o arma tus colores: **Color principal**, **Color del
-    texto del cupón** y **Color de fondo del cupón**. La **Vista previa en la
-    tienda**, al lado, muestra el widget como lo verá el cliente.
+    de los **Temas listos** o arma los tuyos: **Color principal**, **Color del
+    texto del cupón** y **Color de fondo del cupón**.
+
+    <img src="/images/es/cashing/recursos/vendas/captura-de-leads/validade-e-cores.png" alt="Secciones Validez, con Sin plazo y Con fechas, y Colores, con el tema actual y el botón Cambiar colores" />
   </Step>
-  <Step title="Crear la captura">
-    Haz clic en **Crear captura**. La captura de prospectos ya queda activa en
-    tu tienda.
+  <Step title="Hacer clic en Crear captura">
+    Haz clic en **Crear captura**. La captura de prospectos entra en línea en
+    tu tienda al instante.
   </Step>
 </Steps>
 
 <Tip>
-  Para que el cupón de la captura de prospectos valga solo para quien se
-  registra, desactiva **Mostrar en el pop-up de cupones** en el propio cupón, en
-  [Cupones](/es/cashing/recursos/vendas/cupons). Así, no aparece en la lista de
-  cupones de la tienda. En **¿Cuántas veces puede usarlo cada cliente?**, elige
-  **Primera compra** o **Una vez**.
+  Para que el cupón de la captura valga solo para quien se registra, desactiva
+  **Mostrar en el pop-up de cupones** en el propio cupón, en
+  [Cupones](/es/cashing/recursos/vendas/cupons). En **¿Cuántas veces puede
+  usarlo cada cliente?**, elige **Primera compra** o **Una vez**.
 </Tip>
 
-## Cuándo aparece el widget de la captura de prospectos
+## ¿Cómo elige la ruleta el cupón?
 
-El disparador de la sección **Cuándo aparece** define el momento en que el widget de la captura de prospectos se abre en la tienda:
+Mizui sortea el cupón según la **Probabilidad** que definiste para cada uno; la animación de la ruleta solo muestra el resultado. Con BEMVINDA10 en 40 % y SORTE25 en 5 %, de cada 100 giros, unos 40 ganan BEMVINDA10 y unos 5 ganan SORTE25.
 
-- **Después de un tiempo:** después de 1 a 120 segundos de navegación en la tienda. El valor predeterminado es 10 segundos.
-- **En páginas elegidas:** solo cuando el cliente abre una de las páginas de la lista. Indica la dirección completa de cada página (por ejemplo, `https://mitienda.com/coleccion-verano`) y usa **Agregar página** para incluir otras. La dirección debe ser igual a la que aparece en el navegador.
-- **Al comprar:** cuando el cliente pone un producto en el carrito. En **¿En qué compras?**, elige **Cualquier producto** o **Productos elegidos**.
-- **Al intentar salir:** cuando el cliente va a cerrar la tienda. En la mayoría de las tiendas, Cashing detecta la salida por el movimiento del mouse hacia la parte superior de la ventana, por eso este disparador funciona mejor en la computadora.
+## Cuándo aparece la captura de prospectos en la tienda
+
+La opción elegida en **Cuándo aparece** define el momento en que se abre la ventana de la captura:
+
+- **Después de un tiempo**: después de 1 a 120 segundos de navegación en la tienda. El valor predeterminado es 10 segundos.
+- **En páginas elegidas**: solo cuando el cliente abre una de las páginas de la lista. Indica la dirección completa de cada página, igual a la que aparece en el navegador (por ejemplo, `https://minhaloja.com.br/colecao-verao`), y usa **Agregar página** para incluir otras.
+- **Al comprar**: cuando el cliente agrega un producto al carrito. En **¿En qué compras?**, elige **Cualquier producto** o **Productos elegidos**.
+- **Al intentar salir**: cuando el cliente va a cerrar la tienda. Mizui percibe la salida por el movimiento del mouse hacia la parte superior de la ventana, por eso esta opción funciona mejor en la computadora.
 
 ## ¿Cuántas veces ve el cliente la captura de prospectos?
 
-El cliente ve cada captura de prospectos como máximo una vez por visita. Después de que envía sus datos, esa captura deja de aparecerle durante 15 días en el mismo navegador. Así, quien ya se registró no vuelve a ser interrumpido en cada página.
+El cliente ve cada captura como máximo una vez por visita. Después de enviar sus datos, esa captura pasa 15 días sin aparecerle en el mismo navegador. Así, quien ya se registró no es interrumpido de nuevo.
 
-## Lo que el cliente ve en la tienda
+## Lo que ve el cliente en la tienda
 
-El widget de la captura de prospectos muestra el formulario con nombre, correo electrónico y, si los activaste, teléfono y fecha de nacimiento. Para liberar el cupón, el cliente debe marcar la opción de recibir ofertas y comunicaciones de marketing por correo electrónico o WhatsApp. Luego, el widget revela el cupón, con el código listo para copiar, y un enlace para consultar las reglas del cupón, como el valor mínimo del pedido.
+La ventana de la captura muestra el formulario con nombre, correo y, si lo activaste, teléfono y fecha de nacimiento. Para liberar el cupón, el cliente marca la opción de recibir ofertas y comunicaciones de marketing por correo o WhatsApp. Luego, la ventana muestra el cupón, con el código listo para copiar y un enlace a las reglas del cupón, como el valor mínimo del pedido.
 
-## ¿A dónde van los leads capturados?
+## ¿Adónde van los leads capturados?
 
-Los leads capturados entran en **Clientes › Todos los clientes**, con el origen **Captura de leads**. Si el correo electrónico ya es de un cliente de la tienda, Cashing solo completa los datos que faltan, sin cambiar el nombre, el teléfono ni el origen que el cliente ya tenía. Los leads siguen en tus clientes aunque elimines la captura.
+Los leads entran en **Clientes › Todos los clientes**, con el origen **Captura de leads**. Si el correo ya es de un cliente de la tienda, Mizui solo completa los datos que faltan, sin cambiar el nombre, el teléfono ni el origen que ya tenía. Los leads siguen en tus clientes aunque elimines la captura.
 
-Con esos contactos, armas segmentaciones, envías [Campañas](/es/cashing/recursos/pos-venda/campanhas) y activas [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes). El disparador **Contacto capturado** y el modelo **Cupón de bienvenida** atienden a quien acaba de registrarse.
-
-## Seguir los resultados de la captura de prospectos
-
-La lista en **Conversión › Captura de prospectos** muestra, en cada captura, el formato, cuándo aparece y cuántos **Leads** trajo. El orden **Más leads** pone arriba las capturas que más captaron.
-
-Para ver el efecto en las ventas, haz clic en **Ver métricas** en la parte superior de la pantalla o abre **Métricas › Conversión › Captura de prospectos**. La página muestra:
-
-- **Leads capturados**, **Leads que compraron**, **Ventas de leads** y **Leads que se volvieron clientes**, comparados con el período anterior.
-- El embudo **Se registraron**, **Hicieron la 1ª compra** y **Volvieron a comprar**.
-- **Leads por formato de captura** y **Capturas que más convirtieron**.
+Con esos contactos, armas segmentaciones, envías [Campañas](/es/cashing/recursos/pos-venda/campanhas) y activas [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes). El disparador **Contacto capturado** y la plantilla **Cupón de bienvenida** hablan con quien acaba de registrarse.
 
 ## Pausar, editar o eliminar una captura de prospectos
 
-En el menú de cada captura, en la lista, encuentras **Pausar** (o **Activar**), **Editar** y **Eliminar captura**. La captura pausada sale de la tienda y puede volver cuando quieras. Al eliminarla, el widget sale de la tienda al instante, y los leads que ya trajo siguen en tus clientes.
+<Steps>
+  <Step title="Abrir el menú de la captura">
+    En la lista, haz clic en los tres puntos (**⋯**) al final de la fila de la
+    captura.
+  </Step>
+  <Step title="Elegir la acción">
+    Haz clic en **Pausar** para sacar la captura de la tienda por un tiempo, en
+    **Editar** para cambiar cualquier sección o en **Eliminar captura** para
+    borrarla. El interruptor de la columna **Estado** también enciende y apaga
+    la captura.
 
-## ¿Por qué la captura de prospectos no aparece en la tienda?
+    <img src="/images/es/cashing/recursos/vendas/captura-de-leads/menu-da-captura.png" alt="Menú de la captura Ruleta de bienvenida con las opciones Pausar, Editar y Eliminar captura" />
+  </Step>
+</Steps>
 
-En la mayoría de los casos, la captura de prospectos no aparece porque está pausada, fuera de la validez o ya se vio en ese navegador. Revisa:
+Al eliminarla, la ventana sale de la tienda al instante, y los leads que trajo siguen en tus clientes.
 
-- **La captura está activa:** filtra la lista por **¿Está activa?** y mira la situación de cada captura.
-- **La fecha está dentro de la validez:** con **Con fechas**, la captura solo aparece entre las fechas elegidas.
-- **El disparador ocurrió:** pasó el tiempo de navegación, la página abierta es una de la lista o el producto está en el carrito.
-- **Ya la viste o ya te registraste:** la captura aparece una vez por visita y desaparece por 15 días después del registro. Para probar, usa una ventana de incógnito.
-- **Los cupones todavía existen:** si los cupones de la captura se eliminan en [Cupones](/es/cashing/recursos/vendas/cupons), el cliente no recibe el premio.
+## Ver los resultados de la Captura de prospectos
+
+La lista muestra cuántos **Leads** trajo cada captura. El orden **Más leads** pone arriba las que más captaron.
+
+Para ver el efecto en las ventas, haz clic en el ícono de gráfico (**Ver métricas**), al lado del botón **Registrar**. La página muestra:
+
+- **Leads capturados**, **Leads que compraron**, **Ventas de leads** y **Leads que se volvieron clientes**, comparados con el período anterior.
+- El embudo **Se registraron**, **Hicieron la 1ª compra** y **Volvieron a comprar**.
+- **Leads por formato de captura** y las capturas que más convirtieron.
+
+<img src="/images/es/cashing/recursos/vendas/captura-de-leads/metricas-da-captura-de-leads.png" alt="Métricas de la Captura de prospectos con 846 leads capturados, 139 que compraron, ventas de leads, embudo y leads por formato" />
+
+## Cómo saber si la captura de prospectos funciona
+
+- En la lista, el **Estado** de la captura aparece como **Activo**.
+- Abre tu tienda en una pestaña de incógnito y espera el momento elegido en **Cuándo aparece**: se abre la ventana de la captura.
+- Después de un registro de prueba, el contacto aparece en **Clientes › Todos los clientes** con el origen **Captura de leads**.
+
+## ¿Por qué no aparece la captura de prospectos en la tienda?
+
+En la mayoría de los casos, la captura está pausada, fuera de la validez o ya se vio en ese navegador. Revisa:
+
+- **La captura está activa**: en la lista, el **Estado** tiene que ser **Activo**, y no **Pausado** o **Vencido**.
+- **La fecha está dentro de la validez**: con **Con fechas**, la captura solo aparece entre las fechas elegidas.
+- **Llegó el momento**: pasó el tiempo de navegación, la página abierta es una de la lista o el producto está en el carrito.
+- **Ya la viste o ya te registraste**: la captura aparece una vez por visita y desaparece por 15 días después del registro. Para probar, usa una pestaña de incógnito.
+- **Los cupones todavía existen**: si los cupones se eliminan en [Cupones](/es/cashing/recursos/vendas/cupons), el cliente no recibe el premio.
 
 ## Próximos pasos
 
-- [Cupones](/es/cashing/recursos/vendas/cupons): crea los cupones de recompensa de la captura.
+- [Cupones](/es/cashing/recursos/vendas/cupons): crea los cupones del premio.
 - [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes): da la bienvenida a quien acaba de registrarse.
 - [Campañas](/es/cashing/recursos/pos-venda/campanhas): habla con los leads que todavía no compraron.
 - [Preguntas frecuentes sobre Evaluaciones, Avísame y tienda](/es/cashing/faq/avaliacoes-avise-me-e-loja): respuestas rápidas sobre la Captura de prospectos.

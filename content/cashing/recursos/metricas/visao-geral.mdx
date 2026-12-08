@@ -1,119 +1,288 @@
 ---
 title: "Métricas: visão geral"
 sidebarTitle: "Visão geral"
-description: "Entenda as métricas do Cashing: faturamento, vendas trazidas por Conversão, Pós-venda e Creaty, Matriz RFM, painéis personalizados e filtro de período."
+description: "Entenda as métricas da Mizui: faturamento, vendas de Conversão, Pós-venda e Creaty, atendimento, Matriz RFM, painéis personalizados e período."
 ---
 
-A área **Métricas** do Cashing mostra como a loja foi no período e quanto do faturamento veio do Cashing, frente a frente. Ela reúne a **Visão geral** da loja, as métricas de **Conversão** e de **Pós-venda** com cada ferramenta, as métricas do atendimento em **Conversas**, a **Matriz RFM** dos clientes e os painéis que cada pessoa monta em **Meus painéis**.
+A área **Métricas** mostra como a sua loja foi no período e quanto do faturamento veio das ferramentas da Mizui. Você vê, numa tela só, o que vendeu, quantos clientes voltaram a comprar e qual ferramenta trouxe mais vendas.
 
-## Como o Cashing calcula o faturamento
+Por exemplo: nos últimos 30 dias a Loja Florescer faturou R$ 412.870,40. Desse total, R$ 176.224,00 vieram de cupons, automações, campanhas e outras ferramentas da Mizui. Para cada R$ 1 pago no plano, a Mizui trouxe R$ 176,75 em vendas.
 
-Todas as telas de Métricas do Cashing usam a mesma regra: entram só os pedidos **pagos e não cancelados**, pela data do pagamento, e o valor de cada pedido é o total pago menos o frete. Pedidos pendentes, cancelados e carrinhos abandonados ficam de fora. A regra vale para o faturamento, o ticket médio, as vendas com o Cashing e os painéis.
+## Antes de começar
 
-Por isso, os números do Cashing podem ser diferentes dos da plataforma da loja, que muitas vezes inclui o frete ou conta pela data do pedido. Enquanto a loja sincroniza com a plataforma, aparece **Sincronização em andamento** e alguns números podem estar incompletos.
+- Conecte a sua loja virtual: as métricas usam os pedidos que vêm dela.
+- Espere a primeira sincronização terminar. Enquanto ela roda, alguns números podem estar incompletos.
+- Para ver as métricas de uma frente ou ferramenta, ela precisa estar no seu plano e você precisa de permissão de acesso a ela.
+
+## Abrir as métricas
+
+No menu da esquerda, toque em **Métricas**. A primeira tela é a **Visão geral**.
+
+<img src="/images/cashing/recursos/metricas/visao-geral/visao-geral.png" alt="Tela Métricas › Visão geral com o Faturamento da loja de R$ 412.870,40, o gráfico Total da loja e Com o Cashing, o Resumo do período e os indicadores, com o menu de Métricas à esquerda" />
+
+O menu de **Métricas** tem:
+
+| Item do menu | O que mostra |
+| --- | --- |
+| **Novo painel** | Cria um painel só seu, com os números que você escolher. |
+| **Visão geral** | O resumo da loja e o que a Mizui trouxe. |
+| **Conversão** | O que cada ferramenta de conversão vendeu (cupons, brindes, compre junto e outras). |
+| **Pós-venda** | O que cashback, automações e campanhas venderam trazendo clientes de volta. |
+| **Conversas** | Os números do atendimento: tempos de resposta, fila, equipe e assuntos. |
+| **Matriz RFM** | Os clientes separados em perfis, de quem mais compra a quem sumiu. |
+| **Meus painéis** | Os painéis que você criou. |
 
 ## O que a Visão geral mostra
 
-**Métricas › Visão geral** é a primeira tela das métricas do Cashing e resume o período:
+A **Visão geral** resume o período em quatro blocos.
 
-- **Faturamento da loja**, com o valor do período anterior e o gráfico **Vendas no período**, que separa o **Total da loja** da parte **Com o Cashing**;
-- **Resumo do período**: frases automáticas sobre o que mudou, como a variação do faturamento e a ferramenta que mais vendeu;
-- os indicadores **Pedidos**, **Ticket médio**, **LTV médio**, **Clientes** (novos e recorrentes), **Recompra** e **Pedidos com o Cashing**;
-- **O que o Cashing trouxe**: as **Vendas com o Cashing**, a parte delas no faturamento, a divisão entre Conversão, Pós-venda e Creaty e o cartão **Para cada R$ 1 do plano, o Cashing trouxe**, que divide as vendas com o Cashing pelo custo do plano no período.
+- **Faturamento da loja**: quanto a loja vendeu, o valor do período anterior e um gráfico que separa o **Total da loja** da parte **Com o Cashing** (o que veio das ferramentas da Mizui).
+- **Resumo do período**: frases automáticas sobre o que mudou, como a variação do faturamento e a ferramenta que mais vendeu.
+- **Indicadores**: **Pedidos**, **Ticket médio**, **LTV médio**, **Clientes** (novos e recorrentes), **Recompra** e **Pedidos com o Cashing**.
+- **O que o Cashing trouxe**: as **Vendas com o Cashing**, a parte delas no faturamento, a divisão entre Conversão, Pós-venda e Creaty e o cartão **Para cada R$ 1 do plano, o Cashing trouxe**.
 
-## Como o Cashing atribui as vendas às frentes
+<img src="/images/cashing/recursos/metricas/visao-geral/indicadores-e-o-que-a-mizui-trouxe.png" alt="Indicadores Pedidos, Ticket médio, LTV médio, Clientes, Recompra e Pedidos com o Cashing, e o bloco O que o Cashing trouxe com as vendas divididas entre Conversão, Pós-venda e Creaty" />
 
-Cada pedido pago conta para no máximo uma frente do Cashing, nesta ordem de prioridade:
+O que significa cada indicador:
+
+| Indicador | O que é |
+| --- | --- |
+| **Pedidos** | Pedidos pagos no período. |
+| **Ticket médio** | Quanto cada pedido vale, em média: o faturamento dividido pelos pedidos. |
+| **LTV médio** | Quanto cada cliente já deixou na loja, em média, somando todas as compras. |
+| **Clientes** | Quem comprou no período, separado entre novos (primeira compra) e recorrentes (já tinham comprado). |
+| **Recompra** | A parte dos clientes do período que comprou de novo. |
+| **Pedidos com o Cashing** | A parte dos pedidos que passou por uma ferramenta da Mizui. |
+
+O cartão **Para cada R$ 1 do plano, o Cashing trouxe** divide as vendas com as ferramentas da Mizui pelo custo do plano no período. Nos cartões das frentes, toque na seta para abrir as métricas de cada uma.
+
+## Como a Mizui calcula o faturamento
+
+Todas as telas de Métricas usam a mesma regra: entram só os pedidos **pagos e não cancelados**, pela data do pagamento, e o valor de cada pedido é o total pago menos o frete. Pedidos pendentes, cancelados e carrinhos abandonados ficam de fora. A regra vale para o faturamento, o ticket médio, as vendas com as ferramentas da Mizui e os painéis.
+
+## Como a Mizui atribui as vendas às frentes
+
+Frente é cada grupo de ferramentas da Mizui: Conversão, Pós-venda e Creaty. Cada pedido pago conta para no máximo uma frente, nesta ordem de prioridade:
 
 1. **Creaty**: o pedido foi creditado a uma creator, pelo link ou pelo cupom dela, e a venda não foi cancelada.
 2. **Pós-venda**: o cliente chegou pelo link de uma campanha ou de uma automação, ou usou um cupom gerado pelo cashback ou por uma automação.
-3. **Conversão**: o pedido passou por outra ferramenta do Cashing registrada no pedido, como cupom, brinde, compre junto, desconto ou frete.
+3. **Conversão**: o pedido passou por outra ferramenta da Mizui registrada no pedido, como cupom, brinde, compre junto, desconto ou frete.
 
-Um pedido creditado a uma creator que também usou um cupom do cashback conta só para o Creaty. Pedidos sem nenhuma dessas marcas não entram em **Vendas com o Cashing**. Como cada pedido conta uma vez só, a soma das três frentes é igual ao total vendido com o Cashing.
+Um pedido creditado a uma creator que também usou um cupom do cashback conta só para o Creaty. Pedidos sem nenhuma dessas marcas não entram em **Vendas com o Cashing**. Como cada pedido conta uma vez só, a soma das três frentes é igual ao total vendido com as ferramentas da Mizui.
+
+## Mudar o período e comparar com o anterior
+
+O filtro de período fica no canto de cima, em todas as telas de Métricas. Sem escolha, as métricas mostram os **Últimos 30 dias**.
+
+<Steps>
+  <Step title="Abrir o filtro de período">
+    Toque no botão com o período, no canto de cima da tela (por exemplo, **Últimos 30 dias**).
+  </Step>
+  <Step title="Escolher um atalho">
+    Toque em **Hoje**, **Ontem**, **Últimos 7 dias**, **Últimos 30 dias**, **Este mês**, **Mês passado**, **Últimos 6 meses**, **Este ano** ou **Ano passado**. A tela muda na hora.
+  </Step>
+  <Step title="Ou escolher as datas no calendário">
+    Em **Selecione as datas**, toque no primeiro e no último dia e depois em **Aplicar**. O período pode ter até 2 anos.
+  </Step>
+</Steps>
+
+<img src="/images/cashing/recursos/metricas/visao-geral/filtro-de-periodo.png" alt="Filtro de período aberto com os atalhos Hoje, Ontem, Últimos 7 dias, Últimos 30 dias marcado e outros, o calendário Selecione as datas e o botão Aplicar" />
+
+Cada número é comparado com o período anterior do mesmo tamanho: **Últimos 30 dias** contra os 30 dias antes deles, **Este mês** contra o mês passado. A variação aparece nos cartões, em verde quando melhorou e em vermelho quando piorou. Nos gráficos, o período anterior é uma linha tracejada. Quando não houve movimento antes, aparece **Sem base no período anterior**.
+
+### Esconder os valores da tela
+
+Para mostrar a tela sem expor o faturamento, por exemplo numa reunião, toque no ícone de olho ao lado do período (**Esconder valores**). Números e gráficos ficam borrados até você tocar em **Mostrar valores**.
 
 ## Ver as métricas de Conversão e Pós-venda
 
-As frentes **Conversão** e **Pós-venda** têm, cada uma, uma visão geral e uma página por ferramenta no menu de Métricas do Cashing:
+As frentes **Conversão** e **Pós-venda** têm, cada uma, uma tela de resumo e uma página por ferramenta.
 
 | Frente | Ferramentas com métricas |
 | --- | --- |
 | **Conversão** | Cupons, Brindes, Compre junto, Descontos, Avise-me, Avaliações, Captura de leads, Guia de medidas e Provador virtual |
 | **Pós-venda** | Cashback, Automações e Campanhas |
 
-A visão geral da frente mostra o que cada ferramenta vendeu e quanto a frente pesa no faturamento. A página de cada ferramenta tem os números com comparação, o gráfico **Dia a dia**, rankings e, quando faz sentido, o funil **Do interesse à compra**.
+<Steps>
+  <Step title="Abrir a frente">
+    No menu de **Métricas**, toque em **Conversão** ou em **Pós-venda**.
+  </Step>
+  <Step title="Ler o resumo da frente">
+    No topo aparecem as vendas da frente, quanto ela pesa no faturamento da loja e o gráfico dia a dia. Ao lado, **O que deu certo** destaca a ferramenta que mais vendeu e a que mais cresceu.
+  </Step>
+  <Step title="Abrir uma ferramenta">
+    Em **Recurso por recurso**, toque no cartão da ferramenta (por exemplo, **Cupons**) para ver os números dela.
+  </Step>
+</Steps>
 
-Quando nada passou por uma ferramenta no período, a página mostra **Nenhum registro de** seguido do nome da ferramenta. Clique em **Ver os últimos 6 meses** e confira se a ferramenta está ligada.
+<img src="/images/cashing/recursos/metricas/visao-geral/conversao.png" alt="Tela Métricas › Conversão com Vendas com a conversão de R$ 82.942,30, o gráfico do período, o bloco O que deu certo e os cartões de Recurso por recurso como Cupons, Brindes e Compre junto" />
+
+<img src="/images/cashing/recursos/metricas/visao-geral/pos-venda.png" alt="Tela Métricas › Pós-venda com Vendas do pós-venda de R$ 78.961,20, o gráfico do período, o bloco O que deu certo e os cartões de Automações, Campanhas e Cashback" />
+
+A página de cada ferramenta tem os números com comparação, o gráfico **Dia a dia**, a comparação de pedidos com e sem a ferramenta, rankings e, quando faz sentido, o funil **Do interesse à compra**.
+
+<img src="/images/cashing/recursos/metricas/visao-geral/ferramenta-cupons.png" alt="Página de métricas de Cupons com Vendas, Pedidos, Desconto concedido e Vendas por R$ 1 de desconto, o gráfico Dia a dia, Pedidos com e sem Cupons, Vendas por tipo de cupom e o ranking Cupons que mais venderam" />
 
 <Note>
-  Cada frente segue o plano: sem a Conversão ou o Pós-venda no plano, a visão
-  geral da frente aparece com cadeado e o botão **Conhecer**. Para ver as
-  métricas de uma ferramenta, a pessoa também precisa de permissão de acesso
-  a ela.
+  Cada frente segue o plano: sem a Conversão ou o Pós-venda no plano, o resumo da frente aparece com cadeado e o botão **Conhecer**. Para ver as métricas de uma ferramenta, a pessoa também precisa de permissão de acesso a ela.
 </Note>
 
 ## Ver as métricas do atendimento
 
-As métricas da caixa de entrada Conversas ficam em **Métricas › Conversas**: **Visão geral**, **Ao vivo**, **Desempenho**, **Equipe**, **Assuntos** e **Tickets**. Elas mostram tempos de resposta, metas, fila, motivos de atendimento e o desempenho de cada pessoa e equipe, contando só o horário de atendimento.
+As métricas da caixa de entrada [Conversas](/cashing/recursos/conversas/caixa-de-entrada) ficam em **Métricas › Conversas**. Elas mostram quanto o cliente espera por uma resposta, quem está atendendo e por que os clientes chamam.
 
-Essas telas fazem parte dos planos com o Pós-venda e pedem a permissão das métricas de Conversas. Veja como configurar metas e horários em [Caixa de entrada Conversas](/cashing/recursos/conversas/caixa-de-entrada).
+No menu, **Conversas** abre seis telas: **Visão geral**, **Ao vivo**, **Desempenho**, **Equipe**, **Assuntos** e **Tickets**. Em todas, o botão **Filtros** separa os números por canal (**Em qual canal?**), por equipe (**De qual equipe?**) e por pessoa (**Com quem está o atendimento?**).
+
+<Note>
+  Essas telas fazem parte dos planos com o Pós-venda e pedem a permissão das métricas de Conversas. Os tempos contam só o horário de atendimento da conta. As metas e os horários se configuram no atendimento de cada número de WhatsApp: veja [Caixa de entrada Conversas](/cashing/recursos/conversas/caixa-de-entrada).
+</Note>
+
+### Visão geral do atendimento
+
+A **Visão geral** mostra a **Primeira resposta** (quanto tempo o cliente espera até a primeira resposta da equipe), quanto do atendimento ficou dentro da meta e os **Gargalos**: avisos do que está travando, cada um com um atalho para resolver (**Ver a fila**, **Ver os horários**, **Ver os assuntos**).
+
+<img src="/images/cashing/recursos/metricas/visao-geral/atendimento-visao-geral.png" alt="Tela Métricas › Conversas › Visão geral com a Primeira resposta de 7 minutos, os Gargalos, os cartões Conversas iniciadas, Na meta, Resolvidos no 1º contato, Reabertos em 72 h, Esperando agora e Tickets em aberto, e os blocos Por que os clientes chamaram e Como os atendimentos terminaram" />
+
+Mais abaixo, **Por que os clientes chamaram** mostra os motivos que a equipe escolheu ao encerrar, e **Como os atendimentos terminaram** separa os encerrados pela equipe, os que terminaram porque o cliente não voltou e os que ficaram sem resposta.
+
+### Ao vivo: quem está esperando agora
+
+A tela **Ao vivo** mostra a fila deste momento: quantos atendimentos estão abertos, quantos esperam resposta, quantos passaram da meta e a maior espera. A lista **Quem espera há mais tempo** começa pelo cliente que espera há mais tempo. Toque num cliente para abrir a conversa e responder.
+
+<img src="/images/cashing/recursos/metricas/visao-geral/atendimento-ao-vivo.png" alt="Tela Ao vivo com Atendimentos abertos, Esperando resposta, Fora da meta, Esperando sem responsável e Maior espera, a lista Quem espera há mais tempo com o tempo de cada cliente e os blocos Há quanto tempo esperam e Canais" />
+
+Use os botões **Todos**, **Sem responsável** e **Fora da meta** para ver só uma parte da fila. A tela **Ao vivo** não tem filtro de período, porque mostra sempre o agora.
+
+### Desempenho: tempos, volume e horários
+
+A tela **Desempenho** mostra os tempos e as metas dia a dia, o volume de conversas e mensagens e os horários de pico. Ela responde a perguntas como "em que hora do dia o cliente espera mais?".
+
+<img src="/images/cashing/recursos/metricas/visao-geral/atendimento-desempenho.png" alt="Tela Desempenho com os cartões de Tempos e metas, o gráfico Tempos de resposta dia a dia, a tabela Mediana e p90, Primeira resposta na meta dia a dia e Em quanto tempo o cliente teve a primeira resposta" />
+
+Dois termos aparecem bastante nessa tela:
+
+- **Mediana**: metade dos clientes esperou até esse tempo.
+- **p90**: 9 em cada 10 clientes esperaram até esse tempo. Ele mostra os casos mais demorados.
+
+### Equipe: cada pessoa e cada equipe
+
+A tela **Equipe** compara as pessoas que atendem, lado a lado: conversas, tempo de resposta, primeira resposta, tempo para assumir, quanto ficou na meta, encerramentos, tickets e quem está esperando por cada uma. Em **Equipes**, a comparação é por equipe.
+
+<img src="/images/cashing/recursos/metricas/visao-geral/atendimento-equipe.png" alt="Tela Equipe com Conversas atendidas, Tempo de resposta, Assumir após receber e Na meta, o aviso Respostas pelo celular e a tabela com Bruno Rocha, Juliana Prado, Carla Mendes e Ana Souza" />
+
+Toque numa pessoa para ver os números dela contra o período anterior e contra a equipe. Quando aparece o aviso **Respostas pelo celular**, parte das respostas saiu pelo app do WhatsApp no celular, sem autor: para cada resposta contar para a pessoa certa, a equipe deve responder pelo painel da Mizui.
+
+### Assuntos: por que os clientes chamam
+
+A tela **Assuntos** mostra as palavras e as expressões que os clientes mais escrevem, o que mais cresceu em relação ao período anterior e os motivos dos atendimentos.
+
+<img src="/images/cashing/recursos/metricas/visao-geral/atendimento-assuntos.png" alt="Tela Assuntos com a nuvem de palavras O que os clientes escrevem, as listas Expressões mais escritas e O que mais cresceu e os motivos de Por que os clientes chamaram" />
+
+Use essa tela para descobrir dúvidas que se repetem. Se "trocar o tamanho" aparece muito, por exemplo, vale deixar o guia de medidas mais visível na loja.
+
+### Tickets do atendimento
+
+A tela **Tickets** mostra o que está pendente na ferramenta de tickets: quantos estão em aberto, os urgentes, os sem responsável, há quanto tempo estão abertos e quem abriu cada um pelas conversas.
 
 ## Analisar os clientes na Matriz RFM
 
-A **Matriz RFM**, em **Métricas › Matriz RFM**, classifica os clientes que já compraram em dez perfis, pela **Recência** (quão recente foi a última compra), pela **Frequência** (quantas vezes compraram) e pelo **Valor** (quanto já gastaram). Cada cliente recebe uma nota de 1 a 5 em cada eixo, comparado com os outros clientes da própria loja, e a matriz é recalculada a cada hora.
+A **Matriz RFM**, em **Métricas › Matriz RFM**, separa os clientes que já compraram em dez perfis. RFM vem de três perguntas:
+
+- **Recência**: quão recente foi a última compra?
+- **Frequência**: quantas vezes o cliente comprou?
+- **Valor**: quanto ele já gastou?
+
+Cada cliente recebe uma nota de 1 a 5 em cada pergunta, comparado com os outros clientes da própria loja. A matriz é recalculada a cada hora.
+
+<img src="/images/cashing/recursos/metricas/visao-geral/matriz-rfm.png" alt="Tela Matriz RFM com Clientes analisados, Receita total, Base engajada e Receita em risco, o mapa de segmentos com Campeão, Fiel, Em risco e outros, e o bloco O que a matriz diz" />
 
 A tela mostra **Clientes analisados**, **Receita total**, **Base engajada** e **Receita em risco**, com três formas de ver os perfis: **Mapa**, **Lista** e **Calor**. Os perfis vão de **Campeão**, **Fiel** e **Fiel em potencial** a **Em risco**, **Não pode perder**, **Hibernando** e **Perdido**, cada um com uma ação recomendada.
 
-Ao clicar num perfil, a janela mostra **Quem está aqui**, com busca por nome, e-mail ou telefone, e os atalhos **Criar campanha** e **Criar automação**, que abrem a criação em branco. Para mandar uma campanha só para um perfil, crie uma segmentação com o critério **Perfil RFM** em [Segmentações](/cashing/recursos/clientes/segmentacoes) e escolha essa segmentação na campanha.
+<Steps>
+  <Step title="Abrir um perfil">
+    No mapa, toque num perfil, por exemplo **Em risco**.
+  </Step>
+  <Step title="Ver quem está no perfil">
+    A janela mostra quantos clientes estão ali, a receita deles, a **Ação recomendada** e a lista **Quem está aqui**, com busca por nome, e-mail ou telefone.
+  </Step>
+  <Step title="Agir sobre o perfil">
+    Use **Criar campanha** ou **Criar automação** para abrir a criação em branco.
+  </Step>
+</Steps>
+
+<img src="/images/cashing/recursos/metricas/visao-geral/matriz-rfm-quem-esta-aqui.png" alt="Janela do perfil Em risco com 845 clientes, a receita, a Ação recomendada com os botões Criar campanha e Criar automação e a lista Quem está aqui" />
+
+Para mandar uma campanha só para um perfil, crie uma segmentação com o critério **Perfil RFM** em [Segmentações](/cashing/recursos/clientes/segmentacoes) e escolha essa segmentação na campanha.
 
 <Note>
-  A Matriz RFM está disponível no plano Escala e nos planos com Pós-venda. Só
-  clientes com pelo menos uma compra paga são classificados: numa loja
-  recém-integrada, a tela mostra **Ainda não há clientes classificados** até os
-  pedidos sincronizarem.
+  A Matriz RFM está disponível no plano Escala e nos planos com Pós-venda. Só clientes com pelo menos uma compra paga são classificados.
 </Note>
 
 ## Criar um painel de métricas personalizado
 
-Os painéis personalizados juntam, numa tela só, os números que você acompanha no Cashing. Eles ficam em **Meus painéis**, no menu de Métricas.
+Um painel personalizado junta, numa tela só, os números que você acompanha toda semana. Ele fica em **Meus painéis**, no menu de Métricas.
 
 <Steps>
-  <Step title="Criar o painel">
-    No menu de **Métricas**, clique em **Novo painel** e preencha o **Nome do
-    painel**.
+  <Step title="Tocar em Novo painel">
+    No menu de **Métricas**, toque em **Novo painel**.
   </Step>
   <Step title="Escolher um modelo">
-    Comece por **Visão geral**, **Análise de vendas**, **Performance da loja**,
-    **Clientes e recompra**, **O que o Cashing trouxe**, **Creaty** ou **Em
-    branco**.
+    Toque em **Em branco** para montar do zero ou escolha um modelo pronto: **Visão geral**, **Análise de vendas**, **Performance da loja**, **Clientes e recompra**, **O que o Cashing trouxe** ou **Creaty**. Depois preencha o **Nome do painel**.
   </Step>
-  <Step title="Adicionar os widgets">
-    Dentro do painel, clique em **Editar** e em **Adicionar widget**. Responda
-    **Qual métrica?**, se quiser **Cruzar com qual métrica?**, e **Como quer
-    ver?**: Cartão, Linha, Área, Barras, Barras + linha, Barras empilhadas,
-    Rosca ou Tabela.
+  <Step title="Entrar no modo de edição">
+    Dentro do painel, toque em **Editar** e depois em **Adicionar widget**. Widget é cada cartão ou gráfico do painel.
+  </Step>
+  <Step title="Montar o widget">
+    Responda **Qual métrica?**, se quiser **Cruzar com qual métrica?**, e **Como quer ver?**: Cartão, Linha, Área, Barras, Barras + linha, Barras empilhadas, Rosca ou Tabela.
   </Step>
   <Step title="Concluir o painel">
-    Ajuste o título, a largura e **Comparar com o período anterior** em **Mais
-    opções** e clique em **Concluir**.
+    Em **Mais opções**, ajuste o título, a largura e **Comparar com o período anterior**. Toque em **Concluir**.
   </Step>
 </Steps>
 
+<img src="/images/cashing/recursos/metricas/visao-geral/novo-painel.png" alt="Janela Novo painel com a opção Em branco e os modelos prontos Visão geral, Análise de vendas, Performance da loja, Clientes e recompra, O que o Cashing trouxe e Creaty" />
+
+<img src="/images/cashing/recursos/metricas/visao-geral/adicionar-widget.png" alt="Janela Qual métrica? com a busca e as métricas da loja, como Faturamento, Pedidos, Ticket médio e Itens por pedido" />
+
+### Como saber se o painel deu certo
+
+O painel aparece em **Meus painéis**, no menu de Métricas, com os widgets que você montou. Ele segue o filtro de período, como as outras telas.
+
+<img src="/images/cashing/recursos/metricas/visao-geral/painel-personalizado.png" alt="Painel personalizado Resumo de segunda-feira com os cartões Faturamento, Pedidos, Ticket médio e Recompra, o gráfico Faturamento × Pedidos, Novos × recorrentes, Produtos mais vendidos e Vendas por pagamento, e os botões Filtros e Editar" />
+
 Cada painel é de quem o criou e não aparece para o resto da equipe. Cada widget só mostra números das áreas que a pessoa tem permissão para ver. No menu **…** de cada painel há **Renomear**, **Duplicar** e **Excluir**.
 
-Para ver os números só de um grupo de clientes, abra os filtros do painel e escolha uma segmentação em **Quais clientes?**. Veja como criar segmentações em [Segmentações](/cashing/recursos/clientes/segmentacoes).
+Para ver os números só de um grupo de clientes, toque em **Filtros** no painel e escolha uma segmentação em **Quais clientes?**. Veja como criar segmentações em [Segmentações](/cashing/recursos/clientes/segmentacoes).
 
 <Note>
-  A criação de painéis faz parte dos planos com o Pós-venda. Sem ele, o botão
-  **Novo painel** apresenta os painéis de métricas e como liberá-los.
+  A criação de painéis faz parte dos planos com o Pós-venda. Sem ele, o botão **Novo painel** apresenta os painéis de métricas e como liberá-los.
 </Note>
 
-## Mudar o período e comparar com o anterior
+## Problemas comuns
 
-O filtro de período fica no cabeçalho de todas as telas de Métricas do Cashing. Os atalhos são **Hoje**, **Ontem**, **Últimos 7 dias**, **Últimos 30 dias**, **Este mês**, **Mês passado**, **Últimos 6 meses**, **Este ano** e **Ano passado**. Para datas livres, use **Selecione as datas** e clique em **Aplicar**; o período pode ter até 2 anos. Sem escolha, as métricas mostram os **Últimos 30 dias**.
+### Por que o faturamento da Mizui é diferente do da plataforma da loja?
 
-Cada número é comparado com o período anterior equivalente: **Últimos 30 dias** contra os 30 dias antes deles, **Este mês** contra o mês passado. A variação aparece nos cartões e, nos gráficos, o período anterior é uma linha tracejada. Quando não houve movimento antes, aparece **Sem base no período anterior**.
+Os números são diferentes porque a Mizui conta só pedidos pagos e não cancelados, pela data do pagamento, e tira o frete. A plataforma da loja muitas vezes inclui o frete ou conta pela data do pedido. Veja [Como a Mizui calcula o faturamento](#como-a-mizui-calcula-o-faturamento).
 
-Para mostrar a tela sem expor o faturamento, clique no ícone de olho do cabeçalho (**Esconder valores**): números e gráficos ficam borrados até você clicar em **Mostrar valores**.
+### Por que aparece Sincronização em andamento?
+
+O aviso **Sincronização em andamento** aparece enquanto a loja ainda está trazendo os pedidos da plataforma. Até terminar, alguns números podem estar incompletos. Volte mais tarde: o aviso some sozinho.
+
+### Por que uma ferramenta mostra Nenhum registro de?
+
+A mensagem **Nenhum registro de** seguida do nome da ferramenta aparece quando nada passou por ela no período. Toque em **Ver os últimos 6 meses** e confira se a ferramenta está ligada.
+
+### Por que a Conversão ou o Pós-venda aparece com cadeado?
+
+A frente aparece com cadeado quando não está no seu plano. Toque em **Conhecer** para ver o que ela faz e como liberar.
+
+### Por que a Matriz RFM está vazia?
+
+A Matriz RFM fica vazia quando ainda não há clientes com compra paga. Numa loja recém-integrada, a tela mostra **Ainda não há clientes classificados** até os pedidos sincronizarem.
+
+### Por que um painel não aparece para o meu colega?
+
+Os painéis personalizados são de quem os criou e não aparecem para o resto da equipe. Cada pessoa monta os próprios painéis em **Novo painel**.
 
 ## Próximos passos
 
@@ -125,7 +294,7 @@ Para mostrar a tela sem expor o faturamento, clique no ícone de olho do cabeça
     Grupos de clientes para campanhas, exportações e painéis.
   </Card>
   <Card title="Caixa de entrada Conversas" href="/cashing/recursos/conversas/caixa-de-entrada">
-    O atendimento da equipe e as métricas de Conversas.
+    O atendimento da equipe, as metas e os horários.
   </Card>
   <Card title="Perguntas frequentes" href="/cashing/faq/clientes-segmentacoes-e-metricas">
     Respostas rápidas sobre clientes, segmentações e métricas.

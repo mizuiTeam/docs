@@ -82,6 +82,7 @@ O que depende de quem escreve:
 - `alt` sempre preenchido e descritivo. O `docs:check` dá erro em imagem sem `alt`.
 - Basta `<img src="..." alt="..." />`: o site lê as dimensões e entrega a imagem em AVIF/WebP no tamanho da tela, com carregamento sob demanda. Não defina `width`/`height` à mão. É o que IAs e leitores de tela "veem".
 - Antes de adicionar uma imagem, procure uma igual em `content/images/`. Apague a mídia que deixar de ser usada; o `docs:check` lista as sem uso.
+- Prints do painel do Cashing saem do `npm run prints:cashing` (veja `scripts/cashing-prints/README.md`), com uma loja fictícia, em português e em espanhol. A página em espanhol usa a versão com o painel em espanhol: `/images/es/<mesmo caminho>`. Nunca use print com dados reais de lojista ou cliente.
 
 ### Fluxos repetidos (snippets)
 
@@ -111,7 +112,7 @@ O espanhol espelha o português: mesmo caminho dentro de `content/es/`, mesma es
 
 1. Leia `i18n/glossario.md` antes de começar.
 2. Traduza: `title`, `description`, `sidebarTitle`, texto corrido, títulos de seção, `title` de `<Step>`/`<Card>`/`<Accordion>`/`<Tab>`, `alt` de imagens e texto de links.
-3. Não altere: nomes de componentes, outros atributos, caminhos de `/images` e `/videos`, URLs externas, blocos de código, valores e preços.
+3. Não altere: nomes de componentes, outros atributos, caminhos de `/images` e `/videos` (exceto os prints do painel do Cashing, que têm versão em espanhol em `/images/es/`), URLs externas, blocos de código, valores e preços.
 4. Caminhos internos ganham o prefixo `/es`:
    - links: `(/cashing/recursos/vendas/cupons)` → `(/es/cashing/recursos/vendas/cupons)`
    - snippets: `'/snippets/ishorts/abrir-integracoes.mdx'` → `'/es/snippets/ishorts/abrir-integracoes.mdx'`

@@ -1,48 +1,114 @@
 ---
 title: "Giftback"
-description: "Giftback do Cashing: cupom com uma porcentagem do que o cliente gastou, válido por tempo limitado, para acelerar a recompra."
+description: "Passo a passo para ligar o Giftback na Mizui: devolva parte da compra num cupom com prazo, enviado por WhatsApp, para o cliente comprar de novo."
 ---
 
-O **Giftback** é um cupom enviado depois da venda, com **valor fixo calculado como porcentagem do pedido** que o cliente acabou de pagar e com **prazo de validade**. No Cashing, o Giftback não tem uma tela própria: ele é um tipo de cupom das [Automações](/cashing/recursos/pos-venda/automacoes) e tem um modelo pronto chamado **Giftback** em **Pós-venda › Automações**.
+O **Giftback** é um cupom de presente que o cliente ganha depois de comprar. O valor do cupom é uma parte do que ele acabou de gastar, e o cupom tem prazo para vencer. Exemplo: a cliente paga um pedido de R$ 200 e, no dia seguinte, recebe no WhatsApp um cupom de R$ 20 para usar nos próximos 30 dias.
 
-## Como funciona
+Na Mizui, o Giftback não tem uma tela própria. Ele funciona dentro das [Automações](/cashing/recursos/pos-venda/automacoes), com um modelo pronto chamado **Giftback**, em **Pós-venda › Automações**.
+
+## Antes de começar
+
+- **Plano com o Pós-venda**, a partir do nível Essencial. Veja em [Planos e cobrança](/cashing/planos-e-cobranca).
+- **Um número de WhatsApp conectado** pela [API Oficial da Meta](/cashing/recursos/pos-venda/whatsapp-api), para enviar o cupom.
+- **Uma plataforma que aceita cupons criados pela Mizui**: Bagy, Loja Integrada, Nuvemshop, Shopify, Tray ou Yampi. O cupom é criado direto na sua loja.
+
+## Como o Giftback funciona
 
 <Steps>
   <Step title="Cliente compra X reais">
-    Por exemplo: um pedido de R$ 200 é pago. O modelo **Giftback** começa
-    justamente com o gatilho de pedido pago.
+    Por exemplo: um pedido de R$ 200 é pago. O modelo **Giftback** começa justamente com o gatilho de pedido pago.
   </Step>
   <Step title="Recebe um cupom de % do valor gasto">
-    A etapa **Dar um cupom**, com o tipo **Giftback**, gera um cupom de valor
-    fixo. Com 10% (o padrão do modelo), o cliente recebe um cupom de R$ 20, com
-    código único e de uso único.
+    A etapa **Dar um cupom**, com o tipo **Giftback**, gera um cupom de valor fixo. Com 10% (o padrão do modelo), o cliente recebe um cupom de R$ 20, com código único e de uso único.
   </Step>
   <Step title="Com prazo de validade">
-    O cupom vale pelo número de dias definido em **Vale por**, contados a partir
-    de quando ele é gerado. No modelo pronto, são 30 dias.
+    O cupom vale pelo número de dias definido em **Vale por**, contados a partir de quando ele é gerado. No modelo pronto, são 30 dias.
   </Step>
   <Step title="Recebe por WhatsApp">
-    No modelo pronto, o cliente recebe uma mensagem de WhatsApp um dia depois da
-    compra, com o valor e um botão para copiar o código. Se ele não comprar de
-    novo, recebe um lembrete com contagem regressiva perto do vencimento.
+    No modelo pronto, o cliente recebe uma mensagem de WhatsApp um dia depois da compra, com o valor e um botão para copiar o código. Se ele não comprar de novo, recebe um lembrete com contagem regressiva perto do vencimento.
   </Step>
 </Steps>
 
-## Regras configuráveis
+## Ligar o Giftback com o modelo pronto
 
-Você configura o Giftback na etapa **Dar um cupom** da automação, com o tipo de desconto **Giftback**:
+<Steps>
+  <Step title="Abrir as automações">
+    No menu da esquerda, clique em **Pós-venda** e depois em **Automações**.
+  </Step>
+  <Step title="Clicar em Cadastrar">
+    No canto de cima da tela, clique em **Cadastrar**. Abre a janela **Nova automação**.
+  </Step>
+  <Step title="Escolher o modelo Giftback">
+    No campo de busca, digite "giftback". Clique no modelo **Giftback**, no grupo **Fidelizar clientes**.
 
-- **Quanto do pedido volta**: a porcentagem do valor do pedido (até 100%).
-- **Vale por**: a validade do cupom em dias (até 365 dias).
-- **Começo do código**: o prefixo do código, só com letras e números. O restante do código é aleatório.
+    <img src="/images/cashing/recursos/pos-venda/giftback/escolher-modelo-giftback.png" alt="Janela Nova automação com a busca giftback e o modelo Giftback destacado no grupo Fidelizar clientes" />
+  </Step>
+  <Step title="Conferir o fluxo do Giftback">
+    A Mizui abre o editor com o fluxo pronto. Leia de cima para baixo:
+
+    1. **Quando**: o status do pedido é pago.
+    2. **Dar cupom**: Giftback de 10% do pedido, com código único por pessoa, que vale 30 dias.
+    3. **Esperar**: 1 dia.
+    4. **Enviar WhatsApp**: a mensagem "Giftback", com o valor do cupom.
+    5. **Esperar**: 26 dias.
+    6. **Se**: o cliente não comprou nos últimos 27 dias.
+    7. **Enviar WhatsApp**: a mensagem "Giftback - vencendo", com contagem regressiva de 3 dias.
+
+    <img src="/images/cashing/recursos/pos-venda/giftback/fluxo-do-giftback.png" alt="Editor com o modelo Giftback: gatilho Status do pedido é pago, etapa Dar cupom Giftback de 10% do pedido, espera de 1 dia e a mensagem Giftback" />
+  </Step>
+  <Step title="Ajustar o valor e a validade do cupom">
+    Clique na etapa **Dar cupom** para mudar o cupom. Veja cada campo em [Regras do cupom de Giftback](#regras-do-cupom-de-giftback). Clique em **Salvar** quando terminar.
+  </Step>
+  <Step title="Escolher o número de WhatsApp">
+    Clique em cada etapa **Enviar WhatsApp**. Em **Número de WhatsApp**, escolha o número da loja e clique em **Salvar**.
+  </Step>
+  <Step title="Ligar e salvar">
+    Confira se a chave **Ligar ao salvar** está ligada e clique em **Salvar automação**.
+  </Step>
+</Steps>
 
 <Note>
-  Se o gatilho da automação não tiver um pedido (aniversário, por exemplo), o
-  Giftback vira um cupom percentual. Já em pedidos muito pequenos, quando o
-  valor arredondado fica em R$ 0,00, o cupom não é criado.
+  As mensagens novas de WhatsApp vão para a aprovação da Meta. Enquanto isso, a automação aparece como **Aguardando a Meta** e liga sozinha quando a Meta aprovar.
 </Note>
 
-As esperas, as mensagens e as condições (por exemplo, enviar o lembrete só para quem não comprou de novo) são etapas comuns da automação, e você pode mudá-las como quiser.
+## Regras do cupom de Giftback
+
+Você configura o Giftback na etapa **Dar cupom** da automação. Em **Cupom novo**, escolha o tipo de desconto **Giftback** e preencha:
+
+- **Quanto do pedido volta**: a porcentagem do valor do pedido (até 100%). Com 10%, um pedido de R$ 200 gera um cupom de R$ 20.
+- **Vale por**: a validade do cupom em dias (até 365 dias), contada a partir de quando o cupom é gerado.
+- **Começo do código**: o começo do código do cupom, só com letras e números. O restante do código é sorteado.
+
+<img src="/images/cashing/recursos/pos-venda/giftback/etapa-dar-cupom-giftback.png" alt="Janela Dar um cupom com o tipo Giftback marcado, Quanto do pedido volta 10% e Vale por 30 dias" />
+
+<Note>
+  Se o gatilho da automação não tiver um pedido (aniversário, por exemplo), o Giftback vira um cupom percentual. Já em pedidos muito pequenos, quando o valor arredondado fica em R$ 0,00, o cupom não é criado.
+</Note>
+
+As esperas, as mensagens e as verificações (por exemplo, mandar o lembrete só para quem não comprou de novo) são etapas comuns da automação. Você pode mudá-las como quiser.
+
+## Como saber se deu certo
+
+Na lista de automações, o **Giftback** aparece com a situação **Ativa**. Clique nele para ver os resultados. Na aba **Visão geral**, role a tela para ver:
+
+- **Vendas**: a receita, os pedidos e o ticket médio que vieram do Giftback.
+- **WhatsApp**: quantas mensagens foram enviadas, entregues e lidas.
+- **Cupons**: quantos cupons foram **Gerados**, quantos foram **Usados** e o total de **Vendas com cupom**.
+
+<img src="/images/cashing/recursos/pos-venda/giftback/resultados-do-giftback.png" alt="Resultados da automação Giftback com receita de R$ 24.890,70, 524 cupons gerados e 25,4% usados" />
+
+Para ver o que aconteceu com um cliente específico, abra a aba **Histórico** e clique no nome dele. Veja mais em [Automações](/cashing/recursos/pos-venda/automacoes#como-saber-se-deu-certo).
+
+## Por que o cliente não recebeu o cupom de Giftback?
+
+Na maioria das vezes, o pedido foi pago antes de o Giftback ser ligado. Só entra quem faz o gatilho com a automação ligada. Outros motivos comuns:
+
+- A mensagem ainda está **Aguardando a Meta**.
+- O cliente não tem telefone no cadastro.
+- O pedido é tão pequeno que o cupom daria R$ 0,00.
+
+Para saber o motivo exato, abra o Giftback, vá na aba **Histórico** e clique em **Por que alguém não entrou?**.
 
 ## Giftback x Cashback: qual usar?
 
@@ -56,7 +122,11 @@ Os dois aceleram a recompra, mas funcionam de jeitos diferentes:
 | Não tem missões                             | Tem missões, check-in e ações que dão pontos   |
 
 <Tip>
-  Use o Giftback para garantir a segunda compra com um prazo curto e o
-  [Cashback](/cashing/recursos/pos-venda/cashback) para fidelizar quem já
-  compra com frequência.
+  Use o Giftback para garantir a segunda compra com um prazo curto e o [Cashback](/cashing/recursos/pos-venda/cashback) para fidelizar quem já compra com frequência.
 </Tip>
+
+## Próximos passos
+
+- [Automações](/cashing/recursos/pos-venda/automacoes): conheça todas as etapas e os resultados de cada automação.
+- [Cashback](/cashing/recursos/pos-venda/cashback): crie um programa de pontos para quem compra sempre.
+- [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem): mude o texto das mensagens do Giftback.

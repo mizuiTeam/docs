@@ -26,6 +26,11 @@ for (const locale of [...locales, defaultLocale]) {
 const reserved = [...new Set([...locales, defaultLocale])].map((code) => `${code}(?:/|$)`);
 const defaultLocalePages = `/:path((?!${[...reserved, 'api/', '_next/'].join('|')}).+)`;
 
+// Área legada (content/legacy): só para o time, por link. Nem a página nem a versão .md são indexadas.
+const legacyPrefixes = ['', ...locales.filter((code) => code !== defaultLocale).map((code) => `/${code}`)].flatMap(
+  (prefix) => [`${prefix}/legacy`, `${prefix}/legacy/:path*`, `/api/markdown${prefix}/legacy/:path*`, `/api/og${prefix}/legacy/:path*`],
+);
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
@@ -69,6 +74,10 @@ const nextConfig: NextConfig = {
           { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
         ],
       },
+      ...legacyPrefixes.map((source) => ({
+        source,
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' }],
+      })),
     ];
   },
 };

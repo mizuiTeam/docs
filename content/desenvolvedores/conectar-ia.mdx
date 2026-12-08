@@ -1,0 +1,140 @@
+---
+title: "Conectar uma IA à Mizui"
+description: "Converse com a sua loja pelo Claude, ChatGPT, Cursor, Codex ou outra IA: conecte a Mizui em 2 minutos, sem código, e veja o que a IA pode fazer."
+icon: "sparkles"
+---
+
+Ligando uma inteligência artificial à Mizui, você conversa com a sua loja em português: "quanto vendi esta semana?", "quais clientes compraram mais este mês?", "monte um segmento de quem não compra há 90 dias", "prepare o rascunho de uma campanha de Dia das Mães". A IA consulta os dados da Mizui e responde, sem planilha e sem código.
+
+A conexão usa o padrão **MCP** (Model Context Protocol), aceito pelas principais IAs. O endereço do servidor MCP da Mizui é:
+
+```text
+https://api.cashing.com.br/mcp
+```
+
+## Quais IAs funcionam com a Mizui?
+
+| IA | Onde usar | Como conecta |
+| --- | --- | --- |
+| **Claude** (Anthropic) | No site ou no app do Claude | Login com a sua conta da Mizui |
+| **ChatGPT** (OpenAI) | No site do ChatGPT | Login com a sua conta da Mizui |
+| **Claude Code** (Anthropic) | No terminal, para quem programa | Login com a sua conta da Mizui |
+| **Codex** (OpenAI) | No terminal | Login com a sua conta da Mizui |
+| **Gemini CLI** (Google) | No terminal | Login com a sua conta da Mizui |
+| **Cursor** | Editor de código com IA | Login com a sua conta da Mizui |
+| **Visual Studio Code** | Com o GitHub Copilot | Login com a sua conta da Mizui |
+| **Grok** (xAI) | Pela API da xAI | Token de API |
+
+No painel da Mizui, o passo a passo de cada uma fica em **Conta pessoal → Desenvolvedores → Tokens de API → Adicionar IA**: escolha a sua IA e siga as instruções, com o endereço e os comandos prontos para copiar.
+
+## Conectar o Claude à Mizui
+
+<Steps>
+  <Step title="Abrir os conectores do Claude">
+    No Claude, abra **Configurações → Conectores**.
+  </Step>
+  <Step title="Adicionar o conector da Mizui">
+    Clique em **Adicionar conector personalizado**, dê o nome **Mizui** e cole o endereço `https://api.cashing.com.br/mcp`.
+  </Step>
+  <Step title="Entrar com a conta da Mizui">
+    Clique em **Conectar**. A tela de login da Mizui abre numa janela: entre com a sua conta e escolha o que o Claude pode fazer.
+  </Step>
+  <Step title="Fazer a primeira pergunta">
+    Numa conversa, pergunte, por exemplo: "Quanto vendi esta semana?".
+  </Step>
+</Steps>
+
+## Conectar o ChatGPT à Mizui
+
+<Steps>
+  <Step title="Abrir Apps e conectores">
+    No ChatGPT, abra as configurações e vá em **Apps e conectores**. Se o botão **Criar** não aparecer, ative o **Modo de desenvolvedor** em **Configurações avançadas**.
+  </Step>
+  <Step title="Criar o conector da Mizui">
+    Clique em **Criar**, dê o nome **Mizui** e cole o endereço `https://api.cashing.com.br/mcp`.
+  </Step>
+  <Step title="Entrar com a conta da Mizui">
+    Em **Autenticação**, deixe **OAuth** e salve. A tela de login da Mizui abre numa janela: entre com a sua conta e escolha o que o ChatGPT pode fazer.
+  </Step>
+  <Step title="Fazer a primeira pergunta">
+    Numa conversa, pergunte, por exemplo: "Quais clientes compraram mais este mês?".
+  </Step>
+</Steps>
+
+## Conectar IAs de programação à Mizui
+
+Para Claude Code, Codex, Gemini CLI, Cursor e VS Code, o login também é feito com a sua conta da Mizui, no navegador.
+
+<Tabs>
+  <Tab title="Claude Code">
+    No terminal, rode:
+
+    ```bash
+    claude mcp add --transport http mizui https://api.cashing.com.br/mcp
+    ```
+
+    Depois, no Claude Code, digite `/mcp`, escolha **mizui** e entre com a sua conta da Mizui.
+  </Tab>
+  <Tab title="Codex">
+    No terminal, rode:
+
+    ```bash
+    codex mcp add mizui --url https://api.cashing.com.br/mcp
+    ```
+
+    Na primeira vez que o Codex usar a Mizui, o login abre no navegador: entre e autorize.
+  </Tab>
+  <Tab title="Gemini CLI">
+    No `settings.json` do Gemini CLI (na pasta `.gemini`), junte ao que já existe:
+
+    ```json
+    {
+      "mcpServers": {
+        "mizui": { "httpUrl": "https://api.cashing.com.br/mcp" }
+      }
+    }
+    ```
+
+    Abra o Gemini CLI e digite `/mcp auth mizui`: o login abre no navegador.
+  </Tab>
+  <Tab title="Cursor">
+    No painel da Mizui, em **Adicionar IA → Cursor**, clique em **Adicionar ao Cursor**: o Cursor abre com a Mizui pronta; confirme em **Install**. Se o Cursor não abrir, vá em **Settings → MCP → Add new MCP server**, dê o nome `mizui` e cole o endereço `https://api.cashing.com.br/mcp`. Entre com a sua conta da Mizui quando ele pedir.
+  </Tab>
+  <Tab title="VS Code">
+    No painel da Mizui, em **Adicionar IA → Visual Studio Code**, clique em **Adicionar ao VS Code** e confirme em **Install**. Se o VS Code não abrir, rode **MCP: Add Server → HTTP** na paleta de comandos (`Ctrl+Shift+P`), cole o endereço `https://api.cashing.com.br/mcp` e dê o nome `mizui`. Entre com a sua conta da Mizui quando ele pedir.
+  </Tab>
+  <Tab title="Grok">
+    O Grok não faz login: ele usa um token. Crie um [token de API](/desenvolvedores/tokens-e-permissoes) só com o que ele precisa e, na chamada à API da xAI, informe `https://api.cashing.com.br/mcp` como servidor MCP e o token em `authorization`.
+  </Tab>
+</Tabs>
+
+## O que a IA consegue fazer na Mizui?
+
+A IA usa as mesmas regras do painel. Com a sua autorização, ela consegue:
+
+- **Consultar**: vendas e indicadores, clientes e o histórico de cada um, pedidos, eventos, segmentos, campanhas, automações, modelos de mensagem, canais de envio, cupons e conversas.
+- **Preparar**: segmentos, rascunhos de campanhas e de automações, modelos de mensagem de e-mail e de WhatsApp (que vão para aprovação da Meta), cupons e propriedades de clientes.
+- **Simular**: mostrar a prévia de uma campanha e percorrer uma automação para um cliente, sem enviar nada.
+- **Publicar**, só se você der a permissão: disparar campanhas e ligar automações que enviam mensagens de verdade.
+
+Criar e editar não envia nada para os clientes. Disparar uma campanha, ligar uma automação e ler as conversas com clientes são permissões separadas, que nunca vêm marcadas: você escolhe cada uma na tela de autorização.
+
+## A IA conectada à Mizui é segura?
+
+Sim, com três travas:
+
+- **Cada pessoa conecta a própria IA** e escolhe o que ela pode fazer. A IA nunca faz mais do que a pessoa pode fazer no painel pela função dela na equipe.
+- **Tudo fica registrado.** Em **Conta pessoal → Desenvolvedores → Tokens de API**, **Ver atividade** mostra o que cada IA criou, alterou, enviou ou excluiu.
+- **Desligar é imediato.** Cada pessoa desliga a própria IA, e quem administra a conta vê e desliga as IAs de toda a equipe na mesma tela.
+
+A conexão fica ativa enquanto a IA é usada e expira depois de 90 dias sem uso. Para voltar, basta entrar de novo.
+
+## Por que a IA não encontra dados da minha loja na Mizui?
+
+Confira três pontos:
+
+1. **A conexão está ativa?** Veja se a IA aparece conectada em **Conta pessoal → Desenvolvedores → Tokens de API**. Se não, conecte de novo.
+2. **A permissão foi dada?** Se você não autorizou, por exemplo, a leitura de pedidos, a IA não vê pedidos. Desconecte e conecte de novo marcando o que falta.
+3. **O plano inclui o recurso?** A IA segue o plano da Mizui: sem o recurso de campanhas no plano, ela não consulta nem cria campanhas.
+
+Detalhes técnicos do servidor MCP, para quem desenvolve: [Servidor MCP](https://dev.mizui.com.br/api/mcp), no portal de desenvolvedores.

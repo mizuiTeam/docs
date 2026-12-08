@@ -1,28 +1,34 @@
 ---
 title: "Encuestas de satisfacción en WhatsApp"
-description: "Crea encuestas de NPS y satisfacción en Cashing, envíalas por WhatsApp al final de la atención o por enlace y código QR, y sigue las notas y respuestas."
+description: "Crea encuestas de NPS y satisfacción en Mizui, envíalas por WhatsApp al final de la atención o por enlace y código QR, y sigue las notas y respuestas."
 ---
 
-Las **Encuestas** de Cashing le preguntan al cliente cómo fue la atención y la compra. El cliente recibe un mensaje en WhatsApp con un botón, lo toca y responde las preguntas sin salir de la conversación. Las encuestas están en **Postventa › Encuestas**, y cada una tiene su propia página de resultados, con la nota (NPS, CSAT o promedio de estrellas) y cada respuesta.
+Las **Encuestas** le preguntan al cliente cómo fue la atención y la compra. Ejemplo: cuando la agente cierra una conversación en WhatsApp, el cliente recibe "¿Puedes evaluar nuestra atención?", toca **Responder** y da una nota del 0 al 10, sin salir de la conversación. Las encuestas están en **Postventa › Encuestas**, y cada una tiene su propia página de resultados, con la nota (NPS, CSAT o promedio de estrellas) y cada respuesta.
 
-<Note>
-  Las Encuestas de Cashing salen por la conversación, por eso forman parte del mismo plan que
-  habilita las **Conversaciones**. Consulta los planes en [Planes y cobro](/es/cashing/planos-e-cobranca).
-</Note>
+## Antes de empezar
+
+- **Conversaciones activas.** Las encuestas salen por la conversación, por eso forman parte del mismo plan que habilita las **Conversaciones**. Consulta los planes en [Planes y cobro](/es/cashing/planos-e-cobranca).
+- **WhatsApp conectado.** Para que el cliente responda dentro de WhatsApp, el número de la tienda debe estar conectado por la [API oficial de WhatsApp](/es/cashing/recursos/pos-venda/whatsapp-api).
+
+## La lista de encuestas
+
+En **Postventa › Encuestas**, cada fila muestra el nombre y el modelo de la encuesta, cuántas **Respuestas** llegaron (de cuántas enviadas), la **Tasa de respuesta**, la **Nota** y el **Estado** (el interruptor activa y desactiva la encuesta). La encuesta que va al final de la atención tiene la etiqueta **Va al cerrar**. Puedes filtrar por **Modelo** y por **Estado** (**Activadas** o **Desactivadas**).
+
+<img src="/images/es/cashing/recursos/pos-venda/pesquisas/lista-de-pesquisas.png" alt="Lista de encuestas con NPS posatención, Satisfacción de la atención y Empaque y entrega, la nota de cada una y el botón Nueva encuesta destacado" />
 
 ## Cómo responde el cliente una encuesta en WhatsApp
 
-La encuesta de Cashing le llega al cliente en tres partes:
+La encuesta le llega al cliente en tres partes:
 
 1. **El mensaje**: un texto corto en la conversación de WhatsApp, con un botón (por defecto, **Responder**).
 2. **Las preguntas**: el botón abre un formulario dentro del propio WhatsApp, con una pregunta por pantalla. Arriba aparece el **Título de las preguntas**.
 3. **El agradecimiento**: después de enviar, el cliente ve el texto de agradecimiento (en WhatsApp, cuando la atención sigue abierta).
 
-Si el número de WhatsApp de la tienda no acepta el formulario, Cashing envía el mismo mensaje con un botón de enlace, que abre la página de la encuesta en el navegador. La respuesta llega igual.
+Si el número de WhatsApp de la tienda no acepta el formulario, Mizui envía el mismo mensaje con un botón de enlace, que abre la página de la encuesta en el navegador. La respuesta llega igual.
 
 ## Modelos de encuesta
 
-Toda encuesta nueva de Cashing empieza con un modelo, que ya trae preguntas y textos listos. Puedes cambiar todo antes de guardar.
+Toda encuesta nueva empieza con un modelo, que ya trae preguntas y textos listos. Puedes cambiar todo antes de guardar.
 
 | Modelo | Preguntas iniciales | Ya viene marcado |
 | --- | --- | --- |
@@ -30,33 +36,37 @@ Toda encuesta nueva de Cashing empieza con un modelo, que ya trae preguntas y te
 | **Satisfacción de la atención** | "¿Cómo evalúas la atención que recibiste?" (de 😠 a 😍) y "¿Pudimos resolver lo que necesitabas?" (Sí o no) | **Enviar al cerrar la atención** y **No repetir para el mismo cliente** (30 días) |
 | **Personalizada** | Una pregunta de estrellas en blanco, para que empieces de cero | Nada: la encuesta solo sale cuando el equipo la envía |
 
-## Cómo crear una encuesta en Cashing
+## Crear una encuesta
 
 <Steps>
   <Step title="Elegir el modelo">
-    En **Postventa › Encuestas**, toca **Nueva encuesta** y elige **NPS**, **Satisfacción de la
-    atención** o **Personalizada**.
+    En **Postventa › Encuestas**, toca **Nueva encuesta** y elige **NPS**, **Satisfacción de la atención** o **Personalizada**.
+
+    <img src="/images/es/cashing/recursos/pos-venda/pesquisas/escolher-o-modelo.png" alt="Ventana Nueva encuesta con los modelos NPS destacado, Satisfacción de la atención y Personalizada" />
+  </Step>
+  <Step title="Ponerle un nombre y armar las preguntas">
+    En **Encuesta**, ponle un **Nombre** (solo lo ve el equipo). En **Preguntas**, ajusta las del modelo o toca **Agregar pregunta**. En cada una, escribe la **Pregunta**, elige el **Tipo de respuesta** e indica si es **Obligatoria**. En las preguntas de opción, completa las **Opciones**. El menú de cada pregunta (los tres puntitos) tiene **Subir**, **Bajar**, **Duplicar pregunta** y **Quitar pregunta**.
+
+    <img src="/images/es/cashing/recursos/pos-venda/pesquisas/perguntas-da-pesquisa.png" alt="Preguntas de la encuesta: 1 el tipo de respuesta NPS (0 a 10) y 2 el botón Agregar pregunta, con la vista previa de la conversación en WhatsApp al lado" />
   </Step>
   <Step title="Escribir el mensaje de WhatsApp">
-    En **Encuesta**, ponle un **Nombre** (solo lo ve el equipo). En **Mensaje en WhatsApp**, completa
-    el **Texto del mensaje**, el **Texto del botón**, el **Título de las preguntas** y, si quieres, el
-    **Agradecimiento**.
-  </Step>
-  <Step title="Armar las preguntas">
-    En **Preguntas**, ajusta las del modelo o toca **Agregar pregunta**. En cada una, escribe la
-    **Pregunta**, elige el **Tipo de respuesta** e indica si es **Obligatoria**. En las preguntas de
-    opción, completa las **Opciones**. El menú de cada pregunta tiene **Subir**, **Bajar**,
-    **Duplicar pregunta** y **Quitar pregunta**.
+    En **Mensaje en WhatsApp**, completa el **Texto del mensaje**, el **Texto del botón**, el **Título de las preguntas** y, si quieres, el **Agradecimiento**.
+
+    <img src="/images/es/cashing/recursos/pos-venda/pesquisas/mensagem-da-pesquisa.png" alt="Tarjeta Mensaje en WhatsApp con el texto del mensaje, el botón Responder, el título de las preguntas y el agradecimiento" />
   </Step>
   <Step title="Configurar el envío">
-    En **Envío**, deja la **Encuesta activada**, marca **Enviar al cerrar la atención** si debe ir al
-    final de las conversaciones y, si quieres, activa **No repetir para el mismo cliente**.
+    Abre **Envío**. Marca **Enviar al cerrar la atención** si debe ir al final de las conversaciones, activa **No repetir para el mismo cliente** con el **Intervalo** en días y deja la **Encuesta activada**.
+
+    <img src="/images/es/cashing/recursos/pos-venda/pesquisas/envio-da-pesquisa.png" alt="Tarjeta Envío con Enviar al cerrar la atención, No repetir para el mismo cliente con intervalo de 30 días y Encuesta activada" />
   </Step>
   <Step title="Revisar la vista previa y crear">
-    Revisa en la **Vista previa** cómo ve el cliente la **Conversación** y las **Preguntas** en
-    WhatsApp y toca **Crear encuesta**.
+    Revisa en la **Vista previa** cómo ve el cliente la **Conversación** y las **Preguntas** en WhatsApp y toca **Crear encuesta** (o **Guardar**, al editar).
   </Step>
 </Steps>
+
+### Cómo saber si la encuesta se creó
+
+La encuesta aparece en la lista de **Postventa › Encuestas** con el interruptor de **Estado** activado. Si marcaste **Enviar al cerrar la atención**, lleva la etiqueta **Va al cerrar**.
 
 ### Límites de los textos de la encuesta
 
@@ -72,9 +82,9 @@ Los límites siguen las reglas del formulario de WhatsApp:
 | **Preguntas** | De 1 a 10 por encuesta, con hasta 80 caracteres cada una |
 | **Opciones** (Opción única y Varias opciones) | De 2 a 20 por pregunta, con hasta 30 caracteres cada una |
 
-## ¿Qué tipos de pregunta acepta la encuesta de Cashing?
+## ¿Qué tipos de pregunta acepta la encuesta?
 
-La encuesta de Cashing acepta siete tipos de pregunta. Los tres primeros dan nota; los demás recogen opiniones.
+La encuesta acepta siete tipos de pregunta. Los tres primeros dan nota; los demás recogen opiniones.
 
 | Tipo de respuesta | Qué hace el cliente |
 | --- | --- |
@@ -90,7 +100,7 @@ La nota de la encuesta sale de la **primera pregunta de nota**. Si la encuesta t
 
 ## ¿Cómo envío la encuesta al cliente?
 
-La encuesta de Cashing se envía por la conversación con el cliente, en **Conversaciones**: en cualquier momento, desde el "+" del campo de mensaje, o al final de la atención. Solo las encuestas activadas aparecen para enviar.
+La encuesta se envía por la conversación con el cliente, en **Conversaciones**: en cualquier momento, desde el "+" del campo de mensaje, o al final de la atención. Solo las encuestas activadas aparecen para enviar.
 
 ### Enviar la encuesta durante la conversación
 
@@ -103,7 +113,7 @@ La encuesta de Cashing se envía por la conversación con el cliente, en **Conve
     salir de la conversación, lo que trae más respuestas) o **Enlace** (un botón que abre la página de
     la encuesta en el navegador).
   </Step>
-  <Step title="Enviar">
+  <Step title="Enviar la encuesta">
     Toca **Enviar**. La respuesta aparece en la encuesta, en **Postventa › Encuestas**.
   </Step>
 </Steps>
@@ -132,24 +142,38 @@ Activa **No repetir para el mismo cliente** en **Envío** y define el **Interval
 
 En la pestaña **Enlace y código QR** de cada encuesta están:
 
-- **Enlace general**: para pegar en el sitio, en Instagram, en la factura o en el correo. **Copiar enlace** también está en el menú "…" de la encuesta.
+- **Enlace general**: para pegar en el sitio, en Instagram, en la factura o en el correo. Toca **Copiar** o **Abrir página** para ver cómo queda. **Copiar enlace** también está en el menú "…" de la encuesta.
 - **Código QR**: para el mostrador de la tienda física, el empaque o la tarjeta de agradecimiento.
+
+<img src="/images/es/cashing/recursos/pos-venda/pesquisas/link-e-qr-code.png" alt="Pestaña Enlace y código QR de la encuesta con el enlace general, los botones Copiar y Abrir página y la tarjeta del código QR" />
 
 Las respuestas por el enlace general son anónimas: aparecen como **Anónimo (enlace general)**. Para saber quién respondió y quién atendió, envía la encuesta por la conversación.
 
 ## ¿Dónde veo los resultados de la encuesta?
 
-Abre la encuesta en **Postventa › Encuestas** (o usa **Ver resultados** en el menú "…"). La pestaña **Resultados** muestra, en el período elegido (por defecto, los últimos 30 días):
+Abre la encuesta en **Postventa › Encuestas** (o usa **Ver resultados** en el menú "…"). La pestaña **Resultados** muestra los números del período elegido arriba (por defecto, **Últimos 30 días**):
 
 - **Enviadas**, **Respuestas**, **Tasa de respuesta** y la **Nota**.
-- **Notas**: la distribución de las notas. En el NPS, en promotores (9–10), neutros (7–8) y detractores (0–6); en las escalas de 1 a 5, en satisfechos (4–5), neutros (3) e insatisfechos (1–2).
-- **Día a día**: las respuestas y la nota de cada día.
-- **Pregunta por pregunta**: el resultado de cada pregunta, incluidos los textos escritos.
+- El resultado de la pregunta principal: en el NPS, promotores (9–10), neutros (7–8) y detractores (0–6); en las escalas de 1 a 5, satisfechos (4–5), neutros (3) e insatisfechos (1–2).
+- **Notas**: cuántas respuestas tuvo cada nota.
+
+<img src="/images/es/cashing/recursos/pos-venda/pesquisas/resultados-da-pesquisa.png" alt="Resultados de la encuesta NPS: 486 enviadas, 214 respuestas, tasa de respuesta de 44%, NPS +62 con promotores, neutros y detractores y el gráfico de notas" />
+
+Más abajo, en la misma pestaña:
+
+- **Día a día**: las respuestas y la nota de cada día del período.
+- **Pregunta por pregunta**: el resultado de cada pregunta, incluidos los textos que escribieron los clientes.
 - **Por agente**: la nota de las encuestas que envió cada persona del equipo.
 
-La pestaña **Respuestas** lista cada respuesta, con el cliente, la nota, el comentario, el agente, la fecha y **Dónde respondió** (WhatsApp o Enlace). Puedes filtrar por **Nota**, por dónde respondió y por período. Cada respuesta tiene los atajos **Abrir conversación** y **Ver cliente**. Las respuestas de un cliente también aparecen en el panel del contacto, en **Conversaciones**.
+<img src="/images/es/cashing/recursos/pos-venda/pesquisas/dia-a-dia-e-por-atendente.png" alt="Gráfico Día a día con respuestas y NPS de cada día, el resultado pregunta por pregunta y la nota por agente" />
 
-### ¿Cómo calcula Cashing la nota de la encuesta?
+### Ver cada respuesta
+
+La pestaña **Respuestas** lista cada respuesta, con el **Cliente**, la **Nota**, el **Comentario**, el **Agente**, la **Fecha** y **Dónde respondió** (WhatsApp o Enlace). Usa **Buscar cliente** y los filtros por nota, por dónde respondió y por período. Cada respuesta tiene los atajos **Abrir conversación** y **Ver cliente**. Las respuestas de un cliente también aparecen en el panel del contacto, en **Conversaciones**.
+
+<img src="/images/es/cashing/recursos/pos-venda/pesquisas/respostas-da-pesquisa.png" alt="Pestaña Respuestas con cada cliente, la nota, el comentario, el agente y la fecha, incluida una respuesta Anónimo (enlace general)" />
+
+### ¿Cómo calcula Mizui la nota de la encuesta?
 
 La nota depende del tipo de la primera pregunta de nota:
 
@@ -170,7 +194,6 @@ El menú "…" de cada encuesta, en la lista o en la propia encuesta, tiene esta
 - **Editar**: cambia textos, preguntas y envío.
 - **Eliminar encuesta**: la encuesta sale de la lista y de las conversaciones, pero las respuestas que ya llegaron siguen en los números.
 
-La lista se puede filtrar por **Modelo** y por **Estado** (**Activadas** o **Desactivadas**).
 
 ## Próximos pasos
 

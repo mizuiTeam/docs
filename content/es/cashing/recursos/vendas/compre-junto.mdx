@@ -1,47 +1,144 @@
 ---
 title: "Compra conjunta"
-description: "Cómo configurar Compra conjunta de Cashing para sugerir combos de productos en la página del producto o en el carrito y aumentar el ticket promedio."
+description: "Paso a paso para crear ofertas de compra conjunta en Mizui: sugiere productos que combinan en el producto, el carrito o el checkout, con descuento."
 ---
 
-**Compra conjunta**, en **Conversión › Compra conjunta**, es la herramienta de **cross-sell** de Cashing. Con ella, sugieres productos complementarios en el momento justo de la compra, con descuento opcional, y el cliente se lleva más artículos de una vez, sin tener que volver al sitio después.
+**Compra conjunta** sugiere productos que combinan con lo que el cliente está comprando. Por ejemplo: quien está viendo un vestido recibe la sugerencia "Completa el look con 10% OFF", con unas sandalias al lado y un botón para agregar.
 
-Al hacer clic en **Registrar**, elige cómo armar la oferta:
+Así, el cliente se lleva más artículos de una vez y el valor del pedido aumenta.
 
-- **Elegir los productos:** tú eliges los productos sugeridos y el descuento.
-- **Recomendación automática:** Cashing elige los productos con más probabilidad de comprarse juntos, según las compras de tus clientes. Tú eliges dónde aparece la oferta y **Cuántos productos sugerir** (2, 3 o 4).
-- **Automática con descuento:** Cashing elige los productos y tú defines el **Descuento máximo** que puede dar, hasta 50%.
+## Antes de empezar
 
-Los dos modos automáticos forman parte del plan **Escala**.
+- Elige los productos que combinan entre sí (ej.: vestido + sandalias, champú + acondicionador).
+- Decide dónde va a aparecer la oferta: en la página del producto, en el carrito o en el checkout. Ese lugar no cambia después.
+- Decide si vas a dar descuento en los productos sugeridos. Es opcional.
 
-## Dónde mostrar: ¿producto o carrito?
+## Abrir la pantalla de Compra conjunta
 
-En **¿Dónde aparece?**, el lugar que elijas cambia por completo la estrategia. Esta elección no se puede cambiar después de crear la Compra conjunta.
+Las ofertas están en **Conversión › Compra conjunta**. La lista muestra cada oferta con **Dónde aparece**, la **Visualización**, cuántos **Productos**, el **Descuento**, la **Validez** y el **Estado**.
 
-- **En la página del producto:** sugerencias **dirigidas**. En el modo **Elegir los productos**, la sección **Dónde vale** define en qué productos o categorías aparece la oferta. Es ideal para combos planificados (ej.: champú + acondicionador).
-- **En el carrito:** sugerencias de **último momento** (cross-sell global). Los productos sugeridos aparecen independientemente de lo que el cliente ya puso en el carrito. Es ideal para artículos de impulso y de ticket bajo.
-- **En el checkout:** en **Cálculo del envío** (mientras el cliente completa la entrega) o en **Pago** (al elegir la forma de pago).
+<img src="/images/es/cashing/recursos/vendas/compre-junto/lista-de-ofertas.png" alt="Lista de ofertas de Compra conjunta con Look completo: vestido + sandalia, Accesorios en el carrito y otras, y el botón Registrar destacado" />
 
-Puedes tener varias Compra conjunta al mismo tiempo, cada una con una estrategia diferente.
+## Crear una oferta de compra conjunta
+
+<Steps>
+  <Step title="Hacer clic en Registrar">
+    En **Conversión › Compra conjunta**, haz clic en **Registrar**. El formulario se abre con una vista previa de la tienda al lado.
+  </Step>
+  <Step title="Poner un nombre y elegir dónde aparece">
+    En **Lo esencial**, completa el **Nombre** (solo para encontrarla en la lista). En **¿Dónde aparece?**, elige **Página del producto**, **Carrito**, **Cálculo del envío** o **Pago**. Si quieres, escribe el **Mensaje**, el texto que aparece sobre la oferta (hasta 120 caracteres).
+
+    <img src="/images/es/cashing/recursos/vendas/compre-junto/nome-e-onde-aparece.png" alt="Tarjeta Lo esencial con el nombre Look completo: vestido + sandalia (1), la opción Página del producto marcada en Dónde aparece (2) y el mensaje Completa el look con 10% OFF (3)" />
+  </Step>
+  <Step title="Elegir los productos sugeridos">
+    En **Productos sugeridos**, elige **¿Cómo aparecen?**: **Individual** o **Agrupado**. Haz clic en **Elegir** y marca los productos. Si quieres, indica el **Descuento en los productos sugeridos**, en %.
+
+    <img src="/images/es/cashing/recursos/vendas/compre-junto/produtos-sugeridos.png" alt="Oferta con la visualización Agrupado, Repetir el producto de la página en el kit activado, un producto sugerido elegido y 10% de descuento, con la vista previa del kit al lado" />
+  </Step>
+  <Step title="Elegir en qué productos aparece la oferta">
+    Si la oferta aparece en la página del producto, abre **Dónde vale** y elige **Toda la tienda**, **Categorías** o **Productos**: son las páginas que muestran la oferta. Esta elección no cambia después.
+
+    <img src="/images/es/cashing/recursos/vendas/compre-junto/onde-vale.png" alt="Sección Dónde vale con la opción Productos marcada y un producto elegido" />
+  </Step>
+  <Step title="Crear la oferta">
+    Si quieres, define la **Validez**. Después, haz clic en **Crear compra conjunta**.
+
+    <img src="/images/es/cashing/recursos/vendas/compre-junto/criar-compre-junto.png" alt="Sección Validez con Sin plazo y el botón Crear compra conjunta destacado" />
+  </Step>
+</Steps>
+
+## Cómo saber si la compra conjunta funcionó
+
+La oferta aparece en la lista de **Conversión › Compra conjunta** con el estado **Activo**. Abre tu tienda en el lugar elegido (ej.: la página del vestido) y mira la oferta con tu mensaje.
+
+## Dónde aparece la compra conjunta
+
+En **¿Dónde aparece?**, el lugar cambia la estrategia. Esta elección no se puede cambiar después de crear la compra conjunta.
+
+- **Página del producto**: junto al producto, antes de ir al carrito. Sirve para combos planeados. En **Dónde vale**, eliges si la oferta aparece en toda la tienda o solo en algunas categorías o productos.
+- **Carrito**: cuando el cliente abre el carrito, antes de finalizar. Los productos sugeridos aparecen para cualquier carrito. Sirve para artículos baratos, de impulso.
+- **Cálculo del envío**: en el checkout, mientras el cliente completa la entrega.
+- **Pago**: en el checkout, al elegir cómo pagar.
+
+Puedes tener varias ofertas al mismo tiempo, cada una en un lugar.
 
 ## Individual o agrupado
 
 En **¿Cómo aparecen?**, elige:
 
-- **Individual:** cada producto aparece con su propio botón de compra, hasta 10 productos.
-- **Agrupado:** todos los productos forman un kit que se compra con un solo botón, hasta 3 productos. En la página del producto, **Repetir el producto de la página en el kit** incluye en el kit el producto que el cliente está viendo (en ese caso, caben 2 sugeridos).
+- **Individual**: cada producto con su propio botón de compra. Hasta 10 productos.
+- **Agrupado**: todos los productos en un kit, que se compra con un solo botón. Hasta 3 productos. En la página del producto, **Repetir el producto de la página en el kit** pone en el kit el producto que el cliente está viendo. En ese caso, caben 2 sugeridos.
 
 ## Descuento en los productos sugeridos
 
-El campo **Descuento en los productos sugeridos** es un porcentaje que vale solo para los productos sugeridos; déjalo vacío para no dar descuento. El descuento vale para los productos que el cliente agrega desde la propia Compra conjunta y solo sigue valiendo mientras el producto que mostró la oferta esté en el carrito.
+El **Descuento en los productos sugeridos** es un porcentaje que vale solo para los productos sugeridos. Déjalo vacío para no dar descuento.
 
-## Personalización de textos
+El descuento vale para los productos que el cliente agrega desde la propia oferta. Solo sigue valiendo mientras el producto que mostró la oferta esté en el carrito. El **Mensaje** también aparece como nombre del descuento en el carrito y en el checkout.
 
-El texto encima de cada oferta es el **Mensaje**, que completas en el registro de cada Compra conjunta (hasta 120 caracteres). El Mensaje también aparece como nombre del descuento en el carrito y en el checkout. Si queda vacío, la tienda muestra el título predeterminado.
+## Recomendación automática de productos
 
-En **…** › **Personalizar**, ajustas el estilo de todas las ofertas a la vez:
+En la recomendación automática, Mizui elige los productos según las compras de tus clientes y muestra los que más combinan con cada uno. Tú solo eliges dónde y cuándo aparece, y **Cuántos productos sugerir**: 2, 3 o 4.
 
-- **Estilo:** **Moderno** (tarjeta compacta y, en el carrito, un carrusel) o **Clásico** (tarjeta con borde y, en el carrito, una cuadrícula).
-- **Texto del botón:** vale para el botón de cada producto.
-- **Colores:** el principal pinta los botones; el secundario se usa en el precio con descuento del estilo Moderno.
+<img src="/images/es/cashing/recursos/vendas/compre-junto/recomendacao-automatica.png" alt="Sección Productos sugeridos con el aviso Recomendación automática y la opción 3 productos marcada en Cuántos productos sugerir" />
 
-Escribe con el lenguaje de tu marca y deja claro qué gana el cliente al llevar los productos juntos: descuento, practicidad o un uso más completo del producto.
+Al hacer clic en **Registrar**, la ventana **¿Cómo armar la compra conjunta?** muestra tres modos:
+
+- **Elegir los productos**: tú eliges los productos y el descuento.
+- **Recomendación automática**: Mizui elige los productos.
+- **Automática con descuento**: Mizui elige los productos, y tú defines el **Descuento máximo** que puede dar, hasta 50%.
+
+<Note>
+  Los modos automáticos son del plan **Escala** y, por ahora, están habilitados solo para las cuentas del programa beta de Mizui. En las demás cuentas, **Registrar** abre directo el formulario para elegir los productos.
+</Note>
+
+## Pausar, editar o eliminar una compra conjunta
+
+En la lista, haz clic en los tres puntos (**…**) al lado de la oferta.
+
+<img src="/images/es/cashing/recursos/vendas/compre-junto/acoes-da-oferta.png" alt="Menú de acciones de la oferta Accesorios en el carrito con las opciones Pausar, Editar y Eliminar compra conjunta" />
+
+- **Pausar**: apaga la oferta. Para encenderla de nuevo, usa **Activar**. El interruptor de la columna **Estado** hace lo mismo.
+- **Editar**: abre el formulario. El lugar de **¿Dónde aparece?** y los productos de **Dónde vale** no cambian.
+- **Eliminar compra conjunta**: borra la oferta.
+
+## Cambiar el estilo de la compra conjunta en la tienda
+
+La pantalla **Personalizar** cambia el estilo de todas las ofertas a la vez. En **Conversión › Compra conjunta**, haz clic en el botón con el ícono de paleta, al lado de **Registrar**.
+
+<img src="/images/es/cashing/recursos/vendas/compre-junto/botao-personalizar.png" alt="Parte superior de la pantalla de Compra conjunta con el botón de paleta Personalizar (1) y el botón de métricas (2) destacados" />
+
+<img src="/images/es/cashing/recursos/vendas/compre-junto/personalizar.png" alt="Pantalla Personalizar de Compra conjunta con el estilo Moderno, el texto del botón Adicionar, los colores y la vista previa en la página del producto y en el carrito" />
+
+- **Estilo**: **Moderno** (tarjeta compacta con la foto al lado y, en el carrito, un carrusel) o **Clásico** (tarjeta con borde y, en el carrito, una cuadrícula). Haz clic en **Cambiar** para elegir.
+- **Texto del botón**: vale para el botón de cada producto. Vacío, muestra el predeterminado del estilo.
+- **Colores**: el principal pinta los botones. El secundario es el precio con descuento en el estilo Moderno.
+
+Haz clic en **Guardar** para aplicar. El texto sobre cada oferta no está aquí: es el **Mensaje**, que completas en cada compra conjunta.
+
+## Ver las métricas de la compra conjunta
+
+Haz clic en el botón de métricas (ícono de gráfico), al lado de **Personalizar**.
+
+<img src="/images/es/cashing/recursos/vendas/compre-junto/metricas.png" alt="Métricas de Compra conjunta de los últimos 30 días con ventas, pedidos, ítems vendidos, valor de más por pedido y el gráfico de ventas" />
+
+Ves las **Ventas**, los **Pedidos** y los **Ítems vendidos** por las ofertas, y cuánto tuvo cada pedido **De más por pedido**. La tabla **Ofertas que más vendieron** muestra el ranking de las ofertas.
+
+<img src="/images/es/cashing/recursos/vendas/compre-junto/metricas-ranking.png" alt="Tabla Ofertas que más vendieron con Look completo: vestido + sandalia, Accesorios en el carrito y Sugerencias automáticas, con pedidos, ítems vendidos y ventas" />
+
+## El descuento de la compra conjunta desapareció del carrito. ¿Por qué?
+
+El descuento solo vale mientras el producto que mostró la oferta esté en el carrito. Si el cliente quita ese producto, los sugeridos vuelven al precio normal. El descuento también vale solo para productos agregados desde la propia oferta.
+
+## No veo la opción de recomendación automática. ¿Por qué?
+
+La recomendación automática es del plan **Escala** y está habilitada solo para cuentas del programa beta. Sin ella, crea la oferta eligiendo los productos.
+
+## ¿Puedo cambiar dónde aparece la compra conjunta?
+
+No. El lugar de **¿Dónde aparece?** no cambia después de creado. Para cambiarlo, crea una compra conjunta nueva en el lugar correcto y pausa o elimina la anterior.
+
+## Próximos pasos
+
+- [Descuentos](/es/cashing/recursos/vendas/descontos): descuento automático por cantidad o valor del carrito.
+- [Regalos](/es/cashing/recursos/vendas/brindes): da un regalo desde un valor de pedido.
+- [Cupones](/es/cashing/recursos/vendas/cupons): crea cupones y muéstralos en la tienda.

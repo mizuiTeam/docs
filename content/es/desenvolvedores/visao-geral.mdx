@@ -1,0 +1,72 @@
+---
+title: "API y desarrolladores"
+description: "Conoce la API de Mizui: conecta tu ERP, punto de venta, IA o sistema propio a los clientes, pedidos, segmentos y campañas de tu tienda, del token al webhook."
+icon: "code"
+---
+
+La API de Mizui permite que cualquier sistema hable con tu tienda dentro de Mizui: un ERP, el punto de venta de la tienda física, una app propia, una hoja de cálculo automatizada o una inteligencia artificial. Todo lo que entra por la API aparece en el panel de Mizui y puede disparar automatizaciones, entrar en segmentos y alimentar las métricas.
+
+La documentación técnica completa, con cada endpoint, está en el portal **[Mizui para desarrolladores](https://dev.mizui.com.br)**. Esta sección del centro de ayuda explica el camino, en lenguaje sencillo, para quien va a empezar.
+
+## ¿Qué se puede hacer con la API de Mizui?
+
+Con la API de Mizui lees y guardas los datos de tu tienda desde otro sistema. Los usos más comunes:
+
+<CardGroup cols={2}>
+  <Card title="Traer ventas de fuera de la tienda online" icon="store">
+    Envía los pedidos del ERP o del punto de venta de la tienda física. El cliente que compró en el mostrador también recibe la postventa, el cashback y las campañas de Mizui.
+  </Card>
+  <Card title="Mantener los clientes al día" icon="users">
+    Crea y actualiza clientes, uno a uno o en lote, con campos personalizados (talla preferida, tienda favorita, nivel de fidelidad). Tu sistema también puede crear y cambiar productos y cupones.
+  </Card>
+  <Card title="Registrar lo que hace el cliente" icon="bolt">
+    Envía eventos de clientes (vio un producto, participó en un evento) para usarlos en segmentos y automatizaciones.
+  </Card>
+  <Card title="Avisar a otro sistema al instante" icon="bell">
+    Recibe un webhook cuando un pedido se crea, se paga, se envía o se entrega, cuando se registra un cliente o cuando cambia un cupón.
+  </Card>
+  <Card title="Armar segmentos y campañas" icon="bullhorn">
+    Crea segmentos, estima el público y prepara borradores de campañas y automatizaciones desde tu sistema.
+  </Card>
+  <Card title="Conversar con la tienda a través de la IA" icon="sparkles" href="/es/desenvolvedores/conectar-ia">
+    Conecta Claude, ChatGPT u otra IA a Mizui y pregunta cuánto vendiste, quiénes son los mejores clientes o pide el borrador de una campaña.
+  </Card>
+</CardGroup>
+
+## De cero a la primera integración con Mizui
+
+El camino es el mismo para cualquier integración. Cada paso tiene una página en este centro de ayuda y el detalle técnico en el portal de desarrolladores.
+
+<Steps>
+  <Step title="Crear un token de API">
+    En el panel de Mizui, en **Cuenta personal → Desarrolladores → Tokens de API**, crea un token solo con los permisos que la integración necesita. Mira [Tokens y permisos de la API](/es/desenvolvedores/tokens-e-permissoes).
+  </Step>
+  <Step title="Hacer la primera llamada">
+    Prueba el token con `GET /me` y registra un cliente de prueba. El paso a paso, con ejemplos listos para copiar, está en [Primera llamada a la API](/es/desenvolvedores/primeira-chamada).
+  </Step>
+  <Step title="Elegir la guía de tu caso">
+    En el portal [Mizui para desarrolladores](https://dev.mizui.com.br) hay guías listas: [sincronizar un ERP o punto de venta](https://dev.mizui.com.br/api/sync-erp), [ciclo de vida del pedido](https://dev.mizui.com.br/api/order-lifecycle), [carga histórica](https://dev.mizui.com.br/api/historical-import), [propiedades personalizadas](https://dev.mizui.com.br/api/custom-data), [eventos de clientes](https://dev.mizui.com.br/api/tracking-events), [segmentar el público](https://dev.mizui.com.br/api/audience-segmentation), [enviar campañas](https://dev.mizui.com.br/api/send-campaigns) y [armar automatizaciones](https://dev.mizui.com.br/api/build-automations).
+  </Step>
+  <Step title="Recibir los avisos por webhook">
+    Para que tu sistema sepa al instante que un pedido cambió, crea un webhook. Mira [Webhooks de Mizui](/es/desenvolvedores/webhooks).
+  </Step>
+  <Step title="Pasar a producción con seguridad">
+    Guarda el token en el servidor (nunca en el navegador ni en una app distribuida), respeta los límites de solicitudes y usa la clave de idempotencia al guardar. Los detalles están en [Primera llamada a la API](/es/desenvolvedores/primeira-chamada#reglas-que-toda-integración-debe-seguir).
+  </Step>
+</Steps>
+
+## ¿Quién puede crear tokens e integraciones en Mizui?
+
+Solo quien es dueño o administrador de la cuenta, en las pantallas de **Cuenta personal → Desarrolladores**, que forman parte de los planes con postventa. La conexión de una IA, en cambio, la hace cada persona del equipo para sí misma, y la IA solo hace lo que el rol de la persona permite en el panel. Mira [Equipo y permisos](/es/cashing/conta/equipe-e-permissoes).
+
+## ¿La API de Mizui tiene costo extra?
+
+No. La API forma parte de tu suscripción a Mizui. Lo que la API puede consultar acompaña tu plan: si el plan no incluye campañas, por ejemplo, las rutas de campañas responden con el error `plan_upgrade_required`. Los indicadores (`analytics:read`) y los webhooks funcionan en cualquier plan.
+
+## ¿Necesito saber programar para usar la API de Mizui?
+
+Para la API y los webhooks, sí, o contar con alguien que programe, como la agencia o el proveedor de tu ERP. Para conversar con la tienda a través de una IA, no: Claude y ChatGPT se conectan en unos 2 minutos, sin código. Mira [Conectar una IA a Mizui](/es/desenvolvedores/conectar-ia).
+
+## ¿Existe un SDK de la API de Mizui?
+
+No hay SDK oficial. La API es HTTP con JSON y funciona con cualquier cliente HTTP. El portal trae ejemplos en cURL, Node.js (fetch), PHP (Guzzle) y Python (requests), y publica la especificación OpenAPI 3.1 en `https://api.cashing.com.br/2026-10/openapi.json`, que genera clientes automáticamente en varios lenguajes.

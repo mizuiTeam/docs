@@ -8,7 +8,7 @@ import { TableOfContents } from '@/components/page/table-of-contents';
 import { getConfig } from '@/lib/docs/config';
 import { getDefaultLocale, getLocales } from '@/lib/docs/locales';
 import { getPageContext } from '@/lib/docs/navigation';
-import { getLocalePage, getLocalePageParams, getPageTranslations } from '@/lib/docs/pages';
+import { getLocalePage, getLocalePageParams, getPageTranslations, isLegacyPage } from '@/lib/docs/pages';
 import { compilePage } from '@/lib/mdx/compile';
 import { getRequestMessages, setRequestLocale } from '@/lib/i18n/request';
 import { OG_SIZE, ogImageHref, pageLastModified, seoTitle } from '@/lib/seo/page';
@@ -63,8 +63,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       section: breadcrumbs[0],
     },
     twitter: { card: 'summary_large_image', title, description: page.description, images: [image] },
-    // Sem noindex, vale o robots do layout (prévia grande, trecho completo).
-    ...(page.frontmatter.noindex && { robots: { index: false, follow: true } }),
+    // A área legada não é indexada nem seguida; sem noindex, vale o robots do layout (prévia grande, trecho completo).
+    ...(isLegacyPage(page)
+      ? { robots: { index: false, follow: false, nocache: true } }
+      : page.frontmatter.noindex && { robots: { index: false, follow: true } }),
   };
 }
 

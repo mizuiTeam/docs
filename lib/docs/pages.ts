@@ -124,6 +124,17 @@ export function getLocalePage(locale: string, slug: string[]): Page | undefined 
   return page?.locale === locale ? page : undefined;
 }
 
+/**
+ * Área interna com os apps antigos (content/legacy e content/<idioma>/legacy): só para o time, por link.
+ * Fica fora da navegação (logo, do sitemap, da busca, do llms.txt e do MCP) e não é indexada.
+ */
+export const LEGACY_DIR = 'legacy';
+
+export function isLegacyPage(page: Page): boolean {
+  const localSlug = page.slug.slice(slugPrefix(page.locale).length);
+  return localSlug === LEGACY_DIR || localSlug.startsWith(`${LEGACY_DIR}/`);
+}
+
 /** A mesma página em cada idioma em que existe: { "pt-BR": Page, es: Page }. */
 export function getPageTranslations(page: Page, locales: string[]): Record<string, Page> {
   const localSlug = page.slug.slice(slugPrefix(page.locale).length);

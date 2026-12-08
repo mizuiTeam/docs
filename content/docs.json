@@ -52,58 +52,6 @@
             ]
           },
           {
-            "group": "iShorts",
-            "pages": [
-              "ishorts/sobre/o-que-e",
-              "ishorts/sobre/quando-usar",
-              {
-                "group": "Primeiros Passos",
-                "pages": [
-                  "ishorts/primeiros-passos/como-instalar",
-                  "ishorts/primeiros-passos/primeiro-video"
-                ]
-              },
-              {
-                "group": "Recursos",
-                "pages": [
-                  "ishorts/recursos/formatos-de-video",
-                  "ishorts/recursos/gerenciar-videos",
-                  "ishorts/recursos/feed-de-videos",
-                  "ishorts/recursos/moderar-comentarios",
-                  "ishorts/recursos/metricas-e-desempenho",
-                  "ishorts/recursos/personalizacao"
-                ]
-              },
-              {
-                "group": "Integrações",
-                "pages": [
-                  "ishorts/integracoes/compatibilidade",
-                  "ishorts/integracoes/nuvemshop",
-                  "ishorts/integracoes/loja-integrada",
-                  "ishorts/integracoes/bagy",
-                  "ishorts/integracoes/braavo",
-                  "ishorts/integracoes/tray",
-                  "ishorts/integracoes/wbuy",
-                  "ishorts/integracoes/yampi",
-                  "ishorts/integracoes/cartpanda",
-                  "ishorts/integracoes/shopify",
-                  "ishorts/integracoes/shoppub",
-                  "ishorts/integracoes/magazord",
-                  "ishorts/integracoes/vnda",
-                  "ishorts/integracoes/outras-plataformas"
-                ]
-              },
-              {
-                "group": "Planos e Suporte",
-                "pages": [
-                  "ishorts/planos-e-cobranca",
-                  "ishorts/faq/problemas-comuns",
-                  "ishorts/faq/estrategias-de-venda"
-                ]
-              }
-            ]
-          },
-          {
             "group": "Cashing",
             "pages": [
               "cashing/sobre/o-que-e",
@@ -208,37 +156,13 @@
             ]
           },
           {
-            "group": "Me Favorita",
+            "group": "API e desenvolvedores",
             "pages": [
-              "mefavorita/sobre/o-que-e",
-              "mefavorita/sobre/funcionalidades",
-              {
-                "group": "Primeiros Passos",
-                "pages": [
-                  "mefavorita/primeiros-passos/como-comecar"
-                ]
-              },
-              {
-                "group": "Recursos",
-                "pages": [
-                  "mefavorita/recursos/experiencia-do-cliente",
-                  "mefavorita/recursos/automacoes-de-email",
-                  "mefavorita/recursos/gestao-de-leads",
-                  "mefavorita/recursos/personalizacao"
-                ]
-              },
-              {
-                "group": "Integrações",
-                "pages": [
-                  "mefavorita/integracoes/compatibilidade"
-                ]
-              },
-              {
-                "group": "Planos",
-                "pages": [
-                  "mefavorita/planos-e-cobranca"
-                ]
-              }
+              "desenvolvedores/visao-geral",
+              "desenvolvedores/primeira-chamada",
+              "desenvolvedores/tokens-e-permissoes",
+              "desenvolvedores/webhooks",
+              "desenvolvedores/conectar-ia"
             ]
           }
         ]
@@ -272,58 +196,6 @@
                   "es/mizui/conta/pagamento-e-faturas",
                   "es/mizui/conta/cancelar-e-reativar",
                   "es/mizui/conta/acesso-e-usuarios"
-                ]
-              }
-            ]
-          },
-          {
-            "group": "iShorts",
-            "pages": [
-              "es/ishorts/sobre/o-que-e",
-              "es/ishorts/sobre/quando-usar",
-              {
-                "group": "Primeros Pasos",
-                "pages": [
-                  "es/ishorts/primeiros-passos/como-instalar",
-                  "es/ishorts/primeiros-passos/primeiro-video"
-                ]
-              },
-              {
-                "group": "Recursos",
-                "pages": [
-                  "es/ishorts/recursos/formatos-de-video",
-                  "es/ishorts/recursos/gerenciar-videos",
-                  "es/ishorts/recursos/feed-de-videos",
-                  "es/ishorts/recursos/moderar-comentarios",
-                  "es/ishorts/recursos/metricas-e-desempenho",
-                  "es/ishorts/recursos/personalizacao"
-                ]
-              },
-              {
-                "group": "Integraciones",
-                "pages": [
-                  "es/ishorts/integracoes/compatibilidade",
-                  "es/ishorts/integracoes/nuvemshop",
-                  "es/ishorts/integracoes/loja-integrada",
-                  "es/ishorts/integracoes/bagy",
-                  "es/ishorts/integracoes/braavo",
-                  "es/ishorts/integracoes/tray",
-                  "es/ishorts/integracoes/wbuy",
-                  "es/ishorts/integracoes/yampi",
-                  "es/ishorts/integracoes/cartpanda",
-                  "es/ishorts/integracoes/shopify",
-                  "es/ishorts/integracoes/shoppub",
-                  "es/ishorts/integracoes/magazord",
-                  "es/ishorts/integracoes/vnda",
-                  "es/ishorts/integracoes/outras-plataformas"
-                ]
-              },
-              {
-                "group": "Planes y Soporte",
-                "pages": [
-                  "es/ishorts/planos-e-cobranca",
-                  "es/ishorts/faq/problemas-comuns",
-                  "es/ishorts/faq/estrategias-de-venda"
                 ]
               }
             ]
@@ -433,37 +305,13 @@
             ]
           },
           {
-            "group": "Me Favorita",
+            "group": "API y desarrolladores",
             "pages": [
-              "es/mefavorita/sobre/o-que-e",
-              "es/mefavorita/sobre/funcionalidades",
-              {
-                "group": "Primeros Pasos",
-                "pages": [
-                  "es/mefavorita/primeiros-passos/como-comecar"
-                ]
-              },
-              {
-                "group": "Recursos",
-                "pages": [
-                  "es/mefavorita/recursos/experiencia-do-cliente",
-                  "es/mefavorita/recursos/automacoes-de-email",
-                  "es/mefavorita/recursos/gestao-de-leads",
-                  "es/mefavorita/recursos/personalizacao"
-                ]
-              },
-              {
-                "group": "Integraciones",
-                "pages": [
-                  "es/mefavorita/integracoes/compatibilidade"
-                ]
-              },
-              {
-                "group": "Planes",
-                "pages": [
-                  "es/mefavorita/planos-e-cobranca"
-                ]
-              }
+              "es/desenvolvedores/visao-geral",
+              "es/desenvolvedores/primeira-chamada",
+              "es/desenvolvedores/tokens-e-permissoes",
+              "es/desenvolvedores/webhooks",
+              "es/desenvolvedores/conectar-ia"
             ]
           }
         ]
@@ -488,5 +336,23 @@
       "instagram": "https://instagram.com/mizuioficial",
       "linkedin": "https://www.linkedin.com/company/mizuioficial/"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/ishorts/:path*",
+      "destination": "/"
+    },
+    {
+      "source": "/mefavorita/:path*",
+      "destination": "/"
+    },
+    {
+      "source": "/es/ishorts/:path*",
+      "destination": "/es"
+    },
+    {
+      "source": "/es/mefavorita/:path*",
+      "destination": "/es"
+    }
+  ]
 }

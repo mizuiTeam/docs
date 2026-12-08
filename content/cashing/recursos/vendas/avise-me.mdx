@@ -1,58 +1,169 @@
 ---
 title: "Avise-me"
-description: "Como usar o Avise-me do Cashing para capturar o e-mail de clientes em produtos esgotados e avisá-los automaticamente quando o estoque voltar."
+description: "Avise o cliente por e-mail quando o produto esgotado voltar ao estoque: veja quem pediu, personalize o botão, a janela e o e-mail do Avise-me na Mizui."
 ---
 
-O **Avise-me** do Cashing transforma cada produto esgotado em uma **lista de espera qualificada**. Em vez de perder a venda, você guarda o contato do cliente interessado, e o Cashing envia um e-mail automático assim que o estoque é reposto, com a identidade visual da sua loja. Você encontra o Avise-me em **Conversão › Avise-me**.
+O **Avise-me** coloca um botão nos produtos esgotados da sua loja. O cliente deixa o nome e o e-mail e, quando o produto volta ao estoque, a Mizui manda um e-mail avisando, com a foto, o preço e o link do produto. Por exemplo: o Vestido Midi Floral tamanho M esgotou, 38 clientes pediram aviso, e todos recebem o e-mail no dia em que a reposição chega.
 
-## Painel de produtos esgotados
+Você encontra o Avise-me no painel da Mizui, em **Conversão › Avise-me**.
 
-Em **Conversão › Avise-me**, você vê os produtos sem estoque e **quantos clientes estão esperando** por cada um, separados em três abas:
+## Antes de começar
 
-- **Esperando aviso:** produtos com clientes que pediram aviso e ainda não foram avisados.
-- **Já avisados:** produtos que voltaram ao estoque e cujos clientes já receberam o aviso.
-- **Sem estoque:** todos os produtos esgotados da loja, com ou sem pedidos de aviso.
+- Sua loja precisa estar conectada à Mizui. Veja [Como começar](/cashing/primeiros-passos/como-comecar).
+- Não é preciso criar nada: o botão do Avise-me aparece sozinho quando um produto esgota. Você só ajusta a aparência e o e-mail, se quiser.
 
-Clique em um produto para ver **Quem pediu aviso**. A ordem **Mais solicitados** e a coluna **Solicitações** ajudam você a:
+## Ver quais produtos os clientes estão esperando
 
-- Priorizar a reposição dos itens com maior demanda reprimida.
-- Identificar tendências antes de investir em anúncios.
-- Decidir quais produtos vale a pena repor, mesmo com margem apertada.
+A tela do Avise-me mostra os produtos esgotados e quantos clientes pediram aviso de cada um.
 
-No menu de cada produto, **Criar segmentação de quem pediu** gera uma lista que se atualiza sozinha com quem espera aquele produto. Você pode usar essa lista em campanhas e automações.
+<Steps>
+  <Step title="Abrir o Avise-me">
+    No menu da esquerda, clique em **Conversão** e depois em **Avise-me**.
+  </Step>
+  <Step title="Escolher a aba">
+    Use as abas do topo da lista:
 
-## Quando o aviso é enviado
+    - **Esperando aviso**: produtos com clientes que pediram aviso e ainda não foram avisados.
+    - **Já avisados**: produtos que voltaram ao estoque e cujos clientes já receberam o e-mail.
+    - **Sem estoque**: todos os produtos esgotados da loja, com ou sem pedido de aviso.
 
-O Avise-me envia o aviso quando o estoque de uma variação passa de zero para uma quantidade maior que zero na sua loja. Não existe estoque mínimo: basta a variação voltar a ter estoque para que os clientes que pediram aquela variação recebam o e-mail, com a foto, o preço e o link do produto. Depois do envio, o pedido passa para a aba **Já avisados**.
+    <img src="/images/cashing/recursos/vendas/avise-me/lista-de-produtos-esperando-aviso.png" alt="Tela do Avise-me com as abas Esperando aviso, Já avisados e Sem estoque e a lista de produtos com o número de pedidos" />
+  </Step>
+  <Step title="Ordenar pelos mais pedidos">
+    Escolha a ordem **Mais solicitados**. A coluna **Solicitações** mostra
+    quantos clientes esperam cada produto. Assim, você sabe o que vale a pena
+    repor primeiro.
+  </Step>
+</Steps>
+
+## Ver quem pediu aviso de um produto
+
+<Steps>
+  <Step title="Abrir o menu do produto">
+    Na lista, clique nos três pontinhos (**⋯**) no fim da linha do produto.
+  </Step>
+  <Step title="Clicar em Ver quem pediu">
+    Clique em **Ver quem pediu**.
+
+    <img src="/images/cashing/recursos/vendas/avise-me/menu-do-produto.png" alt="Menu de um produto no Avise-me com as opções Ver quem pediu, Criar segmentação de quem pediu e Apagar pedidos" />
+  </Step>
+  <Step title="Conferir a lista de clientes">
+    A janela mostra o nome, o e-mail e o WhatsApp (quando o cliente informou)
+    de cada pessoa que pediu aviso.
+
+    <img src="/images/cashing/recursos/vendas/avise-me/quem-pediu-aviso.png" alt="Janela com a lista de clientes que pediram aviso do Vestido Midi Floral" />
+  </Step>
+</Steps>
+
+No mesmo menu, **Criar segmentação de quem pediu** cria uma lista de clientes que se atualiza sozinha com quem espera aquele produto. Uma segmentação é um grupo de clientes que você usa em campanhas e automações. **Apagar pedidos** apaga os pedidos de aviso daquele produto.
+
+## Quando o e-mail do Avise-me é enviado?
+
+O e-mail do Avise-me sai quando o estoque de uma variação passa de zero para qualquer quantidade maior que zero. Não existe estoque mínimo: se uma unidade voltar, os clientes que pediram aquela variação (por exemplo, Rosa / M) recebem o e-mail.
+
+Depois do envio, o produto passa para a aba **Já avisados**.
 
 Para avisar também pelo WhatsApp, ligue o modelo **Voltou ao estoque** em [Automações](/cashing/recursos/pos-venda/automacoes). A mensagem sai junto com o e-mail do Avise-me.
 
-## Personalização do botão
+## Personalizar o botão do Avise-me
 
-O botão do Avise-me aparece logo abaixo do botão de comprar quando o produto esgota, e também nos cartões da vitrine quando todas as variações estão sem estoque. Em **Conversão › Avise-me › Personalizar**, na seção **Aparência**, você ajusta:
+O botão do Avise-me aparece logo abaixo do botão de comprar quando o produto esgota. Ele também aparece nos cartões da vitrine quando todas as variações do produto estão sem estoque.
 
-- **Cores do botão** (as cores da sua marca ou um tema pronto).
-- **Texto do botão** (ex: _"Avise-me quando chegar"_).
-- **Arredondamento do botão:** **Arredondado**, **Médio** ou **Nenhuma**.
-- **Sininho no botão** (mostrar ou não o ícone antes do texto).
+<Steps>
+  <Step title="Abrir Personalizar">
+    Na tela do Avise-me, clique no botão **⋯** (Mais ações), no canto superior
+    direito, e depois em **Personalizar**.
 
-## Personalização do formulário
+    <img src="/images/cashing/recursos/vendas/avise-me/abrir-personalizar.png" alt="Menu Mais ações do Avise-me com a opção Personalizar destacada" />
+  </Step>
+  <Step title="Ajustar a aparência do botão">
+    Na seção **Aparência**, ajuste:
 
-Na seção **Janela do pedido**, você controla as duas mensagens principais da janela:
+    - **Cores do botão**: as cores da sua marca ou um tema pronto.
+    - **Texto do botão**: por exemplo, "Avise-me quando chegar".
+    - **Arredondamento do botão**: **Arredondado**, **Médio** ou **Nenhuma**.
+    - **Sininho no botão**: mostra ou esconde o sininho antes do texto.
 
-- **Mensagem do formulário:** o texto que incentiva o cliente a deixar o contato.
-- **Mensagem de confirmação:** o que aparece depois que o cliente envia o pedido.
+    A **Prévia na loja**, à direita, mostra o botão como o cliente vai ver.
 
-A janela sempre pede **nome e e-mail**. Ligue **Solicitar WhatsApp** para pedir também o WhatsApp do cliente.
+    <img src="/images/cashing/recursos/vendas/avise-me/personalizar-botao.png" alt="Tela Personalizar do Avise-me com as cores, o texto e o arredondamento do botão e a prévia na loja" />
+  </Step>
+  <Step title="Salvar">
+    Clique em **Salvar**. A mudança vale na loja na hora.
+  </Step>
+</Steps>
 
-## Personalização do e-mail
+## Personalizar a janela do pedido de aviso
 
-Na seção **E-mail de aviso**, você define:
+A janela do pedido é a que abre quando o cliente clica no botão do Avise-me. Ela sempre pede **nome e e-mail**.
 
-- **Quem está enviando o e-mail?** (o nome do remetente, de 3 a 40 caracteres, obrigatório com o Avise-me ligado).
-- **Logo do e-mail** (imagem de até 2 MB).
-- **Título do e-mail** e **Cor do título**.
-- **Texto central**.
-- **Texto do botão**.
+<Steps>
+  <Step title="Abrir a seção Janela do pedido">
+    Em **Personalizar**, clique em **Janela do pedido** para abrir a seção.
+  </Step>
+  <Step title="Escrever as mensagens">
+    Preencha a **Mensagem do formulário** (o texto que convida o cliente a
+    deixar o contato) e a **Mensagem de confirmação** (o que aparece depois que
+    ele envia o pedido).
+  </Step>
+  <Step title="Decidir se pede o WhatsApp">
+    Ligue **Solicitar WhatsApp** para pedir também o WhatsApp do cliente. A
+    prévia mostra a janela e a mensagem de confirmação.
 
-Assim, o cliente reconhece o e-mail como vindo da sua loja, e não de uma ferramenta genérica.
+    <img src="/images/cashing/recursos/vendas/avise-me/personalizar-janela-do-pedido.png" alt="Seção Janela do pedido com a mensagem do formulário, a opção Solicitar WhatsApp e a mensagem de confirmação, ao lado da prévia" />
+  </Step>
+  <Step title="Salvar a janela">
+    Clique em **Salvar**.
+  </Step>
+</Steps>
+
+## Personalizar o e-mail de aviso
+
+<Steps>
+  <Step title="Abrir a seção E-mail de aviso">
+    Em **Personalizar**, clique em **E-mail de aviso**.
+  </Step>
+  <Step title="Preencher os dados do e-mail">
+    Ajuste os campos:
+
+    - **Quem está enviando o e-mail?**: o nome do remetente, de 3 a 40 caracteres. É obrigatório com o Avise-me ligado.
+    - **Logo do e-mail**: imagem de até 2 MB.
+    - **Título do e-mail** e **Cor do título**.
+    - **Texto central**.
+    - **Texto do botão**.
+
+    <img src="/images/cashing/recursos/vendas/avise-me/personalizar-email-de-aviso.png" alt="Seção E-mail de aviso com o remetente, o logo, o título e os textos do e-mail, ao lado da prévia do e-mail" />
+  </Step>
+  <Step title="Salvar o e-mail">
+    Clique em **Salvar**. Com o nome e o logo da sua loja, o cliente reconhece
+    o e-mail na hora.
+  </Step>
+</Steps>
+
+## Ver os resultados do Avise-me
+
+Na tela do Avise-me, clique no ícone de gráfico (**Ver métricas**), ao lado do botão **⋯**. A página mostra os **Inscritos** (quem pediu aviso), os **Avisados**, as **Vendas recuperadas**, os **Pedidos** e os **Avisados que compraram**, comparados com o período anterior. O funil **Do interesse à compra** mostra o caminho do pedido de aviso até a compra.
+
+<img src="/images/cashing/recursos/vendas/avise-me/metricas-do-avise-me.png" alt="Métricas do Avise-me com inscritos, avisados, vendas recuperadas, o gráfico dia a dia e o funil do pedido de aviso até a compra" />
+
+Use o seletor de período, no canto superior direito, para mudar as datas.
+
+## Como saber se o Avise-me está funcionando
+
+- Abra na sua loja um produto esgotado: o botão do Avise-me aparece abaixo do botão de comprar.
+- Faça um pedido de aviso de teste com o seu e-mail. O produto aparece na aba **Esperando aviso**.
+- Quando o estoque voltar, o produto passa para **Já avisados** e o e-mail chega na sua caixa de entrada.
+
+## Por que o botão do Avise-me não aparece no produto?
+
+O botão do Avise-me só aparece quando a variação escolhida está sem estoque. Se o produto ainda tem estoque em alguma variação, o botão aparece só ao escolher a variação esgotada. Nos cartões da vitrine, o botão aparece apenas quando todas as variações estão esgotadas.
+
+## Por que o cliente não recebeu o e-mail do Avise-me?
+
+Na maioria dos casos, o e-mail foi para a caixa de spam ou promoções do cliente. Confira também se o estoque voltou na mesma variação que o cliente pediu: quem pediu Rosa / M não é avisado quando volta Rosa / P.
+
+## Próximos passos
+
+- [Automações](/cashing/recursos/pos-venda/automacoes): avise também pelo WhatsApp com o modelo Voltou ao estoque.
+- [Campanhas](/cashing/recursos/pos-venda/campanhas): fale com quem pediu aviso usando a segmentação criada.
+- [Avaliações](/cashing/recursos/vendas/avaliacoes): mostre a opinião de quem já comprou.

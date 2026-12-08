@@ -1,69 +1,219 @@
 ---
 title: "Cashback"
-description: "Como funciona o Cashback do Cashing: parte do valor da compra vira saldo na sua loja, com regras de porcentagem, validade e missões configuráveis."
+description: "Passo a passo para criar o programa de cashback na Mizui: pontos a cada compra, regras de resgate, missões, check-in e o saldo de cada cliente."
 ---
 
-O **Cashback** do Cashing é um programa de fidelidade em pontos. A cada compra paga, o cliente junta pontos na moeda da sua loja e depois troca esses pontos por um cupom de desconto na próxima compra. O saldo só vale na sua loja, e você configura tudo em **Pós-venda › Cashback**.
+O **Cashback** da Mizui é um programa de pontos da sua loja. A cada compra paga, o cliente junta pontos e depois troca esses pontos por um cupom de desconto na próxima compra. Exemplo: com 5% de cashback, uma compra de R$ 199,00 rende 199 pontos, que valem R$ 9,95 de desconto na próxima compra.
 
-## Como funciona
+O saldo só vale na sua loja. Você configura tudo no menu **Pós-venda › Cashback** do painel da Mizui.
+
+## Palavras que aparecem nesta página
+
+- **Pontos** (ou **moeda**): o saldo que o cliente junta. Você pode dar um nome da sua marca, como Coins ou Pontos.
+- **Resgate**: quando o cliente troca os pontos por um cupom de desconto.
+- **Crédito futuro**: pontos que o cliente já ganhou, mas que ainda não pode usar. Aparecem como **Futuro**.
+- **Missão**: uma meta de compras com prêmio em pontos. Exemplo: "Compre R$ 300 até o fim do ano e ganhe 600 pontos".
+
+## Antes de começar
+
+- **Plano com o Pós-venda**, a partir do nível Essencial. Veja em [Planos e cobrança](/cashing/planos-e-cobranca).
+- **Uma plataforma que aceita o cupom de resgate**: Bagy, Loja Integrada, Nuvemshop, Shopify, Tray ou Yampi.
+- **A loja integrada à Mizui**, para que os pedidos pagos cheguem ao painel.
+
+## Como o Cashback funciona
 
 <Steps>
   <Step title="Cliente compra">
-    O cliente faz uma compra e o pedido é pago. A cada R$ 1,00 pago em produtos
-    (já com os descontos e sem o frete), ele ganha 1 ponto.
+    O cliente faz uma compra e o pedido é pago. A cada R$ 1,00 pago em produtos (já com os descontos e sem o frete), ele ganha 1 ponto.
   </Step>
   <Step title="Recebe os pontos como crédito futuro">
-    Os pontos entram no extrato do cliente como **Futuro** e são liberados
-    depois dos **Dias para liberar o crédito** que você definiu (de 10 a 45
-    dias). Esse prazo evita dar crédito por pedidos que acabam cancelados ou
-    trocados.
+    Os pontos entram no extrato do cliente como **Futuro** e são liberados depois dos **Dias para liberar o crédito** que você definiu (de 10 a 45 dias). Esse prazo evita dar crédito por pedidos que acabam cancelados ou trocados.
   </Step>
   <Step title="Recebe aviso por WhatsApp/e-mail">
-    O Cashback não envia mensagens sozinho. Para avisar o cliente, ligue o
-    modelo pronto **Cashback ganho** em
-    [Automações](/cashing/recursos/pos-venda/automacoes): ele informa quanto a
-    compra rendeu e até quando o saldo vale.
+    O Cashback não envia mensagens sozinho. Para avisar o cliente, ligue o modelo pronto **Cashback ganho** em [Automações](/cashing/recursos/pos-venda/automacoes): ele informa quanto a compra rendeu, o saldo e até quando o saldo vale.
   </Step>
   <Step title="Usa o saldo na próxima compra">
-    No botão flutuante do cashback na loja, o cliente entra com o e-mail,
-    escolhe quantos pontos quer usar e gera um cupom de desconto em reais.
-    Depois, é só aplicar o código no checkout da plataforma.
+    No botão flutuante do cashback na loja, o cliente entra com o e-mail, escolhe quantos pontos quer usar e gera um cupom de desconto em reais. Depois, é só aplicar o código no checkout da plataforma.
   </Step>
 </Steps>
 
 <Note>
-  O cupom de resgate é criado na sua plataforma de e-commerce. Hoje, o Cashing
-  gera esse cupom em lojas Bagy, Loja Integrada, Nuvemshop, Shopify, Tray e
-  Yampi.
+  O cupom de resgate é criado na sua plataforma de e-commerce. Hoje, a Mizui gera esse cupom em lojas Bagy, Loja Integrada, Nuvemshop, Shopify, Tray e Yampi.
 </Note>
 
-## Regras configuráveis
+## Conhecer a tela do Cashback
+
+Ao abrir **Pós-venda › Cashback**, você vê:
+
+- No topo, o cartão **Programa de cashback**, com a chave que liga e desliga o programa.
+- Em **Últimos 30 dias**, os números do programa: **Vendas**, **Pedidos**, **Cashback gerado**, **Cashback usado** e **Cashback usado do gerado** (quanto do saldo dado voltou como compra).
+- Em **Como o programa funciona**, quatro cartões para configurar: **Moeda e resgate**, **Check-in diário**, **Ações que dão pontos** e **Regras de uso do cashback**.
+- Mais abaixo, a lista de **Missões**.
+
+<img src="/images/cashing/recursos/pos-venda/cashback/visao-geral-do-cashback.png" alt="Tela Cashback da Mizui com o Programa de cashback ligado, os números dos últimos 30 dias e os cartões Moeda e resgate, Check-in diário, Ações que dão pontos e Regras de uso" />
+
+## Configurar e ligar o programa de cashback
+
+<Steps>
+  <Step title="Abrir o Cashback">
+    No menu da esquerda, clique em **Pós-venda** e depois em **Cashback**.
+  </Step>
+  <Step title="Abrir Moeda e resgate">
+    Em **Como o programa funciona**, clique no cartão **Moeda e resgate**.
+  </Step>
+  <Step title="Dar um nome para a moeda e escolher a porcentagem">
+    Em **Nome da moeda**, escreva o nome que o cliente vai ver, como Coins ou Pontos. Em **Quanto da compra volta em cashback**, digite a porcentagem, por exemplo 5.
+
+    <img src="/images/cashing/recursos/pos-venda/cashback/moeda-do-cashback.png" alt="Tela Moeda e resgate com o nome da moeda Coins, 5% de cashback e o exemplo de uma compra de R$ 199,00 que rende 199 Coins" />
+
+    O quadro **Exemplo** mostra na hora quanto uma compra rende.
+  </Step>
+  <Step title="Escolher quando os pontos liberam e quando vencem">
+    Em **Dias para liberar o crédito**, digite de 10 a 45 dias. Em **Validade padrão dos pontos**, escolha por quanto tempo os pontos valem.
+  </Step>
+  <Step title="Definir as regras do cupom">
+    Clique em **Regras gerais do cupom** para abrir. Ligue **Pontos mínimos para resgate** e digite o **Mínimo de pontos**. Em **Limites do cupom**, preencha o **Valor mínimo de compra** e o **Valor máximo do cupom gerado**, se quiser.
+
+    <img src="/images/cashing/recursos/pos-venda/cashback/liberacao-validade-e-limites.png" alt="Liberação e validade com 15 dias para liberar e 90 dias de validade, e Regras gerais do cupom com mínimo de 200 pontos, compra mínima de R$ 100,00 e cupom de até R$ 50,00" />
+  </Step>
+  <Step title="Salvar">
+    Clique em **Salvar** e volte para a tela do Cashback.
+  </Step>
+  <Step title="Ligar o programa">
+    No cartão **Programa de cashback**, clique na chave. Quando ela fica roxa e aparece **Ligado**, o programa começa a dar pontos.
+  </Step>
+</Steps>
+
+<Warning>
+  Pedidos feitos antes de você ligar o programa não geram pontos, mesmo que o pagamento seja confirmado depois.
+</Warning>
+
+## Regras de pontos e resgate
 
 Em **Pós-venda › Cashback › Moeda e resgate**, você define:
 
 - **Nome da moeda** (ex.: Coins, Pontos), que o cliente vê na loja.
 - **Quanto da compra volta em cashback**, em porcentagem (até 100%). Com 5%, cada ponto vale R$ 0,05: uma compra de R$ 199 rende 199 pontos, que valem R$ 9,95 de desconto.
 - **Dias para liberar o crédito**, de 10 a 45 dias.
-- **Validade padrão dos pontos**: não expiram, 7, 15, 30 ou 90 dias, ou 1 ano. A validade dos pontos de compra começa a contar quando o crédito é liberado.
+- **Validade padrão dos pontos**: não expiram, 7, 15, 30 ou 90 dias, ou 1 ano. A validade dos pontos de compra começa a contar quando o crédito é liberado. Cada missão ou ação pode ter uma validade diferente.
 - **Pontos mínimos para resgate**: a quantidade mínima de pontos para gerar o cupom.
-- **Limites do cupom**, em reais ou em porcentagem: o **Valor mínimo de compra** para usar o cupom e o **Valor máximo do cupom gerado**.
+- **Limites do cupom**, em reais (**R$**) ou em porcentagem (**%**): o **Valor mínimo de compra** para usar o cupom e o **Valor máximo do cupom gerado**.
 
-Nos outros cards da tela, você escreve as **Regras de uso do cashback** (o texto que o cliente lê). Em **Personalizar**, você escolhe as cores, onde o cashback aparece na loja (botão flutuante, carrinho, lista de produtos, página do produto e checkout) e a imagem e o lado do botão flutuante.
+## Escrever as regras de uso para o cliente
 
-<Warning>
-  Pedidos feitos antes de você ligar o programa não geram pontos, mesmo que o
-  pagamento seja confirmado depois.
-</Warning>
+As **Regras de uso do cashback** são o texto que o cliente lê na loja antes de usar o saldo. Na tela do Cashback, clique no cartão **Regras de uso do cashback**, escreva em **Conteúdo das regras** e clique em **Salvar**.
 
-## Missões para ganhar mais saldo
+<img src="/images/cashing/recursos/pos-venda/cashback/regras-de-uso.png" alt="Tela Regras de uso do cashback com o texto das regras: quanto cada compra rende, quando os pontos liberam e como gerar o cupom" />
 
-Além dos pontos por compra, você pode dar pontos extras de três formas:
+Escreva com as mesmas regras que você configurou: quanto vale cada ponto, quando os pontos liberam, quando vencem e o mínimo para resgatar.
 
-- **Missões**: metas de compras acumuladas dentro de um prazo. Exemplo: _"Compre R$ 300 até o fim do mês e ganhe 600 pontos"_. Você escolhe se a missão vale para a loja toda, para categorias ou para produtos, e se o cliente precisa ativá-la antes de as compras contarem. Cada cliente ganha o prêmio de uma missão só uma vez.
-- **Check-in diário**: pontos para o cliente que volta à loja e toca no check-in, com bônus opcional por dias seguidos.
-- **Ações que dão pontos**: seguir o Instagram da loja, participar da comunidade do Instagram, entrar no grupo VIP do WhatsApp, avaliar a primeira compra, completar o perfil e compartilhar a loja. Cada ação dá pontos uma única vez por cliente.
+## Dar pontos extras: check-in, ações e missões
 
-Assim, o cashback gera **engajamento**, e não só recompra.
+Além dos pontos por compra, você pode dar pontos extras de três formas. Assim o cashback gera **engajamento**, e não só recompra.
+
+### Check-in diário
+
+O **Check-in diário** dá pontos para o cliente que volta à loja e toca no check-in. Na tela do Cashback, clique no cartão **Check-in diário** e preencha:
+
+- **Pontos por dia**: quantos pontos cada check-in dá.
+- **Bônus por sequência**: ligue para dar um prêmio a quem faz check-in vários dias seguidos. Preencha o **Número de dias consecutivos** e a **Recompensa adicional**.
+- **Validade dos pontos**: por quanto tempo os pontos do check-in valem. A validade não muda depois de criada.
+
+<img src="/images/cashing/recursos/pos-venda/cashback/check-in-diario.png" alt="Tela Check-in diário com 5 pontos por dia e bônus de 50 pontos a cada 7 dias seguidos" />
+
+### Ações que dão pontos
+
+As **Ações que dão pontos** premiam o cliente por coisas fora da compra. Cada ação dá pontos uma única vez por cliente. Na tela do Cashback, clique no cartão **Ações que dão pontos** e ligue as que fazem sentido:
+
+- **Seguir no Instagram**: em **Instagram da loja**, escreva só o usuário, sem o link.
+- **Participar da comunidade do Instagram**.
+- **Entrar no grupo VIP do WhatsApp**: em **Link do grupo de WhatsApp**, cole o endereço completo, começando com https://.
+- **Avaliar sua primeira compra**.
+- **Completar o perfil** e **compartilhar a loja**.
+
+Para cada ação ligada, digite quantos **Pontos** ela dá e clique em **Salvar**.
+
+<img src="/images/cashing/recursos/pos-venda/cashback/acoes-que-dao-pontos.png" alt="Tela Ações que dão pontos com Seguir no Instagram valendo 50 pontos, Entrar no grupo VIP do WhatsApp valendo 80 pontos e Avaliar sua primeira compra valendo 60 pontos" />
+
+### Missões
+
+As **Missões** são metas de compras acumuladas dentro de um prazo. Exemplo: _"Compre R$ 300 até o fim do ano e ganhe 600 pontos"_. Cada cliente ganha o prêmio de uma missão só uma vez.
+
+As missões ficam na lista **Missões**, no fim da tela do Cashback. Use a chave de cada linha para ligar ou desligar a missão.
+
+<img src="/images/cashing/recursos/pos-venda/cashback/lista-de-missoes.png" alt="Lista de Missões com Compre R$ 300 até o fim do ano destacada, prêmio de 600 pontos e prazo até 31/12/26" />
+
+<Steps>
+  <Step title="Clicar em Nova missão">
+    No topo da tela do Cashback, clique em **Nova missão**.
+  </Step>
+  <Step title="Preencher a missão">
+    Em **Nome**, escreva como o cliente vai ver a missão na loja. Em **Valor total em compras**, digite a meta. Em **Prêmio**, digite os pontos. Em **Prazo**, escolha até quando as compras contam.
+
+    <img src="/images/cashing/recursos/pos-venda/cashback/editar-missao.png" alt="Tela da missão Compre R$ 300 até o fim do ano com meta de R$ 300,00, prêmio de 600 pontos e prazo 31 de dez de 2026" />
+  </Step>
+  <Step title="Escolher onde as compras contam">
+    Clique em **Onde as compras contam** e escolha se vale para a loja toda, para categorias ou para produtos.
+  </Step>
+  <Step title="Escolher a ativação e a validade">
+    Clique em **Ativação e validade**. Escolha se o cliente precisa ativar a missão antes de as compras contarem e por quanto tempo os pontos do prêmio valem.
+  </Step>
+  <Step title="Salvar a missão">
+    Clique em **Salvar**. A missão aparece na lista **Missões**.
+  </Step>
+</Steps>
+
+## Personalizar o cashback na loja
+
+Na tela do Cashback, clique no botão com a paleta de cores, ao lado de **Nova missão**, para abrir **Personalizar**. Ali você escolhe:
+
+- **Cores**: as cores do selo dos produtos, das missões e do botão. Clique em **Trocar cores** para mudar.
+- **Onde aparece**: onde o cliente vê o cashback na loja (botão flutuante, carrinho, lista de produtos, página do produto e checkout).
+- A imagem e o lado do **Botão flutuante**.
+
+<img src="/images/cashing/recursos/pos-venda/cashback/personalizar-cashback.png" alt="Tela Personalizar com a prévia do selo de cashback no produto, a missão e o botão flutuante, e a lista Onde aparece" />
+
+## Ver e ajustar o saldo de um cliente
+
+O saldo de cada cliente fica no cadastro dele. Abra **Clientes**, clique no cliente e vá na aba **Cashback**.
+
+<img src="/images/cashing/recursos/pos-venda/cashback/extrato-do-cliente.png" alt="Aba Cashback da cliente Mariana Almeida com 163 pontos disponíveis, o extrato de pontos e o botão Adicionar Pontos destacado" />
+
+No topo, **Pontos disponíveis** mostra o saldo que o cliente já pode usar e quanto ainda falta liberar. O extrato lista cada movimento: compras aprovadas, pontos dados à mão, cupons gerados e pontos vencidos. Use os filtros **Todos**, **Disponíveis**, **Futuro**, **Utilizado** e **Expirados** para separar.
+
+Para dar pontos a um cliente (por exemplo, para compensar um problema na entrega):
+
+<Steps>
+  <Step title="Clicar em Adicionar Pontos">
+    Na aba **Cashback** do cliente, clique em **Adicionar Pontos**.
+  </Step>
+  <Step title="Digitar a quantidade e a validade">
+    Em **Quantidade de pontos**, digite quantos pontos o cliente vai ganhar. Em **Validade dos pontos**, escolha **Indeterminado** (não vencem), uma **Data de expiração** ou um prazo de 7, 15, 30 ou 90 dias ou 1 ano.
+
+    <img src="/images/cashing/recursos/pos-venda/cashback/adicionar-pontos.png" alt="Janela Adicionar pontos com o campo Quantidade de pontos e as opções de validade" />
+  </Step>
+  <Step title="Clicar em Adicionar">
+    Clique em **Adicionar**. Os pontos entram no extrato como **Registro manual**.
+  </Step>
+</Steps>
+
+## Como saber se deu certo
+
+- No cartão **Programa de cashback**, aparece **Ligado**.
+- Depois das primeiras compras pagas, os números de **Últimos 30 dias** começam a subir, e os pontos aparecem como **Futuro** no extrato dos clientes.
+- Para uma análise completa, clique em **Ver métricas**. A tela de métricas mostra quanto o cashback trouxe de volta, quanto foi usado, quantos clientes ganharam, voltaram e usaram o cashback, as missões que mais deram cashback e os clientes com saldo vencendo em até 7, 15 e 30 dias.
+
+## Por que o cliente não ganhou pontos?
+
+O motivo mais comum é que o pedido foi feito antes de o programa ser ligado. Pedidos de antes não geram pontos, mesmo que o pagamento seja confirmado depois. Confira também se o pedido já foi pago: os pontos só entram com o pagamento confirmado.
+
+## Por que o cliente ainda não consegue usar os pontos?
+
+Os pontos de compra ficam como **Futuro** até passarem os **Dias para liberar o crédito** (de 10 a 45 dias). Depois disso, viram **Disponíveis**. Se você ligou **Pontos mínimos para resgate**, o cliente também precisa juntar esse mínimo para gerar o cupom.
+
+## Por que o cupom de resgate não funciona no checkout?
+
+O cupom de resgate respeita as regras que você definiu. Confira se o carrinho atingiu o **Valor mínimo de compra** e se a sua plataforma é uma das que aceitam o cupom: Bagy, Loja Integrada, Nuvemshop, Shopify, Tray ou Yampi.
 
 ## Por que o cashback funciona melhor que cupom
 
@@ -75,7 +225,11 @@ Assim, o cashback gera **engajamento**, e não só recompra.
 | Atrai caçadores de desconto | Atrai clientes recorrentes                    |
 
 <Tip>
-  Combine o cashback com as [automações](/cashing/recursos/pos-venda/automacoes):
-  o modelo **Cashback ganho** avisa o cliente logo depois da compra paga, com o
-  valor ganho, o saldo e a validade.
+  Combine o cashback com as [automações](/cashing/recursos/pos-venda/automacoes): o modelo **Cashback ganho** avisa o cliente logo depois da compra paga, com o valor ganho, o saldo e a validade.
 </Tip>
+
+## Próximos passos
+
+- [Automações](/cashing/recursos/pos-venda/automacoes): ligue o modelo **Cashback ganho** para avisar o cliente.
+- [Giftback](/cashing/recursos/pos-venda/giftback): dê um cupom com prazo curto para a segunda compra.
+- [Planos e cobrança](/cashing/planos-e-cobranca): veja o que cada plano libera.

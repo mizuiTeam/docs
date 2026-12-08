@@ -1,76 +1,133 @@
 ---
 title: "Frete+"
-description: "Como usar o Frete+ do Cashing para mostrar alertas de frete grátis ou frete fixo por estado ou faixa de CEP no cabeçalho, no produto e no carrinho."
+description: "Passo a passo para criar regras de frete grátis ou fixo na Mizui, por estado ou faixa de CEP, com a barra de quanto falta no topo, no produto e no carrinho."
 ---
 
-O **Frete +**, em **Conversão › Frete +**, transforma as suas políticas de envio em **gatilhos visuais de conversão**. Em vez de descobrir o frete só no fim da compra, o cliente vê desde a primeira página uma faixa e uma barra de progresso com quanto falta para ganhar frete grátis ou frete fixo. Com a meta à vista, ele tende a colocar mais produtos no carrinho.
+O **Frete +** mostra para o cliente quanto falta para ganhar frete grátis ou um frete mais barato. Por exemplo: com a regra "frete grátis acima de R$ 199", quem tem R$ 159 no carrinho vê a frase "Adicione mais R$ 40,00 ao seu pedido e ganhe frete grátis".
+
+Com a meta à vista desde a primeira página, o cliente tende a colocar mais produtos no carrinho.
+
+## Antes de começar
+
+- Decida a regra: frete grátis ou um valor fixo de frete, e a partir de qual valor de pedido.
+- Decida para quem vale: todo o Brasil, alguns estados ou uma faixa de CEP (ex.: só a sua cidade).
+- Se a sua loja é Nuvemshop, tenha acesso ao painel da Nuvemshop. A mesma regra precisa ser criada lá (veja o aviso abaixo).
 
 <Warning>
-  Em lojas Nuvemshop, o frete do checkout depende de uma regra de frete grátis
-  igual criada na própria Nuvemshop. Ao criar ou editar a regra no Frete +, o
-  painel mostra o aviso "Crie a regra também na Nuvemshop", com o botão
-  **Abrir a Nuvemshop**. Mantenha as duas regras alinhadas para que o cliente
-  veja na loja o mesmo frete que paga no checkout.
+  Em lojas Nuvemshop, o frete cobrado no checkout depende de uma regra de frete grátis igual criada na própria Nuvemshop. Ao criar ou editar a regra no Frete +, o painel mostra o aviso **Crie a regra também na Nuvemshop**, com o botão **Abrir a Nuvemshop**. Mantenha as duas regras iguais para o cliente pagar no checkout o mesmo frete que viu na loja.
 </Warning>
 
-## Tipos de regra
+## Abrir a tela do Frete +
 
-Em **Qual frete o cliente ganha?**, escolha **Frete grátis** ou **Valor fixo** (o valor que o cliente paga de frete). O **Valor mínimo do pedido** é o que ativa a regra; deixe-o vazio para valer em qualquer compra. Alguns exemplos:
+As regras ficam em **Conversão › Frete +**. A lista mostra cada **Regra**, o **Frete** que ela dá, o **Pedido mínimo**, **Quem recebe**, a **Validade** e a **Situação**.
 
-- Frete grátis acima de R$ 199.
-- Frete fixo de R$ 9,90 para o Sudeste.
-- Frete fixo de R$ 10 para a sua cidade.
+<img src="/images/cashing/recursos/vendas/frete/lista-de-regras.png" alt="Lista de regras do Frete + com frete grátis acima de R$ 199, frete R$ 9,90 no Sudeste, frete R$ 5 em Campinas e outras, e o botão Cadastrar em destaque" />
+
+## Criar uma regra de frete
+
+<Steps>
+  <Step title="Clicar em Cadastrar">
+    Em **Conversão › Frete +**, clique em **Cadastrar**. O formulário abre com uma prévia da loja ao lado.
+  </Step>
+  <Step title="Dar um nome e escolher o frete">
+    Em **Nome da regra**, escreva um nome para você encontrar a regra na lista (o cliente não vê). Em **Qual frete o cliente ganha?**, escolha **Frete grátis** ou **Valor fixo**. No valor fixo, informe quanto o cliente paga de frete (ex.: R$ 9,90).
+
+    <img src="/images/cashing/recursos/vendas/frete/nome-e-tipo-de-frete.png" alt="Formulário da regra de frete com o nome Frete grátis acima de R$ 199 (1) e a opção Frete grátis marcada em Qual frete o cliente ganha (2), com a prévia da loja ao lado" />
+  </Step>
+  <Step title="Informar o pedido mínimo">
+    Abra **Pedido mínimo** e digite o **Valor mínimo do pedido** (ex.: R$ 199). Deixe vazio para a regra valer em qualquer compra.
+
+    <img src="/images/cashing/recursos/vendas/frete/pedido-minimo.png" alt="Seção Pedido mínimo com o valor mínimo do pedido de R$ 199 em destaque" />
+  </Step>
+  <Step title="Escolher quem recebe">
+    Abra **Quem recebe** e escolha, em **Para onde vale?**, **Todo o Brasil**, **Estados** ou **Faixa de CEP**. Em **Estados**, marque uma região inteira ou toque em cada estado.
+
+    <img src="/images/cashing/recursos/vendas/frete/quem-recebe-estados.png" alt="Seção Quem recebe com a opção Estados marcada e a região Sudeste selecionada, com ES, MG, RJ e SP" />
+  </Step>
+  <Step title="Criar a regra">
+    Se quiser, defina a **Validade** da regra. Depois, clique em **Criar regra**. Em lojas Nuvemshop, clique também em **Abrir a Nuvemshop** e crie a mesma regra lá.
+
+    <img src="/images/cashing/recursos/vendas/frete/criar-regra.png" alt="Aviso Crie a regra também na Nuvemshop com o botão Abrir a Nuvemshop e o botão Criar regra em destaque" />
+  </Step>
+</Steps>
+
+## Como saber se a regra deu certo
+
+A regra aparece na lista de **Conversão › Frete +** com a situação **No ar**. Abra a sua loja: a faixa no topo mostra quanto falta para o frete grátis. Coloque um produto no carrinho e veja a barra avançar.
+
+## Tipos de frete do Frete +
+
+Em **Qual frete o cliente ganha?**, escolha:
+
+- **Frete grátis**: o cliente não paga o frete. Ex.: frete grátis acima de R$ 199.
+- **Valor fixo**: o cliente paga um valor fixo de frete. Ex.: frete a R$ 9,90 para o Sudeste.
 
 O tipo **Percentual** só aparece em regras antigas que já o usam.
 
-## Aplicar a quem
+## Para quem a regra vale
 
-Na seção **Quem recebe**, a pergunta **Para onde vale?** define a região da regra. Essa escolha não pode ser alterada depois que a regra é criada.
+Em **Quem recebe**, a pergunta **Para onde vale?** define a região da regra. Essa escolha não pode ser trocada depois que a regra é criada.
 
-- **Todo o Brasil:** qualquer endereço de entrega.
-- **Estados:** selecione um ou mais estados; eles aparecem agrupados por região.
-- **Faixa de CEP:** informe o **CEP inicial** e o **CEP final**. Ideal para campanhas localizadas (ex: só a sua cidade).
+- **Todo o Brasil**: qualquer endereço de entrega.
+- **Estados**: um ou mais estados, agrupados por região.
+- **Faixa de CEP**: todos os CEPs entre o **CEP inicial** e o **CEP final**. Bom para campanhas só na sua cidade.
+
+<img src="/images/cashing/recursos/vendas/frete/quem-recebe-faixa-de-cep.png" alt="Seção Quem recebe com a opção Faixa de CEP marcada, CEP inicial 13000-000 e CEP final 13139-999" />
 
 Na loja, as regras por estado ou faixa de CEP só aparecem depois que o cliente informa o CEP. Enquanto isso, a barra convida o cliente a informar o CEP na janela "Frete com desconto no seu CEP".
 
 <Tip>
-  Não sabe qual faixa de CEP usar? Pesquise no Google algo como `faixa
-  de cep Jequié BA` e você encontra rapidamente.
+  Não sabe a faixa de CEP da sua cidade? Pesquise no Google algo como `faixa de cep Campinas SP`.
 </Tip>
 
-## Onde os alertas aparecem
+## Pausar, editar ou excluir uma regra de frete
 
-O Frete + exibe os alertas em três pontos da loja, e você escolhe quais usar no menu **…** › **Personalizar**, seção **Na loja**:
+Na lista, clique nos três pontinhos (**…**) ao lado da regra.
 
-- **Mostrar a faixa no topo da loja:** uma faixa em todas as páginas, com quanto falta para o frete grátis. Em **Onde a faixa fica**, escolha **Acima do menu** ou **Abaixo do menu**.
-- **Mostrar na página do produto:** abaixo do preço, com a barra até o valor da regra.
-- **Mostrar no carrinho:** antes do subtotal, com a barra e o caminhão andando até o frete grátis.
+<img src="/images/cashing/recursos/vendas/frete/acoes-da-regra.png" alt="Menu de ações de uma regra de frete com as opções Pausar, Editar e Excluir regra" />
 
-A barra considera o total dos produtos, já com cupons e promoções descontados e sem o frete. Se você tiver várias regras com valores diferentes, a barra mostra sempre a próxima meta e avança de faixa em faixa.
+- **Pausar**: desliga a regra. Para ligar de novo, use **Ativar**. A chave na coluna **Situação** faz o mesmo.
+- **Editar**: abre o formulário. A região de **Quem recebe** não muda.
+- **Excluir regra**: apaga a regra.
 
-## Personalização visual
+## Mostrar o frete na loja
 
-Em **…** › **Personalizar**, você pode:
+A tela **Personalizar** define onde a barra de frete aparece e com quais cores. Em **Conversão › Frete +**, clique no botão com o ícone de paleta, ao lado de **Cadastrar**.
 
-- Na seção **Aparência**, clicar em **Trocar cores** e aplicar um dos **Temas prontos** ou definir as suas cores para combinar com a identidade visual da loja.
-- Na seção **Personalizar mensagens**, reescrever as frases da barra para frete grátis e frete fixo. Em **+ Valor**, você insere o valor que falta, o valor do frete, o mínimo da regra ou a região. Cada frase tem até 120 caracteres; se ficar em branco, vale a mensagem padrão.
+<img src="/images/cashing/recursos/vendas/frete/botao-personalizar.png" alt="Topo da tela do Frete + com o botão de paleta Personalizar em destaque" />
 
-## Exemplo rápido: frete fixo só para minha cidade
+<img src="/images/cashing/recursos/vendas/frete/personalizar.png" alt="Tela Personalizar do Frete + com Aparência, as opções da seção Na loja, Personalizar mensagens e a prévia da faixa no topo, da página do produto e do carrinho" />
 
-<Steps>
-  <Step title="Crie a regra">
-    Em **Conversão › Frete +**, clique em **Cadastrar** e dê um nome à regra.
-  </Step>
-  <Step title="Escolha Valor fixo">
-    Em **Qual frete o cliente ganha?**, selecione **Valor fixo** e informe o
-    valor (ex: R$ 10).
-  </Step>
-  <Step title="Defina o público">
-    Em **Quem recebe**, escolha **Faixa de CEP** e informe o CEP inicial e o
-    CEP final da sua cidade.
-  </Step>
-  <Step title="Salve e ative">
-    Confira a prévia e clique em **Criar regra**. A partir daí, o alerta aparece
-    para os visitantes que informarem um CEP da faixa.
-  </Step>
-</Steps>
+Na seção **Na loja**, ligue o que quiser usar:
+
+- **Mostrar a faixa no topo da loja**: uma faixa em todas as páginas com quanto falta para o frete grátis. Em **Onde a faixa fica**, escolha **Acima do menu** ou **Abaixo do menu**.
+- **Mostrar na página do produto**: abaixo do preço, com a barra até o valor da regra.
+- **Mostrar no carrinho**: antes do subtotal, com a barra e o caminhão andando até o frete grátis.
+
+Na seção **Aparência**, clique em **Trocar cores** para usar um tema pronto ou as cores da sua marca.
+
+Em **Personalizar mensagens**, você pode reescrever as frases da barra para frete grátis e frete fixo. Use **+ Valor** para inserir o valor que falta, o valor do frete, o mínimo da regra ou a região. Cada frase tem até 120 caracteres. Em branco, vale a mensagem padrão.
+
+Clique em **Salvar** para aplicar.
+
+<Note>
+  Diferente de Cupons, Brindes, Compre junto e Descontos, o Frete + não tem botão de métricas.
+</Note>
+
+## Como a barra calcula quanto falta?
+
+A barra usa o total dos produtos do carrinho, já com cupons e promoções descontados e sem o frete. Com várias regras de valores diferentes, a barra mostra sempre a próxima meta e avança de faixa em faixa.
+
+## A barra aparece, mas o checkout cobra frete. Por quê?
+
+Em lojas Nuvemshop, isso acontece quando a regra não foi criada também na Nuvemshop. O Frete + mostra a barra, mas quem calcula o frete no checkout é a Nuvemshop. Crie lá uma regra de frete grátis igual, com o mesmo valor mínimo e a mesma região.
+
+## A regra por estado não aparece na loja. Por quê?
+
+Regras por estado ou faixa de CEP só aparecem depois que o cliente informa o CEP. Antes disso, a loja não sabe onde o cliente mora. Confira também se a regra está **No ar** e se a data de **Validade** já começou.
+
+## Próximos passos
+
+- [Cupons](/cashing/recursos/vendas/cupons): crie um cupom de frete grátis com código.
+- [Brindes](/cashing/recursos/vendas/brindes): dê um presente a partir de um valor de pedido.
+- [Descontos](/cashing/recursos/vendas/descontos): desconto automático por quantidade ou valor do carrinho.

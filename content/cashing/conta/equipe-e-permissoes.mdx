@@ -1,21 +1,42 @@
 ---
 title: "Equipe e permissões"
-description: "Convide pessoas para a sua conta do Cashing, crie equipes com permissões por área e por canal, acompanhe a atividade e tire acessos quando precisar."
+description: "Convide pessoas para o painel da Mizui, monte equipes com o que cada uma vê e faz, limite os números de WhatsApp e tire acessos quando precisar."
 ---
 
-Na **Equipe** do Cashing você decide quem entra no painel da sua loja e o que cada pessoa vê e faz. Ela fica em **Conta pessoal › Equipe**, com três telas:
+Na **Equipe**, você chama outras pessoas para trabalhar no painel da Mizui da sua loja e decide o que cada uma pode ver e mexer. Por exemplo: a atendente responde os clientes no WhatsApp, mas não vê o faturamento nem altera os cupons.
 
-- **Pessoas**: quem já está na conta e os convites pendentes.
-- **Equipes**: os grupos de acesso, com as permissões e os canais de cada um.
+Tudo fica em **Conta pessoal**, no grupo **Equipe**, com três telas:
+
+- **Pessoas**: quem já entrou no painel e os convites que ainda não foram aceitos.
+- **Equipes**: os grupos de acesso. Cada equipe diz o que as pessoas dela podem fazer.
 - **Atividade**: o histórico de quem mudou o quê na equipe.
 
-## Quem pode gerenciar a equipe?
+## Antes de começar
 
-Só o dono e os administradores da conta gerenciam a equipe do Cashing. As telas **Pessoas**, **Equipes** e **Atividade** fazem parte dos planos com o **Pós-venda**: num plano sem ele, elas aparecem com cadeado no menu. Quem é membro não vê a **Equipe** no menu da conta.
+- **Plano com Pós-venda.** As telas **Pessoas**, **Equipes** e **Atividade** fazem parte dos planos com o **Pós-venda**. Num plano sem ele, elas aparecem com um cadeado no menu.
+- **Ser dono ou administrador.** Só o dono e os administradores da conta mexem na equipe. Quem é membro não vê a **Equipe** no menu.
+- **O e-mail de cada pessoa.** O convite chega por e-mail.
 
-## Como funcionam os papéis no Cashing?
+## Abrir a tela de pessoas
 
-Cada pessoa tem um papel na conta do Cashing, e é o papel que diz se ela depende de equipes:
+<Steps>
+  <Step title="Clicar na sua foto">
+    No pé do menu da esquerda, clique na sua foto ou nas suas iniciais. Abre o menu **Conta pessoal**.
+  </Step>
+  <Step title="Clicar em Pessoas">
+    No grupo **Equipe**, clique em **Pessoas**.
+
+    <img src="/images/cashing/conta/equipe-e-permissoes/menu-pessoas.png" alt="Menu Conta pessoal do painel com a foto da dona no pé do menu marcada como 1 e o item Pessoas, do grupo Equipe, marcado como 2" />
+  </Step>
+</Steps>
+
+A tela **Pessoas** mostra cada pessoa com o papel, as equipes, a situação (**Ativo**, **Suspenso**, **Convite enviado** ou **Convite vencido**) e o último acesso.
+
+<img src="/images/cashing/conta/equipe-e-permissoes/lista-de-pessoas.png" alt="Tela Pessoas com a dona, uma administradora, três membros e dois convites, e o botão Convidar pessoas destacado no canto superior direito" />
+
+## Como funcionam os papéis na Mizui?
+
+Cada pessoa tem um papel na conta, e o papel diz se ela depende de equipes. Papel é o tamanho do acesso: total ou só o que as equipes liberam.
 
 | Papel | O que acessa |
 | --- | --- |
@@ -24,97 +45,129 @@ Cada pessoa tem um papel na conta do Cashing, e é o papel que diz se ela depend
 | **Membro** | Acessa só o que as equipes dele liberam. Sem equipe, entra no painel sem acesso a nada. |
 
 <Warning>
-  O administrador vê e faz tudo, inclusive criar tokens de API e mexer no plano.
-  Dê esse papel só para quem gerencia a conta e use **Membro** com equipes para
-  o resto do time.
+  O administrador vê e faz tudo, inclusive criar tokens de API e mudar o plano.
+  Dê esse papel só para quem cuida da conta com você. Para o resto do time, use
+  **Membro** com equipes.
 </Warning>
 
 ## Convidar pessoas para a conta
 
-O convite é feito por e-mail, e cada pessoa recebe um link para entrar na conta da loja no Cashing.
+O convite vai por e-mail. Cada pessoa recebe um link para entrar no painel da sua loja.
+
+<Tip>
+  Vai convidar membros? Crie as equipes antes (veja
+  [Criar uma equipe com permissões](#criar-uma-equipe-com-permissões)). Assim você já
+  escolhe a equipe no convite, e a pessoa entra com o acesso certo.
+</Tip>
 
 <Steps>
-  <Step title="Abrir a tela de pessoas">
-    Vá em **Conta pessoal › Equipe › Pessoas** e clique em **Convidar pessoas**.
+  <Step title="Clicar em Convidar pessoas">
+    Em **Conta pessoal › Pessoas**, clique em **Convidar pessoas**, no canto de cima.
   </Step>
-  <Step title="Informar os e-mails">
-    Em **E-mails**, digite os endereços. Enter adiciona um e-mail, e você pode
-    separar vários por vírgula. Cada convite leva até 20 pessoas.
+  <Step title="Digitar os e-mails">
+    No campo **E-mails**, digite o e-mail da pessoa e aperte Enter. O e-mail vira uma etiqueta. Repita para cada pessoa: dá para separar vários por vírgula. Cada convite leva até 20 pessoas.
+
+    <img src="/images/cashing/conta/equipe-e-permissoes/convidar-emails.png" alt="Tela Convidar pessoas com o campo E-mails destacado e dois e-mails já adicionados como etiquetas" />
   </Step>
-  <Step title="Escolher o papel">
-    Em **Papel na conta**, escolha **Membro** ou **Administrador**.
+  <Step title="Escolher o papel e as equipes">
+    Em **Papel na conta**, clique em **Membro** ou **Administrador**. Se escolheu **Membro**, clique nas equipes em que a pessoa vai entrar, em **Equipes**. A equipe escolhida fica preta, com um ✓. Dá para mudar depois.
   </Step>
-  <Step title="Escolher as equipes">
-    Em **Equipes**, marque as equipes em que a pessoa entra ao aceitar. Isso vale
-    para membros; dá para mudar depois. Se nenhuma equipe ainda existir, crie
-    antes em **Equipes** (veja abaixo).
-  </Step>
-  <Step title="Enviar o convite">
-    Clique em **Enviar convite**. O convite aparece em **Pessoas** como
-    **Convite enviado**, com quem convidou e quando.
+  <Step title="Clicar em Enviar convite">
+    Clique em **Enviar convite**, no fim da tela.
+
+    <img src="/images/cashing/conta/equipe-e-permissoes/convidar-papel-e-equipes.png" alt="Bloco Acesso do convite com o papel Membro marcado como 2, a equipe Atendimento marcada como 3 e o botão Enviar convite marcado como 4" />
   </Step>
 </Steps>
 
-O Cashing não deixa convidar o e-mail do dono nem de quem já faz parte da conta. Se você convidar de novo um e-mail que já tinha convite pendente, o convite novo substitui o anterior, e o link antigo para de funcionar. Uma conta comporta até 100 pessoas além do dono e até 50 convites pendentes ao mesmo tempo.
+### Como saber se o convite foi enviado
+
+O convite aparece na lista de **Pessoas** com a situação **Convite enviado**, com quem convidou e quando. Quando a pessoa aceitar, ela passa a aparecer com o nome e a situação **Ativo**.
+
+Se você escolheu **Membro** e não marcou nenhuma equipe, o painel avisa **Nenhuma equipe escolhida**: a pessoa entra sem acesso a nada até você colocá-la numa equipe.
+
+## Quem pode ser convidado?
+
+Qualquer e-mail, menos o do dono e o de quem já faz parte da conta. Se você convidar de novo um e-mail que já tinha convite pendente, o convite novo substitui o anterior, e o link antigo para de funcionar.
+
+Uma conta comporta até 100 pessoas além do dono e até 50 convites pendentes ao mesmo tempo.
 
 ## Como a pessoa aceita o convite?
 
-A pessoa convidada abre o link do e-mail e segue o que a tela de convite pede, sempre com o mesmo e-mail do convite:
+A pessoa abre o link do e-mail e segue o que a tela pede, sempre com o mesmo e-mail do convite:
 
-- **Ainda não tem conta no Cashing**: cria o acesso ali mesmo, com nome, telefone e senha (pelo menos 8 caracteres, com letras e números), em **Criar conta e entrar na equipe**.
-- **Já tem conta no Cashing**: clica em **Entrar para aceitar**, entra com a senha e depois em **Aceitar e entrar na equipe**.
+- **Ainda não tem conta na Mizui**: cria o acesso ali mesmo, com nome, telefone e senha (pelo menos 8 caracteres, com letras e números), em **Criar conta e entrar na equipe**.
+- **Já tem conta na Mizui**: clica em **Entrar para aceitar**, entra com a senha e depois clica em **Aceitar e entrar na equipe**.
 - **Está conectada com outro e-mail**: usa **Sair e entrar com o e-mail do convite**.
 
-Depois de aceitar, a pessoa troca entre a conta dela e a da loja pelo **Trocar de conta**, no menu da conta. Um convite antigo não desfaz uma suspensão: se a pessoa estava suspensa, só um administrador pode reativá-la.
+Depois de aceitar, a pessoa troca entre a conta dela e a da sua loja pelo **Trocar de conta**, no menu da conta. Um convite antigo não desfaz uma suspensão: se a pessoa estava suspensa, só um administrador pode reativá-la.
 
 ## Quanto tempo vale o convite?
 
-O convite para a equipe do Cashing vale por 7 dias. Depois disso, ele aparece em **Pessoas** como **Convite vencido** e o link deixa de funcionar. Para mandar de novo, abra o convite em **Conta pessoal › Equipe › Pessoas** e use **Reenviar convite**: o Cashing envia um link novo, com mais 7 dias.
+O convite vale por 7 dias. Depois disso, ele aparece em **Pessoas** como **Convite vencido**, e o link deixa de funcionar. Para mandar de novo, use **Reenviar convite** (veja a próxima seção): a pessoa recebe um link novo, com mais 7 dias.
 
 ## Reenviar, mandar o link ou cancelar um convite
 
-Os convites pendentes e vencidos ficam na lista de **Conta pessoal › Equipe › Pessoas**, com estas ações:
+Os convites pendentes e vencidos ficam na lista de **Conta pessoal › Pessoas**. Clique nos três pontinhos (**…**) no fim da linha do convite para ver as ações:
 
+<img src="/images/cashing/conta/equipe-e-permissoes/acoes-do-convite.png" alt="Menu de três pontinhos de um convite aberto com as opções Enviar link do convite, Reenviar convite e Cancelar convite" />
+
+- **Enviar link do convite**: gera um link para você mandar por onde preferir, inclusive com **Enviar pelo WhatsApp**. O link também vale por 7 dias, e a pessoa precisa entrar com o e-mail convidado.
 - **Reenviar convite**: manda um e-mail novo, com um link novo e mais 7 dias de validade.
-- **Enviar link do convite**: gera um link para você mandar por onde preferir, inclusive com **Enviar pelo WhatsApp**. Ele também vale por 7 dias, e a pessoa precisa entrar com o e-mail convidado.
 - **Cancelar convite**: o link deixa de funcionar e o convite sai da lista.
 
 <Note>
   Cada link novo substitui o anterior: depois de reenviar ou gerar o link, o
-  link que estava no e-mail antigo para de funcionar. Para chamar de novo
-  alguém cujo convite foi cancelado, faça um convite novo em **Convidar
-  pessoas**.
+  link do e-mail antigo para de funcionar. Para chamar de novo alguém cujo
+  convite foi cancelado, faça um convite novo em **Convidar pessoas**.
 </Note>
 
 ## Criar uma equipe com permissões
 
-As equipes do Cashing juntam permissões e canais. Uma equipe "Atendimento", por exemplo, vê só as conversas do número de atendimento; uma equipe "Marketing", só o pós-venda.
+Uma equipe junta o que um grupo de pessoas pode fazer no painel e por quais canais ele conversa com os clientes. Por exemplo: a equipe "Atendimento" vê só as conversas do número de atendimento; a equipe "Marketing" vê só o pós-venda.
 
 <Steps>
-  <Step title="Criar a equipe">
-    Vá em **Conta pessoal › Equipe › Equipes** e clique em **Nova equipe**. Dê
-    um **Nome** (de 2 a 80 caracteres) e, se quiser, uma **Descrição**.
+  <Step title="Clicar em Nova equipe">
+    Em **Conta pessoal**, clique em **Equipes** e depois em **Nova equipe**, no canto de cima.
   </Step>
-  <Step title="Definir o que a equipe pode fazer">
-    Em **O que a equipe pode fazer**, escolha o nível de cada área: **Sem
-    acesso**, **Ver** ou **Gerenciar**. Os atalhos **Ver tudo**, **Operar tudo**
-    e **Limpar** ajustam todas as áreas de uma vez. Para ir recurso por recurso,
-    abra a área pela seta ao lado do nível.
+  <Step title="Dar um nome à equipe">
+    Em **Nome**, escreva o nome da equipe (de 2 a 80 caracteres), como "Atendimento". Em **Descrição**, se quiser, conte para que ela serve.
+  </Step>
+  <Step title="Escolher o que a equipe pode fazer">
+    Em **O que a equipe pode fazer**, cada área do painel tem três botões: **Sem acesso**, **Ver** ou **Gerenciar**. Clique no nível que a equipe deve ter em cada área.
+
+    <img src="/images/cashing/conta/equipe-e-permissoes/permissoes-da-equipe.png" alt="Bloco O que a equipe pode fazer com as nove áreas do painel, Clientes em Ver e Conversas em Gerenciar, com os botões de nível de Conversas destacados" />
+
+    Os atalhos **Ver tudo**, **Operar tudo** e **Limpar** ajustam todas as áreas de uma vez.
   </Step>
   <Step title="Escolher os canais">
-    Em **Canais**, responda **Quais canais a equipe vê?**: **Todos** ou **Só
-    alguns**, marcando os números de WhatsApp e as contas do Instagram.
+    Em **Canais**, responda **Quais canais a equipe vê?**: **Todos** ou **Só alguns**. Com **Só alguns**, clique nos números de WhatsApp e nas contas do Instagram da equipe.
+
+    <img src="/images/cashing/conta/equipe-e-permissoes/canais-da-equipe.png" alt="Bloco Canais com a opção Só alguns destacada e o número Atendimento e a conta @lojaflorescer marcados" />
   </Step>
-  <Step title="Escolher as pessoas">
-    Em **Pessoas**, marque quem está na equipe e clique em **Criar equipe**.
+  <Step title="Escolher as pessoas e criar a equipe">
+    Em **Pessoas**, clique em quem faz parte da equipe. Depois, clique em **Criar equipe**.
+
+    <img src="/images/cashing/conta/equipe-e-permissoes/pessoas-da-equipe.png" alt="Bloco Pessoas com Bruno Rocha marcado como 4 e o botão Criar equipe marcado como 5" />
   </Step>
 </Steps>
 
+### Como saber se a equipe foi criada
+
+A equipe aparece em **Conta pessoal › Equipes**, com as áreas que ela acessa, os canais e quantas pessoas tem. As pessoas da equipe já passam a ver no painel só o que ela libera.
+
 Quem está em várias equipes soma os acessos de todas. Os administradores não precisam de equipe, porque já acessam tudo.
+
+## Qual a diferença entre Ver e Gerenciar?
+
+**Ver** mostra a área sem deixar alterar nada. **Gerenciar** também deixa criar, editar e excluir.
+
+Para ir recurso por recurso, clique na setinha ao lado dos níveis da área. As ações aparecem separadas, com uma caixinha para cada: **Ver**, **Criar e editar**, **Excluir** e, em alguns recursos, **Exportar** e **Disparar**. Uma área ajustada assim aparece como **Personalizado**, com quantos recursos estão liberados (por exemplo, "Personalizado · 1 de 3").
+
+Toda ação inclui o **Ver** do mesmo recurso: não existe alterar sem ver.
 
 ## Quais áreas do painel entram nas permissões?
 
-As permissões de uma equipe do Cashing são divididas em nove áreas, cada uma com os seus recursos:
+As permissões de uma equipe são divididas em nove áreas, cada uma com os seus recursos:
 
 | Área | O que inclui |
 | --- | --- |
@@ -130,15 +183,13 @@ As permissões de uma equipe do Cashing são divididas em nove áreas, cada uma 
 
 A equipe, os tokens de API e os webhooks não entram nas permissões de propósito: só o dono e os administradores mexem neles.
 
-## Qual a diferença entre Ver e Gerenciar?
-
-**Ver** mostra a área sem deixar alterar nada; **Gerenciar** também permite criar, editar e excluir. Ao abrir a área recurso por recurso, as ações aparecem separadas: **Ver**, **Criar e editar**, **Excluir** e, em alguns recursos, **Exportar** e **Disparar**. Uma área ajustada à mão aparece como **Personalizado**, com quantos recursos estão liberados.
-
-Toda ação inclui o **Ver** do mesmo recurso: não existe alterar sem ver.
-
 ## O que são as ações sensíveis?
 
-As ações sensíveis do Cashing mexem com dados pessoais, dinheiro ou acesso, e por isso nunca entram pelo nível **Gerenciar** nem pelos atalhos. Elas aparecem marcadas como **Sensível** e precisam ser ligadas uma a uma:
+Ações sensíveis são as que mexem com dados pessoais dos clientes, dinheiro ou acesso. Por isso, elas nunca entram pelo nível **Gerenciar** nem pelos atalhos: aparecem com a etiqueta **Sensível** e precisam ser marcadas uma a uma, recurso por recurso.
+
+<img src="/images/cashing/conta/equipe-e-permissoes/acoes-sensiveis.png" alt="Área Clientes aberta recurso por recurso, com a caixinha Exportar marcada e a etiqueta Sensível destacada" />
+
+As ações sensíveis são:
 
 - exportar a base de clientes;
 - disparar campanhas para clientes;
@@ -147,44 +198,68 @@ As ações sensíveis do Cashing mexem com dados pessoais, dinheiro ou acesso, e
 - trocar o plano e o pagamento;
 - a **Supervisão das conversas**, que mostra as conversas de todo mundo nos números em que cada pessoa vê só as dela.
 
-Quando uma equipe tem alguma ação sensível, o Cashing mostra o aviso **Esta equipe tem ações sensíveis**, para você conferir quem está nela.
+Quando uma equipe tem alguma ação sensível, o painel mostra o aviso **Esta equipe tem ações sensíveis**, no fim do bloco de permissões, para você conferir quem está nela.
 
 ## Como limitar uma equipe a alguns números de WhatsApp?
 
-Em **Conta pessoal › Equipe › Equipes**, abra a equipe e, em **Canais**, escolha **Só alguns** e marque os números de WhatsApp e as contas do Instagram. A equipe passa a ver as conversas, enviar mensagens e disparar campanhas só por esses canais. Com **Só alguns**, um canal conectado mais tarde não entra sozinho na equipe; com **Todos**, ele entra automaticamente.
+Em **Conta pessoal › Equipes**, clique na equipe e, em **Canais**, escolha **Só alguns**. Depois, clique nos números de WhatsApp e nas contas do Instagram da equipe e salve.
+
+A equipe passa a ver as conversas, enviar mensagens e disparar campanhas só por esses canais. Com **Só alguns**, um canal conectado mais tarde não entra sozinho na equipe. Com **Todos**, ele entra automaticamente.
 
 ## Editar o acesso de uma pessoa
 
-Em **Conta pessoal › Equipe › Pessoas**, clique em **Editar acesso** na pessoa. Ali você troca o **Papel na conta** e as **Equipes**, e o Cashing mostra o que essas equipes liberam de fato ("Com essas equipes, acessa: ..."). No bloco **No atendimento**, o campo **Nome no atendimento** (até 40 caracteres) define o nome que assina as mensagens dessa pessoa no WhatsApp; vazio, vai o primeiro nome.
+<Steps>
+  <Step title="Abrir a pessoa">
+    Em **Conta pessoal › Pessoas**, clique na pessoa (ou nos três pontinhos dela e em **Editar acesso**).
+  </Step>
+  <Step title="Mudar o papel, as equipes ou o nome no atendimento">
+    Troque o **Papel na conta** e as **Equipes**. Logo abaixo, o painel mostra o que essas equipes liberam de fato ("Com essas equipes, acessa: ..."). No bloco **No atendimento**, o campo **Nome no atendimento** (até 40 caracteres) define o nome que assina as mensagens dessa pessoa no WhatsApp. Vazio, vai o primeiro nome.
+  </Step>
+  <Step title="Clicar em Salvar">
+    Clique em **Salvar**. O acesso novo vale na hora.
 
-Ninguém muda o próprio acesso: para isso, peça a outro administrador. O próprio nome e o apelido de atendimento mudam em **Conta pessoal › Seu perfil**.
+    <img src="/images/cashing/conta/equipe-e-permissoes/editar-acesso.png" alt="Tela de acesso de Bruno Rocha com o papel Membro, a equipe Atendimento marcada, o campo Nome no atendimento e o botão Salvar destacado" />
+  </Step>
+</Steps>
+
+Ninguém muda o próprio acesso: para isso, peça a outro administrador. O próprio nome e o apelido de atendimento mudam em **Conta pessoal › Seu perfil** (veja [Perfil, preferências e marca da loja](/cashing/conta/marca-e-perfil)).
 
 ## Suspender ou remover alguém da conta
 
-Para tirar o acesso de alguém do Cashing, use o menu "…" da pessoa em **Conta pessoal › Equipe › Pessoas**:
+Em **Conta pessoal › Pessoas**, clique nos três pontinhos (**…**) da pessoa:
 
-- **Suspender**: a pessoa deixa de entrar na conta na hora, mas continua na lista com as equipes dela. Para devolver o acesso, use **Reativar**.
+<img src="/images/cashing/conta/equipe-e-permissoes/suspender-ou-remover.png" alt="Menu de três pontinhos de Bruno Rocha aberto com as opções Editar acesso, Suspender e Remover da conta" />
+
+- **Suspender**: a pessoa deixa de entrar na conta na hora, mas continua na lista com as equipes dela. Para devolver o acesso, use **Reativar**, no mesmo menu.
 - **Remover da conta**: a pessoa perde o acesso na hora e sai de todas as equipes. Para voltar, ela precisa de um convite novo.
 
-Nos dois casos, os atendimentos de WhatsApp abertos com a pessoa voltam para a fila, e os apps de IA (como Claude ou ChatGPT) que ela conectou à conta perdem o acesso.
+O painel pede confirmação antes. Nos dois casos, os atendimentos de WhatsApp abertos com a pessoa voltam para a fila, e os apps de IA (como Claude ou ChatGPT) que ela conectou à conta perdem o acesso.
 
 ## Excluir uma equipe
 
-Em **Conta pessoal › Equipe › Equipes**, abra a equipe e use **Excluir equipe**. As pessoas que estavam nela perdem o acesso que vinha dessa equipe, mas continuam na conta com o que as outras equipes delas liberam.
+Em **Conta pessoal › Equipes**, clique nos três pontinhos (**…**) da equipe e em **Excluir equipe**. As pessoas que estavam nela perdem o acesso que vinha dessa equipe, mas continuam na conta com o que as outras equipes delas liberam.
 
 ## Onde vejo quem mudou os acessos da equipe?
 
-O histórico fica em **Conta pessoal › Equipe › Atividade**. A tela mostra, com quem fez e quando:
+Em **Conta pessoal › Atividade**. A tela mostra cada mudança com quem fez e quando, por exemplo "Ana Souza convidou marina@lojaflorescer.com.br". Entram ali:
 
 - convites enviados, reenviados, cancelados e aceitos, e links de convite gerados;
 - mudanças de acesso e pessoas removidas ou que saíram da conta;
 - equipes criadas, alteradas e excluídas.
 
+## A pessoa entrou, mas não vê nada. O que fazer?
+
+Ela é **Membro** e não está em nenhuma equipe, ou as equipes dela não liberam as áreas que ela precisa. Abra a pessoa em **Conta pessoal › Pessoas**, marque uma equipe em **Equipes** e clique em **Salvar**. Se a equipe já está marcada, abra a equipe em **Equipes** e libere as áreas em **O que a equipe pode fazer**.
+
+## A pessoa não recebeu o e-mail do convite. O que fazer?
+
+Peça para ela olhar o spam e a aba Promoções. Se não estiver lá, use os três pontinhos do convite e **Enviar link do convite**: copie o link e mande por WhatsApp ou outro canal. Lembre que a pessoa precisa entrar com o mesmo e-mail do convite.
+
 ## Próximos passos
 
 <CardGroup cols={2}>
-  <Card title="Marca e perfil" icon="id-card" href="/cashing/conta/marca-e-perfil">
-    Seus dados, preferências do painel e a identidade da marca da loja.
+  <Card title="Perfil e marca" icon="id-card" href="/cashing/conta/marca-e-perfil">
+    Seus dados, as preferências do painel e a identidade da loja.
   </Card>
   <Card title="Desenvolvedores" icon="code" href="/cashing/conta/desenvolvedores">
     Tokens de API e webhooks, só para o dono e os administradores.

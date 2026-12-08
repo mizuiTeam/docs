@@ -57,6 +57,9 @@ function headingIds(body) {
   return ids;
 }
 
+// Área interna com os apps antigos: fica fora da navegação e não pode ser citada pelas páginas públicas.
+const isLegacy = (id) => /^legacy(\/|$)/.test(stripLocale(id, info));
+
 const normalizeRef = (ref) => ref.replace(/^\/+/, '').replace(/\.mdx?$/, '').replace(/\/$/, '').replace(/(^|\/)index$/, '');
 
 // Navegação ---------------------------------------------------------------------------------------
@@ -95,13 +98,17 @@ for (const item of files) {
     const { title, description } = item.frontmatter;
     if (!title) error(label(item), 'falta "title" no frontmatter');
     if (!description) error(label(item), 'falta "description" no frontmatter');
-    if (!inNav.has(item.id)) warn(label(item), `fora da navegação do docs.json (acessível só pela URL)`);
+    // /api/ é das rotas internas do site (busca, OG, Markdown): uma página ali nunca seria servida.
+    if (/^api(\/|$)/.test(stripLocale(item.id, info))) error(label(item), 'páginas não podem ficar em api/ (caminho reservado do site)');
+    if (isLegacy(item.id)) {
+      if (inNav.has(item.id)) error(label(item), 'página de legacy/ não pode estar na navegação do docs.json');
+    } else if (!inNav.has(item.id)) warn(label(item), `fora da navegação do docs.json (acessível só pela URL)`);
     if (title && title.length > TITLE_MAX) warn(label(item), `"title" com ${title.length} caracteres (máximo ${TITLE_MAX})`);
     if (description && (description.length < DESCRIPTION_RANGE[0] || description.length > DESCRIPTION_RANGE[1])) {
       warn(label(item), `"description" com ${description.length} caracteres (use de ${DESCRIPTION_RANGE.join(' a ')})`);
     }
     // Títulos podem se repetir entre produtos (o título da página recebe o produto); descrições, não.
-    if (description) {
+    if (description && !isLegacy(item.id)) {
       const seenKey = `${locale}:${description.trim().toLowerCase()}`;
       const other = seenDescriptions.get(seenKey);
       if (other) warn(label(item), `"description" igual à de ${other}`);
@@ -140,6 +147,7 @@ for (const item of files) {
       continue;
     }
     if (localeOf(ref, info) !== locale) error(label(item), `link para outro idioma: ${href}`);
+    if (isLegacy(ref) && !isLegacy(item.id)) error(label(item), `link para a área interna legacy/: ${href}`);
     if (anchor && !headingIds(target.body).has(decodeURIComponent(anchor))) {
       error(label(item), `âncora "#${anchor}" não existe em ${href.split('#')[0]}`);
     }

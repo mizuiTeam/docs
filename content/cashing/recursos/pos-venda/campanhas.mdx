@@ -1,21 +1,171 @@
 ---
 title: "Campanhas"
-description: "Como criar campanhas no Cashing: disparos pontuais de WhatsApp e e-mail para segmentos de clientes em datas comerciais, lançamentos e liquidações."
+description: "Passo a passo para criar uma campanha de WhatsApp ou e-mail na Mizui, escolher o público, testar, agendar e ver quem abriu, clicou e comprou."
 ---
 
-As **[Automações](/cashing/recursos/pos-venda/automacoes)** rodam sozinhas no dia a dia. Já as **Campanhas** do Cashing são envios pontuais: uma mensagem de WhatsApp ou um e-mail para uma segmentação, na hora ou num dia e horário agendados. Elas ficam em **Pós-venda › Campanhas** e mostram quem abriu, clicou e comprou.
+Uma **campanha** é uma mensagem que a Mizui envia de uma vez para um grupo de clientes, pelo WhatsApp ou por e-mail. Exemplo: na Black Friday, a loja manda "Use o cupom BLACK20 e ganhe 20% de desconto" para todos os clientes fiéis, às 9h da sexta-feira. As campanhas ficam em **Pós-venda › Campanhas**.
+
+As [automações](/cashing/recursos/pos-venda/automacoes) são diferentes: rodam sozinhas todos os dias (carrinho abandonado, aniversário). A campanha é um envio pontual, que você monta e dispara uma vez.
 
 ## Quando usar uma campanha
 
-- **Lançamento de produto**: apresente a novidade para a parte da base que provavelmente vai gostar.
 - **Datas comerciais**: Black Friday, Cyber Monday, Natal, Dia das Mães.
-- **Queima de estoque** ou liquidação focada em uma categoria.
-- **Reativação**: uma oferta para clientes que não compram há algum tempo.
-- **Comunicação institucional**: mudança de horário, loja nova ou outra novidade.
+- **Lançamento de produto**: apresentar a novidade para quem provavelmente vai gostar.
+- **Queima de estoque** ou liquidação de uma categoria.
+- **Reativação**: uma oferta para quem não compra há algum tempo.
+- **Aviso da loja**: mudança de horário, loja nova ou outra novidade.
 
-## Segmentação
+## Antes de começar
 
-A campanha do Cashing vai para uma **segmentação**, criada em **Clientes › Segmentações**. Ao criar a campanha, você escolhe se ela vai para **Clientes** (as segmentações dos clientes da loja) ou para **Creators** (as segmentações das creators do Creaty). Estes são alguns critérios que as segmentações de clientes usam:
+- **Pós-venda ativo.** As campanhas fazem parte do produto Pós-venda. Veja em [Planos e cobrança](/cashing/planos-e-cobranca).
+- **Para WhatsApp:** um número conectado pela [WhatsApp API Oficial](/cashing/recursos/pos-venda/whatsapp-api) e uma [mensagem pronta](/cashing/recursos/pos-venda/modelos-de-mensagem) **aprovada pela Meta** nesse número.
+- **Para e-mail:** um e-mail montado em [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem#criar-um-e-mail).
+- **Uma segmentação**: o grupo de pessoas que vai receber, criado em [Clientes › Segmentações](/cashing/recursos/clientes/segmentacoes).
+
+## A lista de campanhas
+
+Em **Pós-venda › Campanhas**, cada linha mostra o nome da campanha, o **Canal**, o tamanho do **Público**, o andamento do **Envio** (quantas mensagens já saíram e quantas não saíram), a **Data de envio** e a **Situação**. Use **Buscar campanha**, **Filtros** e a ordenação para achar uma campanha antiga.
+
+<img src="/images/cashing/recursos/pos-venda/campanhas/lista-de-campanhas.png" alt="Lista de campanhas da Mizui com seis campanhas de WhatsApp e e-mail, a situação de cada uma e o botão Cadastrar em destaque" />
+
+| Situação | O que significa |
+| --- | --- |
+| **Rascunho** | A campanha foi começada e ainda não foi enviada. |
+| **Na fila** / **Preparando** | A Mizui está separando o público para começar o envio. |
+| **Agendada** | Vai sair no dia e horário escolhidos. |
+| **Enviando** | As mensagens estão saindo agora. |
+| **Pausada** | Alguém pausou o envio. Quem ainda não recebeu fica esperando. |
+| **Enviada** | Todo o público foi processado. |
+| **Enviada em parte** | Parte das mensagens não saiu (veja os motivos na página da campanha). |
+| **Falhou** | O envio não aconteceu. |
+
+## Criar uma campanha
+
+A tela de criação tem quatro partes numeradas e, à direita, a **Prévia** (como a mensagem chega) e o **Resumo** (o que vai acontecer e quanto deve custar). O que você preenche é salvo sozinho como rascunho.
+
+<Steps>
+  <Step title="Abrir uma campanha nova">
+    Em **Pós-venda › Campanhas**, toque em **Cadastrar**.
+  </Step>
+  <Step title="Dar um nome e escolher o canal">
+    Em **1. Nome e canal**, escreva o **Nome da campanha** (só a equipe vê, por exemplo "Black Friday – última chance"). Em **Por onde a mensagem vai?**, escolha **WhatsApp** ou **E-mail**. Depois escolha o **Número do WhatsApp** ou o remetente do e-mail. Cada campanha sai por um único canal.
+
+    <img src="/images/cashing/recursos/pos-venda/campanhas/nome-e-canal.png" alt="Parte 1 da campanha: nome Black Friday – última chance, canal WhatsApp marcado e o número Loja Florescer Vendas" />
+  </Step>
+  <Step title="Escolher quem vai receber">
+    Em **2. Público**, responda **Para quem vai a campanha?**: **Clientes** (as segmentações dos clientes da loja) ou **Creators** (as segmentações das creators do Creaty). Depois escolha a **Segmentação**. Logo abaixo, a Mizui mostra quantas pessoas recebem. Se o grupo ainda não existe, toque em **Criar segmentação**.
+
+    <img src="/images/cashing/recursos/pos-venda/campanhas/publico-da-campanha.png" alt="Parte 2 da campanha: público Clientes marcado e a segmentação Clientes fiéis, com 1.243 pessoas" />
+  </Step>
+  <Step title="Escolher a mensagem e preencher os dados">
+    Em **3. Mensagem**:
+
+    - **WhatsApp**: escolha o **Modelo de mensagem** (só aparecem as mensagens aprovadas no número escolhido). Se a mensagem tiver campos que não vêm do cadastro do cliente, como o cupom, preencha em **Defina as variáveis da mensagem**. Ao escolher o cupom, o valor do desconto vem junto.
+    - **E-mail**: escolha o e-mail pronto. Assunto, remetente e texto de prévia vêm do e-mail.
+
+    A **Prévia** à direita mostra a mensagem como o cliente vai ver.
+
+    <img src="/images/cashing/recursos/pos-venda/campanhas/mensagem-da-campanha.png" alt="Parte 3 da campanha: 1 o modelo Black Friday – cupom de 20%, 2 os campos do cupom BLACK20 e 3 o botão Testar campanha" />
+  </Step>
+  <Step title="Testar antes de enviar">
+    Toque em **Testar campanha**, digite o seu WhatsApp (ou e-mail) e toque em **Enviar teste**. Se o número for de um cliente, a mensagem chega com os dados dele; se não for, chega com valores de exemplo. Confira o texto, os botões e os links no seu celular.
+
+    <img src="/images/cashing/recursos/pos-venda/campanhas/testar-campanha.png" alt="Janela Teste sua campanha com o número de WhatsApp preenchido e o botão Enviar teste em destaque" />
+  </Step>
+  <Step title="Escolher quando enviar e o descanso">
+    Em **4. Quando enviar**, escolha **Enviar agora** (sai assim que você confirmar) ou **Agendar** (escolha o **Dia** e o **Horário**, no horário da loja).
+
+    Em **Descanso**, escolha o intervalo mínimo entre campanhas para a mesma pessoa: **Sem descanso**, **24 horas**, **2 dias**, **3 dias**, **7 dias**, **15 dias** ou **30 dias**. Quem recebeu outra campanha neste canal há menos tempo que isso fica de fora. Deixe marcado **Não enviar para quem está em atendimento** para a oferta não cair no meio de uma conversa com a equipe.
+
+    <img src="/images/cashing/recursos/pos-venda/campanhas/quando-enviar-e-descanso.png" alt="Parte 4 da campanha com a opção Agendar marcada, campos de dia e horário e o Descanso de 2 dias" />
+  </Step>
+  <Step title="Conferir o resumo e o custo">
+    No **Resumo**, confira canal, público, descanso e quando a campanha sai. No WhatsApp, o **Custo estimado na Meta** mostra quantas mensagens de marketing vão ser cobradas, o preço de cada uma, quantos descadastrados não recebem e quantas pessoas não têm WhatsApp válido. O valor é uma estimativa pela tabela da Meta: o valor final é o da fatura da Meta.
+
+    <img src="/images/cashing/recursos/pos-venda/campanhas/resumo-e-custo.png" alt="Prévia da mensagem e Resumo da campanha com o Custo estimado na Meta de cerca de R$ 419,30 em destaque" />
+  </Step>
+  <Step title="Enviar ou agendar a campanha">
+    Toque em **Enviar campanha** (ou **Agendar campanha**) e confirme. A Mizui avisa: depois de criada, a campanha não pode ser editada, só pausada ou excluída.
+
+    <img src="/images/cashing/recursos/pos-venda/campanhas/confirmar-envio.png" alt="Confirmação Enviar para 1.243 pessoas agora? com os botões Cancelar e Enviar agora" />
+  </Step>
+</Steps>
+
+## Como saber se a campanha deu certo
+
+- Na lista, a **Situação** muda para **Agendada**, **Enviando** e depois **Enviada**.
+- A barra da coluna **Envio** enche conforme as mensagens saem. Em vermelho aparece quantas não saíram.
+- Abra a campanha para ver os resultados (veja a próxima seção).
+
+## Ver os resultados da campanha
+
+Toque no nome da campanha na lista (ou em **Ver resultados**, no menu "…"). No topo ficam quatro números:
+
+- **Enviadas**: quantas mensagens saíram, do total do público.
+- **Abriram**: quantas pessoas leram (WhatsApp) ou abriram (e-mail).
+- **Clicaram**: quantas pessoas tocaram num botão ou link, e o total de cliques.
+- **Vendas**: o faturamento dos pedidos que vieram pelos links da campanha.
+
+<img src="/images/cashing/recursos/pos-venda/campanhas/resultados-da-campanha.png" alt="Resultados da campanha Black Friday – abertura: 1.198 enviadas, 970 abriram, 196 clicaram, R$ 8.802,70 em vendas, gráfico de aberturas e cliques e o funil Do interesse à compra" />
+
+Na aba **Visão geral**:
+
+- **Aberturas e cliques**: o gráfico hora a hora depois do envio.
+- **Do interesse à compra**: o funil de quem recebeu, leu, clicou e comprou, com a porcentagem que seguiu em cada etapa.
+- **Vendas da campanha**: **Pedidos**, **Vendas pagas**, **Faturamento**, **Conversão** (quanto do público comprou), **Custo do envio** e **Retorno** (faturamento para cada R$ 1 gasto).
+- **Entrega**: como terminou o envio para cada pessoa do público: **Enviadas**, **Na fila**, **Recusadas**, **Com erro**, **Sem contato válido** e os outros motivos, além da taxa de **Rejeição**.
+- **Botões mais clicados**: cada botão e link da mensagem, do mais clicado para o menos. **Ver quem clicou** abre a lista de pessoas.
+- **Medido pela Meta** (só WhatsApp): leitura, cliques no botão, taxa de clique e conversões no site, como a Meta informa.
+
+<img src="/images/cashing/recursos/pos-venda/campanhas/vendas-e-entrega.png" alt="Cartões Vendas da campanha com pedidos, faturamento e retorno de 21x, Entrega com enviadas, em descanso, descadastrados e sem contato válido, e Botões mais clicados" />
+
+### As abas da página da campanha
+
+| Aba | O que mostra |
+| --- | --- |
+| **Visão geral** | Os gráficos e cartões acima. |
+| **Mensagem** | A mensagem exatamente como foi enviada. |
+| **Aberturas** | Quem abriu ou leu, e quando. |
+| **Cliques** | Quem clicou e em qual botão ou link. |
+| **Envios** | Cada pessoa do público, com o **Status do envio**, o **Status da entrega** (Entregue, Lido) e a data. |
+| **Descadastros** | Quem pediu para sair depois de receber esta campanha. |
+
+<img src="/images/cashing/recursos/pos-venda/campanhas/envios-da-campanha.png" alt="Aba Envios da campanha com cada destinatário, o status do envio Aceito e o status da entrega Entregue ou Lido" />
+
+## Por que algumas pessoas não receberam a campanha?
+
+Porque a Mizui pula quem não deve receber, para proteger a loja e o cliente. No cartão **Entrega**, cada motivo aparece com a quantidade:
+
+| Motivo | O que aconteceu |
+| --- | --- |
+| **Em descanso** | A pessoa recebeu outra campanha neste canal há menos tempo que o **Descanso** escolhido. |
+| **Descadastrados** | A pessoa pediu para sair das campanhas deste canal. Veja [Descadastramentos](/cashing/recursos/pos-venda/descadastramentos). |
+| **Sem contato válido** | Não há WhatsApp ou e-mail válido no cadastro. |
+| **Contato repetido** | Outro cliente com o mesmo número já recebia. |
+| **Em atendimento** | A pessoa estava numa conversa aberta com a loja. |
+| **Não abrem os e-mails** | A pessoa não abre os e-mails da loja há meses. |
+| **Limite diário da Meta** | O número de WhatsApp chegou ao limite de conversas do dia. |
+| **Faltou um dado da mensagem** | Um campo da mensagem estava vazio para aquela pessoa. |
+
+## Posso editar uma campanha depois de enviada?
+
+Não. Depois de criada, a campanha não pode ser editada: só pausada, retomada ou excluída. Para enviar de novo com mudanças, use **Duplicar**: a Mizui abre uma campanha nova já preenchida, e você muda o que quiser.
+
+## Pausar, retomar, duplicar ou excluir uma campanha
+
+No menu "…" de cada campanha, na lista:
+
+- **Ver resultados**: abre a página da campanha.
+- **Duplicar**: cria uma campanha nova com as mesmas escolhas.
+- **Pausar envio**: para o envio na hora. Quem ainda não recebeu fica esperando.
+- **Retomar envio**: continua de onde parou.
+- **Excluir campanha**: apaga a campanha.
+
+<img src="/images/cashing/recursos/pos-venda/campanhas/pausar-ou-retomar.png" alt="Menu de uma campanha pausada com as opções Ver resultados, Duplicar, Retomar envio em destaque e Excluir campanha" />
+
+## Para quem enviar: critérios das segmentações
+
+A campanha vai para uma segmentação criada em **Clientes › Segmentações**. Alguns critérios que as segmentações de clientes usam:
 
 <CardGroup cols={2}>
   <Card title="Perfil RFM" icon="chart-pie">
@@ -38,50 +188,24 @@ A campanha do Cashing vai para uma **segmentação**, criada em **Clientes › S
   </Card>
 </CardGroup>
 
-## Como criar uma campanha
-
-<Steps>
-  <Step title="Dar o nome e escolher o canal">
-    Em **Pós-venda › Campanhas**, toque em **Cadastrar**. Dê um nome interno à campanha e escolha
-    **WhatsApp** (um modelo aprovado no seu número) ou **E-mail** (um e-mail montado no editor). Em
-    seguida, escolha o número de WhatsApp ou o remetente do e-mail. Cada campanha sai por um único
-    canal.
-  </Step>
-  <Step title="Escolher o público">
-    Escolha **Clientes** ou **Creators** e depois a segmentação. O Cashing mostra quantas pessoas vão
-    receber. Nesta etapa, você também define o **Descanso** (o intervalo mínimo entre campanhas para a
-    mesma pessoa) e pode marcar **Não enviar para quem está em atendimento**.
-  </Step>
-  <Step title="Montar a mensagem">
-    No WhatsApp, escolha um [Modelo de Mensagem](/cashing/recursos/pos-venda/modelos-de-mensagem)
-    aprovado no número e preencha as variáveis. No e-mail, preencha o assunto, o nome do remetente e o
-    texto de pré-visualização e monte o conteúdo no editor. Para ver como a mensagem chega, use
-    **Testar campanha** antes de enviar.
-  </Step>
-  <Step title="Programar o envio">
-    Escolha **Enviar agora** ou **Agendar** para um dia e horário (no horário da loja).
-  </Step>
-  <Step title="Acompanhar os resultados">
-    Abra a campanha na lista para ver os envios, as aberturas, os cliques e as vendas.
-  </Step>
-</Steps>
-
-<Warning>
-  Depois de criada, a campanha do Cashing não pode ser editada: você só pode pausar, retomar ou
-  excluir. Para enviar de novo com mudanças, use **Duplicar**.
-</Warning>
-
-## Métricas por campanha
-
-Cada campanha do Cashing tem uma página de resultados com:
-
-- **Enviadas**, **Abriram**, **Clicaram** e **Vendas**, logo no topo.
-- **Entrega**: enviadas, na fila, recusadas, com erro e sem contato válido, os motivos de quem não recebeu e as taxas de rejeição, descadastro e spam.
-- **Vendas da campanha**: pedidos que vieram pelos links da mensagem, vendas pagas, faturamento, conversão, custo do envio e **Retorno** (faturamento por R$ 1 gasto).
-- **Medido pela Meta** (WhatsApp): leitura, cliques no botão, taxa de clique e conversões no site.
-- As abas **Mensagem**, **Aberturas**, **Cliques**, **Envios** e **Descadastros**, com cada destinatário.
-
 <Tip>
   Não dispare para a base inteira em todas as campanhas. Segmente bem e use o **Descanso** para não
   mandar campanhas seguidas para a mesma pessoa: a base "queima" rápido quando é tratada como spam.
 </Tip>
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Mensagens prontas" icon="message" href="/cashing/recursos/pos-venda/modelos-de-mensagem">
+    Crie a mensagem de WhatsApp ou o e-mail da sua próxima campanha.
+  </Card>
+  <Card title="Segmentações" icon="users" href="/cashing/recursos/clientes/segmentacoes">
+    Monte o grupo de clientes que vai receber a campanha.
+  </Card>
+  <Card title="Automações" icon="bolt" href="/cashing/recursos/pos-venda/automacoes">
+    Mensagens que saem sozinhas todos os dias, como carrinho abandonado.
+  </Card>
+  <Card title="Descadastramentos" icon="user-minus" href="/cashing/recursos/pos-venda/descadastramentos">
+    Veja quem pediu para não receber mais campanhas.
+  </Card>
+</CardGroup>

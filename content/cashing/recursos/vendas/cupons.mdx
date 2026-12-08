@@ -1,73 +1,191 @@
 ---
 title: "Cupons"
-description: "Como criar cupons no Cashing (porcentagem, valor fixo ou frete grátis) e exibi-los em pop-ups, botão flutuante, carrinho e checkout da loja."
+description: "Passo a passo para criar cupons na Mizui: porcentagem, valor fixo, frete grátis ou brinde, com regras de uso e exibição no pop-up, carrinho e checkout."
 ---
 
-Os **Cupons** do Cashing, em **Conversão › Cupons**, vão além do campo escondido no checkout. Com eles, o cupom vira uma **experiência visual na loja**: um botão flutuante, uma lista de cupons que abre sozinha, uma faixa no carrinho e um bloco no checkout. Assim, o cliente encontra o desconto no momento certo da compra e fecha o pedido.
+Um **cupom** é um código que dá um benefício ao cliente na hora da compra. Por exemplo: quem digita **BEMVINDO10** no carrinho ganha 10% de desconto na primeira compra.
 
-Para criar um cupom, clique em **Cadastrar**, preencha o código (ou use **Gerar código aleatório**) e escolha o desconto. O código tem de 3 a 40 letras e números, sem espaços, e não pode ser alterado depois. Ao salvar, o Cashing cria o mesmo cupom na sua loja.
+Na Mizui, o cupom não fica escondido. Ele aparece para o cliente num botão flutuante, numa lista que abre sozinha, no carrinho e no checkout. Assim, mais gente usa o cupom e fecha o pedido.
 
-## Tipos de desconto
+## Antes de começar
 
-Em **O que o cupom dá?**, escolha um dos formatos:
+- Tenha a sua loja conectada à Mizui. Ao salvar, a Mizui cria o mesmo cupom na sua loja.
+- Pense no código que o cliente vai digitar (ex.: `BEMVINDO10`). Ele não pode ser trocado depois.
+- Se o cupom for dar um brinde, deixe o produto do brinde cadastrado na loja.
 
-- **Porcentagem** (ex: 10% OFF, até 100%).
-- **Valor fixo** (ex: R$ 20 OFF).
-- **Frete grátis**: zera o frete do pedido. Para regras de frete por estado ou faixa de CEP, use o [Frete +](/cashing/recursos/vendas/frete).
-- **Brinde**: o cliente leva até 3 produtos de presente ao usar o cupom. Esse tipo só está disponível quando o momento é **Sempre (cupom comum)**.
+## Abrir a tela de Cupons
 
-Nos tipos Porcentagem e Valor fixo, a opção **Incluir custo de envio no desconto** faz o desconto valer também sobre o frete.
+Os cupons ficam em **Conversão › Cupons**. A lista mostra cada **Código**, o **Desconto**, quantos **Usos** ele teve, a **Receita** que trouxe, a **Validade** e a **Situação**.
 
-## Quando o cupom vale
+<img src="/images/cashing/recursos/vendas/cupons/lista-de-cupons.png" alt="Lista de cupons com BEMVINDO10, FRETEGRATIS, BLACK20, MIMOFLORESCER e outros, com desconto, usos, receita, validade e situação, e o botão Cadastrar em destaque" />
 
-Na seção **Quando vale**, a pergunta **Em que momento o cupom funciona?** define em quais dias e horários o cupom pode ser usado. Escolha com atenção, porque o momento não pode ser alterado depois que o cupom é criado.
+A **Situação** de cada cupom pode ser:
 
-- **Sempre**: Sempre (cupom comum) ou Desconto + frete grátis.
-- **Dias e horários**: Em dias da semana, Fim de semana, Segunda-feira, Virada do dia (das 22h às 23h59) ou Madrugada (da 0h às 6h).
-- **Datas do mês**: Início do mês (5 primeiros dias), Fim do mês (2 últimos dias) ou Dia do pagamento.
-- **Pelo cliente**: Mês do aniversário, Dia do aniversário ou Segunda compra.
+- **No ar**: o cupom está funcionando.
+- **Pausado**: você desligou o cupom. Ninguém consegue usar.
+- **Agendado**: a data de início ainda não chegou.
+- **Expirado**: a data final já passou.
 
-Na mesma seção, você define a **Validade**: **Sem prazo** ou **Com datas**.
+## Criar um cupom
 
-## Onde os cupons aparecem
+<Steps>
+  <Step title="Clicar em Cadastrar">
+    Em **Conversão › Cupons**, clique em **Cadastrar**. O formulário abre com uma prévia do cupom ao lado, que muda conforme você preenche.
+  </Step>
+  <Step title="Escrever o código do cupom">
+    Em **Código do cupom**, digite o código que o cliente vai usar, com 3 a 40 letras e números, sem espaço. Se preferir, clique em **Gerar código aleatório**.
+  </Step>
+  <Step title="Escolher o que o cupom dá">
+    Em **O que o cupom dá?**, escolha **Porcentagem**, **Valor fixo**, **Frete grátis** ou **Brinde**. Depois, informe o valor do desconto.
 
-Em **Conversão › Cupons**, abra o menu **…** e escolha **Personalizar**. Na seção **Na loja**, ative os lugares onde os cupons devem aparecer:
+    <img src="/images/cashing/recursos/vendas/cupons/codigo-e-desconto.png" alt="Formulário do cupom com o código BEMVINDO10 (1), a opção Porcentagem marcada em O que o cupom dá (2) e 10% de desconto (3), com a prévia do cupom ao lado" />
+  </Step>
+  <Step title="Definir quando o cupom vale">
+    Abra **Quando vale** e escolha, em **Em que momento o cupom funciona?**, quando o cliente pode usar o cupom. Para um cupom comum, deixe **Sempre (cupom comum)**. Na mesma seção, escolha a **Validade**: **Sem prazo** ou **Com datas**.
 
-- **Mostrar o botão flutuante**: um botão em todas as páginas que abre a lista de cupons. Em **Lado do botão**, escolha esquerda ou direita.
+    <img src="/images/cashing/recursos/vendas/cupons/quando-vale.png" alt="Seção Quando vale aberta, com a lista Em que momento o cupom funciona mostrando Sempre (cupom comum), Desconto + frete grátis, Em dias da semana e Fim de semana" />
+  </Step>
+  <Step title="Ajustar as regras de uso">
+    Abra **Regras de uso** para definir o **Valor mínimo do pedido**, a **Quantidade mínima de itens** e **Quantas vezes cada cliente pode usar?**. Se não precisar de regra, deixe como está.
+
+    <img src="/images/cashing/recursos/vendas/cupons/regras-de-uso.png" alt="Seção Regras de uso com valor mínimo do pedido, quantidade mínima de itens, a opção Primeira compra marcada e Permitir combinar com outras promoções ligado" />
+  </Step>
+  <Step title="Escolher em quais produtos vale">
+    Abra **Onde vale** e escolha **Loja toda**, **Categorias** ou **Produtos**. Para limitar o cupom, clique em **Escolher** e marque as categorias ou os produtos.
+
+    <img src="/images/cashing/recursos/vendas/cupons/onde-vale.png" alt="Seção Onde vale com a opção Categorias marcada e a categoria Vestidos escolhida" />
+  </Step>
+  <Step title="Conferir a exibição na loja e criar o cupom">
+    Abra **Exibição na loja**. Deixe **Mostrar no pop-up de cupons** ligado para o cupom aparecer na lista da loja. Confira a **Descrição do cupom** e clique em **Criar cupom**.
+
+    <img src="/images/cashing/recursos/vendas/cupons/exibicao-na-loja.png" alt="Seção Exibição na loja com Mostrar no pop-up de cupons ligado, a descrição 10% OFF na primeira compra e o botão Criar cupom em destaque" />
+  </Step>
+</Steps>
+
+## Como saber se o cupom deu certo
+
+O cupom aparece na lista de **Conversão › Cupons** com a situação **No ar**. Para testar, abra a sua loja, coloque um produto no carrinho e aplique o código. O desconto deve aparecer no carrinho.
+
+## Tipos de desconto do cupom
+
+Em **O que o cupom dá?**, escolha um dos tipos:
+
+| Tipo | O que o cliente ganha | Exemplo |
+| --- | --- | --- |
+| **Porcentagem** | Uma parte do valor dos produtos, até 100% | 10% OFF |
+| **Valor fixo** | Um valor em reais | R$ 20 OFF |
+| **Frete grátis** | O frete do pedido zerado | Frete grátis acima de R$ 199 |
+| **Brinde** | Até 3 produtos de presente | Um mimo nas compras acima de R$ 250 |
+
+Em **Porcentagem** e **Valor fixo**, a opção **Incluir custo de envio no desconto** faz o desconto valer também sobre o frete.
+
+Para regras de frete por estado ou faixa de CEP, sem código, use o [Frete +](/cashing/recursos/vendas/frete).
+
+## Criar um cupom que dá brinde
+
+Com o tipo **Brinde**, o cliente digita o código e leva produtos de presente. Por exemplo: **MIMOFLORESCER** dá 2 brindes nas compras acima de R$ 250.
+
+<Steps>
+  <Step title="Escolher Brinde">
+    No formulário do cupom, em **O que o cupom dá?**, clique em **Brinde**.
+  </Step>
+  <Step title="Escolher os produtos do brinde">
+    Em **Brindes**, clique em **Escolher** e marque até 3 produtos. Para trocar, clique em **Editar escolha**.
+
+    <img src="/images/cashing/recursos/vendas/cupons/cupom-com-brinde.png" alt="Cupom MIMOFLORESCER com a opção Brinde marcada (1) e os brindes Body Canelado Branco e Bolsa Tiracolo Palha escolhidos (2), com a prévia mostrando 2 brindes" />
+  </Step>
+  <Step title="Definir o valor mínimo">
+    Em **Regras de uso**, informe o **Valor mínimo do pedido** (ex.: R$ 250) e clique em **Criar cupom**.
+  </Step>
+</Steps>
+
+<Note>
+  O tipo **Brinde** só aparece quando o momento do cupom é **Sempre (cupom comum)**. Para regras de brinde sem código, que entram sozinhas no carrinho, use os [Brindes](/cashing/recursos/vendas/brindes).
+</Note>
+
+## Em que momento o cupom funciona
+
+Em **Quando vale**, a lista **Em que momento o cupom funciona?** define em quais dias e horários o cupom pode ser usado. Escolha com atenção: o momento não pode ser trocado depois que o cupom é criado.
+
+- **Sempre**: **Sempre (cupom comum)** ou **Desconto + frete grátis** (dá o desconto e ainda zera o frete).
+- **Dias e horários**: **Em dias da semana**, **Fim de semana**, **Segunda-feira**, **Virada do dia** (das 22h às 23h59) ou **Madrugada** (da 0h às 6h).
+- **Datas do mês**: **Início do mês** (5 primeiros dias), **Fim do mês** (2 últimos dias) ou **Dia do pagamento**.
+- **Pelo cliente**: **Mês do aniversário**, **Dia do aniversário** ou **Segunda compra**.
+
+Na **Validade**, escolha **Com datas** para o cupom ligar e desligar sozinho, como num cupom de Black Friday.
+
+## Regras de uso do cupom
+
+Em **Regras de uso**, você define:
+
+- **Valor mínimo do pedido**: a partir de R$ 1,00. Deixe em branco para não ter mínimo.
+- **Quantidade mínima de itens** no carrinho.
+- **Quantas vezes cada cliente pode usar?**: **Sem limite**, **Primeira compra**, **Uma vez** ou **Escolher** (você digita o número de usos).
+- **Permitir combinar com outras promoções**: desligado, o cupom não soma com preço promocional nem com promoção de frete grátis. Em cupons criados antes de 21/07/2025, essa opção não pode ser alterada.
+
+## Pausar, editar ou remover um cupom
+
+Na lista, clique nos três pontinhos (**…**) ao lado do cupom.
+
+<img src="/images/cashing/recursos/vendas/cupons/acoes-do-cupom.png" alt="Menu de ações do cupom BEMVINDO10 com as opções Pausar, Copiar código, Editar e Remover Cupom" />
+
+- **Pausar**: desliga o cupom. Para ligar de novo, use **Ativar**. A chave na coluna **Situação** faz o mesmo.
+- **Copiar código**: copia o código para você colar numa mensagem ou post.
+- **Editar**: abre o formulário. O código e o momento do cupom não mudam.
+- **Remover Cupom**: apaga o cupom.
+
+Não existe opção de duplicar. Para um cupom parecido, clique em **Cadastrar** e preencha de novo.
+
+## Mostrar os cupons na loja
+
+A tela **Personalizar** define onde e como os cupons aparecem para o cliente. Em **Conversão › Cupons**, clique no botão com o ícone de paleta, ao lado de **Cadastrar**.
+
+<img src="/images/cashing/recursos/vendas/cupons/botao-personalizar.png" alt="Topo da tela de Cupons com o botão de paleta Personalizar (1) e o botão de métricas (2) em destaque" />
+
+<img src="/images/cashing/recursos/vendas/cupons/personalizar.png" alt="Tela Personalizar dos cupons com Aparência, as opções da seção Na loja e a prévia da lista de cupons, do carrinho, do checkout e do botão flutuante" />
+
+Na seção **Na loja**, ligue o que quiser usar:
+
+- **Mostrar o botão flutuante**: um botão em todas as páginas que abre a lista de cupons. Em **Lado do botão**, escolha **Esquerda** ou **Direita**.
 - **Mostrar os cupons no carrinho**: uma faixa acima do subtotal mostra quantos cupons o cliente pode usar.
-- **Mostrar os cupons no checkout**: o bloco "Ofertas exclusivas" deixa o cliente aplicar um cupom com um toque.
+- **Abrir a lista sozinha**: a lista abre uma vez por visita, depois de um tempo navegando. Em **Abrir depois de**, informe de 1 a 900 segundos (15 minutos).
 - **Mostrar a aba Histórico**: o cliente vê também os cupons que já usou ou que acabaram.
+- **Mostrar os cupons no checkout**: o bloco "Ofertas exclusivas" deixa o cliente aplicar um cupom com um toque.
 
-## Pop-up de cupons
+Na seção **Aparência**, clique em **Trocar cores** para escolher um dos temas prontos ou as cores da sua marca. A **Prévia na loja** mostra o resultado na hora. Clique em **Salvar** para aplicar.
 
-Ao ligar **Abrir a lista sozinha**, em **…› Personalizar**, a lista de cupons se abre automaticamente uma vez por visita, depois que o cliente navega por algum tempo. Você define esse tempo em **Abrir depois de**, de 1 a 900 segundos (15 minutos).
+## Ver as métricas dos cupons
 
-A lista mostra os cupons **No ar** que estão com **Mostrar no pop-up de cupons** ligado, na seção **Exibição na loja** de cada cupom. Se você desligar essa opção, o cupom fica escondido e só funciona para quem souber o código.
+Para ver quanto os cupons venderam, clique no botão de métricas (ícone de gráfico), ao lado de **Personalizar**.
 
-## Segmentação por produto
+<img src="/images/cashing/recursos/vendas/cupons/metricas.png" alt="Métricas dos cupons nos últimos 30 dias com vendas, pedidos, desconto concedido, vendas por R$ 1 de desconto e o gráfico de vendas" />
 
-Na seção **Onde vale**, a pergunta **Em quais produtos vale?** define onde o cupom funciona:
+- **Vendas** e **Pedidos**: o que foi vendido com cupom.
+- **Desconto concedido**: quanto os cupons custaram em desconto.
+- **Vendas por R$ 1 de desconto**: quanto voltou em vendas para cada real de desconto.
 
-- **Loja toda**: qualquer produto do carrinho.
-- **Categorias**: só produtos das categorias escolhidas.
-- **Produtos**: só os produtos escolhidos.
+Mais abaixo, a tabela **Cupons que mais venderam** mostra o ranking de cada código. Use o seletor de período, no topo, para mudar as datas.
 
-## Combinação com outras promoções
+<img src="/images/cashing/recursos/vendas/cupons/metricas-ranking.png" alt="Tabela Cupons que mais venderam com BLACK20, BEMVINDO10, FRETEGRATIS, VOLTEI15 e MIMOFLORESCER, com usos, vendas, desconto concedido, ticket médio e vendas por R$ 1 de desconto" />
 
-Na seção **Regras de uso**, a opção **Permitir combinar com outras promoções** decide se o cupom soma com outras ofertas. Com ela desligada, o cupom não vale junto com preço promocional nem com promoção de frete grátis. Em cupons criados antes de 21/07/2025, essa regra não pode ser alterada.
+## O cupom não aparece na lista da loja. Por quê?
 
-Também em **Regras de uso** você define o **Valor mínimo do pedido** (a partir de R$ 1,00), a **Quantidade mínima de itens** e **Quantas vezes cada cliente pode usar?**: Sem limite, Primeira compra, Uma vez ou Escolher (você define o número de usos por cliente).
+O cupom só aparece na lista da loja quando está **No ar** e com **Mostrar no pop-up de cupons** ligado, em **Exibição na loja**. Confira também se a data de início já chegou e se a lista de cupons está ligada em **Personalizar**. Com a opção desligada, o cupom continua funcionando para quem souber o código.
 
-## Personalização visual
+## O cliente digitou o código e o desconto não entrou. O que fazer?
 
-Em **…› Personalizar**, a seção **Aparência** define as cores do botão flutuante, da faixa do carrinho e da lista de cupons. Clique em **Trocar cores** e escolha um dos **Temas prontos** ou defina as suas próprias cores em **Personalizar**. A prévia ao lado mostra o resultado na hora.
+O desconto não entra quando o carrinho não cumpre alguma regra do cupom. Confira o **Valor mínimo do pedido**, a **Quantidade mínima de itens**, os produtos de **Onde vale** e o momento em **Quando vale** (ex.: um cupom de **Madrugada** só vale da 0h às 6h). Se o carrinho tem produto em promoção, veja se **Permitir combinar com outras promoções** está ligado.
 
-## Descrições e regras
+## O painel diz que o código já existe. O que fazer?
 
-O Cashing preenche sozinho o campo **Descrição do cupom**, na seção **Exibição na loja**, mas você pode reescrevê-lo com até 255 caracteres. Use esse espaço para deixar as regras claras (ex: _"Válido apenas para a primeira compra"_ ou _"Aplicável apenas em calçados"_). Com as regras à vista, o cliente tem menos dúvidas e o seu atendimento recebe menos perguntas depois da compra.
+O código já existe na sua plataforma de loja, e a Mizui não gerencia cupons criados direto nela. Escolha outro código ou exclua o cupom na plataforma e crie de novo pela Mizui.
 
-## Cupom do Cashing vs cupom da plataforma
+## Posso trocar o código de um cupom?
 
-O cupom nativo da plataforma fica escondido até o cliente lembrar de digitá-lo no checkout. Já o cupom do Cashing faz parte da **vitrine**: aparece no botão flutuante, na lista de cupons, na faixa do carrinho e no bloco do checkout, com prazo e regras à vista. Assim, fica muito mais fácil o cliente usar o cupom e concluir a compra.
+Não. O código não muda depois de criado. Para usar outro código, crie um cupom novo e pause ou remova o antigo.
 
-O Cashing não gerencia cupons criados direto na plataforma. Se você tentar criar no Cashing um código que já existe na loja, o painel avisa. Nesse caso, exclua o cupom na plataforma e crie de novo pelo Cashing, ou escolha outro código.
+## Próximos passos
+
+- [Frete +](/cashing/recursos/vendas/frete): mostre quanto falta para o frete grátis.
+- [Brindes](/cashing/recursos/vendas/brindes): dê presentes sem precisar de código.
+- [Descontos](/cashing/recursos/vendas/descontos): desconto automático por quantidade ou valor do carrinho.

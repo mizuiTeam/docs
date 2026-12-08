@@ -1,64 +1,118 @@
 ---
 title: "Pagamentos das creators no Creaty"
-description: "Como pagar as creators no Creaty: o que entra no saldo, PIX com QR Code, planilha para o banco, pagamento por fora, ciclo de pagamento e histórico."
+description: "Como pagar as creators no Creaty, da Mizui: o que entra no saldo, lote pela planilha do banco, pagamento por fora, PIX com QR Code, ciclo e histórico."
 ---
 
-No **Creaty**, o programa de creators do Cashing, a loja paga as creators direto pelo painel, em **Creaty › Pagamentos**. O Creaty não guarda saldo: ele soma o que cada creator tem a receber, monta o lote e registra o pagamento, com comprovante para cada creator.
+No **Creaty**, a loja paga as creators direto pelo painel da Mizui, na tela **Pagamentos**. O Creaty soma o que cada creator tem a receber, junta todo mundo num **lote** (um pagamento único com várias creators) e guarda o registro de quem recebeu. Exemplo: no dia 10, a Loja Florescer abre **Pagamentos**, vê que 6 creators têm R$ 2.629,37 a receber e paga todas de uma vez.
 
-A tela **Pagamentos** fica com o dono, os administradores e quem está numa equipe com a ação sensível de mexer nos **Pagamentos** do Creaty, ligada em [Equipe e permissões](/cashing/conta/equipe-e-permissoes#o-que-são-as-ações-sensíveis). Para as outras pessoas, a tela mostra o aviso "Só para quem cuida do dinheiro".
+O Creaty não guarda dinheiro das creators: ele calcula os valores e registra os pagamentos que a loja faz.
+
+## Antes de começar
+
+- O programa de creators precisa estar criado. Veja [Criar o programa](/cashing/recursos/creaty/criar-programa).
+- Você precisa ser dono, administrador ou estar numa equipe com a ação sensível de mexer nos **Pagamentos** do Creaty, ligada em [Equipe e permissões](/cashing/conta/equipe-e-permissoes#o-que-são-as-ações-sensíveis). Para as outras pessoas, a tela mostra o aviso "Só para quem cuida do dinheiro".
+- Para pagar pelo banco, as creators precisam ter cadastrado a chave PIX no app Creaty.
 
 ## O que entra no saldo de uma creator no Creaty?
 
-O saldo a pagar de cada creator no Creaty soma quatro partes, que aparecem em colunas separadas em **Creaty › Pagamentos**:
+O saldo a pagar de cada creator soma quatro partes, que aparecem em colunas separadas na tela **Pagamentos** do Creaty:
 
-- **Comissões**: as comissões das vendas aprovadas, ou seja, que passaram do prazo de devolução ou foram aprovadas antes.
+- **Comissões**: o que a creator ganhou nas vendas aprovadas, ou seja, que passaram do prazo de devolução ou foram aprovadas antes.
 - **Mensal**: o valor fixo por mês dos meses já fechados, quando a regra da creator paga um valor mensal.
 - **Cachês**: os valores de parcerias, direitos de uso e anúncios que a creator aceitou.
-- **Prêmios**: o dinheiro de desafios e o bônus de indicação de novas creators.
+- **Prêmios**: o dinheiro de desafios e o bônus por indicar novas creators.
 
-As comissões ainda no prazo de devolução não entram no saldo: elas aparecem no indicador **Em análise**, com a data em que são liberadas. Para entender como a venda chega a ser aprovada, veja [Comissões e vendas](/cashing/recursos/creaty/comissoes-e-vendas).
+As comissões ainda no prazo de devolução não entram no saldo. Elas aparecem no indicador **Em análise**, com a data em que são liberadas. Para entender quando uma venda é aprovada, veja [Comissões e vendas](/cashing/recursos/creaty/comissoes-e-vendas).
 
-## Acompanhar os saldos em Pagamentos
+## Acompanhar os saldos na tela Pagamentos
 
-A tela **Creaty › Pagamentos** mostra, no topo, a data do próximo pagamento e três indicadores:
+No menu da esquerda, clique em **Creaty** e depois em **Pagamentos**. No topo, a tela mostra a data do próximo pagamento e três indicadores:
 
-- **A pagar**: o total das creators com chave PIX que podem receber agora.
+- **A pagar**: o total das creators que podem receber agora.
 - **Em análise**: o que ainda está no prazo de devolução.
 - **Pago no ano**: o total pago no ano e a quantidade de lotes.
 
-Com algum filtro aplicado, os indicadores passam a mostrar o saldo no filtro e **Fora do lote**, com quantas creators estão sem chave PIX ou abaixo do valor mínimo.
+<img src="/images/cashing/recursos/creaty/pagamentos/tela-de-pagamentos.png" alt="Tela Pagamentos do Creaty com o próximo pagamento, os indicadores A pagar, Em análise e Pago no ano, o botão Pagar 6 creators em destaque e a lista Saldo de cada creator" />
 
-Abaixo, a lista **Saldo de cada creator** mostra cada creator com as partes do saldo, o total, os pedidos e a chave PIX. A lista pode ser filtrada por **Período** (**Ciclo atual** ou **Mês passado**), **Tem a receber**, **Situação no lote** (**Sem chave PIX**, **Abaixo do mínimo** ou **Acima do mínimo**) e **Saldo a receber**. Para ver as vendas que formam o saldo de uma creator, abra o menu da linha e clique em **Ver o saldo**.
+Abaixo, a lista **Saldo de cada creator** mostra cada creator com as partes do saldo, o total, os pedidos e a chave PIX. Use os filtros para separar por **Período** (**Ciclo atual** ou **Mês passado**), **Tem a receber**, **Situação no lote** (**Sem chave PIX**, **Abaixo do mínimo** ou **Acima do mínimo**) e **Saldo a receber**. Com algum filtro ligado, os indicadores passam a mostrar o saldo no filtro e **Fora do lote**, com quantas creators estão sem chave PIX ou abaixo do valor mínimo.
 
-No menu **…** da tela ficam **Configurar ciclo**, **Histórico de pagamentos** e **Exportar**, que envia por e-mail uma planilha com os saldos e a chave PIX completa de cada creator.
+Para ver as vendas que formam o saldo de uma creator, abra o menu da linha dela e clique em **Ver o saldo**.
 
-## Configurar o ciclo de pagamento das creators
-
-O ciclo de pagamento do Creaty fica em **Creaty › Configurações**, aba **Pagamentos**, ou em **Configurar ciclo**, no menu **…** de **Creaty › Pagamentos**:
-
-- **Quando paga**: **Uma vez por mês** (num dia de 1 a 28), **Duas vezes por mês (dias 1 e 16)** ou **Toda semana** (num dia de segunda a sexta).
-- **Valor mínimo**: até R$ 1.000,00. Saldos menores esperam o próximo ciclo, sem perder nada. Com R$ 0,00, todo saldo aprovado é pago.
-- **Método padrão**: **PIX pelo Creaty**, **Planilha para o banco** ou **Já paguei por fora**.
-
-Cada pagamento cobre o que foi aprovado até a véspera. Por exemplo, com pagamento todo dia 10, você paga o que foi aprovado até o dia 9. O bloco **Próximos pagamentos** mostra as próximas datas com o ciclo atual e com o que você está mudando.
+No menu **…** da tela ficam **Configurar ciclo**, **Histórico de pagamentos** e **Exportar**. **Exportar** envia por e-mail uma planilha com os saldos e a chave PIX completa de cada creator.
 
 ## Formas de pagar as creators no Creaty
 
-Na hora de pagar, o Creaty oferece três métodos:
+O Creaty oferece até três formas de pagar. A janela de pagamento mostra só as que estão liberadas para a sua loja:
 
-- **PIX pelo Creaty**: você paga um QR Code com o total do lote e cada creator recebe o PIX na chave dela, com comprovante. Depende da conta de pagamentos da loja.
-- **Planilha para o banco**: você recebe por e-mail o arquivo de pagamento em lote, paga no banco e depois marca o lote como pago.
-- **Já paguei por fora**: registra um pagamento feito em outro lugar, com a data em que você pagou.
+- **Planilha para o banco**: você recebe por e-mail o arquivo de pagamento em lote, paga no banco da loja e depois marca o lote como pago. Disponível para todas as lojas.
+- **Já paguei por fora**: registra um pagamento feito em outro lugar, com a data em que você pagou. Disponível para todas as lojas.
+- **PIX pelo Creaty**: você paga um QR Code com o total do lote, e cada creator recebe o PIX na chave dela, com comprovante.
 
-Em qualquer método, a opção **Avisar as creators** faz cada creator receber um aviso no app e um e-mail com o valor quando o pagamento dela é confirmado. Se você desligar essa opção, conte a elas pelo canal em que vocês conversam.
+<Warning>
+  O **PIX pelo Creaty** ainda não está disponível para todas as lojas. Ele só aparece quando a tela **Pagamentos** mostra o bloco "Pague todas as creators com um QR Code". Se esse bloco não aparece para você, pague pela **Planilha para o banco** ou registre com **Já paguei por fora**.
+</Warning>
+
+Em qualquer forma de pagamento, a opção **Avisar as creators** faz cada creator receber um aviso no app e um e-mail com o valor quando o pagamento dela é confirmado. Se você desligar essa opção, conte a elas pelo canal em que vocês conversam.
+
+## Pagar as creators pela planilha do banco
+
+A planilha para o banco serve para pagar todas as creators do lote de uma vez, pelo banco da loja.
+
+<Steps>
+  <Step title="Clicar em Pagar creators">
+    Na tela **Pagamentos** do Creaty, clique no botão **Pagar N creators**, no topo (o N é a quantidade de creators que podem receber, por exemplo **Pagar 6 creators**). Para pagar só algumas, marque as creators na lista e use o botão da barra de seleção.
+  </Step>
+  <Step title="Conferir o total do lote">
+    A janela **Pagar creators** mostra o **Total do lote**, quantas creators recebem, quanto é de comissões, cachês e prêmios e, no fim, quem **Fica de fora deste lote** e por quê.
+
+    <img src="/images/cashing/recursos/creaty/pagamentos/janela-pagar-creators.png" alt="Janela Pagar creators com o total do lote de R$ 2.629,37 para 6 creators, as opções Planilha para o banco e Já paguei por fora, a opção Avisar as creators e o botão Criar lote" />
+  </Step>
+  <Step title="Escolher Planilha para o banco">
+    Em **Como você vai pagar**, clique em **Planilha para o banco**. Deixe **Avisar as creators** ligado se quiser que elas recebam o aviso.
+  </Step>
+  <Step title="Clicar em Criar lote">
+    Clique em **Criar lote**. O lote é criado com a situação **Processando**.
+  </Step>
+  <Step title="Exportar a planilha">
+    No lote, clique em **Exportar planilha**. O arquivo chega no seu e-mail em alguns minutos.
+  </Step>
+  <Step title="Pagar no banco">
+    Use o arquivo para fazer o pagamento em lote no site ou no app do banco da loja.
+  </Step>
+  <Step title="Marcar o lote como pago">
+    Volte ao lote, clique em **Marcar como pago** e confirme em **Já paguei**. Só então as creators recebem o aviso de pagamento.
+  </Step>
+</Steps>
+
+## Registrar um pagamento feito por fora
+
+Use **Já paguei por fora** quando a loja já pagou a creator em outro lugar, como uma transferência direta ou um pagamento anterior ao Creaty. O registro tira o valor do saldo da creator e guarda o pagamento no histórico.
+
+<Steps>
+  <Step title="Abrir a janela de pagamento">
+    Na tela **Pagamentos** do Creaty, clique em **Pagar N creators** ou marque as creators na lista.
+  </Step>
+  <Step title="Escolher Já paguei por fora">
+    Em **Como você vai pagar**, clique em **Já paguei por fora** e informe **Quando você pagou**.
+  </Step>
+  <Step title="Clicar em Registrar pagamento">
+    Clique em **Registrar pagamento**. O valor sai do saldo e o lote aparece no histórico como **Pago**.
+  </Step>
+</Steps>
+
+Para quem não tem chave PIX, a opção **Já paguei por fora** aparece também no menu da linha da creator e no menu da barra de seleção.
 
 ## Abrir a conta de pagamentos para pagar por PIX
 
-O **PIX pelo Creaty** usa uma conta de pagamentos aberta em nome da loja na Asaas, instituição de pagamento parceira do Creaty. O dinheiro de cada lote fica nessa conta até sair para a chave de cada creator. Quando o PIX pelo Creaty está disponível para a loja, a tela **Creaty › Pagamentos** mostra o bloco "Pague todas as creators com um QR Code".
+O **PIX pelo Creaty** usa uma conta de pagamentos aberta em nome da loja na Asaas, instituição de pagamento parceira do Creaty. O dinheiro de cada lote fica nessa conta até sair para a chave de cada creator.
+
+<Note>
+  O PIX pelo Creaty ainda não está disponível para todas as lojas. Os passos abaixo só valem quando a tela **Pagamentos** do Creaty mostra o bloco "Pague todas as creators com um QR Code".
+</Note>
 
 <Steps>
-  <Step title="Abrir a conta de pagamentos">
-    Em **Creaty › Pagamentos**, clique em **Abrir conta de pagamentos**.
+  <Step title="Clicar em Abrir conta de pagamentos">
+    Na tela **Pagamentos** do Creaty, no bloco "Pague todas as creators com um QR Code", clique em **Abrir conta de pagamentos**.
   </Step>
   <Step title="Preencher os dados da loja">
     Informe razão social ou nome, e-mail, CNPJ ou CPF, tipo da empresa, celular, faturamento mensal e endereço. Clique em **Abrir conta**.
@@ -73,78 +127,65 @@ O **PIX pelo Creaty** usa uma conta de pagamentos aberta em nome da loja na Asaa
 
 Se a conta não for aprovada, confira os dados da loja e abra a conta de novo. Enquanto o PIX pelo Creaty não estiver liberado, pague pela planilha do banco ou registre o pagamento feito por fora.
 
-<Note>
-  O QR Code de cada lote soma o PIX das creators, as tarifas do PIX e a taxa do Creaty, cobrada por creator paga e com um teto sobre o valor do lote. Os valores da taxa aparecem na própria tela de Pagamentos.
-</Note>
+O QR Code de cada lote soma o PIX das creators, as tarifas do PIX e a taxa do Creaty, cobrada por creator paga e com um teto sobre o valor do lote. Os valores da taxa aparecem na própria tela **Pagamentos**.
 
 ## Pagar as creators por PIX pelo Creaty
 
-Com a conta de pagamentos aprovada, o lote de PIX é pago com um único QR Code.
+Com a conta de pagamentos aprovada, o lote inteiro é pago com um único QR Code.
 
 <Steps>
-  <Step title="Escolher quem recebe">
-    Em **Creaty › Pagamentos**, clique em **Pagar N creators** no topo para pagar todo mundo que pode receber, ou marque as creators na lista e use o botão da barra de seleção.
+  <Step title="Clicar em Pagar creators">
+    Na tela **Pagamentos** do Creaty, clique em **Pagar N creators** no topo, ou marque as creators na lista e use o botão da barra de seleção.
   </Step>
-  <Step title="Conferir o lote e escolher o PIX">
+  <Step title="Escolher PIX pelo Creaty">
     Na janela **Pagar creators**, confira o total e quem fica de fora. Em **Como você vai pagar**, escolha **PIX pelo Creaty** e decida se quer **Avisar as creators**.
   </Step>
-  <Step title="Gerar o QR Code">
+  <Step title="Clicar em Gerar QR Code">
     Clique em **Gerar QR Code**. A tela mostra o QR Code, o **PIX copia e cola**, o detalhamento do total e a validade.
   </Step>
-  <Step title="Pagar o QR Code">
+  <Step title="Pagar o QR Code no app do banco">
     Pague com o app do banco antes do fim da validade. Quando o pagamento cai, o PIX de cada creator sai sozinho, e cada uma recebe o comprovante.
   </Step>
 </Steps>
 
 O PIX não envia valores muito baixos, porque a tarifa passaria do que a creator recebe. Quando isso acontece, a janela de pagamento avisa quantas creators estão abaixo do valor mínimo do PIX. Nesse caso, tire a creator do lote, deixe o saldo para o próximo ciclo ou pague pela planilha do banco.
 
-## Pagar as creators pela planilha do banco
+## Pagar uma creator só
 
-A planilha para o banco serve para pagar as creators do Creaty em lote pelo próprio banco da loja.
+Para pagar uma creator fora do lote do ciclo, use **Pagar só ela** no menu da linha dela na tela **Pagamentos** do Creaty, ou **Pagar agora** na ficha da creator. Também dá para abrir **Ver o saldo** e clicar em **Pagar só esta creator**. O pagamento segue o mesmo caminho do lote, com a escolha da forma de pagar.
+
+## Configurar o ciclo de pagamento das creators
+
+O **ciclo de pagamento** é a frequência com que a loja paga as creators. Ele fica em **Creaty › Configurações**, aba **Pagamentos**, ou em **Configurar ciclo**, no menu **…** da tela **Pagamentos**.
+
+<img src="/images/cashing/recursos/creaty/pagamentos/ciclo-de-pagamento.png" alt="Aba Pagamentos das Configurações do Creaty com Quando paga, dia do pagamento, valor mínimo, método padrão e o bloco Próximos pagamentos" />
+
+- **Quando paga**: **Uma vez por mês** (num dia de 1 a 28), **Duas vezes por mês (dias 1 e 16)** ou **Toda semana** (num dia de segunda a sexta). O padrão é uma vez por mês, no dia 10.
+- **Valor mínimo**: de R$ 0,00 a R$ 1.000,00. Saldos menores esperam o próximo ciclo, sem perder nada. Com R$ 0,00, todo saldo aprovado é pago.
+- **Método padrão**: a forma de pagar que já vem marcada na janela de pagamento.
+
+Cada pagamento cobre o que foi aprovado até a véspera. Exemplo: com pagamento todo dia 10, você paga o que foi aprovado até o dia 9. O bloco **Próximos pagamentos** mostra as próximas datas com o ciclo atual e com o que você está mudando. Clique em **Salvar** para guardar.
+
+## Como saber se o pagamento deu certo
+
+O pagamento deu certo quando o lote aparece como **Pago** no histórico. Para conferir:
 
 <Steps>
-  <Step title="Criar o lote">
-    Em **Creaty › Pagamentos**, escolha quem recebe, selecione **Planilha para o banco** e clique em **Criar lote**.
+  <Step title="Abrir o histórico de pagamentos">
+    Na tela **Pagamentos** do Creaty, abra o menu **…** e clique em **Histórico de pagamentos**.
   </Step>
-  <Step title="Exportar a planilha">
-    No lote, clique em **Exportar planilha**. O arquivo chega no seu e-mail em alguns minutos.
-  </Step>
-  <Step title="Pagar no banco">
-    Use o arquivo para fazer o pagamento em lote no banco da loja.
-  </Step>
-  <Step title="Marcar o lote como pago">
-    Volte ao lote, clique em **Marcar como pago** e confirme em **Já paguei**. Só então as creators recebem o aviso de pagamento.
+  <Step title="Conferir a situação do lote">
+    A lista mostra data, creators, período das vendas, forma de pagamento, total e situação de cada lote. Clique num lote para ver quem recebeu, o comprovante de cada creator e exportar a planilha do lote.
+
+    <img src="/images/cashing/recursos/creaty/pagamentos/historico-de-pagamentos.png" alt="Histórico de pagamentos do Creaty com os lotes, a data, as creators, o período das vendas, a forma de pagamento, o total e a situação de cada lote" />
   </Step>
 </Steps>
 
-## Registrar um pagamento feito por fora
-
-Use **Já paguei por fora** quando a loja pagou a creator em outro lugar, como uma transferência direta ou um pagamento anterior ao Creaty. O registro tira o valor do saldo da creator e guarda o pagamento no histórico.
-
-Escolha **Já paguei por fora** em **Como você vai pagar**, informe **Quando você pagou** e clique em **Registrar pagamento**. Para quem não tem chave PIX, a opção aparece também no menu da linha da creator e no menu da barra de seleção.
-
-## Pagar uma creator só
-
-Para pagar uma creator do Creaty fora do lote do ciclo, use **Pagar só ela** no menu da linha dela em **Creaty › Pagamentos**, ou **Pagar agora** na ficha da creator. Também dá para abrir **Ver o saldo** e clicar em **Pagar só esta creator**. O pagamento segue o mesmo caminho do lote, com a escolha do método.
-
-## Por que uma creator ficou fora do lote de pagamento?
-
-Uma creator fica fora do lote do Creaty quando não tem chave PIX cadastrada ou quando o saldo dela está abaixo do valor mínimo do ciclo.
-
-- **Sem chave PIX**: use **Pedir chave PIX** em **Creaty › Pagamentos**. A creator recebe um aviso no app para cadastrar a chave, no máximo um aviso por dia.
-- **Abaixo do mínimo**: o saldo passa para o próximo ciclo, sem perder nada.
-
-Ao pagar todo mundo de uma vez, a janela de pagamento lista quem ficou de fora e por quê.
-
-## O que acontece se o PIX de uma creator falhar?
-
-Se o PIX de uma creator falhar, o valor volta para o saldo dela e entra no próximo lote. O dinheiro fica na conta de pagamentos da loja e é usado no próximo QR Code, que mostra a linha **Saldo da conta usado**. Peça para a creator conferir a chave PIX no app.
-
-Se o QR Code do lote vencer sem ser pago, o saldo também volta para as creators.
+Com **Avisar as creators** ligado, cada creator também recebe um aviso no app e um e-mail com o valor.
 
 ## Situações de um lote de pagamento
 
-Cada lote do Creaty aparece com uma destas situações:
+Cada lote do Creaty aparece com uma destas situações no histórico:
 
 - **Aguardando pagamento**: o QR Code do lote ainda não foi pago.
 - **Vencido**: o QR Code venceu sem pagamento, e o saldo voltou para as creators.
@@ -153,23 +194,38 @@ Cada lote do Creaty aparece com uma destas situações:
 - **Pago com falhas**: parte dos PIX falhou, e esses valores voltaram para o saldo.
 - **Falhou**: o pagamento não saiu.
 
-## Ver o histórico de pagamentos
+## Por que uma creator ficou fora do lote de pagamento?
 
-Para ver os lotes já criados, abra o menu **…** em **Creaty › Pagamentos** e clique em **Histórico de pagamentos**. A lista mostra data, creators, período das vendas, método, total e situação de cada lote. Ao abrir um lote, você vê quem recebeu, o comprovante de cada creator e pode exportar a planilha do lote.
+Uma creator fica fora do lote quando não tem chave PIX cadastrada ou quando o saldo dela está abaixo do valor mínimo do ciclo.
+
+- **Sem chave PIX**: clique em **Pedir chave PIX** na tela **Pagamentos** do Creaty. A creator recebe um aviso no app para cadastrar a chave, no máximo um aviso por dia.
+- **Abaixo do mínimo**: o saldo passa para o próximo ciclo, sem perder nada.
+
+Ao pagar todo mundo de uma vez, a janela **Pagar creators** lista quem ficou de fora e por quê.
+
+## Por que não aparece a opção PIX pelo Creaty?
+
+A opção **PIX pelo Creaty** não aparece porque ela ainda não está disponível para todas as lojas. Enquanto isso, pague pela **Planilha para o banco**, que funciona com o banco da loja, ou registre com **Já paguei por fora** o que você pagou em outro lugar.
+
+## O que acontece se o PIX de uma creator falhar?
+
+Se o PIX de uma creator falhar, o valor volta para o saldo dela e entra no próximo lote. O dinheiro fica na conta de pagamentos da loja e é usado no próximo QR Code, que mostra a linha **Saldo da conta usado**. Peça para a creator conferir a chave PIX no app.
+
+Se o QR Code do lote vencer sem ser pago, o saldo também volta para as creators.
 
 ## Próximos passos
 
 <CardGroup cols={2}>
-  <Card title="Comissões e vendas" href="/cashing/recursos/creaty/comissoes-e-vendas">
-    Como a venda é atribuída e quando a comissão é aprovada.
+  <Card title="Comissões e vendas" icon="receipt" href="/cashing/recursos/creaty/comissoes-e-vendas">
+    Como a venda entra no nome da creator e quando a comissão é aprovada.
   </Card>
-  <Card title="Criar o programa" href="/cashing/recursos/creaty/criar-programa">
-    Configurações, regras e prazos do programa de creators.
+  <Card title="Campanhas e desafios" icon="trophy" href="/cashing/recursos/creaty/campanhas-e-desafios">
+    Bônus, prêmios em dinheiro e comissão extra para as creators.
   </Card>
-  <Card title="Visão geral do Creaty" href="/cashing/recursos/creaty/visao-geral">
+  <Card title="Visão geral do Creaty" icon="compass" href="/cashing/recursos/creaty/visao-geral">
     O caminho completo, do convite ao pagamento.
   </Card>
-  <Card title="Perguntas frequentes" href="/cashing/faq/creaty-e-creators">
-    Respostas rápidas sobre o Creaty e o Creators.
+  <Card title="Perguntas frequentes" icon="circle-question" href="/cashing/faq/creaty-e-creators">
+    Respostas rápidas sobre o Creaty.
   </Card>
 </CardGroup>

@@ -1,0 +1,110 @@
+---
+title: "Primeira chamada à API"
+description: "Teste a API da Mizui em 5 minutos: confira o token, cadastre um cliente e entenda versão, paginação, limites, erros e idempotência."
+icon: "terminal"
+---
+
+Este guia leva do token recém-criado até a primeira gravação na API da Mizui. Você precisa de um [token de API](/desenvolvedores/tokens-e-permissoes) com a permissão `customers:write` e de um terminal com `curl` (ou qualquer cliente HTTP, como Postman ou Insomnia).
+
+## Endereço e autenticação da API da Mizui
+
+- **Endereço base:** `https://api.cashing.com.br/2026-10`
+- **Autenticação:** o cabeçalho `Authorization: Bearer {seu token}`, em toda requisição
+- **Formato:** JSON, só por HTTPS
+
+O `2026-10` no endereço é a versão da API. Veja [Versões da API da Mizui](#versões-da-api-da-mizui).
+
+## Testar o token e cadastrar o primeiro cliente
+
+<Steps>
+  <Step title="Guardar o token numa variável">
+    No terminal, guarde o token para não repeti-lo em cada comando:
+
+    ```bash
+    export MIZUI_TOKEN="1|csh_seu_token_aqui"
+    ```
+  </Step>
+  <Step title="Conferir o token com GET /me">
+    `GET /me` não pede permissão nenhuma e mostra a conta, a loja e as permissões do token:
+
+    ```bash
+    curl https://api.cashing.com.br/2026-10/me \
+      -H "Authorization: Bearer $MIZUI_TOKEN"
+    ```
+
+    A resposta traz `api_version`, `account`, `store` (vazio se a loja virtual ainda não está integrada) e `api_token.abilities`, a lista de permissões do token. Se vier `401`, o token está errado, vencido ou revogado.
+  </Step>
+  <Step title="Cadastrar um cliente">
+    Envie pelo menos o e-mail ou o telefone:
+
+    ```bash
+    curl -X POST https://api.cashing.com.br/2026-10/customers \
+      -H "Authorization: Bearer $MIZUI_TOKEN" \
+      -H "Content-Type: application/json" \
+      -d '{
+        "email": "cliente.teste@exemplo.com",
+        "first_name": "Cliente",
+        "last_name": "Teste",
+        "phone": "+55 11 99999-0000",
+        "birthday": "1990-05-20"
+      }'
+    ```
+
+    Enviar o mesmo cliente de novo não cria uma cópia: a Mizui reconhece o cliente pelo `external_id`, pelo e-mail ou pelo telefone e atualiza o cadastro.
+  </Step>
+  <Step title="Ver o cliente no painel">
+    Abra **Clientes** no painel da Mizui e busque pelo e-mail. O cliente já pode entrar em segmentos, automações e campanhas.
+  </Step>
+</Steps>
+
+## Campos aceitos no cadastro de cliente pela API
+
+| Campo | Regra |
+| --- | --- |
+| `email` | Obrigatório se não houver `phone`; até 255 caracteres |
+| `phone` | Obrigatório se não houver `email`; de 8 a 30 dígitos, com ou sem `+` |
+| `name`, `first_name`, `last_name` | Opcionais; nome completo ou separado |
+| `document` | CPF ou outro documento; até 30 caracteres |
+| `birthday` | Data no formato `AAAA-MM-DD`, anterior a hoje |
+| `gender` | `male` ou `female` |
+| `external_id` | O código do cliente no seu sistema (só números, até 19 dígitos) |
+| `properties` | Valores das [propriedades personalizadas](https://dev.mizui.com.br/api/custom-data) |
+
+## Regras que toda integração precisa seguir
+
+### Versões da API da Mizui
+
+A versão é uma data `AAAA-MM` no começo do caminho e sai a cada trimestre (meses 01, 04, 07 e 10). A atual é a **2026-10**, lançada em 1º de outubro de 2026. Mudanças que quebram integrações só entram em versão nova, então fixe a versão no seu código. Quando uma versão tem data para ser desligada, as respostas trazem os cabeçalhos `Deprecation: true` e `Sunset`. O cabeçalho `Cashing-Api-Version` de cada resposta mostra a versão usada.
+
+### Paginação
+
+Listas devolvem 50 itens por página por padrão (`limit` de 1 a 250). Para percorrer tudo, use o `cursor`: faça a primeira chamada sem cursor e repita com `cursor` igual ao `next_cursor` da resposta até ele vir vazio. A paginação por `page` chega a no máximo 10.000 itens (`page × limit`). Use `count=false` para pular a contagem total e responder mais rápido.
+
+### Limites de requisição
+
+Cada token faz até **300 requisições por minuto**. As rotas pesadas (lotes de clientes e pedidos, estimativa de segmento, indicadores e teste de webhook) têm limite de **30 por minuto**, que também conta no geral. Ao passar do limite, a API responde `429` com o cabeçalho `Retry-After` (em segundos): espere e repita. A requisição recusada não foi executada, então repetir é seguro.
+
+### Erros
+
+Todo erro vem no campo `error`, com `type`, `code`, `message` e `request_id`. Decida pelo `code`; a `message` é em português e pode mudar. Em erro de validação (`422`), `errors` lista cada campo com problema.
+
+| Situação | Códigos | O que fazer |
+| --- | --- | --- |
+| Pode repetir depois de esperar | `429`, `409 idempotency_in_progress`, `409 delivery_in_progress`, `5xx`, falha de rede | Repita com espera crescente |
+| Corrija antes de repetir | `400`, `404`, `422` e os demais `409` | Ajuste a requisição |
+| Precisa de ação no painel | `401` (token), `402` (plano), `403` (permissão) | Não repita: ajuste o token ou o plano |
+
+Ao falar com o suporte, envie o `request_id` (também no cabeçalho `X-Request-Id`).
+
+### Idempotência: gravar sem duplicar
+
+Em `POST`, `PUT`, `PATCH` e `DELETE`, envie o cabeçalho `Idempotency-Key` com um valor único por operação (por exemplo, um UUID). Se a rede cair e você repetir com a mesma chave, a Mizui devolve a resposta original, com o cabeçalho `Idempotent-Replayed: true`, em vez de gravar duas vezes. A resposta fica guardada por 24 horas. A mesma chave com outro conteúdo recebe `422 idempotency_key_reused`.
+
+Mesmo sem a chave, clientes não duplicam (são reconhecidos por `external_id`, e-mail ou telefone), pedidos também não (`external_id`) e eventos repetidos com o mesmo `event_id` voltam com o status `duplicate`.
+
+## Próximos passos depois da primeira chamada
+
+- Envie pedidos do ERP ou do PDV: [Sincronizar um ERP ou PDV](https://dev.mizui.com.br/api/sync-erp).
+- Traga o histórico de vendas antigo: [Carga histórica](https://dev.mizui.com.br/api/historical-import).
+- Receba avisos de pedidos: [Webhooks da Mizui](/desenvolvedores/webhooks).
+- Consulte cada endpoint: [Referência da API](https://dev.mizui.com.br/api).
