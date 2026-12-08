@@ -1,0 +1,158 @@
+---
+title: "Segmentações"
+description: "Crie segmentações de clientes no Cashing por critérios, modelos prontos, planilha ou formulário e use os grupos como público das suas campanhas."
+---
+
+Uma **segmentação** do Cashing é um grupo de clientes montado por regras ("gastou mais de R$ 500 e não compra há 60 dias"), por planilha, por escolha manual ou por um formulário de inscrição. Nas segmentações por critérios, a lista se atualiza sozinha: quem passa a atender às regras entra, e quem deixa de atender sai. As segmentações ficam em **Clientes › Segmentações**.
+
+<Note>
+  As Segmentações estão disponíveis nos planos com Pós-venda. Sem elas no plano, a tela mostra uma
+  apresentação em vez da lista. Veja os planos em [Planos e cobrança](/cashing/planos-e-cobranca).
+</Note>
+
+## Onde a segmentação é usada no Cashing?
+
+A segmentação do Cashing é usada principalmente como público das campanhas:
+
+- **[Campanhas](/cashing/recursos/pos-venda/campanhas)**: ao criar uma campanha para **Clientes**, você escolhe a segmentação que vai receber a mensagem.
+- **Exportação**: a ação **Exportar** de cada segmentação gera a planilha só com os clientes dela.
+- **Painéis de métricas**: nos painéis personalizados, o filtro **Quais clientes?** mostra os números só dos clientes de uma segmentação. Veja [Métricas](/cashing/recursos/metricas/visao-geral).
+- **Boas-vindas de quem se inscreve**: nas segmentações **Pelo formulário do site**, o gatilho **Inscreveu-se pelo formulário** das [automações](/cashing/recursos/pos-venda/automacoes) dispara para quem entra na lista.
+
+<Info>
+  As automações não usam segmentações como público. Cada automação começa por um gatilho e pode
+  verificar condições no meio do fluxo (valor em compras, tempo desde a última compra, cidade e
+  outras). O perfil RFM e o saldo de cashback não estão entre essas condições, e a única ligação
+  direta com as segmentações é o gatilho **Inscreveu-se pelo formulário**.
+</Info>
+
+## Tipos de segmentação
+
+Ao criar uma segmentação, você escolhe como a lista é montada. O tipo não pode ser alterado depois.
+
+| Na criação | Tipo na lista | Como a lista muda |
+| --- | --- | --- |
+| **Por critérios** | **Automática** | Sozinha: quem passa a atender às condições entra, quem deixa de atender sai. |
+| **Importar de uma planilha** (.csv ou .xlsx) | **Planilha** | Cada nova planilha soma clientes à lista. |
+| **Escolher clientes um a um** | **Manual** | Só muda quando você adiciona ou remove clientes. |
+| **Pelo formulário do site** | **Captura** | Quem se inscreve no formulário entra sozinho. |
+
+## Como criar uma segmentação por critérios
+
+<Steps>
+  <Step title="Escolher Por critérios">
+    Em **Clientes › Segmentações**, toque em **Cadastrar** (ou em **Criar segmentação**, se a lista
+    estiver vazia). Na janela **Nova segmentação**, escolha **Por critérios** ou um dos modelos
+    prontos.
+  </Step>
+  <Step title="Dar um nome à segmentação">
+    Preencha o **Nome da segmentação** (nome interno, até 255 caracteres) e, se quiser, a
+    **Descrição**.
+  </Step>
+  <Step title="Adicionar as condições">
+    Toque em **Adicionar condição**, escolha o critério e informe o valor. É preciso pelo menos uma
+    condição. Enquanto você monta as condições, a tela mostra quantos clientes entram hoje.
+  </Step>
+  <Step title="Criar a segmentação">
+    Toque em **Criar segmentação**. A lista é calculada na hora e passa a se atualizar sozinha.
+  </Step>
+</Steps>
+
+### Quantos clientes entram na segmentação?
+
+Enquanto você monta as condições, o Cashing mostra a contagem ao vivo, por exemplo "1.240 clientes entram hoje". Sem condições, aparece **Adicione condições para ver quantos clientes entram**. Se a contagem não carregar, a lista é calculada do mesmo jeito ao salvar.
+
+### Como combinar as condições de uma segmentação?
+
+Em **Como combinar as condições**, escolha **Todas** para exigir que o cliente atenda a todas as condições, ou **Qualquer uma** para aceitar quem atende a pelo menos uma. Para criar alternativas, use **Ou então…** e **Adicionar alternativa**: quem atender a qualquer alternativa também entra na segmentação, mesmo sem cumprir as condições de cima.
+
+Por exemplo, "**Valor total em compras (R$)** maior que 500 **e** **Tempo desde a última compra** maior que 60 dias" reúne os bons clientes que sumiram.
+
+### Quais critérios uma segmentação pode usar?
+
+Ao tocar em **Adicionar condição**, os critérios aparecem separados por assunto, com busca:
+
+- **Compra**: valor da última compra, data da compra, status do pedido, quantidade de itens, valor total em compras, tempo desde a última compra, forma de pagamento, dispositivo, origem (UTM) e canal de origem da compra.
+- **Clientes**: canal de aquisição, perfil RFM, sexo/gênero, dia e mês do aniversário, todos os clientes, cliente ativo, cliente novo, cidade, estado, idade, dados do cliente preenchidos, campos personalizados (**Propriedade personalizada**) e eventos enviados pela API (**Evento realizado**).
+- **Produtos**: categoria, produto, marca, valor do produto, estoque e Avise-me.
+- **Cupons**: usou cupom, tipo e valor do cupom.
+- **Cashback**: saldo de pontos, pontos a vencer, pontos a liberar, resgate e total de pontos ganhos.
+- **Leads**: origem do lead, data de captura e inscrição pelo formulário.
+
+Também há critérios de **Instagram** e de **Creators**. Os operadores mudam com o critério (é / não é, maior que, entre, nos últimos N dias e outros).
+
+## Modelos prontos de segmentação
+
+Na janela **Nova segmentação**, o bloco **Ou comece por um modelo pronto** traz segmentações com as condições já preenchidas. Você ajusta o que quiser antes de salvar.
+
+| Modelo | Condição inicial |
+| --- | --- |
+| **Todos os clientes** | Toda a base da loja |
+| **Novos clientes** | Cliente novo |
+| **Clientes fiéis** | Total em compras acima de R$ 500 e cliente ativo |
+| **Carrinho abandonado** | Status do pedido: carrinho abandonado |
+| **Clientes inativos** | Mais de 60 dias desde a última compra |
+| **Aniversariantes do mês** | Aniversário no mês atual |
+| **Maior ticket médio** | Última compra acima de R$ 300 |
+| **Recuperação de clientes** | Mais de 30 dias desde a última compra e cliente ativo |
+| **Alta frequência de compra** | Até 15 dias desde a última compra |
+| **Esperando avise-me** | Pediu aviso e ainda espera o produto voltar |
+| **Avisados pelo avise-me** | Já recebeu o aviso do [Avise-me](/cashing/recursos/vendas/avise-me) |
+
+## Segmentações por planilha, manuais e por formulário
+
+Além dos critérios, a segmentação do Cashing pode ser montada de três outras formas:
+
+- **Importar de uma planilha**: envie um arquivo .csv ou .xlsx com os clientes. Para somar mais clientes depois, use **Importar outra planilha**; o bloco **Importações** mostra as planilhas já enviadas.
+- **Escolher clientes um a um**: monte a lista com **Selecionar clientes** e, depois, **Editar clientes**. A lista não muda sozinha.
+- **Pelo formulário do site**: as pessoas se inscrevem numa landing page e entram na lista sozinhas. Depois de salvar, **Como colocar no site** mostra como publicar o formulário (com a ajuda de uma IA, colando o código ou por JavaScript). Veja os detalhes nas [perguntas frequentes](/cashing/faq/clientes-segmentacoes-e-metricas).
+
+<Tip>
+  No formulário de inscrição, deixe ligado **Pedir confirmação por e-mail (recomendado)**: a pessoa
+  só entra na lista depois de clicar no link do e-mail, o que evita endereços errados e registra que
+  ela pediu para receber.
+</Tip>
+
+## Ver os clientes de uma segmentação
+
+Em **Clientes › Segmentações**, toque na segmentação ou use **Ver clientes**. A tela **Clientes da segmentação** lista cada cliente com o telefone e a forma de **Entrada** (**Dinâmico**, **Manual**, **Planilha** ou **Formulário**), com busca por cliente. Cada linha tem **Ver detalhes**, **Enviar mensagem** e **Remover da lista**.
+
+### Por que o cliente continua na segmentação depois de removido?
+
+O cliente continua porque ainda atende às condições: numa segmentação por critérios, **Remover da lista** não tira quem atende às regras, e o painel avisa isso. Para removê-lo de fato, ajuste as condições. Na segmentação **Manual**, que não tem critérios, **Remover da lista** tira o cliente na hora.
+
+## Como a segmentação se atualiza
+
+O Cashing recalcula as segmentações automáticas sozinho, de tempos em tempos, e também na hora em que você salva uma alteração. Condições com data relativa a hoje, como pontos que vencem nos próximos dias, mudam de clientes na virada do dia. A coluna **Atualizada em** mostra o último cálculo. Uma segmentação desativada não é recalculada.
+
+## Gerenciar as segmentações
+
+A lista de **Clientes › Segmentações** mostra a **Segmentação**, o **Tipo**, a quantidade de **Clientes**, **Atualizada em** e o **Status**. Os filtros **Como a lista é montada?**, **Está ativa?** e **Quantos clientes ela tem?** ajudam a encontrar cada uma. O menu de cada linha tem:
+
+- **Ativar** e **Desativar**: desativada, a segmentação deixa de ser recalculada.
+- **Ver clientes**: abre os clientes da segmentação.
+- **Exportar**: envia por e-mail a planilha com os clientes da segmentação (a partir do plano Elite, com a permissão de exportar clientes).
+- **Editar**: muda nome, descrição e condições.
+- **Duplicar**: abre uma cópia para ajustar antes de salvar, nas segmentações automáticas e manuais.
+- **Remover segmentação**: apaga a segmentação. Não pode ser desfeito.
+
+## Como usar a segmentação numa campanha?
+
+Ao criar a campanha em **Pós-venda › Campanhas**, escolha **Clientes** no passo do público e selecione a segmentação. O Cashing mostra quantas pessoas ela tem agora; o público é fechado no momento do envio, sem quem não tem contato para aquele canal e sem quem se descadastrou. Se a segmentação ainda não existe, use **Criar segmentação** na própria campanha.
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Campanhas" icon="bullhorn" href="/cashing/recursos/pos-venda/campanhas">
+    Envie uma mensagem de WhatsApp ou e-mail para a sua segmentação.
+  </Card>
+  <Card title="Base de clientes" icon="users" href="/cashing/recursos/clientes/base-de-clientes">
+    Filtre a lista de clientes com os mesmos critérios das segmentações.
+  </Card>
+  <Card title="Métricas" icon="chart-line" href="/cashing/recursos/metricas/visao-geral">
+    Veja os números da loja e filtre os painéis por segmentação.
+  </Card>
+  <Card title="Perguntas frequentes" icon="circle-question" href="/cashing/faq/clientes-segmentacoes-e-metricas">
+    Respostas rápidas sobre segmentações, formulário de inscrição e Matriz RFM.
+  </Card>
+</CardGroup>

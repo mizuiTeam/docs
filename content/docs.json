@@ -123,7 +123,10 @@
                   "cashing/recursos/vendas/compre-junto",
                   "cashing/recursos/vendas/descontos",
                   "cashing/recursos/vendas/avise-me",
-                  "cashing/recursos/vendas/avaliacoes"
+                  "cashing/recursos/vendas/avaliacoes",
+                  "cashing/recursos/vendas/captura-de-leads",
+                  "cashing/recursos/vendas/guia-de-medidas",
+                  "cashing/recursos/vendas/provador-virtual"
                 ]
               },
               {
@@ -132,13 +135,41 @@
                   "cashing/recursos/pos-venda/automacoes",
                   "cashing/recursos/pos-venda/cashback",
                   "cashing/recursos/pos-venda/giftback",
-                  "cashing/recursos/pos-venda/whatsapp-api",
                   "cashing/recursos/pos-venda/campanhas",
-                  "cashing/recursos/pos-venda/modelos-de-mensagem"
+                  "cashing/recursos/pos-venda/modelos-de-mensagem",
+                  "cashing/recursos/pos-venda/pesquisas",
+                  "cashing/recursos/pos-venda/descadastramentos"
                 ]
               },
               {
-                "group": "Creators",
+                "group": "Conversas",
+                "pages": [
+                  "cashing/recursos/conversas/caixa-de-entrada",
+                  "cashing/recursos/conversas/agente-de-ia",
+                  "cashing/recursos/pos-venda/whatsapp-api"
+                ]
+              },
+              {
+                "group": "Clientes e métricas",
+                "pages": [
+                  "cashing/recursos/clientes/base-de-clientes",
+                  "cashing/recursos/clientes/segmentacoes",
+                  "cashing/recursos/metricas/visao-geral"
+                ]
+              },
+              {
+                "group": "Creaty",
+                "pages": [
+                  "cashing/recursos/creaty/visao-geral",
+                  "cashing/recursos/creaty/criar-programa",
+                  "cashing/recursos/creaty/creators",
+                  "cashing/recursos/creaty/comissoes-e-vendas",
+                  "cashing/recursos/creaty/pagamentos",
+                  "cashing/recursos/creaty/campanhas-e-desafios"
+                ]
+              },
+              {
+                "group": "Creators (programa anterior)",
                 "pages": [
                   "cashing/recursos/creators/primeiro-acesso",
                   "cashing/recursos/creators/gestao-de-creators"
@@ -152,9 +183,12 @@
                 ]
               },
               {
-                "group": "Planos",
+                "group": "Conta e planos",
                 "pages": [
-                  "cashing/planos-e-cobranca"
+                  "cashing/planos-e-cobranca",
+                  "cashing/conta/equipe-e-permissoes",
+                  "cashing/conta/marca-e-perfil",
+                  "cashing/conta/desenvolvedores"
                 ]
               },
               {
@@ -314,7 +348,10 @@
                   "es/cashing/recursos/vendas/compre-junto",
                   "es/cashing/recursos/vendas/descontos",
                   "es/cashing/recursos/vendas/avise-me",
-                  "es/cashing/recursos/vendas/avaliacoes"
+                  "es/cashing/recursos/vendas/avaliacoes",
+                  "es/cashing/recursos/vendas/captura-de-leads",
+                  "es/cashing/recursos/vendas/guia-de-medidas",
+                  "es/cashing/recursos/vendas/provador-virtual"
                 ]
               },
               {
@@ -323,13 +360,41 @@
                   "es/cashing/recursos/pos-venda/automacoes",
                   "es/cashing/recursos/pos-venda/cashback",
                   "es/cashing/recursos/pos-venda/giftback",
-                  "es/cashing/recursos/pos-venda/whatsapp-api",
                   "es/cashing/recursos/pos-venda/campanhas",
-                  "es/cashing/recursos/pos-venda/modelos-de-mensagem"
+                  "es/cashing/recursos/pos-venda/modelos-de-mensagem",
+                  "es/cashing/recursos/pos-venda/pesquisas",
+                  "es/cashing/recursos/pos-venda/descadastramentos"
                 ]
               },
               {
-                "group": "Creators",
+                "group": "Conversaciones",
+                "pages": [
+                  "es/cashing/recursos/conversas/caixa-de-entrada",
+                  "es/cashing/recursos/conversas/agente-de-ia",
+                  "es/cashing/recursos/pos-venda/whatsapp-api"
+                ]
+              },
+              {
+                "group": "Clientes y métricas",
+                "pages": [
+                  "es/cashing/recursos/clientes/base-de-clientes",
+                  "es/cashing/recursos/clientes/segmentacoes",
+                  "es/cashing/recursos/metricas/visao-geral"
+                ]
+              },
+              {
+                "group": "Creaty",
+                "pages": [
+                  "es/cashing/recursos/creaty/visao-geral",
+                  "es/cashing/recursos/creaty/criar-programa",
+                  "es/cashing/recursos/creaty/creators",
+                  "es/cashing/recursos/creaty/comissoes-e-vendas",
+                  "es/cashing/recursos/creaty/pagamentos",
+                  "es/cashing/recursos/creaty/campanhas-e-desafios"
+                ]
+              },
+              {
+                "group": "Creators (programa anterior)",
                 "pages": [
                   "es/cashing/recursos/creators/primeiro-acesso",
                   "es/cashing/recursos/creators/gestao-de-creators"
@@ -343,9 +408,12 @@
                 ]
               },
               {
-                "group": "Planes",
+                "group": "Cuenta y planes",
                 "pages": [
-                  "es/cashing/planos-e-cobranca"
+                  "es/cashing/planos-e-cobranca",
+                  "es/cashing/conta/equipe-e-permissoes",
+                  "es/cashing/conta/marca-e-perfil",
+                  "es/cashing/conta/desenvolvedores"
                 ]
               },
               {

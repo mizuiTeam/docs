@@ -8,6 +8,8 @@ Respostas rápidas sobre as automações e as campanhas de WhatsApp e e-mail do 
 
 ## Automações
 
+Para o passo a passo completo, veja [Automações](/cashing/recursos/pos-venda/automacoes).
+
 ### O que é uma automação no Cashing?
 
 Uma automação do Cashing é um fluxo que envia mensagens sozinho sempre que algo acontece na loja, como um pedido pago, um carrinho abandonado ou o aniversário do cliente. Você escolhe o gatilho (o que inicia o fluxo) e as etapas seguintes: esperar, enviar uma mensagem de WhatsApp ou e-mail, dar um cupom ou verificar algo. As automações ficam em **Pós-venda › Automações**. Veja o guia completo em [Automações](/cashing/recursos/pos-venda/automacoes).
@@ -36,7 +38,7 @@ Sim. Em **Pós-venda › Automações › Cadastrar**, escolha **Começar do zer
 
 ### Quais gatilhos posso usar numa automação?
 
-O gatilho mais usado é o **Status do pedido**, que dispara quando o pedido muda para o status escolhido. Além dele, há gatilhos por valor, quantidade de itens ou forma de pagamento do pedido, **Mês de aniversário**, **Cliente criado**, **Origem do lead**, **Inscreveu-se pelo formulário**, **Produto voltou ao estoque (avise-me)**, gatilhos do Instagram (comentário em post ou live, palavra-chave na DM, resposta ou menção em story) e gatilhos do programa de creators. Cada automação tem exatamente um gatilho.
+O gatilho mais usado é o **Status do pedido**, que dispara quando o pedido muda para o status escolhido. Além dele, há gatilhos por valor, quantidade de itens ou forma de pagamento do pedido, **Mês de aniversário**, **Cliente criado**, **Origem do lead**, **Inscreveu-se pelo formulário**, **Produto voltou ao estoque (avise-me)**, gatilhos do Instagram (comentário em post ou live, palavra-chave na DM, resposta ou menção em story) e gatilhos do programa de creators. Cada automação tem exatamente um gatilho. Veja o que cada gatilho faz em [Automações](/cashing/recursos/pos-venda/automacoes).
 
 ### Quais status de pedido existem nas automações?
 
@@ -60,7 +62,7 @@ A etapa **Verificar algo (Se)** confere uma condição no momento em que o clien
 
 ### Como dar um cupom dentro de uma automação?
 
-Use a etapa **Dar um cupom** antes da mensagem que vai levar o código. Em **Cupom novo**, escolha o tipo (**Percentual**, **Valor fixo**, **Frete grátis** ou **Giftback**, que devolve parte do valor da compra que disparou a automação), o desconto, por quantos dias o cupom vale (até 365) e o **Começo do código**. Nesse caso, cada cliente recebe um código único, de uso único. Já em **Cupom que já existe**, todo mundo recebe o mesmo código. A mensagem seguinte insere o cupom pela variável de cupom do modelo de mensagem.
+Use a etapa **Dar um cupom** antes da mensagem que vai levar o código. Em **Cupom novo**, escolha o tipo (**Percentual**, **Valor fixo**, **Frete grátis** ou **Giftback**, que devolve parte do valor da compra que disparou a automação), o desconto, por quantos dias o cupom vale (até 365) e o **Começo do código**. Nesse caso, cada cliente recebe um código único, de uso único. Já em **Cupom que já existe**, todo mundo recebe o mesmo código. A mensagem seguinte insere o cupom pela variável de cupom do modelo de mensagem. Veja como funciona o tipo Giftback em [Giftback](/cashing/recursos/pos-venda/giftback).
 
 ### Posso enviar mensagens só em horário comercial?
 
@@ -119,6 +121,8 @@ Sim. Excluir uma automação em **Pós-venda › Automações** também apaga o 
 
 ## Recuperação de vendas
 
+Os modelos de recuperação são automações prontas. Para o passo a passo completo, veja [Automações](/cashing/recursos/pos-venda/automacoes).
+
 ### Como recuperar carrinho abandonado com o Cashing?
 
 Use o modelo pronto **Carrinho abandonado**, no grupo **Recuperar vendas** de **Pós-venda › Automações › Cadastrar**. Ele envia na hora um lembrete no WhatsApp, com o botão para finalizar a compra. Se o carrinho continuar abandonado no dia seguinte, o Cashing gera um cupom de 10% válido por 2 dias e o envia com contagem regressiva. Como a plataforma da loja já espera um tempo antes de marcar o carrinho como abandonado, a primeira mensagem pode sair na hora.
@@ -137,9 +141,11 @@ Abra a automação e veja **Vendas** na **Visão geral**: a receita, os pedidos 
 
 ## Campanhas
 
+Para o passo a passo completo, veja [Campanhas](/cashing/recursos/pos-venda/campanhas).
+
 ### Qual a diferença entre campanha e automação?
 
-A campanha é um envio pontual para uma segmentação, na hora ou agendado. Já a automação é um fluxo que roda sozinho a cada acontecimento (pedido pago, carrinho abandonado, aniversário). Use campanhas para datas comerciais, lançamentos e liquidações, e automações para a comunicação do dia a dia. As campanhas ficam em **Pós-venda › Campanhas**. Veja o guia completo em [Campanhas](/cashing/recursos/pos-venda/campanhas).
+A campanha é um envio pontual para uma segmentação, na hora ou agendado. Já a automação é um fluxo que roda sozinho a cada acontecimento (pedido pago, carrinho abandonado, aniversário) e não usa segmentação como público: entra nela quem realiza o gatilho. Use campanhas para datas comerciais, lançamentos e liquidações, e automações para a comunicação do dia a dia. As campanhas ficam em **Pós-venda › Campanhas**. Veja o guia completo em [Campanhas](/cashing/recursos/pos-venda/campanhas).
 
 ### Como criar uma campanha de WhatsApp ou e-mail?
 
@@ -169,7 +175,7 @@ Não. Cada campanha do Cashing sai por um único canal: WhatsApp ou e-mail. Para
 
 ### Como escolher quem recebe a campanha?
 
-No passo **Público**, escolha se a campanha vai para **Clientes** ou **Creators** e selecione uma segmentação. As segmentações de clientes são criadas em **Clientes › Segmentações**, com critérios como perfil RFM, status do pedido, tempo desde a última compra, valor em compras, cidade, estado, aniversário e saldo de cashback. A tela mostra quantas pessoas vão receber. O público é fechado no momento do envio, e quem não tem contato para aquele canal fica de fora.
+No passo **Público**, escolha se a campanha vai para **Clientes** ou **Creators** e selecione uma segmentação. As segmentações de clientes são criadas em **Clientes › Segmentações**, com critérios como perfil RFM, status do pedido, tempo desde a última compra, valor em compras, cidade, estado, aniversário e saldo de cashback. A tela mostra quantas pessoas vão receber. O público é fechado no momento do envio, e quem não tem contato para aquele canal fica de fora. Veja como montar o público em [Segmentações](/cashing/recursos/clientes/segmentacoes).
 
 ### Como evitar mandar campanhas demais para a mesma pessoa?
 
@@ -202,9 +208,11 @@ A aba **Envios** mostra cada destinatário, com o status do envio e da entrega.
 
 ### Por que meu modelo de WhatsApp não aparece na campanha?
 
-Na campanha, só aparecem os modelos aprovados pela Meta no número de WhatsApp escolhido no passo 1. Escolha o número primeiro e confira a situação do modelo em **Pós-venda › Mensagens prontas**: um modelo em análise, recusado, pausado ou aprovado só em outro número não aparece.
+Na campanha, só aparecem os modelos aprovados pela Meta no número de WhatsApp escolhido no passo 1. Escolha o número primeiro e confira a situação do modelo em **Pós-venda › Mensagens prontas**: um modelo em análise, recusado, pausado ou aprovado só em outro número não aparece. Veja como a aprovação funciona em [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem).
 
 ## Custos e limites
+
+Para os detalhes de cobrança, veja [WhatsApp API Oficial Meta](/cashing/recursos/pos-venda/whatsapp-api) e [Planos e cobrança](/cashing/planos-e-cobranca).
 
 ### Quanto custa enviar uma campanha de WhatsApp?
 
@@ -220,6 +228,8 @@ Sim, nos planos com créditos de mensagens. Cada envio de WhatsApp (campanha, au
 
 ## E-mail
 
+Os e-mails das campanhas e automações são montados e guardados em **Pós-venda › Mensagens prontas**. Para o passo a passo completo, veja [Mensagens prontas](/cashing/recursos/pos-venda/modelos-de-mensagem).
+
 ### Como enviar e-mails com o endereço da minha loja?
 
 Cadastre um remetente com o domínio da loja. Ao criar a campanha de e-mail, toque em **Adicionar remetente**, ou vá em **Pós-venda › Mensagens prontas**, menu "…", **Remetentes de e-mail**. Informe o domínio (como minhaloja.com.br), crie o e-mail de envio e publique os **Registros DNS** mostrados no painel do seu domínio (Registro.br, Cloudflare, GoDaddy...). Enquanto o remetente não for verificado, o e-mail sai pelo remetente padrão do Cashing.
@@ -234,9 +244,11 @@ O e-mail é montado por blocos no editor de e-mail do Cashing: **Título**, **Te
 
 ### Posso tirar o link de descadastro do e-mail?
 
-Não. Todo e-mail do Cashing sai com o link para sair da lista, que é obrigatório. No bloco **Rodapé**, você pode mudar o texto do link (o padrão é "Não quero mais receber"), mas não pode removê-lo. Se o e-mail não tiver bloco de rodapé, o link entra sozinho no fim.
+Não. Todo e-mail do Cashing sai com o link para sair da lista, que é obrigatório. No bloco **Rodapé**, você pode mudar o texto do link (o padrão é "Não quero mais receber"), mas não pode removê-lo. Se o e-mail não tiver bloco de rodapé, o link entra sozinho no fim. Veja o que acontece quando o cliente clica nele em [Descadastramentos](/cashing/recursos/pos-venda/descadastramentos).
 
 ## Resultados
+
+Para ver todas as métricas, veja [Campanhas](/cashing/recursos/pos-venda/campanhas) e [Automações](/cashing/recursos/pos-venda/automacoes).
 
 ### Como ver os resultados de uma campanha?
 

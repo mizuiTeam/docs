@@ -1,0 +1,133 @@
+---
+title: "Métricas: visão geral"
+sidebarTitle: "Visão geral"
+description: "Entenda as métricas do Cashing: faturamento, vendas trazidas por Conversão, Pós-venda e Creaty, Matriz RFM, painéis personalizados e filtro de período."
+---
+
+A área **Métricas** do Cashing mostra como a loja foi no período e quanto do faturamento veio do Cashing, frente a frente. Ela reúne a **Visão geral** da loja, as métricas de **Conversão** e de **Pós-venda** com cada ferramenta, as métricas do atendimento em **Conversas**, a **Matriz RFM** dos clientes e os painéis que cada pessoa monta em **Meus painéis**.
+
+## Como o Cashing calcula o faturamento
+
+Todas as telas de Métricas do Cashing usam a mesma regra: entram só os pedidos **pagos e não cancelados**, pela data do pagamento, e o valor de cada pedido é o total pago menos o frete. Pedidos pendentes, cancelados e carrinhos abandonados ficam de fora. A regra vale para o faturamento, o ticket médio, as vendas com o Cashing e os painéis.
+
+Por isso, os números do Cashing podem ser diferentes dos da plataforma da loja, que muitas vezes inclui o frete ou conta pela data do pedido. Enquanto a loja sincroniza com a plataforma, aparece **Sincronização em andamento** e alguns números podem estar incompletos.
+
+## O que a Visão geral mostra
+
+**Métricas › Visão geral** é a primeira tela das métricas do Cashing e resume o período:
+
+- **Faturamento da loja**, com o valor do período anterior e o gráfico **Vendas no período**, que separa o **Total da loja** da parte **Com o Cashing**;
+- **Resumo do período**: frases automáticas sobre o que mudou, como a variação do faturamento e a ferramenta que mais vendeu;
+- os indicadores **Pedidos**, **Ticket médio**, **LTV médio**, **Clientes** (novos e recorrentes), **Recompra** e **Pedidos com o Cashing**;
+- **O que o Cashing trouxe**: as **Vendas com o Cashing**, a parte delas no faturamento, a divisão entre Conversão, Pós-venda e Creaty e o cartão **Para cada R$ 1 do plano, o Cashing trouxe**, que divide as vendas com o Cashing pelo custo do plano no período.
+
+## Como o Cashing atribui as vendas às frentes
+
+Cada pedido pago conta para no máximo uma frente do Cashing, nesta ordem de prioridade:
+
+1. **Creaty**: o pedido foi creditado a uma creator, pelo link ou pelo cupom dela, e a venda não foi cancelada.
+2. **Pós-venda**: o cliente chegou pelo link de uma campanha ou de uma automação, ou usou um cupom gerado pelo cashback ou por uma automação.
+3. **Conversão**: o pedido passou por outra ferramenta do Cashing registrada no pedido, como cupom, brinde, compre junto, desconto ou frete.
+
+Um pedido creditado a uma creator que também usou um cupom do cashback conta só para o Creaty. Pedidos sem nenhuma dessas marcas não entram em **Vendas com o Cashing**. Como cada pedido conta uma vez só, a soma das três frentes é igual ao total vendido com o Cashing.
+
+## Ver as métricas de Conversão e Pós-venda
+
+As frentes **Conversão** e **Pós-venda** têm, cada uma, uma visão geral e uma página por ferramenta no menu de Métricas do Cashing:
+
+| Frente | Ferramentas com métricas |
+| --- | --- |
+| **Conversão** | Cupons, Brindes, Compre junto, Descontos, Avise-me, Avaliações, Captura de leads, Guia de medidas e Provador virtual |
+| **Pós-venda** | Cashback, Automações e Campanhas |
+
+A visão geral da frente mostra o que cada ferramenta vendeu e quanto a frente pesa no faturamento. A página de cada ferramenta tem os números com comparação, o gráfico **Dia a dia**, rankings e, quando faz sentido, o funil **Do interesse à compra**.
+
+Quando nada passou por uma ferramenta no período, a página mostra **Nenhum registro de** seguido do nome da ferramenta. Clique em **Ver os últimos 6 meses** e confira se a ferramenta está ligada.
+
+<Note>
+  Cada frente segue o plano: sem a Conversão ou o Pós-venda no plano, a visão
+  geral da frente aparece com cadeado e o botão **Conhecer**. Para ver as
+  métricas de uma ferramenta, a pessoa também precisa de permissão de acesso
+  a ela.
+</Note>
+
+## Ver as métricas do atendimento
+
+As métricas da caixa de entrada Conversas ficam em **Métricas › Conversas**: **Visão geral**, **Ao vivo**, **Desempenho**, **Equipe**, **Assuntos** e **Tickets**. Elas mostram tempos de resposta, metas, fila, motivos de atendimento e o desempenho de cada pessoa e equipe, contando só o horário de atendimento.
+
+Essas telas fazem parte dos planos com o Pós-venda e pedem a permissão das métricas de Conversas. Veja como configurar metas e horários em [Caixa de entrada Conversas](/cashing/recursos/conversas/caixa-de-entrada).
+
+## Analisar os clientes na Matriz RFM
+
+A **Matriz RFM**, em **Métricas › Matriz RFM**, classifica os clientes que já compraram em dez perfis, pela **Recência** (quão recente foi a última compra), pela **Frequência** (quantas vezes compraram) e pelo **Valor** (quanto já gastaram). Cada cliente recebe uma nota de 1 a 5 em cada eixo, comparado com os outros clientes da própria loja, e a matriz é recalculada a cada hora.
+
+A tela mostra **Clientes analisados**, **Receita total**, **Base engajada** e **Receita em risco**, com três formas de ver os perfis: **Mapa**, **Lista** e **Calor**. Os perfis vão de **Campeão**, **Fiel** e **Fiel em potencial** a **Em risco**, **Não pode perder**, **Hibernando** e **Perdido**, cada um com uma ação recomendada.
+
+Ao clicar num perfil, a janela mostra **Quem está aqui**, com busca por nome, e-mail ou telefone, e os atalhos **Criar campanha** e **Criar automação**, que abrem a criação em branco. Para mandar uma campanha só para um perfil, crie uma segmentação com o critério **Perfil RFM** em [Segmentações](/cashing/recursos/clientes/segmentacoes) e escolha essa segmentação na campanha.
+
+<Note>
+  A Matriz RFM está disponível no plano Escala e nos planos com Pós-venda. Só
+  clientes com pelo menos uma compra paga são classificados: numa loja
+  recém-integrada, a tela mostra **Ainda não há clientes classificados** até os
+  pedidos sincronizarem.
+</Note>
+
+## Criar um painel de métricas personalizado
+
+Os painéis personalizados juntam, numa tela só, os números que você acompanha no Cashing. Eles ficam em **Meus painéis**, no menu de Métricas.
+
+<Steps>
+  <Step title="Criar o painel">
+    No menu de **Métricas**, clique em **Novo painel** e preencha o **Nome do
+    painel**.
+  </Step>
+  <Step title="Escolher um modelo">
+    Comece por **Visão geral**, **Análise de vendas**, **Performance da loja**,
+    **Clientes e recompra**, **O que o Cashing trouxe**, **Creaty** ou **Em
+    branco**.
+  </Step>
+  <Step title="Adicionar os widgets">
+    Dentro do painel, clique em **Editar** e em **Adicionar widget**. Responda
+    **Qual métrica?**, se quiser **Cruzar com qual métrica?**, e **Como quer
+    ver?**: Cartão, Linha, Área, Barras, Barras + linha, Barras empilhadas,
+    Rosca ou Tabela.
+  </Step>
+  <Step title="Concluir o painel">
+    Ajuste o título, a largura e **Comparar com o período anterior** em **Mais
+    opções** e clique em **Concluir**.
+  </Step>
+</Steps>
+
+Cada painel é de quem o criou e não aparece para o resto da equipe. Cada widget só mostra números das áreas que a pessoa tem permissão para ver. No menu **…** de cada painel há **Renomear**, **Duplicar** e **Excluir**.
+
+Para ver os números só de um grupo de clientes, abra os filtros do painel e escolha uma segmentação em **Quais clientes?**. Veja como criar segmentações em [Segmentações](/cashing/recursos/clientes/segmentacoes).
+
+<Note>
+  A criação de painéis faz parte dos planos com o Pós-venda. Sem ele, o botão
+  **Novo painel** apresenta os painéis de métricas e como liberá-los.
+</Note>
+
+## Mudar o período e comparar com o anterior
+
+O filtro de período fica no cabeçalho de todas as telas de Métricas do Cashing. Os atalhos são **Hoje**, **Ontem**, **Últimos 7 dias**, **Últimos 30 dias**, **Este mês**, **Mês passado**, **Últimos 6 meses**, **Este ano** e **Ano passado**. Para datas livres, use **Selecione as datas** e clique em **Aplicar**; o período pode ter até 2 anos. Sem escolha, as métricas mostram os **Últimos 30 dias**.
+
+Cada número é comparado com o período anterior equivalente: **Últimos 30 dias** contra os 30 dias antes deles, **Este mês** contra o mês passado. A variação aparece nos cartões e, nos gráficos, o período anterior é uma linha tracejada. Quando não houve movimento antes, aparece **Sem base no período anterior**.
+
+Para mostrar a tela sem expor o faturamento, clique no ícone de olho do cabeçalho (**Esconder valores**): números e gráficos ficam borrados até você clicar em **Mostrar valores**.
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Base de clientes" href="/cashing/recursos/clientes/base-de-clientes">
+    A ficha de cada cliente, a importação e a exportação.
+  </Card>
+  <Card title="Segmentações" href="/cashing/recursos/clientes/segmentacoes">
+    Grupos de clientes para campanhas, exportações e painéis.
+  </Card>
+  <Card title="Caixa de entrada Conversas" href="/cashing/recursos/conversas/caixa-de-entrada">
+    O atendimento da equipe e as métricas de Conversas.
+  </Card>
+  <Card title="Perguntas frequentes" href="/cashing/faq/clientes-segmentacoes-e-metricas">
+    Respostas rápidas sobre clientes, segmentações e métricas.
+  </Card>
+</CardGroup>

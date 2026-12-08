@@ -1,0 +1,130 @@
+---
+title: "Captura de leads"
+description: "Crie no Cashing uma roleta, pop-up ou baralho de cupons que troca um desconto pelo contato do visitante e acompanhe quantos leads viram clientes."
+---
+
+A **Captura de leads** do Cashing, em **Conversão › Captura de leads**, mostra na loja um widget que oferece um cupom de desconto em troca do contato do visitante. O cliente deixa o nome e o e-mail, aceita receber ofertas e recebe o cupom na hora, com um botão para copiar o código. O contato entra na sua base de clientes, pronto para campanhas e automações.
+
+A Captura de leads faz parte do plano **Elite** em diante. Se o seu plano não a inclui, a tela da Captura de leads mostra a oferta para liberá-la. Veja [Planos e cobrança](/cashing/planos-e-cobranca).
+
+## Formatos da captura de leads
+
+Na pergunta **Como o cliente ganha o cupom?**, você escolhe um de cinco formatos. Cada formato usa uma quantidade fixa de cupons:
+
+| Formato | Como funciona na loja | Cupons |
+| --- | --- | --- |
+| **Roleta de cupons** | O cliente gira a roleta e ganha um dos cupons. | De 2 a 10 |
+| **Pop-up de cupom** | Uma janela no meio da tela oferece o cupom. | 1 |
+| **Cupom lateral** | Uma aba fixa na borda da tela, sempre à vista, que abre o formulário. | 1 |
+| **Cupom surpresa** | O cliente abre um presente e descobre o desconto. | 1 |
+| **Baralho de cupons** | O cliente escolhe uma de 3 cartas e ganha o cupom dela. | Exatamente 3 |
+
+Na roleta, cada cupom tem uma **Chance** de sair, e um deles é o **Prêmio principal**, destacado no giro. O Cashing sorteia o cupom pela chance que você definiu; a animação da roleta só mostra o resultado.
+
+## Criar uma captura de leads
+
+<Note>
+  Os cupons de recompensa vêm de [Cupons](/cashing/recursos/vendas/cupons). Crie
+  os cupons antes de montar a captura de leads.
+</Note>
+
+<Steps>
+  <Step title="Abrir o cadastro">
+    Em **Conversão › Captura de leads**, clique em **Cadastrar**.
+  </Step>
+  <Step title="Dar um nome e escolher o formato">
+    Preencha o **Nome da captura** (de 3 a 255 caracteres; só você vê) e
+    escolha o formato em **Como o cliente ganha o cupom?**.
+  </Step>
+  <Step title="Escolher o cupom de recompensa">
+    Na seção **Cupom de recompensa**, clique em **Escolher cupom** (ou
+    **Escolher cupons**, na roleta e no baralho). Na roleta, dê a cada cupom uma
+    chance de 1% a 100%, com o total somando 100%, e marque o **Prêmio
+    principal**. O botão **Dividir igual** reparte as chances por igual.
+  </Step>
+  <Step title="Definir quando o widget aparece">
+    Na seção **Quando aparece**, escolha o gatilho: **Depois de um tempo**,
+    **Em páginas escolhidas**, **Ao comprar** ou **Ao tentar sair**. Os detalhes
+    de cada um estão na seção abaixo.
+  </Step>
+  <Step title="Ajustar o texto e os dados pedidos">
+    Na seção **Texto e dados do cliente**, o nome e o e-mail são sempre pedidos.
+    Ligue **Pedir telefone** para falar com o cliente pelo WhatsApp ou SMS, e
+    **Pedir data de nascimento** para campanhas de aniversário. No **Pop-up de
+    cupom** e no **Cupom lateral**, escreva também o **Texto do convite** (até
+    255 caracteres); o trecho entre asteriscos, como `*ganhe 10% agora*`, sai na
+    cor principal.
+  </Step>
+  <Step title="Definir a validade e as cores">
+    Em **Validade**, escolha **Sem prazo** (vale até você pausar ou excluir) ou
+    **Com datas**. Em **Cores**, clique em **Trocar cores** e escolha um dos
+    **Temas prontos** ou monte as suas cores: **Cor principal**, **Cor do texto
+    do cupom** e **Cor de fundo do cupom**. A **Prévia na loja**, ao lado,
+    mostra o widget como o cliente vai ver.
+  </Step>
+  <Step title="Criar a captura">
+    Clique em **Criar captura**. A captura de leads já entra no ar na sua loja.
+  </Step>
+</Steps>
+
+<Tip>
+  Para o cupom da captura de leads valer só para quem se cadastra, desligue
+  **Mostrar no pop-up de cupons** no próprio cupom, em
+  [Cupons](/cashing/recursos/vendas/cupons). Assim, ele não aparece na lista de
+  cupons da loja. Em **Quantas vezes cada cliente pode usar?**, escolha
+  **Primeira compra** ou **Uma vez**.
+</Tip>
+
+## Quando o widget da captura de leads aparece
+
+O gatilho da seção **Quando aparece** define o momento em que o widget da captura de leads se abre na loja:
+
+- **Depois de um tempo:** depois de 1 a 120 segundos de navegação na loja. O padrão é 10 segundos.
+- **Em páginas escolhidas:** só quando o cliente abre uma das páginas da lista. Informe o endereço completo de cada página (por exemplo, `https://minhaloja.com.br/colecao-verao`) e use **Adicionar página** para incluir outras. O endereço precisa ser igual ao que aparece no navegador.
+- **Ao comprar:** quando o cliente coloca um produto no carrinho. Em **Em quais compras?**, escolha **Qualquer produto** ou **Produtos escolhidos**.
+- **Ao tentar sair:** quando o cliente vai fechar a loja. Na maioria das lojas, o Cashing percebe a saída pelo movimento do mouse em direção ao topo da janela, por isso esse gatilho funciona melhor no computador.
+
+## Quantas vezes o cliente vê a captura de leads?
+
+O cliente vê cada captura de leads no máximo uma vez por visita. Depois que ele envia os dados, aquela captura fica 15 dias sem aparecer para ele no mesmo navegador. Assim, quem já se cadastrou não é interrompido de novo a cada página.
+
+## O que o cliente vê na loja
+
+O widget da captura de leads mostra o formulário com nome, e-mail e, se você ligou, telefone e data de nascimento. Para liberar o cupom, o cliente precisa marcar a opção de receber ofertas e comunicações de marketing por e-mail ou WhatsApp. Em seguida, o widget revela o cupom, com o código pronto para copiar, e um link para conferir as regras do cupom, como o valor mínimo do pedido.
+
+## Para onde vão os leads capturados?
+
+Os leads capturados entram em **Clientes › Todos clientes**, com a origem **Captura de leads**. Se o e-mail já é de um cliente da loja, o Cashing só completa os dados que faltam, sem trocar o nome, o telefone nem a origem que o cliente já tinha. Os leads continuam nos seus clientes mesmo se você excluir a captura.
+
+Com esses contatos, você monta segmentações, envia [Campanhas](/cashing/recursos/pos-venda/campanhas) e liga [Automações](/cashing/recursos/pos-venda/automacoes). O gatilho **Contato capturado** e o modelo **Cupom de boas-vindas** atendem quem acabou de se cadastrar.
+
+## Acompanhar os resultados da captura de leads
+
+A lista em **Conversão › Captura de leads** mostra, em cada captura, o formato, quando ela aparece e quantos **Leads** ela trouxe. A ordem **Mais leads** coloca as capturas que mais captaram no topo.
+
+Para ver o efeito nas vendas, clique em **Ver métricas** no topo da tela ou abra **Métricas › Conversão › Captura de leads**. A página mostra:
+
+- **Leads capturados**, **Leads que compraram**, **Vendas de leads** e **Leads que viraram clientes**, comparados com o período anterior.
+- O funil **Se cadastraram**, **Fizeram a 1ª compra** e **Voltaram a comprar**.
+- **Leads por formato de captura** e **Capturas que mais converteram**.
+
+## Pausar, editar ou excluir uma captura de leads
+
+No menu de cada captura, na lista, você encontra **Pausar** (ou **Ativar**), **Editar** e **Excluir captura**. A captura pausada sai da loja e pode voltar quando você quiser. Ao excluir, o widget sai da loja na hora, e os leads que ele já trouxe continuam nos seus clientes.
+
+## Por que a captura de leads não aparece na loja?
+
+Na maioria dos casos, a captura de leads não aparece porque está pausada, fora da validade ou já foi vista naquele navegador. Confira:
+
+- **A captura está no ar:** filtre a lista por **Está no ar?** e veja a situação de cada captura.
+- **A data está dentro da validade:** com **Com datas**, a captura só aparece entre as datas escolhidas.
+- **O gatilho aconteceu:** o tempo de navegação passou, a página aberta é uma das da lista, ou o produto está no carrinho.
+- **Você já viu ou já se cadastrou:** a captura aparece uma vez por visita e some por 15 dias depois do cadastro. Para testar, use uma aba anônima.
+- **Os cupons ainda existem:** se os cupons da captura forem excluídos em [Cupons](/cashing/recursos/vendas/cupons), o cliente não recebe o prêmio.
+
+## Próximos passos
+
+- [Cupons](/cashing/recursos/vendas/cupons): crie os cupons de recompensa da captura.
+- [Automações](/cashing/recursos/pos-venda/automacoes): dê as boas-vindas a quem acabou de se cadastrar.
+- [Campanhas](/cashing/recursos/pos-venda/campanhas): fale com os leads que ainda não compraram.
+- [Perguntas frequentes sobre Avaliações, Avise-me e loja](/cashing/faq/avaliacoes-avise-me-e-loja): respostas rápidas sobre a Captura de leads.

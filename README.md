@@ -83,7 +83,7 @@ Os ícones usam os nomes do Font Awesome, como no Mintlify (`icon="store"`). Se 
 O `amplify.yml` já está pronto. Na criação do app no Amplify:
 
 1. Conecte este repositório e a branch `main`. O Amplify detecta o Next.js (SSR).
-2. Em **Environment variables**, crie `SITE_URL` com a URL pública, por exemplo `https://docs.mizui.com.br`. Ela é usada nos links absolutos do sitemap, do llms.txt e do MCP.
+2. O domínio público é `https://ajuda.mizui.com.br` (em `lib/site.ts`). Ele é usado nos links absolutos: imagem de compartilhamento, canonical, sitemap, llms.txt e MCP. Para publicar em outro domínio, crie `SITE_URL` em **Environment variables** com a URL pública.
 
 O build roda o `docs:check` antes. Um link quebrado ou uma imagem inexistente impede a publicação, e a versão anterior continua no ar.
 

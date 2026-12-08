@@ -8,6 +8,8 @@ Respuestas cortas a las dudas más comunes sobre la base de clientes de Cashing,
 
 ## Clientes
 
+Para el paso a paso completo, consulta [Base de clientes](/es/cashing/recursos/clientes/base-de-clientes).
+
 ### ¿De dónde vienen los clientes que aparecen en Cashing?
 
 Los clientes llegan a Cashing automáticamente, desde la tienda integrada y desde las herramientas que recopilan contactos, o entran por importación y registro manual. Para saber por dónde llegó cada registro, mira la columna **Origen** en **Clientes › Todos los clientes**:
@@ -26,7 +28,7 @@ Usa la búsqueda **Buscar por cliente** en **Clientes › Todos los clientes** y
 
 - **¿De dónde vino el cliente?** (el origen del registro).
 - **Fecha de registro**, con períodos listos o fechas elegidas.
-- **Más filtros**: total gastado, perfil RFM, formulario de suscripción, campos personalizados y los demás criterios de las segmentaciones. El cliente tiene que cumplir todos los filtros elegidos.
+- **Más filtros**: total gastado, perfil RFM, formulario de suscripción, campos personalizados y los demás criterios de las segmentaciones. El cliente tiene que cumplir todos los filtros elegidos. Los criterios se describen en [Segmentaciones](/es/cashing/recursos/clientes/segmentacoes).
 
 La lista se puede ordenar por **Más recientes**, **Más antiguos**, **Mayor total gastado**, **Menor total gastado**, **Más pedidos**, **Compra más reciente**, **Nombre (A–Z)** y **Nombre (Z–A)**. Como la búsqueda, los filtros y el orden quedan en la dirección de la página, un enlace copiado abre la lista de la misma forma.
 
@@ -138,6 +140,8 @@ En **Clientes › Todos los clientes**, abre el menú **…** y haz clic en **Pe
 
 ## Campos personalizados
 
+Para el paso a paso completo, consulta [Base de clientes](/es/cashing/recursos/clientes/base-de-clientes).
+
 ### ¿Qué son los campos personalizados de clientes?
 
 Los campos personalizados guardan en cada cliente datos que el registro estándar no tiene, como talla, estilo preferido o fecha de suscripción. Estos campos aparecen en la ficha del cliente y se pueden usar como filtro de la lista de clientes, criterio de segmentación y pregunta del formulario de suscripción, además de leerse por la API. Están en **Clientes › Campos personalizados** y están disponibles en los planes con Postventa.
@@ -164,13 +168,15 @@ Al eliminar un campo personalizado, su valor se borra de todos los clientes, y l
 
 ## Segmentaciones
 
+Para el paso a paso completo, consulta [Segmentaciones](/es/cashing/recursos/clientes/segmentacoes).
+
 ### ¿Qué es una segmentación en Cashing?
 
-Una segmentación es un grupo de clientes que se usa como público de las [campañas](/es/cashing/recursos/pos-venda/campanhas) y de las [automatizaciones](/es/cashing/recursos/pos-venda/automacoes) en WhatsApp y en el correo electrónico. Está en **Clientes › Segmentaciones** y está disponible en los planes con Postventa.
+Una segmentación es un grupo de clientes que se usa como público de las [campañas](/es/cashing/recursos/pos-venda/campanhas) de WhatsApp y correo electrónico. También sirve para exportar clientes y para filtrar los paneles de métricas. Las automatizaciones no usan segmentaciones como público: entra en una automatización quien realiza su disparador, y la única relación con las segmentaciones es el disparador **Se suscribió por el formulario**, para las segmentaciones **Por el formulario del sitio**. Las segmentaciones están en **Clientes › Segmentaciones** y están disponibles en los planes con Postventa.
 
 ### ¿Qué tipos de segmentación existen?
 
-Cashing tiene cuatro tipos de segmentación, que se eligen en **Crear segmentación**:
+Cashing tiene cuatro tipos de segmentación, que se eligen en la ventana **Nueva segmentación**:
 
 | Tipo en la lista | Cómo crear | Cómo cambia la lista |
 | --- | --- | --- |
@@ -187,7 +193,7 @@ En **Clientes › Segmentaciones**, creas la segmentación y armas las condicion
 
 <Steps>
   <Step title="Elegir Por criterios">
-    En **Clientes › Segmentaciones**, haz clic en **Crear segmentación** y elige **Por criterios** o uno de los modelos listos.
+    En **Clientes › Segmentaciones**, haz clic en **Registrar** (o en **Crear segmentación**, si la lista está vacía). En la ventana **Nueva segmentación**, elige **Por criterios** o uno de los modelos listos.
   </Step>
   <Step title="Ponerle un nombre">
     Completa **Nombre de la segmentación** (nombre interno, hasta 255 caracteres) y, si quieres, la **Descripción**.
@@ -195,8 +201,8 @@ En **Clientes › Segmentaciones**, creas la segmentación y armas las condicion
   <Step title="Agregar las condiciones">
     Haz clic en **Agregar condición**, elige el criterio e indica el valor. Se necesita al menos una condición. Mientras armas las condiciones, la pantalla muestra cuántos clientes entran hoy.
   </Step>
-  <Step title="Guardar">
-    Guarda la segmentación. La lista se calcula al instante y pasa a actualizarse sola.
+  <Step title="Crear la segmentación">
+    Haz clic en **Crear segmentación**. La lista se calcula al instante y pasa a actualizarse sola.
   </Step>
 </Steps>
 
@@ -209,9 +215,9 @@ Al hacer clic en **Agregar condición**, ves los criterios separados por tema. L
 - **Productos**: categoría, producto, marca, valor del producto, stock y Avísame.
 - **Cupones**: usó cupón, tipo y valor del cupón.
 - **Cashback**: saldo de puntos, puntos por vencer, puntos por liberar, canje y total de puntos ganados.
-- **Leads**: origen y fecha de captura.
+- **Leads**: origen, fecha de captura y suscripción por el formulario.
 
-También hay criterios de **Instagram** y **Creators**. Los operadores cambian según el criterio (es / no es, mayor que, entre, en los últimos N días y otros).
+También hay criterios de **Instagram** y **Creators**. Los operadores cambian según el criterio (es / no es, mayor que, entre, en los últimos N días y otros). Consulta ejemplos de combinación en [Segmentaciones](/es/cashing/recursos/clientes/segmentacoes).
 
 ### ¿Cuál es la diferencia entre "Todas", "Cualquiera" y "O también…" en las condiciones?
 
@@ -223,7 +229,7 @@ Cashing recalcula las segmentaciones automáticas por sí solo, cada cierto tiem
 
 ### ¿Qué modelos listos de segmentación existen?
 
-En **Crear segmentación**, el bloque **O empieza con un modelo listo** trae segmentaciones con condiciones ya completadas, que puedes ajustar antes de guardar:
+En la ventana **Nueva segmentación**, el bloque **O empieza con un modelo listo** trae segmentaciones con condiciones ya completadas, que puedes ajustar antes de guardar:
 
 | Modelo | Condición inicial |
 | --- | --- |
@@ -257,11 +263,17 @@ El formulario acepta hasta 15 campos además del correo electrónico, incluidos 
 
 En el formulario de suscripción, activa **Pedir confirmación por correo (recomendado)**. La persona recibe un correo electrónico y solo entra en la lista después de hacer clic en el enlace, que vale por 7 días. Esto evita correos mal escritos y de robots, protege la reputación de tus envíos y registra que la persona pidió recibirlos. Para usar esta opción, el correo electrónico tiene que estar en el formulario y ser obligatorio. Quien pide no recibir más mensajes aparece en **Postventa › Bajas**.
 
-### ¿Cómo uso una segmentación en una campaña o automatización?
+### ¿Cómo uso una segmentación en una campaña?
 
-Elige la segmentación como público al crear la [campaña](/es/cashing/recursos/pos-venda/campanhas) o la [automatización](/es/cashing/recursos/pos-venda/automacoes) en Postventa. Recuerda que solo las segmentaciones con **Estado** activo en **Clientes › Segmentaciones** se siguen recalculando. En la segmentación **Por el formulario del sitio**, el botón **Crear bienvenida** abre directamente una automatización de bienvenida para quien entra en la lista.
+Al crear la campaña en **Postventa › Campañas**, elige **Clientes** en el paso **Público** y selecciona la segmentación. Cashing muestra cuántas personas tiene ahora, y el público se cierra en el momento del envío, sin quien no tiene contacto para ese canal y sin quien se dio de baja. Si la segmentación todavía no existe, usa **Crear segmentación** en la propia campaña. Recuerda que solo las segmentaciones con **Estado** activo en **Clientes › Segmentaciones** se siguen recalculando. Consulta el paso a paso en [Campañas](/es/cashing/recursos/pos-venda/campanhas).
+
+### ¿Se puede usar una segmentación en una automatización?
+
+Solo con el disparador **Se suscribió por el formulario**, en las segmentaciones **Por el formulario del sitio**. Las automatizaciones no tienen una segmentación como público: cada una empieza por un disparador, y entra en ella quien realiza ese disparador. El disparador **Se suscribió por el formulario** se activa para quien entra en la lista de una segmentación por formulario. Para armarlo, usa el botón **Crear bienvenida** de la segmentación, que abre el modelo listo de bienvenida con el disparador ya apuntando a esa lista. Consulta los disparadores en [Automatizaciones](/es/cashing/recursos/pos-venda/automacoes).
 
 ## Matriz RFM
+
+Para el paso a paso completo, consulta [Métricas: visión general](/es/cashing/recursos/metricas/visao-geral).
 
 ### ¿Qué es la Matriz RFM de Cashing?
 
@@ -298,9 +310,11 @@ La Matriz RFM aparece en cuanto los pedidos de la tienda se sincronizan y los cl
 
 ### ¿Cómo envío una campaña a un perfil de la Matriz RFM?
 
-En **Métricas › Matriz RFM**, haz clic en el perfil y usa **Crear campaña** o **Crear automatización**. La ventana del perfil también muestra **Quién está aquí**, con búsqueda por nombre, correo electrónico o teléfono. Otra opción es crear una segmentación en **Clientes › Segmentaciones** con el criterio **Perfil RFM**, que se puede combinar con otras condiciones.
+Crea una segmentación en **Clientes › Segmentaciones** con el criterio **Perfil RFM** y elige esa segmentación en el paso **Público** de la campaña. El criterio se puede combinar con otras condiciones, y la segmentación sigue sola a quien entra y sale del perfil. En **Métricas › Matriz RFM**, la ventana de cada perfil muestra **Quién está aquí**, con búsqueda por nombre, correo electrónico o teléfono, y los atajos **Crear campaña** y **Crear automatización**, que abren la creación en blanco, sin el perfil ya elegido. Consulta cómo armar la segmentación en [Segmentaciones](/es/cashing/recursos/clientes/segmentacoes).
 
 ## Métricas
+
+Para el paso a paso completo, consulta [Métricas: visión general](/es/cashing/recursos/metricas/visao-geral).
 
 ### ¿Qué muestra la Visión general de las métricas?
 

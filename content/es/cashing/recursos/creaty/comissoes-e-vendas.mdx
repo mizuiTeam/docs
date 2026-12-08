@@ -1,0 +1,190 @@
+---
+title: "Comisiones y ventas en Creaty"
+description: "Cómo Creaty atribuye cada venta a una creator por enlace o cupón, cómo configurar comisiones, niveles y excepciones y seguir la venta hasta el pago."
+---
+
+En **Creaty**, el programa de creators de Cashing, cada creator difunde la tienda con sus propios enlaces y cupones. Cuando alguien compra por ellos, la venta queda a nombre de la creator, la comisión queda en análisis durante el plazo de devolución y, una vez aprobada, pasa al saldo del próximo pago. Esta página muestra cada etapa de ese camino y dónde configurarla en el panel.
+
+Para ver el programa completo, desde el registro de las creators hasta el pago, empieza por la [visión general de Creaty](/es/cashing/recursos/creaty/visao-geral).
+
+## Enlaces de difusión de las creators
+
+Las creators generan los enlaces de difusión en la app Creaty: enlace de la tienda, de productos o de campañas. Cada enlace indica el canal en el que se difundió (Vitrina, Stories, Posts, TikTok, Direct, WhatsApp, Telegram, Anuncio, Código QR o Enlace copiado), y ese canal aparece en cada venta.
+
+Para ver los enlaces de una creator, con los clics y las ventas de cada uno, abre su ficha en **Creaty › Creadoras › Creadoras**, pestaña **Datos**, en el bloque **Enlaces de difusión**.
+
+El destino de los enlaces está en **Creaty › Configuración**, pestaña **Reglas**, en **Destino de los enlaces**. De forma predeterminada, el enlace lleva a la tienda o a la vitrina de la creator. Puedes cambiar el destino por una página tuya, una landing page o una red social (la dirección empieza con `https://`) y usar variables como el @ de la creator, su nombre y el cupón activo.
+
+<Warning>
+  Si desactivas **Enviar seguimiento** en el destino de los enlaces, los clics se siguen contando, pero la venta por ese enlace solo se atribuye a la creator si el cliente usa su cupón.
+</Warning>
+
+## Cupón principal de cada creator
+
+Cada creator aprobada en Creaty recibe al instante un cupón principal, creado directamente en la tienda. El descuento de ese cupón viene de la regla de comisión en la que está la creator, como muestra la sección "Reglas y niveles de comisión" de esta página.
+
+La política de los códigos está en **Creaty › Programa › Cupones**, en el botón **Cambiar política**:
+
+- **Las creadoras personalizan el código** desactivado: el código sale listo, con el nombre de la creator, y nadie lo cambia.
+- **Las creadoras personalizan el código** activado: cada creator elige su código dentro de las reglas de **Parte fija del código** (al principio o al final) y de tamaño mínimo y máximo. En **Revisión del código nuevo**, elige **Reviso cada código** o **Vale al instante**.
+
+En **Más opciones**, defines cada cuántos días la creator puede cambiar de código, por cuántos días el código sigue valiendo (y pagándole a la creator) cuando sale del programa o desactiva el cupón y cuántos cupones extra puede crear. Al cambiar de código, el código anterior sigue valiendo siempre.
+
+Con revisión manual, los códigos que piden las creators aparecen en la pestaña **Para revisar**, con la indicación de si siguen o no la política. Al rechazar, escribes el motivo, que la creator ve en la app.
+
+En la pestaña **Todos los cupones**, cada cupón aparece con usos, ventas y estado: **Activo**, **En período de gracia** (la creator salió, pero el código todavía vale) o **Desactivado**.
+
+## Cupones de la marca y cupones de campaña
+
+Además del cupón principal, las creators de Creaty pueden difundir cupones extra:
+
+- **Cupones de la marca**: se crean en **Creaty › Programa › Cupones**, pestaña **Cupones de la marca**, con **Crear cupón**. El descuento puede ser envío gratis, porcentaje (de 1% a 90%) o valor fijo (de R$ 1,00 a R$ 500,00). En **Para quién**, elige **Todas las creadoras** o **Desde un nivel**. Sin fecha en **Vale hasta**, el cupón vale hasta que lo elimines. Cada creator recibe el cupón en la app, con su código.
+- **Cupones de campaña**: cuando una campaña tiene **Cupón de la campaña**, cada creator inscrita recibe un código con el prefijo de la campaña, por ejemplo VERAOANA. Consulta [Campañas y desafíos](/es/cashing/recursos/creaty/campanhas-e-desafios).
+
+Al eliminar un cupón de la marca, sale de la app de las creators y deja de valer en la tienda. Las ventas ya hechas con él no cambian.
+
+<Note>
+  Creaty solo crea cupones cuando la tienda está integrada a Cashing o conectada por la API. Sin esa conexión, la pantalla de Cupones muestra el aviso "Conecta tu tienda o tu sistema para crear cupones por Creaty", y las ventas se siguen atribuyendo por los enlaces. Revisa las plataformas en [Compatibilidad](/es/cashing/integracoes/compatibilidade).
+</Note>
+
+## Pasar a una creator un cupón que la tienda ya tiene
+
+Un cupón que ya existe en la tienda puede pasar a contar para una creator de Creaty. Las próximas ventas con él quedan a su nombre.
+
+<Steps>
+  <Step title="Abrir la ficha de la creator">
+    En **Creaty › Creadoras › Creadoras**, abre la creator y ve a la pestaña **Cupones**.
+  </Step>
+  <Step title="Elegir un cupón de la tienda">
+    Haz clic en **Agregar cupón** y elige **Usar un cupón que la tienda ya tiene**. Para crear un código solo para ella, elige **Crear un cupón nuevo**.
+  </Step>
+  <Step title="Confirmar el cupón">
+    Selecciona el cupón y haz clic en **Usar cupón**. La creator empieza a ver el cupón en la app.
+  </Step>
+</Steps>
+
+Los cupones que no se pueden pasar aparecen atenuados, con el motivo: cupón que ya es de otra creator, cupón de reseña, cashback o automatización, cupón del sistema propio de la tienda, cupón desactivado o que todavía no llegó a la tienda.
+
+## ¿De quién es la venta en Creaty?
+
+La venta es de la creator cuando el comprador usa su cupón o compra dentro del **plazo del link** después de hacer clic en su enlace. Cuando hay cupón y enlace de creators diferentes, la venta es de quien tiene el cupón. Sin cupón, vale el último clic dentro del plazo del link.
+
+Las reglas de atribución están en **Creaty › Configuración**, pestaña **Reglas**, en **De quién es la venta**:
+
+- **Plazo del link**: de 1 a 90 días después del clic.
+- **Plazo de devolución**: de 0 a 60 días. Es el tiempo en que la comisión queda en análisis.
+- **Compra de la propia creator**: con la regla desactivada, las compras de la creator con su propio cupón o enlace no pagan comisión. Creaty identifica la compra propia cuando el correo electrónico del pedido es el de la creator o cuando el CPF del pedido es igual a su clave PIX (CPF).
+
+La pantalla de Configuración muestra **El camino de una venta**, con las reglas actuales del clic al pago. Al abrir un pedido en **Creaty › Ventas › Ventas**, el bloque **De quién es la venta** muestra si llegó por el cupón o por el enlace.
+
+## Reglas y niveles de comisión
+
+La comisión de Creaty se define en **Creaty › Programa › Comisiones**, pestaña **Reglas**. Cada creator está en una regla, y cada regla define:
+
+- **Cuánto gana**: porcentaje de cada venta, valor fijo por venta, valor fijo por mes o una combinación de esas formas.
+- **Cupón de las creadoras**: el descuento del cupón de cada creator de la regla (sin descuento, porcentaje de 1% a 90%, valor o envío gratis).
+- **Etiquetas**: etiquetas que la creator recibe al entrar en la regla y pierde al salir.
+
+Toda creator aprobada empieza en la regla estándar. Las reglas del tipo **Quien alcanza una meta** son los niveles del programa: la creator sube cuando alcanza la meta y baja al final del día en que queda por debajo, y el nombre de la regla aparece en la app como su nivel. Las reglas del tipo **Solo quien yo elija** sirven para acuerdos especiales: la tienda pone a la creator en ellas desde su ficha, con **Cambiar nivel o regla**, y queda fuera de ligas, desafíos y rankings.
+
+En **Configurar metas**, elige qué cuenta la meta (**Pedidos** o **Ingresos**) y la **Ventana de la meta** (30, 60, 90 o 180 días). En el mismo lugar, **Valor fijo solo en pedidos desde** hace que el valor fijo por venta valga solo a partir de un valor de pedido; con R$ 0,00, vale en todo pedido.
+
+Los cambios en la comisión valen solo para las ventas nuevas. Las ventas ya hechas no cambian. La creación de las reglas al inicio del programa está en [Crear el programa](/es/cashing/recursos/creaty/criar-programa).
+
+<Note>
+  En la pestaña **Cupones**, el bloque **Cupón principal por nivel** muestra el descuento que la app exhibe en el cupón principal de cada nivel. El cupón en la tienda mantiene el descuento con el que fue creado.
+</Note>
+
+## Comisión diferente por producto o por creator
+
+Creaty permite salir de la regla del nivel en dos casos, en **Creaty › Programa › Comisiones**:
+
+- **Excepciones por producto**: un producto paga una comisión propia para toda creator, como porcentaje de cada artículo o valor fijo por unidad. Úsala para pagar más en un lanzamiento o menos en un producto de margen bajo. Créala en **Nueva excepción**.
+- **Comisiones especiales**: una comisión solo para una creator, en lugar de su regla, con fecha de fin opcional y motivo. Créala en **Nueva comisión especial**. En la ficha de la creator, esta opción aparece como **Regla fija**.
+
+Cuando las reglas se cruzan en una venta, la comisión especial de la creator gana sobre la excepción del producto, que gana sobre la regla del nivel. Al borrar una excepción o terminar una comisión especial, las ventas nuevas vuelven a la regla, y las ventas ya hechas no cambian.
+
+## Bono de campaña y comisión extra de desafío
+
+Dos situaciones aumentan la comisión de una venta en Creaty durante un tiempo:
+
+- **Bono de la campaña**: mientras la campaña está vigente, los productos con bono pagan más a las creators inscritas, nunca menos que la base del nivel. Cuando la campaña termina, el bono deja de valer para las ventas nuevas, y las ventas ya hechas mantienen el bono.
+- **Comisión extra**: premio de desafío que suma algunos puntos porcentuales a la comisión de la creator durante algunos días.
+
+Al abrir el pedido en **Creaty › Ventas › Ventas**, la pantalla muestra el origen de la comisión de cada artículo (**Nivel**, **Comisión especial**, **Regla del producto** o **Bono de la campaña**) e indica cuándo hay un premio de desafío sumado.
+
+<Note>
+  Las tiendas que venden suscripciones por un sistema propio conectado a Creaty (sin tienda integrada) también ven **En suscripciones, la comisión es**: **Por venta** (solo en el primer cobro) o **Recurrente** (también en las renovaciones, de 2 a 120 cobros, o mientras dure la suscripción).
+</Note>
+
+## ¿Sobre qué valor se calcula la comisión de Creaty?
+
+La comisión de Creaty se calcula artículo por artículo sobre el valor de los productos ya con descuento, sin envío. Los regalos y los productos fuera de la comisión no entran en la base.
+
+Al abrir un pedido en **Creaty › Ventas › Ventas**, el bloque **Lo que la creadora gana en cada ítem** muestra la comisión de cada producto y, si lo hay, el **Valor fijo del pedido**. El panel nunca muestra el nombre ni el contacto del comprador, solo el estado desde donde compró.
+
+## ¿Por qué la comisión de Creaty está "En análisis"?
+
+La comisión queda **En análisis** durante el plazo de devolución definido por la tienda y se aprueba sola si el pedido no se cancela en ese plazo. Una vez aprobada, entra en el saldo del próximo pago de la creator.
+
+El plazo de devolución (de 0 a 60 días) está en **Creaty › Configuración**, pestaña **Reglas**. Con plazo cero, la comisión se aprueba justo después de la compra. Al abrir el pedido en **Creaty › Ventas › Ventas**, la pantalla muestra la fecha prevista de aprobación.
+
+Para aprobar antes de que termine el plazo, abre el pedido y haz clic en **Aprobar ahora**. La comisión se aprueba al instante y entra en el próximo pago.
+
+## ¿Cuáles son los estados de una venta en Creaty?
+
+Una venta de las creators puede estar en cuatro estados, que se muestran en **Creaty › Ventas › Ventas**:
+
+- **En análisis**: dentro del plazo de devolución.
+- **Aprobada**: pasó el plazo (o se aprobó antes) y entra en el próximo pago.
+- **Pagada**: ya se le pagó a la creator.
+- **Cancelada**: ya no genera comisión.
+
+La **Línea de tiempo** del pedido muestra cada paso: **Pedido realizado**, **Comisión aprobada** y **Pagada a la creadora**, o **Cancelada**.
+
+## ¿Qué pasa con la comisión cuando el pedido se cancela o se devuelve?
+
+Cuando el pedido se cancela en la tienda, la comisión de la creator se cancela automáticamente, siempre que todavía no se haya pagado. Una comisión que ya entró en un pago no se modifica.
+
+Para una devolución hecha fuera de la tienda, una sospecha de fraude o una compra de la propia creator que pasó desapercibida, cancela la comisión desde el panel:
+
+<Steps>
+  <Step title="Abrir el pedido">
+    En **Creaty › Ventas › Ventas**, busca el pedido por número, cupón, nombre o correo electrónico de la creator y ábrelo.
+  </Step>
+  <Step title="Cancelar la comisión">
+    Haz clic en **Cancelar comisión**.
+  </Step>
+  <Step title="Elegir el motivo">
+    Elige el motivo (**Sospecha de fraude**, **Compra de la propia creadora**, **Devolución fuera de la tienda** u **Otro motivo**), escribe un detalle si quieres y confirma.
+  </Step>
+</Steps>
+
+La creator deja de recibir por ese pedido, y el pedido en la tienda no cambia.
+
+## Seguir las ventas de las creators
+
+Todas las ventas que vinieron de las creators están en **Creaty › Ventas › Ventas**. Arriba, la pantalla muestra los ingresos (sin las canceladas), los pedidos válidos, la comisión, el ticket promedio y las canceladas del período. La lista se puede filtrar por **Estado de la venta**, **Cómo llegó** (cupón o enlace), **Dónde se difundió** (el canal del enlace) y **Campaña**, y exportar con **Exportar**.
+
+Otros lugares para seguir las ventas en Creaty:
+
+- **Creaty › Ventas › Métricas**: visión general, canales, productos, público, adquisición y niveles del programa.
+- **Creaty › Ventas › Rankings**: quién vendió más por ingresos, pedidos, conversión y otras métricas.
+- Ficha de la creator, pestaña **Ventas**: las ventas solo de esa creator.
+
+## Próximos pasos
+
+<CardGroup cols={2}>
+  <Card title="Pagos" href="/es/cashing/recursos/creaty/pagamentos">
+    Cómo las comisiones aprobadas se convierten en saldo y cómo pagarles a las creators.
+  </Card>
+  <Card title="Creators" href="/es/cashing/recursos/creaty/creators">
+    Invitar, aprobar, pausar y gestionar a las creators del programa.
+  </Card>
+  <Card title="Campañas y desafíos" href="/es/cashing/recursos/creaty/campanhas-e-desafios">
+    Bonos por producto, desafíos con premio, puntos y muestras.
+  </Card>
+  <Card title="Preguntas frecuentes" href="/es/cashing/faq/creaty-e-creators">
+    Respuestas rápidas sobre Creaty y Creators.
+  </Card>
+</CardGroup>

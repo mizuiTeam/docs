@@ -7,8 +7,8 @@ frontend:
         - npm ci
     build:
       commands:
-        # SITE_URL (ex.: https://docs.mizui.com.br) é configurada nas variáveis de ambiente
-        # do Amplify. Ela é gravada aqui para também chegar ao runtime SSR (rota /mcp).
+        # SITE_URL é opcional (padrão: https://ajuda.mizui.com.br, em lib/site.ts). Se definida nas
+        # variáveis de ambiente do Amplify, é gravada aqui para também chegar ao runtime SSR (rota /mcp).
         - if [ -n "$SITE_URL" ]; then echo "SITE_URL=$SITE_URL" >> .env.production; fi
         - npm run build
   artifacts:

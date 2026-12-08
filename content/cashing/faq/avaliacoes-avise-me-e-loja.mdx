@@ -8,6 +8,8 @@ Respostas rápidas sobre as ferramentas do Cashing que aparecem na loja para con
 
 ## Avaliações
 
+Para o passo a passo completo, veja [Avaliações e Depoimentos](/cashing/recursos/vendas/avaliacoes).
+
 ### Onde ficam as Avaliações no Cashing?
 
 As Avaliações ficam em **Conversão › Avaliações**. A tela tem duas abas: **Avaliações** (as opiniões recebidas, para aprovar e organizar) e **Pedidos de avaliação** (os e-mails que pedem a avaliação depois de cada compra). No botão **⋯**, no topo da tela, ficam **Importar avaliações**, **Configurações**, **Personalizar** e **Características**.
@@ -160,6 +162,8 @@ Sim. Em **Conversão › Avaliações › Configurações**, ligue **Mascarar no
 
 ## Avise-me
 
+Para o passo a passo completo, veja [Avise-me](/cashing/recursos/vendas/avise-me).
+
 ### Como funciona o Avise-me?
 
 O Avise-me mostra um botão nos produtos esgotados para o cliente deixar o contato e receber um e-mail quando o produto voltar ao estoque. O botão aparece logo abaixo do botão de comprar, na página do produto, e também nos cartões da vitrine quando todas as variações do produto estão sem estoque. O cliente informa nome e e-mail e, se você pedir, o WhatsApp.
@@ -208,6 +212,8 @@ Não. O aviso sai assim que a variação volta a ter estoque, sem exigir uma qua
 
 ## Captura de leads
 
+Para o passo a passo completo, veja [Captura de leads](/cashing/recursos/vendas/captura-de-leads).
+
 ### O que é a Captura de leads?
 
 A Captura de leads mostra um widget na loja que troca um cupom de desconto pelo contato do visitante. Você cria em **Conversão › Captura de leads** e escolhe entre cinco formatos:
@@ -220,30 +226,40 @@ A Captura de leads mostra um widget na loja que troca um cupom de desconto pelo 
 
 ### Como crio uma captura de leads?
 
-Em **Conversão › Captura de leads**, clique em **Cadastrar**, dê um nome, escolha o formato e os cupons de recompensa. Os cupons vêm de [Cupons](/cashing/recursos/vendas/cupons), então crie-os antes. Depois, defina **Quando aparece**, o texto do convite, os dados pedidos, a **Validade** e as cores, e clique em **Criar captura**.
+Em **Conversão › Captura de leads**, clique em **Cadastrar**, dê um nome, escolha o formato e os cupons de recompensa. Os cupons vêm de [Cupons](/cashing/recursos/vendas/cupons), então crie-os antes. Depois, defina **Quando aparece**, os dados pedidos, a **Validade** e as cores, e clique em **Criar captura**. No **Pop-up de cupom** e no **Cupom lateral**, escreva também o **Texto do convite**, de até 255 caracteres.
 
 ### Quando o widget de captura aparece para o cliente?
 
 Você escolhe em **Quando aparece**:
 
-- **Depois de um tempo:** depois de 1 a 120 segundos de navegação na loja.
-- **Em páginas escolhidas:** só nas páginas que você informar.
-- **Ao comprar:** quando o cliente compra qualquer produto, produtos escolhidos ou produtos de categorias escolhidas.
-- **Ao tentar sair:** quando o cliente vai fechar a loja.
+- **Depois de um tempo:** depois de 1 a 120 segundos de navegação na loja (o padrão é 10 segundos).
+- **Em páginas escolhidas:** só nas páginas que você informar, com o endereço completo, igual ao do navegador.
+- **Ao comprar:** quando o cliente coloca um produto no carrinho, antes de fechar o pedido. Em **Em quais compras?**, escolha **Qualquer produto** ou **Produtos escolhidos**.
+- **Ao tentar sair:** quando o cliente vai fechar a loja. Esse gatilho funciona melhor no computador, porque percebe a saída pelo movimento do mouse.
+
+Em cada visita, o cliente vê a mesma captura no máximo uma vez.
 
 ### Que dados a captura de leads pede ao cliente?
 
-A captura pede nome e e-mail. Você pode ligar também **Pedir telefone**, para falar com o cliente pelo WhatsApp ou SMS, e **Pedir data de nascimento**, para campanhas de aniversário.
+A captura pede nome e e-mail. Você pode ligar também **Pedir telefone**, para falar com o cliente pelo WhatsApp ou SMS, e **Pedir data de nascimento**, para campanhas de aniversário. Para liberar o cupom, o cliente precisa marcar a opção de receber ofertas por e-mail ou WhatsApp.
 
 ### Para onde vão os leads capturados?
 
-Os leads entram nos seus clientes, em **Clientes › Todos clientes**, com a origem **Captura de leads**. Eles continuam lá mesmo se você excluir a captura. Você usa esses contatos em segmentações, [Campanhas](/cashing/recursos/pos-venda/campanhas) e [Automações](/cashing/recursos/pos-venda/automacoes): o gatilho **Contato capturado** e o modelo **Cupom de boas-vindas** atendem quem acabou de se cadastrar.
+Os leads entram nos seus clientes, em **Clientes › Todos clientes**, e os contatos novos ganham a origem **Captura de leads**. Se o e-mail já é de um cliente da loja, o Cashing só completa os dados que faltam, sem trocar o nome, o telefone nem a origem que ele já tinha. Os leads continuam nos seus clientes mesmo se você excluir a captura. Você usa esses contatos em segmentações, [Campanhas](/cashing/recursos/pos-venda/campanhas) e [Automações](/cashing/recursos/pos-venda/automacoes): o gatilho **Contato capturado** e o modelo **Cupom de boas-vindas** atendem quem acabou de se cadastrar.
 
 ### Por que a captura de leads não aparece na loja?
 
-Confira se a captura está ativa na lista (filtro **Está no ar?**), se a data de hoje está dentro da **Validade** e se o gatilho escolhido aconteceu (o tempo, a página ou a compra). Confira também se os cupons da captura ainda existem em [Cupons](/cashing/recursos/vendas/cupons): sem cupom disponível, o cliente não recebe o prêmio.
+Na maioria dos casos, a captura está pausada, fora da validade ou já foi vista naquele navegador. Confira:
+
+- **A captura está no ar:** filtre a lista por **Está no ar?** e veja a situação dela.
+- **A data está dentro da Validade:** com **Com datas**, a captura só aparece entre as datas escolhidas.
+- **O gatilho aconteceu:** o tempo de navegação passou, a página aberta é uma das da lista ou o produto está no carrinho.
+- **Você já viu ou já se cadastrou:** a captura aparece uma vez por visita e fica 15 dias sem aparecer depois que o visitante envia os dados. Para testar, use uma aba anônima.
+- **Os cupons ainda existem:** se os cupons da captura forem excluídos em [Cupons](/cashing/recursos/vendas/cupons), o cliente não recebe o prêmio.
 
 ## Guia de medidas
+
+Para o passo a passo completo, veja [Guia de medidas](/cashing/recursos/vendas/guia-de-medidas).
 
 ### Como crio um guia de medidas?
 
@@ -261,23 +277,23 @@ Em **Conversão › Guia de medidas**, clique em **Cadastrar** e siga três etap
     planilha**.
   </Step>
   <Step title="Definir onde vale">
-    Dê um nome ao guia e escolha em quais produtos ele vale: a loja toda,
-    produtos ou categorias. Se quiser, adicione uma dica de caimento e uma
+    Confira o **Nome do guia**, que já vem preenchido pela peça, e escolha em
+    **Em quais produtos vale?**: **Loja toda**, **Categorias** ou **Produtos**. Se quiser, adicione uma dica de caimento e uma
     imagem ou vídeo de como medir. Clique em **Criar guia**.
   </Step>
 </Steps>
 
 ### Onde o guia de medidas aparece na loja?
 
-O guia aparece na página do produto, no botão **Tabela de Medidas**, e mostra o tamanho recomendado depois que o cliente faz a escolha. A partir daí, os cartões da lista de produtos podem mostrar "Disponível no tamanho". Você liga cada lugar e escolhe a posição do botão em **Conversão › Guia de medidas › Personalizar**.
+O guia aparece na página do produto, no botão **Tabela de Medidas**. Quando a tabela mede o corpo de quem veste, o cliente usa **Qual é o meu tamanho?** e vê o tamanho recomendado; ao escolher um tamanho, a loja seleciona a variação dele. Depois disso, os cartões da lista de produtos podem mostrar "Disponível no tamanho". Você liga cada lugar e escolhe a posição do botão em **Conversão › Guia de medidas › Personalizar**.
 
 ### Por que o guia de medidas não aparece no produto?
 
-O motivo mais comum é o nome do tamanho na tabela ser diferente do nome da variação do produto na loja. O guia só aparece quando os nomes são iguais (por exemplo, "M" na tabela e "M" na variação). Use **Tamanhos da loja** na tabela para conferir e **Usar os nomes da loja** para corrigir. Confira também se o guia está ligado, se ele vale para aquele produto e se pelo menos um lugar de exibição está ligado em **Personalizar**.
+O motivo mais comum é nenhum tamanho da tabela combinar com as variações do produto na loja. O guia aparece quando pelo menos um tamanho combina, e a comparação ignora maiúsculas, acentos e complementos entre parênteses: "P" na tabela combina com "p" ou "P (36/38)" na loja. Use **Tamanhos da loja** na tabela para conferir e **Usar os nomes da loja** para corrigir. Confira também se o guia está ligado, se ele vale para aquele produto e se pelo menos um lugar de exibição está ligado em **Personalizar**.
 
 ### Posso mostrar tamanhos dos Estados Unidos e da Europa?
 
-Sim. Na etapa da tabela, ligue **Mostrar também US e EU**. Ao lado do número brasileiro, a loja mostra os tamanhos americano e europeu.
+Sim, nos guias do tipo **Calçados**. Na etapa da tabela, ligue **Mostrar também US e EU**: ao lado do número brasileiro, a loja mostra os tamanhos americano e europeu. A conversão vale para numerações de 15 a 50; tamanhos em letra, como "P", ficam sem as colunas US e EU. Nos outros tipos de peça, essa opção não aparece.
 
 ### Que imagem ou vídeo posso usar para ensinar a medir?
 
@@ -285,21 +301,23 @@ Na seção **Como medir** do guia, envie uma imagem PNG, JPG ou WebP de até 5 M
 
 ## Provador virtual
 
+Para o passo a passo completo, veja [Provador virtual](/cashing/recursos/vendas/provador-virtual).
+
 ### O que é o Provador virtual?
 
 O Provador virtual usa IA para mostrar o produto no próprio cliente, direto na página da loja: o cliente envia uma foto e vê o resultado em segundos. Ele funciona com maquiagem, acessórios, moda, moda praia, moda íntima, calçados, decoração e móveis. O Provador virtual faz parte do plano **Escala**.
 
 ### Como configuro o Provador virtual?
 
-Em **Conversão › Provador virtual**, clique em **Cadastrar**, dê um nome e escolha onde o provador aparece: **Em produtos escolhidos** ou **Em categorias da loja** (vale também para os produtos que entrarem depois nessas categorias). Escolha a **Categoria** do produto, que ajuda a IA a entender o que é e aplicar as regras certas na simulação. Em **Personalizar**, ajuste as cores, a imagem de destaque e o botão.
+Em **Conversão › Provador virtual**, clique em **Cadastrar**, dê um nome e escolha a **Categoria** do produto, que ajuda a IA a entender o que é e aplicar as regras certas na simulação. Em **Mostrar em**, escolha **Em produtos escolhidos** ou **Em categorias da loja** (vale também para os produtos que entrarem depois nessas categorias) e clique em **Criar provador**. Em **⋯ › Personalizar**, ajuste as cores, a imagem de destaque e o botão.
 
 ### Onde o botão do Provador virtual aparece?
 
-O botão aparece na página do produto, logo antes do botão de comprar. O texto padrão é "Experimente em você", e você pode mudá-lo em **Conversão › Provador virtual › Personalizar**, junto com o ícone, a largura e os cantos do botão.
+O botão aparece na página do produto, logo antes do botão de comprar. O texto padrão é "Experimente em você" ("Veja como fica" em decoração e móveis), e você pode mudá-lo em **Conversão › Provador virtual › Personalizar**, junto com o ícone, a largura e os cantos do botão.
 
 ### O Provador virtual tem limite de uso?
 
-Sim. Cada prova usa créditos do plano, e você acompanha o consumo em **Pagamentos e Planos › Limites de uso**. Quando os créditos acabam, a loja recebe um e-mail e os clientes não conseguem gerar novas provas até a renovação ou a compra de créditos adicionais.
+Sim. Cada prova gerada com sucesso usa 1 crédito do plano; fotos recusadas e falhas não gastam crédito. Você acompanha o consumo em **Pagamentos e Planos › Limites de uso**, no item **Provador virtual**. Quando os créditos acabam, a loja recebe um e-mail e os clientes não conseguem gerar novas provas até a renovação do plano ou a entrada de créditos adicionais. No teste grátis, o Provador virtual libera 3 provas.
 
 ## Personal shopper
 

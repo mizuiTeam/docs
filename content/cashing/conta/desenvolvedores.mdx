@@ -1,0 +1,202 @@
+---
+title: "Tokens de API e webhooks"
+description: "Crie tokens de API com permissões sob medida e webhooks que avisam seu ERP ou CRM quando um pedido ou cliente muda no Cashing, com assinatura e reenvio."
+---
+
+A área **Desenvolvedores** do Cashing conecta sistemas próprios, ERPs, PDVs e agentes de IA aos dados da loja. Ela fica em **Conta pessoal › Desenvolvedores**, com duas telas:
+
+- **Tokens de API**: as chaves que dão acesso à API do Cashing, com as permissões que você escolher.
+- **Webhooks**: avisos automáticos que o Cashing envia ao seu sistema quando um pedido, um cliente ou um cupom muda.
+
+As duas telas têm o botão **Documentação**, que abre a documentação para desenvolvedores em [dev.mizui.com.br](https://dev.mizui.com.br), com guias, exemplos e a referência da API e dos webhooks.
+
+## Quem tem acesso à área Desenvolvedores?
+
+A área **Desenvolvedores** do Cashing é só para o dono e os administradores da conta e faz parte dos planos com o **Pós-venda**. Membros da equipe não a veem no menu, mesmo com todas as áreas liberadas, porque quem cria tokens e webhooks consegue dar a si mesmo mais acesso do que tem. Veja os papéis em [Equipe e permissões](/cashing/conta/equipe-e-permissoes).
+
+## Criar um token de API
+
+O token de API é a chave que um sistema externo usa para ler e gravar dados da sua loja no Cashing.
+
+<Steps>
+  <Step title="Abrir os tokens de API">
+    Vá em **Conta pessoal › Desenvolvedores › Tokens de API** e clique em
+    **Criar token**.
+  </Step>
+  <Step title="Dar um nome ao token">
+    Em **Nome**, escreva algo que mostre onde o token é usado, como o nome do
+    ERP (de 2 a 80 caracteres).
+  </Step>
+  <Step title="Escolher o que a integração pode fazer">
+    Em **O que a integração pode fazer?**, escolha **Só ler**, **Ler e gravar**
+    ou **Escolher** (veja as diferenças abaixo).
+  </Step>
+  <Step title="Definir a validade">
+    Em **Por quanto tempo o token vale?**, escolha 30, 90 ou 365 dias,
+    **Escolher data** (entre amanhã e daqui a 2 anos; o token para no fim
+    desse dia) ou **Sem validade**.
+  </Step>
+  <Step title="Criar e copiar o token">
+    Clique em **Criar token** e copie o token na hora. Ele aparece uma única
+    vez, com um exemplo pronto da primeira chamada à API.
+  </Step>
+</Steps>
+
+O token vai no cabeçalho `Authorization: Bearer` de cada chamada. O endereço da API e a especificação OpenAPI aparecem no cartão **Integrar pela API**, na tela **Tokens de API**.
+
+<Warning>
+  Trate o token como uma senha. Guarde-o num cofre de segredos ou nas variáveis
+  de ambiente da integração, nunca em código público, planilhas ou mensagens.
+  Prefira um prazo de validade: um token esquecido continua abrindo a conta.
+</Warning>
+
+## Quais permissões um token de API pode ter?
+
+O token do Cashing pode ter três níveis de acesso, escolhidos em **O que a integração pode fazer?**:
+
+| Opção | O que o token faz |
+| --- | --- |
+| **Só ler** | Consulta clientes, pedidos, produtos, cupons, propriedades, segmentos, campanhas, automações, indicadores, webhooks e o Creaty. Não muda nada. |
+| **Ler e gravar** | Também cria e atualiza dados: clientes, pedidos, eventos, produtos, cupons, propriedades, segmentos, rascunhos de campanha e de automação, webhooks e configuração do Creaty. Nunca envia mensagens aos clientes. |
+| **Escolher** | Você marca permissão por permissão, inclusive as sensíveis. |
+
+As permissões são agrupadas por assunto: Clientes, Pedidos, Eventos, Propriedades, Segmentos, Campanhas, Automações, Indicadores, Webhooks, Conversas, Cupons, Produtos e Creators.
+
+O token respeita o plano da loja no momento de cada chamada: se o plano deixar de incluir um recurso, as chamadas a esse recurso param de funcionar, mesmo que o token tenha a permissão.
+
+## Um token pode enviar mensagens aos meus clientes?
+
+Só se você marcar essas permissões uma a uma, na opção **Escolher**. **Só ler** e **Ler e gravar** nunca incluem as permissões sensíveis, que aparecem marcadas como **Envia mensagens**:
+
+- **Disparar campanhas**: publica rascunhos de campanha, enviando mensagens reais aos clientes.
+- **Ativar automações**: liga e desliga automações, que passam a enviar mensagens reais.
+- **Ler conversas**: busca as mensagens trocadas com os clientes no WhatsApp e no Instagram.
+
+Com qualquer uma delas marcada, o Cashing mostra o aviso **Este token tem permissões sensíveis**, e cada uso fica registrado na auditoria da conta.
+
+## Acompanhar o que um token fez
+
+Na lista de **Conta pessoal › Desenvolvedores › Tokens de API**, cada token mostra a situação (**Ativo**, **Expirado** ou **Revogado**), as permissões, o último uso e a validade.
+
+- **Ver permissões** abre o detalhe do token.
+- **Ver atividade** mostra tudo o que o token criou, alterou, enviou ou excluiu na conta, do mais recente ao mais antigo, com o resultado de cada ação. Consultas não aparecem nessa lista.
+
+Tokens revogados e expirados continuam na lista, só para consulta.
+
+## Revogar um token de API
+
+Revogue o token quando a integração deixar de ser usada, quando o token vazar ou quando ele se perder. Na lista de **Tokens de API**, abra o menu do token, use **Revogar** e confirme. O token para de funcionar na hora, e as integrações que o usavam perdem o acesso. Não dá para desfazer: para reconectar, crie um token novo.
+
+## Perdi o token de API. Como recupero?
+
+O token de API do Cashing não pode ser recuperado: o Cashing guarda só uma impressão do token e não consegue mostrá-lo de novo. Revogue o token perdido em **Conta pessoal › Desenvolvedores › Tokens de API** e crie outro.
+
+## Apps de IA conectados à conta
+
+O topo da tela **Tokens de API** tem o cartão **Converse com a sua loja pela IA**. Pelo botão **Adicionar IA**, você escolhe a IA que usa (Claude, ChatGPT, Claude Code, Codex, Gemini CLI, Cursor, VS Code ou Grok) e segue o passo a passo, que leva cerca de 2 minutos. O mesmo catálogo está em **Aplicativos › Assistentes de IA**.
+
+Cada pessoa conecta o próprio app e escolhe o que ele pode fazer, e o app nunca faz mais do que a equipe dessa pessoa faz no painel. Os apps conectados aparecem na lista de tokens como **Aplicativo conectado**, com quem conectou. O administrador acompanha a atividade de cada um e desliga o acesso com **Revogar**.
+
+## Criar um webhook
+
+O webhook avisa o seu sistema na hora em que algo muda na loja, sem que ele precise consultar a API o tempo todo.
+
+<Steps>
+  <Step title="Abrir os webhooks">
+    Vá em **Conta pessoal › Desenvolvedores › Webhooks** e clique em **Criar
+    webhook**.
+  </Step>
+  <Step title="Escolher o evento">
+    Em **Quando avisar?**, escolha o evento que dispara o aviso (veja a lista
+    abaixo). Cada webhook tem um evento; para receber vários, crie um webhook
+    para cada um.
+  </Step>
+  <Step title="Informar o endereço de destino">
+    Em **Endereço de destino**, informe o endereço do sistema que vai receber
+    o aviso. Ele precisa começar com https://, ter no máximo 500 caracteres,
+    ser público na internet e responder em até 10 segundos.
+  </Step>
+  <Step title="Criar e copiar o segredo">
+    Clique em **Criar webhook** e copie o **Segredo de assinatura**. Ele
+    aparece uma única vez e serve para o seu sistema conferir que o aviso veio
+    do Cashing.
+  </Step>
+  <Step title="Testar o endereço">
+    Na lista de webhooks, use **Enviar teste** para conferir se o seu sistema
+    recebe o aviso. O Cashing mostra o código HTTP e o tempo da resposta.
+  </Step>
+</Steps>
+
+A conta pode ter até 50 webhooks, e não dá para repetir o mesmo evento para o mesmo endereço.
+
+## Quais eventos de webhook o Cashing envia?
+
+O Cashing envia webhooks de pedidos, clientes, cupons de creators e creators:
+
+| Evento | Quando é enviado |
+| --- | --- |
+| **Pedido criado** | Um pedido novo entrou, de qualquer origem. |
+| **Pedido pago** | O pagamento do pedido foi aprovado. |
+| **Pedido enviado** | O pedido saiu para entrega. |
+| **Pedido entregue** | O pedido chegou ao cliente (inclui a retirada na loja). |
+| **Pedido cancelado** | O pedido foi cancelado. |
+| **Pedido atualizado** | Qualquer mudança no pedido: status, pagamento, entrega, cliente ou nota. |
+| **Cliente criado** | Um cliente novo foi cadastrado, por qualquer canal. |
+| **Cliente atualizado** | Um dado do cliente ou uma propriedade personalizada mudou. |
+| **Cupom criado** | O Creaty criou o cupom de um creator. |
+| **Cupom alterado** | Um cupom de creator mudou ou foi ativado ou desativado. |
+| **Cupom removido** | Um cupom de creator foi removido. |
+| **Parceiro atualizado** | Um creator entrou no programa ou mudou de perfil, tag ou cupom. |
+| **Parceiro removido** | Um creator saiu do programa. |
+
+Os eventos de marco (pedido criado, pago, enviado, entregue e cancelado, e cliente criado) avisam uma vez por pedido ou cliente. Os de atualização e remoção avisam a cada mudança.
+
+## Como o sistema confere a assinatura do webhook?
+
+Cada aviso do Cashing é um POST com o pedido, o cliente ou o recurso em JSON, no mesmo formato da API, e traz o cabeçalho `X-Cashing-Hmac-Sha256`. Esse cabeçalho é o HMAC-SHA256 do corpo da requisição, calculado com o **Segredo de assinatura** e codificado em base64.
+
+Para conferir, o seu sistema calcula o mesmo HMAC sobre o corpo recebido, sem alterá-lo, e compara com o cabeçalho. Se não bater, o aviso deve ser recusado. Na tela do segredo, logo depois de criar o webhook, o bloco **Conferir a assinatura** tem exemplos prontos em PHP e Node.js.
+
+Os avisos também trazem o cabeçalho `X-Cashing-Webhook-Id`, um identificador único de cada aviso, que ajuda o seu sistema a ignorar um aviso repetido, e `X-Cashing-Topic`, com o evento.
+
+## Perdi o segredo de assinatura do webhook. O que faço?
+
+Exclua o webhook e crie outro. Por segurança, o Cashing não mostra o segredo de novo depois da criação, e sem ele o seu sistema não consegue conferir os avisos.
+
+## Como funcionam as novas tentativas de um webhook?
+
+Quando o seu sistema não responde com um código 2xx em até 10 segundos, o Cashing tenta entregar o aviso de novo mais 7 vezes, com intervalos crescentes (de 1 minuto a 4 horas), ao longo de quase 8 horas. Os envios de teste não são repetidos.
+
+O webhook é pausado sozinho em dois casos:
+
+- **Pausado por falhas**: 10 avisos seguidos esgotaram as tentativas sem sucesso.
+- **Pausado: endpoint removido**: o endereço respondeu com o código 410, dizendo que não existe mais.
+
+Para voltar a receber, corrija o sistema de destino, confira com **Enviar teste** e clique em **Ativar**. Você também pode usar **Pausar** a qualquer momento; enquanto o webhook está pausado, nenhum aviso sai.
+
+## Ver o histórico e reenviar um aviso
+
+Em **Conta pessoal › Desenvolvedores › Webhooks**, clique em **Ver histórico** no webhook. O **Histórico de avisos** mostra os avisos dos últimos 30 dias, com a situação (**Aguardando**, **Enviando**, **Entregue** ou **Falhou**), o número de tentativas, a próxima tentativa e o conteúdo enviado.
+
+Filtre por **Com falha** para achar os problemas e use **Reenviar** no aviso: ele é enviado de novo, com o conteúdo original.
+
+## Excluir um webhook
+
+Na lista de **Webhooks**, abra o menu do webhook, use **Excluir** e confirme. Os avisos para aquele endereço param na hora e o histórico é apagado. A ação não pode ser desfeita.
+
+## Próximos passos
+
+<CardGroup cols={2}>
+  <Card title="Equipe e permissões" icon="users" href="/cashing/conta/equipe-e-permissoes">
+    Quem é administrador e pode usar a área Desenvolvedores.
+  </Card>
+  <Card title="Planos e cobrança" icon="credit-card" href="/cashing/planos-e-cobranca">
+    Os planos com o Pós-venda, que liberam a área Desenvolvedores.
+  </Card>
+  <Card title="Bling" icon="plug" href="/cashing/integracoes/bling">
+    Integração pronta com o ERP, sem token nem webhook.
+  </Card>
+  <Card title="Perguntas frequentes" icon="circle-question" href="/cashing/faq/integracoes-e-aplicativos">
+    Respostas diretas sobre integrações, tokens e webhooks.
+  </Card>
+</CardGroup>

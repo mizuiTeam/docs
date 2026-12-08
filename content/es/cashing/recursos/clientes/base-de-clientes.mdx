@@ -1,0 +1,186 @@
+---
+title: "Base de clientes"
+description: "Mira y filtra todos los clientes de la tienda en Cashing, abre la ficha con pedidos y cashback, importa y exporta la base y crea campos personalizados."
+---
+
+La base de clientes de Cashing reúne, en un solo lugar, a todos los clientes de la tienda: los que vienen de la plataforma de e-commerce integrada, de las herramientas de Cashing, de los canales de atención y de las importaciones. Está en **Clientes › Todos los clientes**, y cada cliente tiene una ficha con pedidos, cashback, perfil RFM y datos de contacto.
+
+## ¿De dónde vienen los clientes de la base?
+
+Los clientes llegan a Cashing solos, por la tienda integrada y por las herramientas que recogen contactos, o entran por importación y registro manual. La columna **Origen** muestra por dónde llegó cada registro:
+
+- **Tienda**: vino de la plataforma de e-commerce integrada.
+- **Cashback**, **Evaluaciones**, **Captura de leads**, **Avísame**, **Probador virtual** y **Formulario de suscripción**: vino de una herramienta de Cashing.
+- **Creaty**, **WhatsApp** e **Instagram**: vino de esos canales.
+- **Importación**: entró por planilla.
+- **Registro manual**: alguien del equipo lo registró en el panel.
+
+## La lista de clientes
+
+En **Clientes › Todos los clientes**, la lista muestra el **Cliente** (nombre y correo electrónico, o el teléfono cuando no hay correo), el **Origen**, el **Perfil** RFM, la fecha de **Registro**, los **Pedidos**, los **Puntos** de cashback y el **Total gastado**. El total de clientes aparece arriba de la lista.
+
+### Buscar, filtrar y ordenar los clientes
+
+- **Buscar por cliente**: busca por nombre, correo electrónico o teléfono.
+- **¿De dónde vino el cliente?**: separa la lista por el origen del registro.
+- **Fecha de registro**: períodos listos o fechas elegidas.
+- **Más filtros**: total gastado, perfil RFM, formulario de suscripción, campos personalizados y los demás criterios de las [segmentaciones](/es/cashing/recursos/clientes/segmentacoes). El cliente debe cumplir todos los filtros elegidos.
+
+La lista se puede ordenar por **Más recientes**, **Más antiguos**, **Mayor total gastado**, **Menor total gastado**, **Más pedidos**, **Compra más reciente**, **Nombre (A–Z)** y **Nombre (Z–A)**. La búsqueda, los filtros y el orden quedan en la dirección de la página: un enlace copiado abre la lista igual.
+
+<Note>
+  **Más filtros** está disponible en los planes con Posventa.
+</Note>
+
+### Acciones de cada cliente en la lista
+
+El menú de cada fila tiene **Ver detalles** (abre la ficha), **Editar**, **Enviar mensaje** (abre la conversación en WhatsApp en una pestaña nueva, cuando el cliente tiene teléfono) y **Eliminar cliente**. La eliminación es irreversible y solo aparece para quien tiene permiso para eliminar clientes.
+
+## Cómo registrar un cliente manualmente
+
+<Steps>
+  <Step title="Abrir el registro">
+    En **Clientes › Todos los clientes**, toca **Registrar**.
+  </Step>
+  <Step title="Completar quién es y el contacto">
+    En **Quién es**, completa el **Nombre** (al menos 3 letras) y el **E-mail**. En **Contacto**,
+    completa el **Teléfono / WhatsApp**; para un número de otro país, empieza con + y el código (ej.:
+    +351). Es obligatorio informar el teléfono o el correo electrónico.
+  </Step>
+  <Step title="Completar la información opcional">
+    En **Más información**, completa, si quieres, **CPF o CNPJ**, **Fecha de nacimiento** y
+    **Género** (si no eliges, Cashing lo deduce del primer nombre). Completa también los **Campos
+    personalizados** de la tienda.
+  </Step>
+  <Step title="Guardar el cliente">
+    Toca **Registrar cliente**. El cliente entra en la lista con el origen **Registro manual**.
+  </Step>
+</Steps>
+
+<Warning>
+  El correo electrónico identifica al cliente en Cashing y no se puede cambiar después del registro.
+  En la edición, los demás datos siguen siendo editables.
+</Warning>
+
+## La ficha del cliente
+
+Para abrir la ficha, toca el cliente en **Clientes › Todos los clientes**. Arriba están el nombre, el correo electrónico (con botón para copiarlo), la etiqueta del perfil RFM con un consejo de qué hacer con ese cliente y la fecha desde la que es cliente. El botón **Editar** abre el registro, y el menú "…" tiene **Enviar mensaje**, **Agregar Puntos** y **Eliminar cliente**.
+
+La ficha tiene cuatro pestañas:
+
+| Pestaña | Qué muestra |
+| --- | --- |
+| **Resumen** | **Última compra**, **Pedidos** y **Total gastado** (solo pedidos pagados), **Ticket promedio**, **Puntos disponibles**, el gráfico **Comportamiento de compra**, el **Perfil RFM**, las **Previsiones**, las **Preferencias** y los **Campos personalizados**. |
+| **Pedidos** | Los pedidos del cliente, con estado y valor, y búsqueda por producto. Al tocar un pedido, el **Historial del pedido** muestra dónde está, cuánto tardó cada etapa y la línea de tiempo. |
+| **Cashback** | **Puntos disponibles**, **Puntos futuros** y el **Extracto de cashback**, con el botón **Agregar Puntos**. |
+| **Datos** | Los datos de registro y de contacto. |
+
+### ¿Qué son las Previsiones y las Preferencias del cliente?
+
+Las **Previsiones** muestran qué esperar del cliente según su historial de compras: cuánto debería gastar todavía (LTV previsto), el riesgo de que deje de comprar (bajo, medio o alto), cada cuánto tiempo suele comprar y la fecha esperada de la próxima compra. Aparecen cuando la tienda tiene el historial de pedidos sincronizado y calculado.
+
+Las **Preferencias** muestran las categorías y los productos que el cliente más compra, considerando solo compras pagadas.
+
+<Note>
+  El **Perfil RFM** y las **Preferencias** están en el plan Escala y en los planes con Posventa.
+  Fuera de ellos, la ficha muestra el aviso **Disponible en los planes con inteligencia de
+  clientes**. La pestaña **Cashback** depende del [Cashback](/es/cashing/recursos/pos-venda/cashback),
+  que forma parte de los planes con Posventa.
+</Note>
+
+## ¿Cómo importo la base de clientes a Cashing?
+
+Importas clientes enviando una planilla **.xlsx**, **.xls** o **.csv** desde el menú "…" de la lista de clientes.
+
+<Steps>
+  <Step title="Abrir la importación">
+    En **Clientes › Todos los clientes**, abre el menú "…" arriba de la pantalla y toca **Importar**.
+    Si lo necesitas, usa **Descargar planilla modelo**.
+  </Step>
+  <Step title="Enviar la planilla">
+    Toca **Elige la planilla** o arrastra el archivo a la ventana.
+  </Step>
+  <Step title="Revisar las columnas">
+    Cashing reconoce solo las columnas con nombres comunes. En **Ajustar columnas**, indica qué
+    columna corresponde a cada campo o marca **No importar**. Para revisar los datos, usa **Ver las
+    primeras filas**.
+  </Step>
+  <Step title="Importar los clientes">
+    Toca **Importar** (el botón muestra cuántas filas van a entrar). La importación sigue en segundo
+    plano: puedes cerrar la ventana con **Cerrar y seguir después**.
+  </Step>
+</Steps>
+
+La planilla acepta **Nombre del cliente**, **Correo electrónico**, **Teléfono**, **CPF / CNPJ**, **Género**, **Cumpleaños**, **Saldo de puntos** y **Expiración de los puntos**. Cada fila debe tener al menos un correo electrónico válido o un teléfono válido. Un cliente que ya está en la base no se duplica: los puntos de la planilla se suman a su saldo, y un campo vacío en la planilla no borra el dato ya guardado.
+
+Cuando la importación termina como **Finalizada con errores**, toca **Ver errores** para ver la fila y el motivo de cada error.
+
+## ¿Cómo exporto la lista de clientes?
+
+En **Clientes › Todos los clientes**, aplica los filtros que quieras, abre el menú "…" y toca **Exportar**. La planilla sale con los filtros de la pantalla; sin filtros, trae todos los clientes. En **Elegir columnas**, marca las que quieras entre **Cliente**, **Email**, **Teléfono**, **Origen**, **Total gastado** y **Fecha de nacimiento**. En unos minutos, el archivo .xlsx llega al correo electrónico de quien lo pidió.
+
+<Note>
+  Exportar clientes está disponible a partir del plan Elite y requiere el permiso de exportar
+  clientes en el equipo.
+</Note>
+
+## Pedir la fecha de cumpleaños en el checkout
+
+En **Clientes › Todos los clientes**, abre el menú "…" y toca **Personalización**. Activa **Recopilar fecha de cumpleaños en el Checkout** y, en **Nombre del campo personalizado**, escribe cómo ve el campo el cliente (hasta 50 caracteres). La fecha de nacimiento alimenta, por ejemplo, la segmentación **Cumpleaños del mes**.
+
+## Campos personalizados
+
+Los campos personalizados guardan en cada cliente datos que el registro estándar no tiene, como talla, estilo preferido o fecha de la suscripción. Aparecen en la ficha del cliente y se pueden usar como filtro de la lista, criterio de segmentación y pregunta del formulario de suscripción, además de poder leerse por la API. Están en **Clientes › Campos personalizados** y están disponibles en los planes con Posventa.
+
+### Cómo crear un campo personalizado
+
+<Steps>
+  <Step title="Abrir un campo nuevo">
+    En **Clientes › Campos personalizados**, toca **Nuevo campo**.
+  </Step>
+  <Step title="Ponerle nombre y elegir el tipo">
+    Completa el **Nombre** (cómo aparece el campo en el cliente y en la segmentación) y elige **¿Qué
+    guarda el campo?**.
+  </Step>
+  <Step title="Completar las opciones y la descripción">
+    En los tipos **Lista** y **Varias opciones**, agrega las **Opciones**. Si quieres, escribe una
+    **Descripción**, que aparece como ayuda en el registro del cliente. El **Identificador**, que usa
+    la API, se genera a partir del nombre.
+  </Step>
+  <Step title="Crear el campo">
+    Toca **Crear campo**. El campo empieza a aparecer en la ficha y en el registro de todos los
+    clientes.
+  </Step>
+</Steps>
+
+| Tipo | Para qué sirve |
+| --- | --- |
+| **Texto** | Un texto libre, como el equipo favorito. |
+| **Número** | Cantidades y medidas, como la talla de calzado. |
+| **Fecha** | Un día, como el inicio de la suscripción. |
+| **Sí o no** | Una respuesta de dos lados, como "tiene mascota". |
+| **Lista** | Una opción entre las que definas, como S, M y L. |
+| **Varias opciones** | Más de una opción entre las que definas, como los intereses del cliente. |
+
+Cada tienda puede crear hasta 200 campos personalizados, y cada campo de lista acepta hasta 100 opciones. El nombre tiene hasta 120 caracteres y la descripción, hasta 500.
+
+### ¿Puedo cambiar o eliminar un campo personalizado?
+
+Puedes cambiar el nombre, la descripción y las opciones, pero no el tipo ni el identificador, porque los valores ya guardados y las segmentaciones dependen de ellos. Para cambiar el tipo, crea un campo nuevo. Al eliminar un campo, su valor sale de todos los clientes y la eliminación no se puede deshacer. Antes de confirmar, Cashing muestra **Dónde se usa este campo**: cuántos clientes tienen el campo completado y qué segmentaciones filtran por él.
+
+## Próximos pasos
+
+<CardGroup cols={2}>
+  <Card title="Segmentaciones" icon="filter" href="/es/cashing/recursos/clientes/segmentacoes">
+    Agrupa clientes por reglas y usa el grupo en las campañas.
+  </Card>
+  <Card title="Métricas" icon="chart-line" href="/es/cashing/recursos/metricas/visao-geral">
+    Sigue la facturación, la recompra y cuánto trajo Cashing.
+  </Card>
+  <Card title="Cashback" icon="wallet" href="/es/cashing/recursos/pos-venda/cashback">
+    Configura los puntos que aparecen en la ficha del cliente.
+  </Card>
+  <Card title="Preguntas frecuentes" icon="circle-question" href="/es/cashing/faq/clientes-segmentacoes-e-metricas">
+    Respuestas rápidas sobre clientes, importación, campos personalizados y métricas.
+  </Card>
+</CardGroup>
