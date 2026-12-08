@@ -7,7 +7,7 @@ import { t } from '../helpers.mjs';
 const meta = { timestamp: NOW.toISOString(), request_id: 'print' };
 
 /** O cupom de boas-vindas que a captura entrega */
-const WELCOME = { id: 41, type: 'percentage', value: 10, code: 'BEMVINDA10' };
+const WELCOME = { id: 41, type: 'percentage', value: 10, code: 'BEMVINDO10' };
 
 /** Fatias da roleta: rótulo, tipo, valor e chance */
 const WHEEL = [
@@ -48,9 +48,11 @@ function lead(type, locale) {
     // Abre alguns segundos depois de a página carregar, como o painel configura
     trigger_delay: '00:00:04',
     apply_to_store: 'all',
-    text_color: '#FFFFFF',
+    // Cores com os papéis do tema da captura no painel (layers/leads/app/constants/lead.ts): o texto é o tom
+    // claro do fundo do bilhete e das fatias da roleta; a secundária é a principal 30% mais escura, que se lê sobre ele
+    text_color: '#F3E3D8',
     primary_color: '#8A5A44',
-    secondary_color: '#2B2622',
+    secondary_color: '#613F30',
     page_urls: [],
     coupons,
     items: coupons,

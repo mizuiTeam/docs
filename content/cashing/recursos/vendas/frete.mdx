@@ -55,6 +55,28 @@ As regras ficam em **Conversão › Frete +**. A lista mostra cada **Regra**, o 
 
 A regra aparece na lista de **Conversão › Frete +** com a situação **No ar**. Abra a sua loja: a faixa no topo mostra quanto falta para o frete grátis. Coloque um produto no carrinho e veja a barra avançar.
 
+No exemplo abaixo, a regra dá frete grátis a partir de R$ 299,00. Com o carrinho vazio, a faixa do topo anuncia o valor mínimo para ganhar frete grátis.
+
+<img src="/images/conversao/frete/loja/barra-topo-carrinho-vazio.png" alt="Barra terracota acima do menu da loja anunciando frete grátis em compras a partir de R$ 299,00" />
+
+Com um produto de R$ 159,90 no carrinho, a faixa se preenche e mostra quanto falta: R$ 139,10.
+
+<img src="/images/conversao/frete/loja/barra-topo-quanto-falta.png" alt="Barra do topo parcialmente preenchida informando que faltam R$ 139,10 para ganhar frete grátis" />
+
+## Como o cliente ganha o frete grátis na loja
+
+O cliente já tem R$ 159,90 no carrinho e abre a página de um vestido de R$ 189,90. A barra abaixo do preço mostra que faltam R$ 139,10 para o frete grátis. O cliente clica em **Comprar** (1).
+
+<img src="/images/conversao/frete/loja/adicionar-produto-para-ganhar.png" alt="Página do Vestido Midi Floral com o botão Comprar destacado abaixo da barra que mostra R$ 139,10 restantes" />
+
+O carrinho lateral abre com a barra completa e a mensagem **Parabéns, você ganhou FRETE GRÁTIS**. O subtotal passou para R$ 349,80, acima da meta.
+
+<img src="/images/conversao/frete/loja/frete-gratis-conquistado-mini-carrinho.png" alt="Carrinho lateral aberto com a barra cheia e a mensagem Parabéns, você ganhou frete grátis, subtotal de R$ 349,80" />
+
+A partir daí, a faixa do topo confirma o frete grátis em todas as páginas da loja.
+
+<img src="/images/conversao/frete/loja/barra-topo-frete-gratis.png" alt="Barra do topo da loja confirmando que o cliente ganhou frete grátis, com 2 itens no carrinho" />
+
 ## Tipos de frete do Frete +
 
 Em **Qual frete o cliente ganha?**, escolha:
@@ -63,6 +85,12 @@ Em **Qual frete o cliente ganha?**, escolha:
 - **Valor fixo**: o cliente paga um valor fixo de frete. Ex.: frete a R$ 9,90 para o Sudeste.
 
 O tipo **Percentual** só aparece em regras antigas que já o usam.
+
+Com uma regra de **Valor fixo**, a barra mostra quanto falta para o frete mais barato. No exemplo, o frete custa R$ 9,90 a partir de R$ 150,00. Com R$ 69,90 no carrinho, faltam R$ 80,10.
+
+<img src="/images/conversao/frete/loja/barra-carrinho-frete-fixo.png" alt="Resumo do carrinho com subtotal de R$ 69,90 e a barra informando que faltam R$ 80,10 para pagar apenas R$ 9,90 de frete" />
+
+Se a loja também tem uma regra de frete grátis maior (no exemplo, a partir de R$ 299,00), a barra passa a mostrar quanto falta para o frete grátis assim que o cliente alcança o frete fixo.
 
 ## Para quem a regra vale
 
@@ -75,6 +103,22 @@ Em **Quem recebe**, a pergunta **Para onde vale?** define a região da regra. Es
 <img src="/images/cashing/recursos/vendas/frete/quem-recebe-faixa-de-cep.png" alt="Seção Quem recebe com a opção Faixa de CEP marcada, CEP inicial 13000-000 e CEP final 13139-999" />
 
 Na loja, as regras por estado ou faixa de CEP só aparecem depois que o cliente informa o CEP. Enquanto isso, a barra convida o cliente a informar o CEP na janela "Frete com desconto no seu CEP".
+
+No exemplo abaixo, a regra dá frete grátis a partir de R$ 199,00 só para o Sudeste. O cliente ainda não informou o CEP, então a faixa do topo convida a clicar (1).
+
+<img src="/images/conversao/frete/loja/barra-topo-informe-cep.png" alt="Barra do topo convidando o cliente a clicar para conhecer as condições especiais de frete" />
+
+Abre a janela **Frete com desconto no seu CEP**. O cliente digita o CEP e clica em **Buscar** (2).
+
+<img src="/images/conversao/frete/loja/modal-informar-cep.png" alt="Janela Frete com desconto no seu CEP com o CEP 01310100 preenchido e o botão Buscar destacado" />
+
+A janela mostra a condição de frete da região do CEP.
+
+<img src="/images/conversao/frete/loja/modal-cep-condicao-encontrada.png" alt="Janela de CEP mostrando frete grátis para São Paulo em compras acima de R$ 199,00" />
+
+Depois disso, a faixa do topo mostra quanto falta e cita a região.
+
+<img src="/images/conversao/frete/loja/barra-topo-regiao-do-cep.png" alt="Barra do topo informando que faltam R$ 129,10 para ganhar frete grátis em São Paulo" />
 
 <Tip>
   Não sabe a faixa de CEP da sua cidade? Pesquise no Google algo como `faixa de cep Campinas SP`.
@@ -104,9 +148,37 @@ Na seção **Na loja**, ligue o que quiser usar:
 - **Mostrar na página do produto**: abaixo do preço, com a barra até o valor da regra.
 - **Mostrar no carrinho**: antes do subtotal, com a barra e o caminhão andando até o frete grátis.
 
+Veja como a barra aparece na página do produto e no carrinho:
+
+<Tabs>
+  <Tab title="Página do produto">
+    A barra fica abaixo do preço, com a meta à direita e o valor que falta.
+
+    <img src="/images/conversao/frete/loja/barra-pagina-produto.png" alt="Página do Vestido Midi Floral com a barra de frete abaixo do preço, meta de R$ 299,00 e o valor que falta" />
+  </Tab>
+  <Tab title="Carrinho">
+    Na página do carrinho, a barra fica abaixo do subtotal, com o caminhão marcando o progresso.
+
+    <img src="/images/conversao/frete/loja/barra-carrinho-quanto-falta.png" alt="Resumo do carrinho com subtotal de R$ 189,90 e a barra de frete informando que faltam R$ 109,10 para o frete grátis" />
+
+    Quando o subtotal passa da meta, a barra fica completa e confirma o frete grátis.
+
+    <img src="/images/conversao/frete/loja/barra-carrinho-frete-gratis.png" alt="Resumo do carrinho com subtotal de R$ 349,80, barra completa e a mensagem de frete grátis conquistado" />
+  </Tab>
+  <Tab title="Carrinho no celular">
+    No celular, a barra aparece no carrinho lateral, logo abaixo dos produtos.
+
+    <img src="/images/conversao/frete/loja/barra-mini-carrinho-celular.png" alt="Carrinho lateral no celular com o Vestido Midi Floral e o Body Canelado Branco e a barra informando que faltam R$ 39,20 para o frete grátis" />
+  </Tab>
+</Tabs>
+
 Na seção **Aparência**, clique em **Trocar cores** para usar um tema pronto ou as cores da sua marca.
 
 Em **Personalizar mensagens**, você pode reescrever as frases da barra para frete grátis e frete fixo. Use **+ Valor** para inserir o valor que falta, o valor do frete, o mínimo da regra ou a região. Cada frase tem até 120 caracteres. Em branco, vale a mensagem padrão.
+
+No exemplo abaixo, a faixa fica **Abaixo do menu**, com cores verdes e a frase "Faltam só (valor que falta) para o seu frete grátis". Na loja, o valor que falta aparece no lugar certo da frase.
+
+<img src="/images/conversao/frete/loja/barra-personalizada-abaixo-do-menu.png" alt="Barra verde abaixo do menu da loja com o texto personalizado Faltam só R$ 139,10 para o seu frete grátis" />
 
 Clique em **Salvar** para aplicar.
 

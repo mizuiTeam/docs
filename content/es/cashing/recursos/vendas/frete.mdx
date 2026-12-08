@@ -53,6 +53,28 @@ Las reglas están en **Conversión › Envío +**. La lista muestra cada **Regla
 
 La regla aparece en la lista de **Conversión › Envío +** con el estado **Activo**. Abre tu tienda: la franja de arriba muestra cuánto falta para el envío gratis. Pon un producto en el carrito y mira cómo avanza la barra.
 
+En el ejemplo de abajo, la regla da envío gratis desde $ 299,00. Con el carrito vacío, la franja de arriba anuncia el valor mínimo para obtener envío gratis.
+
+<img src="/images/es/conversao/frete/loja/barra-topo-carrinho-vazio.png" alt="Barra terracota sobre el menú de la tienda que anuncia envío gratis en compras desde $ 299,00" />
+
+Con un producto de $ 159,90 en el carrito, la franja se rellena y muestra cuánto falta: $ 139,10.
+
+<img src="/images/es/conversao/frete/loja/barra-topo-quanto-falta.png" alt="Barra superior parcialmente rellena que informa que faltan $ 139,10 para obtener envío gratis" />
+
+## Cómo obtiene el cliente el envío gratis en la tienda
+
+El cliente ya tiene $ 159,90 en el carrito y abre la página de un vestido de $ 189,90. La barra debajo del precio muestra que faltan $ 139,10 para el envío gratis. El cliente hace clic en **Comprar** (1).
+
+<img src="/images/es/conversao/frete/loja/adicionar-produto-para-ganhar.png" alt="Página del Vestido Midi Floral con el botón Comprar destacado debajo de la barra que muestra $ 139,10 restantes" />
+
+El carrito lateral se abre con la barra completa y el mensaje **¡Felicidades! Ganaste ENVÍO GRATIS**. El subtotal pasó a $ 349,80, por encima de la meta.
+
+<img src="/images/es/conversao/frete/loja/frete-gratis-conquistado-mini-carrinho.png" alt="Carrito lateral abierto con la barra completa y el mensaje Felicidades, ganaste envío gratis, subtotal de $ 349,80" />
+
+Desde ese momento, la franja de arriba confirma el envío gratis en todas las páginas de la tienda.
+
+<img src="/images/es/conversao/frete/loja/barra-topo-frete-gratis.png" alt="Barra superior de la tienda que confirma que el cliente ganó envío gratis, con 2 artículos en el carrito" />
+
 ## Tipos de envío de Envío +
 
 En **¿Qué envío recibe el cliente?**, elige:
@@ -61,6 +83,12 @@ En **¿Qué envío recibe el cliente?**, elige:
 - **Valor fijo**: el cliente paga un valor fijo de envío. Ej.: envío a R$ 9,90 para el Sudeste.
 
 El tipo **Porcentaje** solo aparece en reglas antiguas que ya lo usan.
+
+Con una regla de **Valor fijo**, la barra muestra cuánto falta para el envío más barato. En el ejemplo, el envío cuesta $ 9,90 desde $ 150,00. Con $ 69,90 en el carrito, faltan $ 80,10.
+
+<img src="/images/es/conversao/frete/loja/barra-carrinho-frete-fixo.png" alt="Resumen del carrito con subtotal de $ 69,90 y la barra que informa que faltan $ 80,10 para pagar solo $ 9,90 de envío" />
+
+Si la tienda también tiene una regla de envío gratis más alta (en el ejemplo, desde $ 299,00), la barra pasa a mostrar cuánto falta para el envío gratis en cuanto el cliente alcanza el envío fijo.
 
 ## Para quién vale la regla
 
@@ -71,6 +99,22 @@ En cuentas de Brasil, la sección **Quién recibe** y la pregunta **¿Para dónd
 - **Rango de CEP**: todos los CEP entre el **CEP inicial** y el **CEP final**. Sirve para campañas solo en tu ciudad.
 
 En la tienda, las reglas por estado o rango de CEP solo aparecen después de que el cliente indica el CEP. Mientras tanto, la barra invita al cliente a indicar el CEP.
+
+En el ejemplo de abajo, la regla da envío gratis desde $ 199,00 solo para el Sudeste. El cliente todavía no indicó el CEP, así que la franja de arriba lo invita a hacer clic (1).
+
+<img src="/images/es/conversao/frete/loja/barra-topo-informe-cep.png" alt="Barra superior que invita al cliente a hacer clic para conocer las condiciones especiales de envío" />
+
+Se abre la ventana **Envío con descuento en tu código postal**. El cliente escribe el código y hace clic en **Buscar** (2).
+
+<img src="/images/es/conversao/frete/loja/modal-informar-cep.png" alt="Ventana Envío con descuento en tu código postal con el código 01310100 completado y el botón Buscar destacado" />
+
+La ventana muestra la condición de envío de la región del código informado.
+
+<img src="/images/es/conversao/frete/loja/modal-cep-condicao-encontrada.png" alt="Ventana de código postal que muestra envío gratis para São Paulo en compras superiores a $ 199,00" />
+
+Después, la franja de arriba muestra cuánto falta y menciona la región.
+
+<img src="/images/es/conversao/frete/loja/barra-topo-regiao-do-cep.png" alt="Barra superior que informa que faltan $ 129,10 para obtener envío gratis en São Paulo" />
 
 <Tip>
   ¿No sabes el rango de CEP de tu ciudad? Busca en Google algo como `faixa de cep Campinas SP`.
@@ -100,9 +144,37 @@ En la sección **En la tienda**, activa lo que quieras usar:
 - **Mostrar en la página del producto**: debajo del precio, con la barra hasta el valor de la regla.
 - **Mostrar en el carrito**: antes del subtotal, con la barra y el camión avanzando hasta el envío gratis.
 
+Así se ve la barra en la página del producto y en el carrito:
+
+<Tabs>
+  <Tab title="Página del producto">
+    La barra queda debajo del precio, con la meta a la derecha y el valor que falta.
+
+    <img src="/images/es/conversao/frete/loja/barra-pagina-produto.png" alt="Página del Vestido Midi Floral con la barra de envío debajo del precio, meta de $ 299,00 y el valor que falta" />
+  </Tab>
+  <Tab title="Carrito">
+    En la página del carrito, la barra queda debajo del subtotal, con el camión marcando el progreso.
+
+    <img src="/images/es/conversao/frete/loja/barra-carrinho-quanto-falta.png" alt="Resumen del carrito con subtotal de $ 189,90 y la barra de envío que informa que faltan $ 109,10 para el envío gratis" />
+
+    Cuando el subtotal supera la meta, la barra se completa y confirma el envío gratis.
+
+    <img src="/images/es/conversao/frete/loja/barra-carrinho-frete-gratis.png" alt="Resumen del carrito con subtotal de $ 349,80, barra completa y el mensaje de envío gratis obtenido" />
+  </Tab>
+  <Tab title="Carrito en el celular">
+    En el celular, la barra aparece en el carrito lateral, justo debajo de los productos.
+
+    <img src="/images/es/conversao/frete/loja/barra-mini-carrinho-celular.png" alt="Carrito lateral en el celular con el Vestido Midi Floral y el Body Acanalado Blanco y la barra que informa que faltan $ 39,20 para el envío gratis" />
+  </Tab>
+</Tabs>
+
 En la sección **Apariencia**, haz clic en **Cambiar colores** para usar un tema listo o los colores de tu marca.
 
 En **Personalizar mensajes**, puedes reescribir las frases de la barra para envío gratis y envío fijo, e insertar el valor que falta, el valor del envío, el mínimo de la regla o la región. Cada frase tiene hasta 120 caracteres. Vacía, vale el mensaje predeterminado.
+
+En el ejemplo de abajo, la franja queda **Debajo del menú**, con colores verdes y la frase "Solo faltan (valor que falta) para tu envío gratis". En la tienda, el valor que falta aparece en su lugar dentro de la frase.
+
+<img src="/images/es/conversao/frete/loja/barra-personalizada-abaixo-do-menu.png" alt="Barra verde debajo del menú de la tienda con el texto personalizado Solo faltan $ 139,10 para tu envío gratis" />
 
 Haz clic en **Guardar** para aplicar.
 

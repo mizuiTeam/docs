@@ -22,7 +22,7 @@ const modal = '[class*="mi-w-[420px]"]';
 const drawer = '[class*="coupon-drawer-open"]';
 
 const TITLES = {
-  BEMVINDA10: ['10% de desconto na Primeira compra', '10% de descuento en la primera compra'],
+  BEMVINDO10: ['10% de desconto na Primeira compra', '10% de descuento en la primera compra'],
   FLORESCER30: ['R$ 30,00 de desconto', '$ 30.00 de descuento'],
   FRETEGRATIS: ['Frete grátis', 'Envío gratis'],
   GANHEBRINDE: ['Ganhe um brinde na única compra', 'Recibe un regalo en la única compra'],
@@ -128,7 +128,7 @@ export const shots = [
     clip: (page) => areaOf(page, [modal, '[role="alert"]'], 20),
   },
   detailShot('cupom-de-brinde', 'cupom-de-brinde', 'GANHEBRINDE'),
-  detailShot('primeira-compra', 'cupom-primeira-compra', 'BEMVINDA10'),
+  detailShot('primeira-compra', 'cupom-primeira-compra', 'BEMVINDO10'),
   detailShot('frete-gratis', 'cupom-frete-gratis', 'FRETEGRATIS'),
   detailShot('categoria-com-prazo', 'cupom-categoria-com-prazo', 'VESTIDOS15'),
   {
@@ -206,7 +206,7 @@ export const shots = [
     modules: modules({ primary_color: '#7C3AED', secondary_color: '#34D399', text_color: '#FFFFFF', coupon_list_position: 'right' }),
     prepare: async (page, { locale }) => {
       page.__locale = locale;
-      await openDetail(page, 'BEMVINDA10');
+      await openDetail(page, 'BEMVINDO10');
     },
     clip: modalBox,
   },

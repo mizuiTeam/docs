@@ -192,7 +192,7 @@ export function cartFormInner(lines, lang, view) {
       <div class="js-fulfillment-info cart-shipping">
         <div class="cart-shipping-title">${ICONS.truck}<span>${t.shippingCart}</span></div>
         <p>${t.shippingCartHint}</p>
-        <div class="zip-row"><input type="text" placeholder="${t.zipPlaceholder}" value="01310-100"><button type="button" class="btn-outline">${t.calculate}</button></div>
+        <div class="zip-row"><input type="text" placeholder="${t.zipPlaceholder}"><button type="button" class="btn-outline">${t.calculate}</button></div>
       </div>
       ${totalRow}
       <a class="btn-buy" href="/checkout/">${t.checkout}</a>

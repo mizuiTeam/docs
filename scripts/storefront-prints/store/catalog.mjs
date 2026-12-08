@@ -57,6 +57,7 @@ function variantsOf(product, lang) {
       option1: null,
       option2: null,
       price_number: product.price,
+      price_number_raw: Math.round(product.price * 100),
       price_short: formatPrice(product.price, lang),
       compare_at_price_number: COMPARE_AT[product.id] ?? null,
       compare_at_price_short: COMPARE_AT[product.id] ? formatPrice(COMPARE_AT[product.id], lang) : null,

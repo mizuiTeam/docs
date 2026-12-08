@@ -39,7 +39,7 @@ const locales = (flag('locale') || 'pt,es').split(',');
 // Tela de notebook comum, em alta densidade: nítido na central de ajuda sem pesar
 const DESKTOP = { width: 1366, height: 820 };
 
-async function openContext(browser, locale, viewport = DESKTOP) {
+async function openContext(browser, locale, viewport = DESKTOP, adjust = []) {
   const context = await browser.newContext({
     viewport,
     deviceScaleFactor: 1.5,
@@ -53,7 +53,7 @@ async function openContext(browser, locale, viewport = DESKTOP) {
   await context.addCookies([
     { name: 'token_exp', value: String(Date.now() + 7 * 24 * 3600_000), domain: host, path: '/' },
   ]);
-  const router = createRouter({ locale });
+  const router = createRouter({ locale, adjust });
   await context.route(`${BASE}/apiBase/**`, router.handle);
   // Nada sai para a internet (métricas, tempo real, monitoramento): o print não depende de rede
   await context.route(/^https?:\/\/(?!127\.0\.0\.1|localhost)/, (route) => route.abort());
@@ -67,9 +67,10 @@ async function settle(page) {
     .waitForFunction(() => !document.querySelector('[aria-busy="true"], .animate-pulse'), null, { timeout: 8000 })
     .catch(() => {});
   await page.evaluate(() => document.fonts.ready);
-  // Os avisos do modo de desenvolvimento do painel não entram no print
+  // Os avisos do modo de desenvolvimento do painel e os sublinhados do corretor ortográfico não entram no print
   await page.addStyleTag({
-    content: 'nuxt-devtools-frame, #nuxt-devtools-container, vite-error-overlay, [id^="nuxt-devtools"] { display: none !important; }',
+    content: 'nuxt-devtools-frame, #nuxt-devtools-container, vite-error-overlay, [id^="nuxt-devtools"] { display: none !important; }'
+      + ' ::spelling-error, ::grammar-error { text-decoration: none !important; }',
   });
   await page.waitForTimeout(400);
 }
@@ -164,7 +165,7 @@ async function main() {
   for (const locale of locales) {
     for (const shot of selected) {
       if (shot.locales && !shot.locales.includes(locale)) continue;
-      const { context, router } = await openContext(browser, locale, shot.viewport ?? DESKTOP);
+      const { context, router } = await openContext(browser, locale, shot.viewport ?? DESKTOP, shot.mock);
       const page = await context.newPage();
       const chartFailures = [];
       page.on('console', (message) => /Element not found/.test(message.text()) && chartFailures.push(message.text().slice(0, 60)));

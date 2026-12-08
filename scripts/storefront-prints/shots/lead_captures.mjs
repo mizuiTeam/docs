@@ -103,7 +103,7 @@ export const shots = [
       await fillLead(page);
       await waitCountdown(page);
       await submitButton(page).click();
-      await page.getByText('BEMVINDA10').first().waitFor();
+      await page.getByText('BEMVINDO10').first().waitFor();
       await waitConfetti(page);
       await highlight(page, page.getByRole('button', { name: /COPIAR CUPOM|COPIAR CUPÓN/ }).first(), { step: 1, padding: 4 });
     },
@@ -121,7 +121,7 @@ export const shots = [
       await fillLead(page);
       await waitCountdown(page);
       await submitButton(page).click();
-      await page.getByText('BEMVINDA10').first().waitFor();
+      await page.getByText('BEMVINDO10').first().waitFor();
       await page.getByText(/Clique aqui para conferir as regras|Haz clic aquí para ver las reglas/).first().click();
       await page.waitForTimeout(900);
     },
@@ -158,7 +158,11 @@ export const shots = [
       await fillLead(page);
       await waitCountdown(page);
     },
-    clip: (page) => areaOf(page, [lateralPanel(page)], 0),
+    // A aba tem altura fixa e o aviso de consentimento abaixo do botão transborda: o recorte para antes dele
+    clip: async (page) => {
+      const area = await areaOf(page, [lateralPanel(page)], 0);
+      return { ...area, height: area.height - 20 };
+    },
   },
   {
     id: `${PAGE}-aba-lateral-cupom`,
@@ -175,7 +179,7 @@ export const shots = [
       await fillLead(page);
       await waitCountdown(page);
       await submitButton(page).click();
-      await page.getByText('BEMVINDA10').first().waitFor();
+      await page.getByText('BEMVINDO10').first().waitFor();
       await waitConfetti(page);
     },
     clip: (page) => areaOf(page, [lateralPanel(page)], 0),

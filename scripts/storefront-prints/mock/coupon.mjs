@@ -57,7 +57,7 @@ const now = NOW.getTime();
 const endOfToday = new Date('2026-11-20T23:59:00-03:00').getTime();
 
 export const COUPONS = [
-  { code: 'BEMVINDA10', type: 'percentage', value: 10, model: 'first_consumer_purchase', apply_to_store: 'all', combines_with_other_discounts: false },
+  { code: 'BEMVINDO10', type: 'percentage', value: 10, model: 'first_consumer_purchase', apply_to_store: 'all', combines_with_other_discounts: false },
   { code: 'FLORESCER30', type: 'absolute', value: 30, model: 'multiple', min_price: 299, max_uses: 50, end_at: iso(now + 3 * DAY + 5 * HOUR), apply_to_store: 'all', combines_with_other_discounts: true },
   { code: 'FRETEGRATIS', type: 'shipping', value: 0, model: 'multiple', min_price: 199, apply_to_store: 'all', combines_with_other_discounts: true },
   { code: 'GANHEBRINDE', type: 'gifts', value: 0, model: 'single_purchase', min_price: 250, apply_to_store: 'all', observation: 'gift', combines_with_other_discounts: true },

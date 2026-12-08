@@ -158,8 +158,6 @@ export const shots = [
       await button(page, t(locale, 'Anexar', 'Adjuntar')).click();
       await page.getByText(t(locale, 'Nota interna', 'Nota interna'), { exact: true }).last().click();
       await page.waitForTimeout(400);
-      // Sem o sublinhado do corretor do navegador no print
-      await page.evaluate(() => document.querySelectorAll('[contenteditable]').forEach((el) => { el.spellcheck = false; }));
       await page.keyboard.type(t(locale, 'Troca aprovada. Já pedi a etiqueta de devolução. ', 'Cambio aprobado. Ya pedí la etiqueta de devolución. '));
       await page.waitForTimeout(300);
     },
@@ -432,11 +430,24 @@ export const shots = [
   },
   {
     id: 'whatsapp-metricas',
-    path: '/integrations/whatsapp/301/metrics',
+    // Entra pela tela do número: abrir as métricas antes de o código da tela carregar monta os
+    // gráficos fora da página ("Element not found"). Carrega a tela antes e só então navega
+    path: '/integrations/whatsapp/301',
     out: `${WA}/metricas-do-numero`,
     viewport: { width: 1366, height: 1300 },
-    // Sem freeze: sair da tela com os gráficos desenhando dispara "Element not found". As datas vêm do mock
-    prepare: async (page) => page.waitForTimeout(1500),
+    prepare: async (page) => {
+      const target = '/integrations/whatsapp/301/metrics';
+      await page.evaluate(async (to) => {
+        const route = document.querySelector('#__nuxt').__vue_app__.config.globalProperties.$router.resolve(to);
+        for (const record of route.matched) {
+          const component = record.components?.default;
+          if (typeof component === 'function') await component();
+        }
+      }, target);
+      await openInPanel(page, target);
+      await page.locator('.apexcharts-canvas').first().waitFor({ timeout: 15000 });
+      await page.waitForTimeout(1500);
+    },
   },
   {
     id: 'ia-atendendo',

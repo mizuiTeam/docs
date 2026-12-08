@@ -127,8 +127,14 @@ export const shots = [
     prepare: async (page) => {
       await withoutProgram(page);
       await ready(page, { path: '/creators/new' });
-      // Espera o painel terminar de conferir se o endereço está livre
-      await page.getByText(/^(Conferindo|Verificando)$/).first().waitFor({ state: 'hidden', timeout: 8000 }).catch(() => {});
+      // O endereço já vem preenchido e o painel só confere se está livre quando a loja digita:
+      // redigita o mesmo endereço e espera o "Disponível"
+      const slug = page.locator('input[name="slug"]');
+      const address = await slug.inputValue();
+      await slug.fill(`${address}-`);
+      await slug.fill(address);
+      await slug.blur();
+      await page.locator('[aria-live="polite"] .text-success-500').first().waitFor({ timeout: 10_000 });
     },
     clip: async (page, { locale }) => card(page, t(locale, pt, es)),
   })),

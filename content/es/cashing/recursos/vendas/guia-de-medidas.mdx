@@ -3,7 +3,7 @@ title: "Guía de medidas"
 description: "Crea tablas de medidas por tipo de prenda en Mizui, aplícalas a productos o categorías y ayuda al cliente a elegir la talla correcta en tu tienda."
 ---
 
-La **Guía de medidas** pone una tabla de medidas en la página del producto. El cliente compara las tallas, descubre la suya y elige la variante correcta antes de comprar, lo que reduce los cambios por talla. Por ejemplo: la clienta abre el Vestido Midi Floral, hace clic en **Tabla de Medidas**, ve que la M tiene busto de 86 a 90 cm y ya selecciona la M.
+La **Guía de medidas** pone una tabla de medidas en la página del producto. El cliente compara las tallas, descubre la suya y elige la variante correcta antes de comprar, lo que reduce los cambios por talla. Por ejemplo: la clienta abre el Vestido Midi Floral, hace clic en **¿Cuál es mi talla?**, ve que la M tiene busto de 89 a 93 cm y ya elige la M.
 
 La tabla viene lista, con medidas de referencia para cada tipo de prenda, y tú solo la ajustas. Encuentras la herramienta en el panel de Mizui, en **Conversión › Guía de medidas**.
 
@@ -129,15 +129,71 @@ Dos secciones opcionales ayudan al cliente a elegir sin dudas. Abre una guía ya
   </Step>
 </Steps>
 
-## Cómo usa el cliente la guía de medidas en la tienda
+## Cómo se ve la guía de medidas en la tienda
 
-En la página del producto, el cliente hace clic en **Tabla de Medidas** y abre la tabla de la guía:
+Mira el camino que hace la clienta en la tienda, desde el enlace en la página del producto hasta la talla elegida. Los ejemplos usan una guía de **Vestidos** que mide el cuerpo de quien la usa.
 
-1. El cliente toca cada talla para ver sus medidas, junto con la imagen de cómo medir y el consejo de calce.
-2. Cuando la tabla mide el cuerpo de quien la usa, el cliente usa "¿Cuál es mi talla?", indica sus medidas y ve la talla recomendada. Con la tabla de la prenda medida sobre la mesa, esta opción no aparece.
-3. Al elegir una talla, la tienda selecciona la variante correspondiente en la página del producto.
+<Steps>
+  <Step title="Hacer clic en ¿Cuál es mi talla?">
+    En la página del producto, justo después de las opciones de talla, la
+    clienta ve el enlace **¿Cuál es mi talla?** y hace clic en él. Cuando la
+    tabla mide la prenda sobre la mesa, el enlace se llama **Tabla de
+    Medidas**.
 
-Después, las tarjetas de la lista de productos muestran "Disponible en talla" con la talla que eligió el cliente.
+    <img src="/images/es/conversao/guia-de-medidas/loja/link-na-pagina-do-produto.png" alt="Página del Vestido Midi Floral con el enlace rosa ¿Cuál es mi talla? justo debajo de las opciones de talle S, M y L" />
+  </Step>
+  <Step title="Revisar las medidas de cada talla">
+    Se abre la ventana **Medidas**. La clienta toca cada talla para ver sus
+    medidas, en cm o en pulgadas, con tu consejo de calce debajo. Las tallas
+    que el producto no tiene aparecen tachadas.
+
+    <img src="/images/es/conversao/guia-de-medidas/loja/tabela-de-medidas.png" alt="Ventana Medidas con la talla M seleccionada mostrando busto 89 a 93 cm, cintura 71 a 75 cm, cadera 97 a 101 cm y largo 102 a 104 cm, con el consejo de la tienda y los botones Descubrir talla y Elegir M" />
+  </Step>
+  <Step title="Ver cómo medir">
+    Al tocar una medida, como **Busto**, la clienta ve el dibujo y la
+    explicación de dónde pasar la cinta métrica.
+
+    <img src="/images/es/conversao/guia-de-medidas/loja/como-medir.png" alt="Tabla de medidas con la fila Busto seleccionada y, al lado, el dibujo de una silueta con la cinta métrica en el busto y la explicación de cómo medir" />
+  </Step>
+  <Step title="Indicar las medidas en Descubrir talla">
+    Si todavía no sabe su talla, la clienta hace clic en **Descubrir talla**.
+    La tienda pregunta una medida por vez (busto, cintura y cadera): ella
+    escribe el número y hace clic en **Continuar**, o en **No sé** para
+    saltarla.
+
+    <img src="/images/es/conversao/guia-de-medidas/loja/pergunta-da-medida.png" alt="Primera pregunta de Descubrir talla, Tu busto, con 91 cm escrito, el dibujo de cómo medir y el botón Continuar" />
+  </Step>
+  <Step title="Elegir la talla indicada">
+    La tienda muestra la talla **Indicada** y en qué talla cae cada medida.
+    Con busto 91, cintura 73 y cadera 99, por ejemplo, la indicada es la M. La
+    clienta hace clic en **Elegir M**.
+
+    <img src="/images/es/conversao/guia-de-medidas/loja/tamanho-indicado.png" alt="Resultado de Descubrir talla con la talla M indicada para busto 91, cintura 73 y cadera 99 y el botón Elegir M" />
+  </Step>
+  <Step title="Ver la talla elegida en el producto">
+    La ventana se cierra y la talla ya queda seleccionada en la página del
+    producto. Al lado del enlace aparece la talla de la clienta, como
+    **Tuya: M**.
+
+    <img src="/images/es/conversao/guia-de-medidas/loja/tamanho-escolhido-no-produto.png" alt="Página del Vestido Midi Floral con la talla M seleccionada y el sello Tuya: M al lado del enlace ¿Cuál es mi talla?" />
+  </Step>
+</Steps>
+
+Después de que la clienta descubre su talla, el escaparate de la tienda muestra **Disponible en talla** con su talla debajo del nombre de cada producto que tiene esa talla.
+
+<img src="/images/es/conversao/guia-de-medidas/loja/tamanho-na-listagem.png" alt="Vitrina con la línea Disponible en talla M debajo del nombre de cada producto, después de que la clienta descubrió su talla" />
+
+### Cómo se ve la guía de medidas de calzado en la tienda
+
+En la guía de **Calzado**, la ventana **Medidas** muestra cada número con el largo de la plantilla y, si activaste **Mostrar también US y EU**, los números europeo y estadounidense. El botón **Cómo medir** explica cómo medir el pie, y **Elegir** selecciona el número en el producto.
+
+<img src="/images/es/conversao/guia-de-medidas/loja/tabela-de-calcados.png" alt="Ventana Medidas de la Sandalia de Cuero Caramelo con número, largo de plantilla y conversión EU y US, con el 36 seleccionado y los botones Cómo medir y Elegir 36" />
+
+### ¿Qué muestra la tienda cuando el producto no tiene la talla de la clienta?
+
+Cuando la talla indicada no existe en el producto, la tienda avisa "Este producto no viene en esa talla." y sugiere otro producto de la tienda que tiene la talla de la clienta. En el ejemplo, el Vestido Midi Floral solo viene en S, M o L, la clienta usa XL, y la tienda sugiere la Falda Plisada Rosa en XL, con el botón para ver ese producto.
+
+<img src="/images/es/conversao/guia-de-medidas/loja/produto-no-seu-tamanho.png" alt="Resultado XL con el aviso de que este producto no viene en esa talla y la sugerencia de la Falda Plisada Rosa en talla XL por $ 139,90" />
 
 ## Cambiar la apariencia de la guía de medidas en la tienda
 
@@ -151,9 +207,9 @@ Después, las tarjetas de la lista de productos muestran "Disponible en talla" c
     ajustas:
 
     - **Apariencia**: haz clic en **Cambiar colores** para cambiar el color de los botones y enlaces y el de las letras sobre él.
-    - **En la página del producto**: muestra el botón **Tabla de Medidas** y la talla recomendada.
-    - **Posición en la página del producto**: **Después del nombre del producto**, **Después del precio**, **Antes de las variantes**, **Después de las variantes** o **Después del botón de comprar**. Si el tema de la tienda no tiene el lugar elegido, el botón queda después de las variantes.
-    - **Solo el ícono**: muestra solo la regla, sin el texto. **Texto en negrita**: pone "Tabla de Medidas" en negrita.
+    - **En la página del producto**: muestra el enlace de la guía (**¿Cuál es mi talla?** o **Tabla de Medidas**) y la talla elegida por la clienta.
+    - **Posición en la página del producto**: **Después del nombre del producto**, **Después del precio**, **Antes de las variantes**, **Después de las variantes** o **Después del botón de comprar**. Si el tema de la tienda no tiene el lugar elegido, el enlace queda después de las variantes.
+    - **Solo el ícono**: muestra solo la regla, sin el texto. **Texto en negrita**: pone el texto del enlace en negrita.
     - **En las tarjetas de la lista de productos**: muestra "Disponible en talla" en las tarjetas. **Alineación en la tarjeta**: **Izquierda**, **Centro** o **Derecha**.
 
     <img src="/images/es/cashing/recursos/vendas/guia-de-medidas/personalizar.png" alt="Pantalla Personalizar de la Guía de medidas con apariencia, opciones en la tienda, posición en la página del producto y alineación en la tarjeta, junto a la vista previa" />
@@ -196,7 +252,7 @@ Al eliminarla, la guía sale de la tienda al instante.
 ## Cómo saber si la guía de medidas funciona
 
 - En la lista, el estado de la guía aparece como **Activo**.
-- Abre en tu tienda un producto de la guía: el botón **Tabla de Medidas** aparece en el lugar elegido en **Personalizar**.
+- Abre en tu tienda un producto de la guía: el enlace **¿Cuál es mi talla?** (o **Tabla de Medidas**, cuando la tabla mide la prenda) aparece en el lugar elegido en **Personalizar**.
 
 ## ¿Por qué no aparece la guía de medidas en el producto?
 

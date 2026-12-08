@@ -261,7 +261,7 @@ const coupons = [
       await highlight(page, headerIcon(page, 'Personalizar'), { step: 1, padding: 4 });
       await highlight(page, headerIcon(page, 'Ver métricas'), { step: 2, padding: 4 });
     },
-    clip: async (page) => contentClip(page, { bottom: 260 }),
+    clip: async (page) => contentClip(page, { bottom: 430 }),
   },
   {
     id: 'cupons-personalizar',
@@ -295,19 +295,20 @@ const headerShot = (id, path, out, { metrics = true } = {}) => ({
     await highlight(page, headerIcon(page, 'Personalizar'), { step: 1, padding: 4 });
     if (metrics) await highlight(page, headerIcon(page, 'Ver métricas'), { step: 2, padding: 4 });
   },
-  clip: async (page) => contentClip(page, { bottom: 260 }),
+  clip: async (page) => contentClip(page, { bottom: 430 }),
 });
 
 /** O "…" de uma linha aberto */
-const rowMenuShot = (id, path, out, name) => ({
+/** `names`: o nome da linha em cada idioma ([pt, es]) */
+const rowMenuShot = (id, path, out, [pt, es = pt]) => ({
   id,
   path,
   out,
   prepare: async (page, { locale }) => {
-    await openRowMenu(page, locale, name);
+    await openRowMenu(page, locale, t(locale, pt, es));
   },
-  clip: async (page) => {
-    const row = page.getByRole('row').filter({ hasText: name }).first();
+  clip: async (page, { locale }) => {
+    const row = page.getByRole('row').filter({ hasText: t(locale, pt, es) }).first();
     const menu = page.getByRole('menu').first();
     const box = await areaOf(page, [row, menu], 16);
     const clip = await contentClip(page);
@@ -413,7 +414,7 @@ const shipping = [
     fill: shippingName,
     above: async (page) => page.locator('form [role="status"], form [role="note"], form .rounded-card').filter({ hasText: 'Nuvemshop' }).last(),
   }),
-  rowMenuShot('frete-acoes', '/shipping', `${SHIPPING}/acoes-da-regra`, 'Frete R$ 9,90 no Sudeste'),
+  rowMenuShot('frete-acoes', '/shipping', `${SHIPPING}/acoes-da-regra`, ['Frete R$ 9,90 no Sudeste', 'Envío R$ 9,90 en el Sudeste']),
   headerShot('frete-personalizar-botao', '/shipping', `${SHIPPING}/botao-personalizar`, { metrics: false }),
   settingsShot('frete-personalizar', '/shipping/settings', `${SHIPPING}/personalizar`),
 ];
@@ -513,7 +514,7 @@ const gifts = [
     },
     clip: dialogClip,
   },
-  rowMenuShot('brindes-acoes', '/gifts', `${GIFTS}/acoes-da-regra`, 'Monte seu kit de mimos'),
+  rowMenuShot('brindes-acoes', '/gifts', `${GIFTS}/acoes-da-regra`, ['Monte seu kit de mimos', 'Arma tu kit de regalos']),
   headerShot('brindes-personalizar-botao', '/gifts', `${GIFTS}/botao-personalizar`),
   settingsShot('brindes-personalizar', '/gifts/settings', `${GIFTS}/personalizar`, 2400),
   ...metricsShots('brindes', 'gifts', 'brindes', (locale) => t(locale, 'Regras de brinde', 'Reglas de regalo')),
@@ -537,7 +538,8 @@ const offers = [
       await highlight(page, page.getByRole('radiogroup').first(), { step: 2, padding: 4 });
       await highlight(page, page.locator('input[name="description"]').locator('xpath=..'), { step: 3, padding: 4 });
     },
-    clip: async (page) => areaOf(page, [page.locator('form > div > div').first(), page.locator('form aside')], 16),
+    // Só o card "O essencial": sem produtos escolhidos, a prévia ainda está vazia
+    clip: async (page, { locale }) => areaOf(page, [cardOf(page, t(locale, 'O essencial', 'Lo esencial'))], 16),
   },
   {
     id: 'compre-junto-produtos',
@@ -563,7 +565,7 @@ const offers = [
   submitShot('compre-junto-criar', '/offers/new', `${OFFERS}/criar-compre-junto`, (locale) => t(locale, 'Criar compre junto', 'Crear compra conjunta'), {
     above: async (page, { locale }) => sectionTrigger(page, t(locale, 'Validade', 'Validez')).locator('xpath=..'),
   }),
-  rowMenuShot('compre-junto-acoes', '/offers', `${OFFERS}/acoes-da-oferta`, 'Acessórios no carrinho'),
+  rowMenuShot('compre-junto-acoes', '/offers', `${OFFERS}/acoes-da-oferta`, ['Acessórios no carrinho', 'Accesorios en el carrito']),
   headerShot('compre-junto-personalizar-botao', '/offers', `${OFFERS}/botao-personalizar`),
   settingsShot('compre-junto-personalizar', '/offers/settings', `${OFFERS}/personalizar`),
   ...metricsShots('compre-junto', 'offers', 'compre-junto', (locale) => t(locale, 'Ofertas que mais venderam', 'Ofertas que más vendieron')),
@@ -608,14 +610,10 @@ const discounts = [
   sectionShot('descontos-quando-vale', '/discounts/7104', `${DISCOUNTS}/quando-vale`, (locale) => t(locale, 'Quando vale', 'Cuándo vale')),
   sectionShot('descontos-combinar', '/discounts/7101', `${DISCOUNTS}/junto-com-outras-promocoes`, (locale) => t(locale, 'Junto com outras promoções', 'Junto con otras promociones')),
   sectionShot('descontos-na-loja', '/discounts/7101', `${DISCOUNTS}/na-loja`, (locale) => t(locale, 'Na loja', 'En la tienda'), { viewport: { width: 1366, height: 1300 } }),
-  rowMenuShot('descontos-acoes', '/discounts', `${DISCOUNTS}/acoes-do-desconto`, 'Leve mais, pague menos'),
+  rowMenuShot('descontos-acoes', '/discounts', `${DISCOUNTS}/acoes-do-desconto`, ['Leve mais, pague menos', 'Lleva más, paga menos']),
   headerShot('descontos-personalizar-botao', '/discounts', `${DISCOUNTS}/botao-personalizar`),
   settingsShot('descontos-personalizar', '/discounts/settings', `${DISCOUNTS}/personalizar`),
   ...metricsShots('descontos', 'discounts', 'descontos', (locale) => t(locale, 'Descontos que mais venderam', 'Descuentos que más vendieron')),
 ];
-
-const TMP = ['/gifts/5101', '/offers/6101', '/offers/6103', '/discounts/7101'].map((path) => ({
-  id: `tmpx-${path.replace(/[^a-z0-9]+/gi, '-')}`, path, out: `../../.prints/tmpx${path.replace(/[^a-z0-9]+/gi, '-')}`, locales: ['pt'], viewport: { width: 1366, height: 3000 },
-}));
 
 export const shots = [...coupons, ...shipping, ...gifts, ...offers, ...discounts];

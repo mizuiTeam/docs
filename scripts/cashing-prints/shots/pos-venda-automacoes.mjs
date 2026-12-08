@@ -1,5 +1,5 @@
 // Prints da área: pos-venda-automacoes (Automações, Giftback e Cashback).
-import { highlight, areaOf, openInPanel, t } from '../helpers.mjs';
+import { highlight, areaOf, t } from '../helpers.mjs';
 
 const AUTOMACOES = 'cashing/recursos/pos-venda/automacoes';
 const GIFTBACK = 'cashing/recursos/pos-venda/giftback';
@@ -125,18 +125,15 @@ export const shots = [
   },
   {
     id: 'automacoes-configuracoes',
-    path: '/automations',
+    path: '/automations/1201/edit',
+    // Ninguém no meio do fluxo neste print: o aviso de quem está numa etapa não é o assunto
+    mock: [['GET', /^\/automations\/1201\/overview$/, (result) => ({
+      ...result,
+      running: 0,
+      steps: result.steps.map((step) => ({ ...step, waiting: 0 })),
+    })]],
     out: `${AUTOMACOES}/configuracoes-da-automacao`,
     prepare: async (page, { locale }) => {
-      // Ninguém no meio do fluxo: o aviso de quem está numa etapa não é o assunto deste print
-      await page.route(/\/apiBase\/automations\/1201(\?.*)?$/, async (route) => {
-        const response = await route.fetch();
-        const json = await response.json();
-        json.data.running = 0;
-        await route.fulfill({ response, json });
-      });
-      await openInPanel(page, '/automations/1201/edit');
-      await page.waitForTimeout(700);
       await page.getByText(t(locale, 'Configurações', 'Configuración'), { exact: true }).click();
       await page.waitForTimeout(700);
     },
@@ -196,7 +193,13 @@ export const shots = [
   },
   {
     id: 'giftback-fluxo',
-    path: '/automations/new?template=giftback',
+    // A automação Giftback já salva, com o número de WhatsApp escolhido e ninguém no meio do fluxo
+    path: '/automations/1204/edit',
+    mock: [['GET', /^\/automations\/1204\/overview$/, (result) => ({
+      ...result,
+      running: 0,
+      steps: result.steps.map((step) => ({ ...step, waiting: 0 })),
+    })]],
     out: `${GIFTBACK}/fluxo-do-giftback`,
     clip: mainArea,
   },

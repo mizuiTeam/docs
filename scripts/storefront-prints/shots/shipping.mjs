@@ -105,7 +105,6 @@ export const shots = [
 
   // 7. Faixas: frete fixo de R$ 9,90 a partir de R$ 150 e grátis a partir de R$ 299
   { id: 'frete-carrinho-fixo', page: 'frete', out: 'barra-carrinho-frete-fixo', url: '/comprar/', cart: [{ product: 5009 }], modules: ALL, data: { shippingRules: STEPS }, waitFor: '.CA_shipping_cart', clip: cartSummary },
-  { id: 'frete-carrinho-proxima-faixa', page: 'frete', out: 'barra-carrinho-proxima-faixa', url: '/comprar/', cart: [{ product: 5001, size: 'M' }], modules: ALL, data: { shippingRules: STEPS }, waitFor: '.CA_shipping_cart', clip: cartSummary },
 
   // 8. Regra por região: sem CEP, a barra convida a informar o CEP
   {
@@ -191,7 +190,7 @@ export const shots = [
     out: 'barra-mini-carrinho-celular',
     viewport: 'mobile',
     url: ({ locale }) => productUrl(5001, locale),
-    cart: [{ product: 5001, size: 'M' }],
+    cart: [{ product: 5001, size: 'M' }, { product: 5009, size: 'M' }],
     modules: ALL,
     waitFor: '.CA_shipping_header',
     prepare: async (page) => {

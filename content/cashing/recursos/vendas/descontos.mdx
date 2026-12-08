@@ -55,6 +55,30 @@ Os descontos ficam em **Conversão › Descontos**. A lista mostra cada **Descon
 
 O desconto aparece na lista de **Conversão › Descontos** com a situação **No ar**. Se você escolheu datas, ele aparece como **Agendado** até a data de início. Abra a sua loja: a etiqueta aparece na foto dos produtos, e o carrinho mostra o desconto quando a compra alcança uma faixa.
 
+## Como o desconto progressivo aparece na loja
+
+No exemplo abaixo, o desconto progressivo **Até 20% OFF** dá 10% a partir de 2 unidades, 15% a partir de 3 e 20% a partir de 4.
+
+Na vitrine, os produtos que participam do desconto ganham a etiqueta na foto, com o texto e as cores que você escolheu.
+
+<img src="/images/conversao/descontos/loja/etiqueta-na-vitrine.png" alt="Vitrine da loja com quatro produtos, cada um com a etiqueta Até 20% OFF no canto da foto" />
+
+Na página do produto, um bloco mostra cada faixa com o preço cheio riscado, o preço com desconto e o percentual.
+
+<img src="/images/conversao/descontos/loja/faixas-na-pagina-do-produto.png" alt="Página do Vestido Midi Floral com a etiqueta Até 20% OFF na foto e o bloco de faixas Leve 2, Leve 3 e Leve 4 acima do tamanho" />
+
+O cliente escolhe uma faixa (1). A quantidade muda sozinha para o número de unidades da faixa, e o cliente clica em **Comprar** (2).
+
+<img src="/images/conversao/descontos/loja/escolher-faixa.png" alt="Bloco de faixas com Leve 3 selecionada e destacada como passo 1, quantidade 3 e o botão Comprar destacado como passo 2" />
+
+No carrinho, com 1 unidade, a barra mostra a primeira faixa a conquistar e, em **Próximo desconto**, a faixa seguinte.
+
+<img src="/images/conversao/descontos/loja/carrinho-falta-para-o-desconto.png" alt="Resumo do carrinho com subtotal de R$ 189,90 e a barra do desconto progressivo no começo, indicando 10% OFF a partir de 2 unidades" />
+
+Quando o cliente chega à última faixa, a barra fica completa e o carrinho confirma: **Parabéns! Você conquistou 20% de desconto!**
+
+<img src="/images/conversao/descontos/loja/carrinho-desconto-conquistado.png" alt="Resumo do carrinho com subtotal de R$ 659,60, a barra do desconto completa e a mensagem Parabéns! Você conquistou 20% de desconto!" />
+
 ## Tipos de desconto
 
 | Tipo | Como funciona | Exemplo |
@@ -75,6 +99,14 @@ No tipo **Por valor do carrinho**, cada faixa começa num valor de carrinho. Por
 
 Cada faixa tem um desconto em % ou R$ e precisa ser maior que a anterior. Vale a maior faixa alcançada, e um desconto pode ter até 10 faixas. Esse tipo aparece só no carrinho.
 
+No carrinho, a barra mede o valor da compra até a próxima faixa. No exemplo, o desconto dá 10% a partir de R$ 300,00 e 15% a partir de R$ 500,00. Com R$ 189,90 no carrinho, a barra mostra a primeira faixa e o próximo desconto.
+
+<img src="/images/conversao/descontos/loja/subtotal-falta-no-carrinho.png" alt="Resumo do carrinho com subtotal de R$ 189,90 e a barra 10% OFF em compras acima de R$ 300,00" />
+
+A partir de R$ 500,00, a barra fica completa e o carrinho confirma a maior faixa.
+
+<img src="/images/conversao/descontos/loja/subtotal-conquistado-no-carrinho.png" alt="Resumo do carrinho com subtotal de R$ 539,70, a barra completa e a mensagem Parabéns! Você conquistou 15% de desconto!" />
+
 ## Leve X, pague Y
 
 No tipo **Leve X, pague Y**, preencha **Leve** e **Pague**. O número de itens pagos precisa ser menor que o de itens levados.
@@ -82,6 +114,18 @@ No tipo **Leve X, pague Y**, preencha **Leve** e **Pague**. O número de itens p
 <img src="/images/cashing/recursos/vendas/descontos/leve-x-pague-y.png" alt="Desconto Leve 3, pague 2 em blusas com Leve 3 itens, Pague 2 itens e Repetir a cada X itens ligado, com a prévia ao lado" />
 
 Com **Repetir a cada X itens** ligado, cada grupo completo ganha o benefício: com "Leve 5, pague 4", quem leva 10 ganha 2 grátis. Os itens grátis são os mais baratos entre os produtos em que o desconto vale.
+
+Na loja, a página do produto mostra a etiqueta na foto e um bloco com o preço das unidades da oferta. No exemplo "Leve 3, pague 2", três saias de R$ 139,90 saem por R$ 279,80 em vez de R$ 419,70.
+
+<img src="/images/conversao/descontos/loja/leve-pague-na-pagina-do-produto.png" alt="Página da Saia Plissada Rosé com a etiqueta Leve 3, pague 2 e o bloco da oferta com R$ 419,70 riscado e R$ 279,80" />
+
+No carrinho lateral, a barra mostra quanto falta para a oferta. Com 2 das 3 unidades, ela fica parcialmente preenchida.
+
+<img src="/images/conversao/descontos/loja/leve-pague-no-carrinho.png" alt="Carrinho lateral com 2 Saias Plissadas Rosé e a barra Leve 3 produtos e pague 2 parcialmente preenchida" />
+
+A oferta vale para produtos diferentes da mesma regra. Com a terceira peça, mesmo que seja outro produto, a barra fica completa.
+
+<img src="/images/conversao/descontos/loja/leve-pague-conquistado-no-carrinho.png" alt="Carrinho lateral com 2 Saias Plissadas Rosé e 1 Short Alfaiataria Verde e a barra Leve 3 produtos e pague 2 completa" />
 
 ## Somar o desconto com cupons e brindes
 
@@ -94,6 +138,10 @@ Em **Junto com outras promoções**, a opção **Pode somar com** mostra o que v
 <img src="/images/cashing/recursos/vendas/descontos/junto-com-outras-promocoes.png" alt="Seção Junto com outras promoções com Brindes e Cupons marcados, Produtos em promoção desmarcado e as opções Contar brindes como produtos e Vale para kits da Nuvemshop" />
 
 Um desconto que não soma com **Brindes** tem prioridade: quando o carrinho alcança esse desconto, nenhum brinde vale naquela compra.
+
+Na loja, o cliente vê essas regras ao clicar em **Ver regra**, no bloco da página do produto ou no carrinho. A janela mostra quanto tempo falta para o desconto acabar e com o que ele soma.
+
+<img src="/images/conversao/descontos/loja/regra-do-desconto.png" alt="Janela Desconto progressivo com o prazo Acaba em 10 dia(s) e as regras de acumulação com brindes, cupons e produtos promocionais" />
 
 Na mesma seção:
 
@@ -158,6 +206,10 @@ Você vê as **Vendas** e os **Pedidos** com desconto, o **Desconto concedido** 
 ## O desconto não aparece no carrinho. Por quê?
 
 O desconto só entra quando o carrinho alcança a primeira faixa e cumpre o **Pedido mínimo**. Confira também se o desconto está **No ar** (e não **Agendado** ou **Pausado**), se os produtos estão em **Onde vale** e se o carrinho tem algo desmarcado em **Pode somar com**, como um cupom ou um produto em promoção.
+
+Quando o desconto não soma com cupons e o cliente aplica um cupom, a barra do desconto fica cinza e o carrinho avisa **Não acumulativo com cupons.**
+
+<img src="/images/conversao/descontos/loja/carrinho-nao-acumula-com-cupom.png" alt="Resumo do carrinho com o cupom BEMVINDO10 aplicado e o aviso amarelo Não acumulativo com cupons. abaixo da barra do desconto" />
 
 ## O cliente perdeu o brinde ao ganhar o desconto. Por quê?
 

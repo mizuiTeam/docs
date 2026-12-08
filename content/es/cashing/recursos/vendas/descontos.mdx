@@ -55,6 +55,30 @@ Los descuentos están en **Conversión › Descuentos**. La lista muestra cada *
 
 El descuento aparece en la lista de **Conversión › Descuentos** con el estado **Activo**. Si elegiste fechas, aparece como **Programado** hasta la fecha de inicio. Abre tu tienda: la etiqueta aparece en la foto de los productos, y el carrito muestra el descuento cuando la compra alcanza un tramo.
 
+## Cómo se ve el descuento progresivo en la tienda
+
+En el ejemplo de abajo, el descuento progresivo **Hasta 20% OFF** da 10% desde 2 unidades, 15% desde 3 y 20% desde 4.
+
+En la vitrina, los productos que participan del descuento llevan la etiqueta en la foto, con el texto y los colores que elegiste.
+
+<img src="/images/es/conversao/descontos/loja/etiqueta-na-vitrine.png" alt="Vitrina de la tienda con cuatro productos, cada uno con la etiqueta Hasta 20% OFF en la esquina de la foto" />
+
+En la página del producto, un bloque muestra cada tramo con el precio completo tachado, el precio con descuento y el porcentaje.
+
+<img src="/images/es/conversao/descontos/loja/faixas-na-pagina-do-produto.png" alt="Página del Vestido Midi Floral con la etiqueta Hasta 20% OFF en la foto y el bloque de niveles Lleva 2, Lleva 3 y Lleva 4 sobre el talle" />
+
+El cliente elige un tramo (1). La cantidad cambia sola al número de unidades del tramo, y el cliente hace clic en **Comprar** (2).
+
+<img src="/images/es/conversao/descontos/loja/escolher-faixa.png" alt="Bloque de niveles con Lleva 3 seleccionado y resaltado como paso 1, cantidad 3 y el botón Comprar resaltado como paso 2" />
+
+En el carrito, con 1 unidad, la barra muestra el primer tramo por alcanzar y, en **Próximo descuento**, el tramo siguiente.
+
+<img src="/images/es/conversao/descontos/loja/carrinho-falta-para-o-desconto.png" alt="Resumen del carrito con subtotal de $ 189,90 y la barra del descuento progresivo al inicio, indicando 10% OFF desde 2 unidades" />
+
+Cuando el cliente llega al último tramo, la barra se completa y el carrito lo confirma: **¡Felicidades! ¡Has obtenido 20% de descuento!**
+
+<img src="/images/es/conversao/descontos/loja/carrinho-desconto-conquistado.png" alt="Resumen del carrito con subtotal de $ 659,60, la barra del descuento completa y el mensaje ¡Felicidades! ¡Has obtenido 20% de descuento!" />
+
 ## Tipos de descuento
 
 | Tipo | Cómo funciona | Ejemplo |
@@ -75,6 +99,14 @@ En el tipo **Por valor del carrito**, cada tramo empieza en un valor de carrito.
 
 Cada tramo tiene un descuento en % o R$ y tiene que ser mayor que el anterior. Vale el tramo más alto alcanzado, y un descuento puede tener hasta 10 tramos. Este tipo aparece solo en el carrito.
 
+En el carrito, la barra mide el valor de la compra hasta el próximo tramo. En el ejemplo, el descuento da 10% desde $ 300,00 y 15% desde $ 500,00. Con $ 189,90 en el carrito, la barra muestra el primer tramo y el próximo descuento.
+
+<img src="/images/es/conversao/descontos/loja/subtotal-falta-no-carrinho.png" alt="Resumen del carrito con subtotal de $ 189,90 y la barra 10% OFF en compras mayores a $ 300,00" />
+
+Desde $ 500,00, la barra se completa y el carrito confirma el tramo más alto.
+
+<img src="/images/es/conversao/descontos/loja/subtotal-conquistado-no-carrinho.png" alt="Resumen del carrito con subtotal de $ 539,70, la barra completa y el mensaje ¡Felicidades! ¡Has obtenido 15% de descuento!" />
+
 ## Lleva X, paga Y
 
 En el tipo **Lleva X, paga Y**, completa **Lleva** y **Paga**. El número de artículos pagados tiene que ser menor que el de artículos llevados.
@@ -82,6 +114,18 @@ En el tipo **Lleva X, paga Y**, completa **Lleva** y **Paga**. El número de art
 <img src="/images/es/cashing/recursos/vendas/descontos/leve-x-pague-y.png" alt="Descuento Lleva 3, paga 2 en blusas con Lleva 3 artículos, Paga 2 artículos y Repetir cada X artículos activado, con la vista previa al lado" />
 
 Con **Repetir cada X artículos** activado, cada grupo completo recibe el beneficio: con "Lleva 5, paga 4", quien lleva 10 gana 2 gratis. Los artículos gratis son los más baratos entre los productos en los que vale el descuento.
+
+En la tienda, la página del producto muestra la etiqueta en la foto y un bloque con el precio de las unidades de la oferta. En el ejemplo "Lleva 3, paga 2", tres faldas de $ 139,90 salen $ 279,80 en lugar de $ 419,70.
+
+<img src="/images/es/conversao/descontos/loja/leve-pague-na-pagina-do-produto.png" alt="Página de la Falda Plisada Rosa con la etiqueta Lleva 3, paga 2 y el bloque de la oferta con $ 419,70 tachado y $ 279,80" />
+
+En el carrito lateral, la barra muestra cuánto falta para la oferta. Con 2 de las 3 unidades, queda parcialmente completa.
+
+<img src="/images/es/conversao/descontos/loja/leve-pague-no-carrinho.png" alt="Carrito lateral con 2 Faldas Plisadas Rosa y la barra Lleva 3 productos y paga 2 parcialmente completa" />
+
+La oferta vale para productos distintos de la misma regla. Con la tercera prenda, aunque sea otro producto, la barra se completa.
+
+<img src="/images/es/conversao/descontos/loja/leve-pague-conquistado-no-carrinho.png" alt="Carrito lateral con 2 Faldas Plisadas Rosa y 1 Short Sastrero Verde y la barra Lleva 3 productos y paga 2 completa" />
 
 ## Sumar el descuento con cupones y regalos
 
@@ -94,6 +138,10 @@ En **Junto con otras promociones**, la opción **Puede sumarse con** muestra lo 
 <img src="/images/es/cashing/recursos/vendas/descontos/junto-com-outras-promocoes.png" alt="Sección Junto con otras promociones con Regalos y Cupones marcados, Productos en promoción desmarcado y las opciones Contar regalos como productos y Vale para kits de Nuvemshop" />
 
 Un descuento que no se suma con **Regalos** tiene prioridad: cuando el carrito alcanza ese descuento, ningún regalo vale en esa compra.
+
+En la tienda, el cliente ve estas reglas al hacer clic en **Ver regla**, en el bloque de la página del producto o en el carrito. La ventana muestra cuánto tiempo falta para que termine el descuento y con qué se suma.
+
+<img src="/images/es/conversao/descontos/loja/regra-do-desconto.png" alt="Ventana Descuento progresivo con el plazo Acaba en 10 día(s) y las reglas de acumulación con regalos, cupones y productos promocionales" />
 
 En la misma sección:
 
@@ -158,6 +206,10 @@ Ves las **Ventas** y los **Pedidos** con descuento, el **Descuento otorgado** y 
 ## El descuento no aparece en el carrito. ¿Por qué?
 
 El descuento solo entra cuando el carrito alcanza el primer tramo y cumple el **Pedido mínimo**. Revisa también si el descuento está **Activo** (y no **Programado** o **Pausado**), si los productos están en **Dónde vale** y si el carrito tiene algo desmarcado en **Puede sumarse con**, como un cupón o un producto en promoción.
+
+Cuando el descuento no se suma con cupones y el cliente aplica un cupón, la barra del descuento queda gris y el carrito avisa **No acumulable con cupones.**
+
+<img src="/images/es/conversao/descontos/loja/carrinho-nao-acumula-com-cupom.png" alt="Resumen del carrito con el cupón BEMVINDO10 aplicado y el aviso amarillo No acumulable con cupones. debajo de la barra del descuento" />
 
 ## El cliente perdió el regalo al ganar el descuento. ¿Por qué?
 

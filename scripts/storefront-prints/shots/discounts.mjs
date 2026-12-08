@@ -107,10 +107,10 @@ export const shots = [
     prepare: async (page, { locale }) => {
       // O cupom aplicado aparece no carrinho como nos temas da Nuvemshop (`.cart-coupon-name`)
       await page.evaluate((label) => {
-        window.LS.cart.coupon = { code: 'BEMVINDA10' };
+        window.LS.cart.coupon = { code: 'BEMVINDO10' };
         const row = document.createElement('div');
         row.className = 'cart-row';
-        row.innerHTML = `<span>${label}</span><span class="cart-coupon-name">BEMVINDA10</span>`;
+        row.innerHTML = `<span>${label}</span><span class="cart-coupon-name">BEMVINDO10</span>`;
         document.querySelector('[data-store="cart-subtotal"]').after(row);
       }, t(locale, 'Cupom', 'Cupón'));
       await page.waitForTimeout(1200);

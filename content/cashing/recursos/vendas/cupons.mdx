@@ -66,6 +66,39 @@ A **Situação** de cada cupom pode ser:
 
 O cupom aparece na lista de **Conversão › Cupons** com a situação **No ar**. Para testar, abra a sua loja, coloque um produto no carrinho e aplique o código. O desconto deve aparecer no carrinho.
 
+## Como o cupom aparece na loja
+
+Na loja, o cliente encontra os cupons sem precisar saber o código. O cupom não entra sozinho no pedido: o cliente copia o código na lista de cupons e cola no checkout.
+
+O cliente vê o botão redondo de cupons no canto da página e clica nele.
+
+<img src="/images/conversao/cupons/loja/botao-flutuante.png" alt="Página de produto da loja com o botão flutuante de cupons no canto inferior esquerdo, destacado" />
+
+Abre a lista **Cupons de Desconto**, com os cupons que estão no ar. O cliente clica no cupom que quer usar.
+
+<Tabs>
+  <Tab title="Computador">
+    <img src="/images/conversao/cupons/loja/lista-de-cupons.png" alt="Janela Cupons de Desconto com quatro cupons da loja, o cupom de R$ 30,00 destacado" />
+  </Tab>
+  <Tab title="Celular">
+    No celular, a lista sobe da parte de baixo da tela. O **X** fecha a lista.
+
+    <img src="/images/conversao/cupons/loja/celular-lista-de-cupons.png" alt="Celular com a lista de cupons aberta como uma gaveta que sobe da parte de baixo da tela" />
+  </Tab>
+</Tabs>
+
+No detalhe do cupom, o cliente vê o código, quantos cupons ainda restam, quanto tempo falta para o cupom acabar e as regras. Depois, clica em **Copiar cupom**.
+
+<img src="/images/conversao/cupons/loja/detalhe-do-cupom-valor-minimo.png" alt="Detalhe do cupom FLORESCER30 com 50 cupons restantes, prazo de 3 dias e 5 horas, regras e o botão Copiar cupom destacado" />
+
+O código vai para a área de transferência e aparece o aviso **Cupom copiado!**. Agora o cliente só precisa colar o código no checkout.
+
+<img src="/images/conversao/cupons/loja/cupom-copiado.png" alt="Aviso verde Cupom copiado! no canto superior direito, ao lado do detalhe do cupom FLORESCER30" />
+
+No carrinho, a faixa **Cupom** lembra quantos cupons o cliente pode usar. Ao clicar em **Ver todos**, abre a mesma lista de cupons.
+
+<img src="/images/conversao/cupons/loja/faixa-no-carrinho.png" alt="Resumo do carrinho com a faixa Cupom, 5 cupons para utilizar na sua compra, destacada acima do frete" />
+
 ## Tipos de desconto do cupom
 
 Em **O que o cupom dá?**, escolha um dos tipos:
@@ -76,6 +109,10 @@ Em **O que o cupom dá?**, escolha um dos tipos:
 | **Valor fixo** | Um valor em reais | R$ 20 OFF |
 | **Frete grátis** | O frete do pedido zerado | Frete grátis acima de R$ 199 |
 | **Brinde** | Até 3 produtos de presente | Um mimo nas compras acima de R$ 250 |
+
+Na loja, cada cupom aparece com um selo do seu tipo. Um cupom de **Frete grátis**, por exemplo, mostra o selo **Frete grátis** e o valor mínimo da compra para valer.
+
+<img src="/images/conversao/cupons/loja/cupom-frete-gratis.png" alt="Detalhe do cupom FRETEGRATIS de frete grátis para compras acima de R$ 199,00" />
 
 Em **Porcentagem** e **Valor fixo**, a opção **Incluir custo de envio no desconto** faz o desconto valer também sobre o frete.
 
@@ -99,6 +136,10 @@ Com o tipo **Brinde**, o cliente digita o código e leva produtos de presente. P
   </Step>
 </Steps>
 
+Na loja, o cupom de brinde aparece com o selo **Brindes** e as condições para o cliente ganhar o presente.
+
+<img src="/images/conversao/cupons/loja/cupom-de-brinde.png" alt="Detalhe do cupom GANHEBRINDE, do tipo Brindes, com as regras de uso único e compra acima de R$ 250,00" />
+
 <Note>
   O tipo **Brinde** só aparece quando o momento do cupom é **Sempre (cupom comum)**. Para regras de brinde sem código, que entram sozinhas no carrinho, use os [Brindes](/cashing/recursos/vendas/brindes).
 </Note>
@@ -114,6 +155,10 @@ Em **Quando vale**, a lista **Em que momento o cupom funciona?** define em quais
 
 Na **Validade**, escolha **Com datas** para o cupom ligar e desligar sozinho, como num cupom de Black Friday.
 
+Quando o cupom tem data para acabar, o detalhe do cupom na loja mostra quanto tempo falta. Um cupom que acaba no mesmo dia mostra horas e minutos, como **Acaba em 9h e 29min**. Se o cupom vale só em algumas categorias, o detalhe também avisa.
+
+<img src="/images/conversao/cupons/loja/cupom-categoria-com-prazo.png" alt="Detalhe do cupom VESTIDOS15 de 15% em categorias selecionadas, que acaba em 9 horas e 29 minutos" />
+
 ## Regras de uso do cupom
 
 Em **Regras de uso**, você define:
@@ -122,6 +167,10 @@ Em **Regras de uso**, você define:
 - **Quantidade mínima de itens** no carrinho.
 - **Quantas vezes cada cliente pode usar?**: **Sem limite**, **Primeira compra**, **Uma vez** ou **Escolher** (você digita o número de usos).
 - **Permitir combinar com outras promoções**: desligado, o cupom não soma com preço promocional nem com promoção de frete grátis. Em cupons criados antes de 21/07/2025, essa opção não pode ser alterada.
+
+Na loja, as regras aparecem no detalhe do cupom, em **Regras**. Um cupom de primeira compra que não combina com outras promoções aparece assim:
+
+<img src="/images/conversao/cupons/loja/cupom-primeira-compra.png" alt="Detalhe do cupom BEMVINDO10 de 10% válido apenas na primeira compra e não acumulativo" />
 
 ## Pausar, editar ou remover um cupom
 
@@ -152,7 +201,42 @@ Na seção **Na loja**, ligue o que quiser usar:
 - **Mostrar a aba Histórico**: o cliente vê também os cupons que já usou ou que acabaram.
 - **Mostrar os cupons no checkout**: o bloco "Ofertas exclusivas" deixa o cliente aplicar um cupom com um toque.
 
+Veja como duas dessas opções aparecem para o cliente:
+
+<Tabs>
+  <Tab title="Abrir a lista sozinha">
+    A lista de cupons abre no meio da tela sem o cliente clicar, uma vez por visita. No exemplo, ela abre depois de 4 segundos.
+
+    <img src="/images/conversao/cupons/loja/abertura-automatica.png" alt="Página inicial da loja escurecida com a janela de cupons aberta sozinha no centro" />
+  </Tab>
+  <Tab title="Aba Histórico">
+    A lista ganha as abas **Disponíveis** e **Histórico**. No **Histórico**, o cliente vê em cinza os cupons que já não valem, como uma promoção expirada.
+
+    <img src="/images/conversao/cupons/loja/aba-historico.png" alt="Aba Histórico da janela de cupons com um cupom expirado e um indisponível, em cinza" />
+  </Tab>
+</Tabs>
+
 Na seção **Aparência**, clique em **Trocar cores** para escolher um dos temas prontos ou as cores da sua marca. A **Prévia na loja** mostra o resultado na hora. Clique em **Salvar** para aplicar.
+
+Na loja, as cores escolhidas pintam o botão flutuante, as abas da lista e o botão **Copiar cupom**:
+
+<Tabs>
+  <Tab title="Botão flutuante">
+    Botão na cor principal (roxo), do lado direito da página, com a bolinha na cor secundária (verde).
+
+    <img src="/images/conversao/cupons/loja/personalizado-roxo-botao-a-direita.png" alt="Botão flutuante de cupons roxo com bolinha verde no canto inferior direito da página de produto" />
+  </Tab>
+  <Tab title="Lista de cupons">
+    Abas **Disponíveis** e **Histórico** na cor da loja (terracota).
+
+    <img src="/images/conversao/cupons/loja/personalizado-cor-da-loja-a-direita.png" alt="Janela de cupons com as abas Disponíveis e Histórico na cor terracota da loja e o botão flutuante à direita" />
+  </Tab>
+  <Tab title="Detalhe do cupom">
+    Selo do desconto e botão **Copiar cupom** na cor principal (roxo).
+
+    <img src="/images/conversao/cupons/loja/personalizado-roxo-detalhe.png" alt="Detalhe do cupom BEMVINDO10 com o selo e o botão Copiar cupom em roxo" />
+  </Tab>
+</Tabs>
 
 ## Ver as métricas dos cupons
 
@@ -171,6 +255,12 @@ Mais abaixo, a tabela **Cupons que mais venderam** mostra o ranking de cada cód
 ## O cupom não aparece na lista da loja. Por quê?
 
 O cupom só aparece na lista da loja quando está **No ar** e com **Mostrar no pop-up de cupons** ligado, em **Exibição na loja**. Confira também se a data de início já chegou e se a lista de cupons está ligada em **Personalizar**. Com a opção desligada, o cupom continua funcionando para quem souber o código.
+
+## A lista de cupons da loja aparece vazia. Por quê?
+
+A lista mostra **Nenhum cupom disponível** quando nenhum cupom está **No ar** com **Mostrar no pop-up de cupons** ligado. Cupons pausados, agendados ou expirados não entram na lista. Em **Conversão › Cupons**, ative um cupom ou ligue **Mostrar no pop-up de cupons** em **Exibição na loja**. Enquanto isso, a lista avisa o cliente que novas promoções podem aparecer em breve.
+
+<img src="/images/conversao/cupons/loja/lista-vazia.png" alt="Janela de cupons vazia com a mensagem Nenhum cupom disponível" />
 
 ## O cliente digitou o código e o desconto não entrou. O que fazer?
 

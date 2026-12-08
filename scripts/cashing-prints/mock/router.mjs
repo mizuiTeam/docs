@@ -21,7 +21,11 @@ export function paginate(items, query) {
   return { data: slice, meta: { timestamp: new Date().toISOString(), pagination: PAGINATION(items.length, perPage, page) } };
 }
 
-export function createRouter({ locale }) {
+/**
+ * `adjust`: ajustes de um print só, [verbo, padrão do caminho, (resposta, ctx) => resposta]. Mudam a
+ * resposta simulada daquele print (ex.: ninguém no meio de um fluxo) sem mexer na loja fictícia.
+ */
+export function createRouter({ locale, adjust = [] }) {
   const missing = new Map();
 
   async function handle(route) {
@@ -40,7 +44,11 @@ export function createRouter({ locale }) {
       if (verb !== method && verb !== '*') continue;
       const match = path.match(pattern);
       if (!match) continue;
-      const result = await handler({ match, query: url.searchParams, body, locale, path, method });
+      const ctx = { match, query: url.searchParams, body, locale, path, method };
+      let result = await handler(ctx);
+      for (const [adjustVerb, adjustPattern, change] of adjust) {
+        if ((adjustVerb === method || adjustVerb === '*') && adjustPattern.test(path)) result = change(result, ctx);
+      }
       return respond(route, result);
     }
 

@@ -117,6 +117,35 @@ async function openPage(browser, store, shot, locale) {
   return { context, page, api, errors };
 }
 
+// Texto que nunca pode aparecer num print: valor indefinido, erro de código ou falha de carregamento
+const BROKEN_TEXT = /undefined|NaN|TypeError|Não foi possível|No fue posible|No se pudo/;
+
+/**
+ * Confere a página antes do print: nenhum texto quebrado e nenhuma imagem sem carregar, também
+ * dentro das raízes isoladas (Shadow DOM) dos widgets.
+ */
+async function assertClean(page) {
+  const problems = await page.evaluate((pattern) => {
+    const regex = new RegExp(pattern);
+    const found = [];
+    const visit = (root) => {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const text = walker.currentNode.textContent;
+        const parent = walker.currentNode.parentElement;
+        if (regex.test(text) && parent && !parent.closest('script, style') && parent.getClientRects().length) found.push(`texto: ${text.trim().slice(0, 80)}`);
+      }
+      root.querySelectorAll('img').forEach((img) => {
+        if (img.getClientRects().length && img.complete && !img.naturalWidth) found.push(`imagem: ${img.src.slice(0, 80)}`);
+      });
+      root.querySelectorAll('*').forEach((node) => node.shadowRoot && visit(node.shadowRoot));
+    };
+    visit(document.body);
+    return found;
+  }, BROKEN_TEXT.source);
+  if (problems.length) throw new Error(`print com problema: ${problems.join(' | ')}`);
+}
+
 /** PNG com paleta reduzida: a loja tem poucas cores e o arquivo fica bem menor sem perda visível */
 async function capture(page, shot, file, ctx) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -153,6 +182,7 @@ async function main() {
           await settle(page, 400);
         }
         const file = path.join(IMAGES, locale === 'pt' ? '' : locale, 'conversao', shot.page, 'loja', `${shot.out}.png`);
+        await assertClean(page);
         await capture(page, shot, file, ctx);
         console.log(`ok   ${locale} ${shot.id}`);
       } catch (error) {

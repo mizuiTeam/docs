@@ -1,4 +1,5 @@
-// Os prints, por área. Cada item: { id, path, out, prepare?, clip?, viewport?, fullPage?, locales? }.
+// Os prints, por área. Cada item: { id, path, out, prepare?, clip?, viewport?, fullPage?, locales?, direct?, mock? }.
+// `mock`: ajustes da resposta simulada só neste print (veja createRouter em mock/router.mjs).
 // `out` é o caminho dentro de content/images, sem extensão; em espanhol vai para content/images/es/.
 import { shots as inicio } from './inicio.mjs';
 import { shots as conversaoOfertas } from './conversao-ofertas.mjs';

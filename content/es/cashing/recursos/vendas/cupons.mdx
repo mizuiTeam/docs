@@ -66,6 +66,39 @@ El **Estado** de cada cupón puede ser:
 
 El cupón aparece en la lista de **Conversión › Cupones** con el estado **Activo**. Para probarlo, abre tu tienda, pon un producto en el carrito y aplica el código. El descuento debe aparecer en el carrito.
 
+## Cómo se ve el cupón en la tienda
+
+En la tienda, el cliente encuentra los cupones sin necesidad de conocer el código. El cupón no entra solo en el pedido: el cliente copia el código en la lista de cupones y lo pega en el checkout.
+
+El cliente ve el botón redondo de cupones en la esquina de la página y hace clic en él.
+
+<img src="/images/es/conversao/cupons/loja/botao-flutuante.png" alt="Página de producto de la tienda con el botón flotante de cupones en la esquina inferior izquierda, resaltado" />
+
+Se abre la lista **Cupones de Descuento**, con los cupones activos. El cliente hace clic en el cupón que quiere usar.
+
+<Tabs>
+  <Tab title="Computadora">
+    <img src="/images/es/conversao/cupons/loja/lista-de-cupons.png" alt="Ventana Cupones de Descuento con cuatro cupones de la tienda, el cupón de $ 30.00 resaltado" />
+  </Tab>
+  <Tab title="Celular">
+    En el celular, la lista sube desde la parte inferior de la pantalla. La **X** cierra la lista.
+
+    <img src="/images/es/conversao/cupons/loja/celular-lista-de-cupons.png" alt="Celular con la lista de cupones abierta como un panel que sube desde la parte inferior de la pantalla" />
+  </Tab>
+</Tabs>
+
+En el detalle del cupón, el cliente ve el código, cuántos cupones quedan, cuánto tiempo falta para que el cupón termine y las reglas. Después, hace clic en **Copiar cupón**.
+
+<img src="/images/es/conversao/cupons/loja/detalhe-do-cupom-valor-minimo.png" alt="Detalle del cupón FLORESCER30 con 50 cupones restantes, plazo de 3 días y 5 horas, reglas y el botón Copiar cupón resaltado" />
+
+El código se copia y aparece el aviso **¡Cupón copiado!**. Ahora el cliente solo tiene que pegar el código en el checkout.
+
+<img src="/images/es/conversao/cupons/loja/cupom-copiado.png" alt="Aviso verde ¡Cupón copiado! en la esquina superior derecha, junto al detalle del cupón FLORESCER30" />
+
+En el carrito, la franja **Cupón** recuerda cuántos cupones puede usar el cliente. Al hacer clic en **Ver todo**, se abre la misma lista de cupones.
+
+<img src="/images/es/conversao/cupons/loja/faixa-no-carrinho.png" alt="Resumen del carrito con la franja Cupón, 5 cupones para usar en tu compra, resaltada sobre el envío" />
+
 ## Tipos de descuento del cupón
 
 En **¿Qué da el cupón?**, elige uno de los tipos:
@@ -76,6 +109,10 @@ En **¿Qué da el cupón?**, elige uno de los tipos:
 | **Valor fijo** | Un valor en reales | R$ 20 OFF |
 | **Envío gratis** | El envío del pedido sin costo | Envío gratis desde R$ 199 |
 | **Regalo** | Hasta 3 productos de regalo | Un regalo en compras desde R$ 250 |
+
+En la tienda, cada cupón aparece con una etiqueta de su tipo. Un cupón de **Envío gratis**, por ejemplo, muestra la etiqueta **Envío gratis** y el valor mínimo de la compra para que valga.
+
+<img src="/images/es/conversao/cupons/loja/cupom-frete-gratis.png" alt="Detalle del cupón FRETEGRATIS de envío gratis para compras superiores a $ 199.00" />
 
 En **Porcentaje** y **Valor fijo**, la opción **Incluir costo de envío en el descuento** hace que el descuento también se aplique al envío.
 
@@ -99,6 +136,10 @@ Con el tipo **Regalo**, el cliente escribe el código y se lleva productos de re
   </Step>
 </Steps>
 
+En la tienda, el cupón de regalo aparece con la etiqueta **Regalos** y las condiciones para que el cliente gane el regalo.
+
+<img src="/images/es/conversao/cupons/loja/cupom-de-brinde.png" alt="Detalle del cupón GANHEBRINDE, del tipo Regalos, con las reglas de uso único y compra superior a $ 250.00" />
+
 <Note>
   El tipo **Regalo** solo aparece cuando el momento del cupón es **Siempre (cupón común)**. Para reglas de regalo sin código, que entran solas en el carrito, usa [Regalos](/es/cashing/recursos/vendas/brindes).
 </Note>
@@ -114,6 +155,10 @@ En **Cuándo vale**, la lista **¿En qué momento funciona el cupón?** define e
 
 En **Validez**, elige **Con fechas** para que el cupón se encienda y se apague solo, como en un cupón de Black Friday.
 
+Cuando el cupón tiene fecha de fin, el detalle del cupón en la tienda muestra cuánto tiempo falta. Un cupón que termina el mismo día muestra horas y minutos, como **Termina en 9h y 29min**. Si el cupón vale solo en algunas categorías, el detalle también lo avisa.
+
+<img src="/images/es/conversao/cupons/loja/cupom-categoria-com-prazo.png" alt="Detalle del cupón VESTIDOS15 de 15% en categorías seleccionadas, que termina en 9 horas y 29 minutos" />
+
 ## Reglas de uso del cupón
 
 En **Reglas de uso**, defines:
@@ -122,6 +167,10 @@ En **Reglas de uso**, defines:
 - **Cantidad mínima de artículos** en el carrito.
 - **¿Cuántas veces puede usarlo cada cliente?**: **Sin límite**, **Primera compra**, **Una vez** o **Elegir** (escribes el número de usos).
 - **Permitir combinar con otras promociones**: desactivado, el cupón no se suma con precio promocional ni con promoción de envío gratis. En cupones creados antes del 21/07/2025, esta opción no se puede cambiar.
+
+En la tienda, las reglas aparecen en el detalle del cupón, en **Reglas**. Un cupón de primera compra que no se combina con otras promociones se ve así:
+
+<img src="/images/es/conversao/cupons/loja/cupom-primeira-compra.png" alt="Detalle del cupón BEMVINDO10 de 10% válido solo en la primera compra y no acumulable" />
 
 ## Pausar, editar o eliminar un cupón
 
@@ -152,7 +201,42 @@ En la sección **En la tienda**, activa lo que quieras usar:
 - **Mostrar la pestaña Historial**: el cliente también ve los cupones que ya usó o que se acabaron.
 - **Mostrar los cupones en el checkout**: el bloque de ofertas exclusivas deja que el cliente aplique un cupón con un toque.
 
+Así se ven dos de estas opciones para el cliente:
+
+<Tabs>
+  <Tab title="Abrir la lista sola">
+    La lista de cupones se abre en el centro de la pantalla sin que el cliente haga clic, una vez por visita. En el ejemplo, se abre después de 4 segundos.
+
+    <img src="/images/es/conversao/cupons/loja/abertura-automatica.png" alt="Página de inicio de la tienda oscurecida con la ventana de cupones abierta sola en el centro" />
+  </Tab>
+  <Tab title="Pestaña Historial">
+    La lista gana las pestañas **Disponibles** e **Historial**. En **Historial**, el cliente ve en gris los cupones que ya no valen, como una promoción expirada.
+
+    <img src="/images/es/conversao/cupons/loja/aba-historico.png" alt="Pestaña Historial de la ventana de cupones con un cupón expirado y uno no disponible, en gris" />
+  </Tab>
+</Tabs>
+
 En la sección **Apariencia**, haz clic en **Cambiar colores** para elegir un tema listo o los colores de tu marca. La **Vista previa en la tienda** muestra el resultado al instante. Haz clic en **Guardar** para aplicar.
+
+En la tienda, los colores elegidos pintan el botón flotante, las pestañas de la lista y el botón **Copiar cupón**:
+
+<Tabs>
+  <Tab title="Botón flotante">
+    Botón en el color principal (violeta), del lado derecho de la página, con el punto en el color secundario (verde).
+
+    <img src="/images/es/conversao/cupons/loja/personalizado-roxo-botao-a-direita.png" alt="Botón flotante de cupones violeta con punto verde en la esquina inferior derecha de la página de producto" />
+  </Tab>
+  <Tab title="Lista de cupones">
+    Pestañas **Disponibles** e **Historial** en el color de la tienda (terracota).
+
+    <img src="/images/es/conversao/cupons/loja/personalizado-cor-da-loja-a-direita.png" alt="Ventana de cupones con las pestañas Disponibles e Historial en el color terracota de la tienda y el botón flotante a la derecha" />
+  </Tab>
+  <Tab title="Detalle del cupón">
+    Etiqueta del descuento y botón **Copiar cupón** en el color principal (violeta).
+
+    <img src="/images/es/conversao/cupons/loja/personalizado-roxo-detalhe.png" alt="Detalle del cupón BEMVINDO10 con la etiqueta y el botón Copiar cupón en violeta" />
+  </Tab>
+</Tabs>
 
 ## Ver las métricas de los cupones
 
@@ -171,6 +255,12 @@ Más abajo, la tabla **Cupones que más vendieron** muestra el ranking de cada c
 ## El cupón no aparece en la lista de la tienda. ¿Por qué?
 
 El cupón solo aparece en la lista de la tienda cuando está **Activo** y con **Mostrar en el pop-up de cupones** activado, en **Exhibición en la tienda**. Revisa también si la fecha de inicio ya llegó y si la lista de cupones está activada en **Personalizar**. Con la opción desactivada, el cupón sigue funcionando para quien conoce el código.
+
+## La lista de cupones de la tienda aparece vacía. ¿Por qué?
+
+La lista muestra **No hay cupones disponibles** cuando ningún cupón está **Activo** con **Mostrar en el pop-up de cupones** activado. Los cupones pausados, programados o vencidos no entran en la lista. En **Conversión › Cupones**, activa un cupón o enciende **Mostrar en el pop-up de cupones** en **Exhibición en la tienda**. Mientras tanto, la lista le avisa al cliente que pronto pueden aparecer nuevas promociones.
+
+<img src="/images/es/conversao/cupons/loja/lista-vazia.png" alt="Ventana de cupones vacía con el mensaje No hay cupones disponibles" />
 
 ## El cliente escribió el código y el descuento no entró. ¿Qué hago?
 
