@@ -1096,6 +1096,30 @@
     {
       "source": "/es/cashing/recursos/conversas/agente-de-ia",
       "destination": "/es/cashing/recursos/conversas/agente-de-ia/o-que-e"
+    },
+    {
+      "source": "/pt-BR/collections/7363750-cashing",
+      "destination": "/cashing/primeiros-passos/como-comecar"
+    },
+    {
+      "source": "/collections/7363750-cashing",
+      "destination": "/cashing/primeiros-passos/como-comecar"
+    },
+    {
+      "source": "/pt-BR/collections/:slug",
+      "destination": "/mizui/comece-aqui"
+    },
+    {
+      "source": "/collections/:slug",
+      "destination": "/mizui/comece-aqui"
+    },
+    {
+      "source": "/pt-BR/articles/:slug",
+      "destination": "/mizui/comece-aqui"
+    },
+    {
+      "source": "/articles/:slug",
+      "destination": "/mizui/comece-aqui"
     }
   ]
 }
