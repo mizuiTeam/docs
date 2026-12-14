@@ -56,14 +56,15 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // O idioma padrão não tem prefixo na URL: /pt-BR/cashing/x -> /cashing/x.
-      { source: `/${defaultLocale}`, destination: '/', permanent: true },
-      { source: `/${defaultLocale}/:path*`, destination: '/:path*', permanent: true },
+      // Antes da remoção do prefixo: URLs antigas com /pt-BR (central anterior) vão ao destino num único redirect.
       ...(docsConfig.redirects ?? []).map((redirect) => ({
         source: redirect.source,
         destination: redirect.destination,
         permanent: redirect.permanent ?? true,
       })),
+      // O idioma padrão não tem prefixo na URL: /pt-BR/cashing/x -> /cashing/x.
+      { source: `/${defaultLocale}`, destination: '/', permanent: true },
+      { source: `/${defaultLocale}/:path*`, destination: '/:path*', permanent: true },
     ];
   },
   async rewrites() {
